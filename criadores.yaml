@@ -54,7 +54,7 @@ criadores:
     politica_fonte: "https://www.youtube.com/@edsoncastrooficial"
     verificada_em: 2026-12-26
     condicoes: "Só lives e podcasts, com edição nossa; nunca a edição dele nem vídeo ou short na íntegra. Dizer bem claro que o canal não é oficial. Link do YouTube dele no nosso perfil. Esperar 24 h. O texto não fala de monetização"
-    regras: {espera_h: 24, aviso: "canal não oficial", links: ["youtube.com/@edsoncastrooficial"], perfil: {link: "youtube.com/@edsoncastrooficial", feito: true}}
+    regras: {espera_h: 24, aviso: "canal não oficial", links: ["youtube.com/@edsoncastrooficial"], perfil: {link: "youtube.com/@edsoncastrooficial", feito: false}}
 
   # Âncoras do BANCO_30_DIAS.md: procurei em 26/12/2026 e não achei regra pública de cortes de nenhuma.
   casimiro:
