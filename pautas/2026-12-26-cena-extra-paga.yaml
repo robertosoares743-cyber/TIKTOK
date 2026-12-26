@@ -14,27 +14,23 @@ fontes:
     plataforma: YouTube
     publicado_em: 2026-12-19
 
-trechos:
-  - {inicio: "00:16:09", narracao: "O youtuber Edson Castro ficou até o fim dos créditos do novo Vingadores. No lugar da cena extra, ganhou um comercial."}
-  - {inicio: "00:16:26", narracao: "Desde 2008, a Marvel acostumou o público a esperar até o último nome subir. Só que, desta vez, a cena passava apenas nas salas com o selo Infinity Vision, o formato premium da Disney.", cartela: "SÓ NA SALA *PREMIUM*"}
-  - {inicio: "00:18:38.1", fim: "00:18:52.4"}
-  - {inicio: "00:19:00", narracao: "O comercial pode ter sido escolha do cinema, e ele mesmo admite isso. A bronca com a Marvel é outra."}
-  - {inicio: "00:19:48.3", fim: "00:19:54.7"}
-  - {inicio: "00:20:30", narracao: "Aí ele imaginou o próximo passo, caso ninguém reclamasse."}
-  - {inicio: "00:21:06.6", fim: "00:21:13.9"}
-  - {inicio: "00:22:20", narracao: "Só que o público reclamou. Dias depois dessa live, a Disney liberou a cena para todos os cinemas e disse que ouviu os fãs.", cartela: "A DISNEY *VOLTOU ATRÁS*"}
-  - {inicio: "00:22:40", narracao: "Para mim, a lição é essa: reclamar cedo funcionou. E você, pagaria mais caro só para ver uma cena extra?"}
+trechos:   # podcast: só a voz dele; o nosso comentário vai escrito no painel
+  - {inicio: "00:18:38.1", fim: "00:18:52.3", rotulo: "O que aconteceu", comentario: "Ele esperou a cena extra do novo Vingadores. *Passou um comercial.*"}
+  - {inicio: "00:17:31.5", fim: "00:17:36.0", rotulo: "O contexto", comentario: "A cena existia, mas só nas salas *Infinity Vision*, o selo premium da Disney."}
+  - {inicio: "00:17:41.3", fim: "00:17:50.0", rotulo: "O contexto", comentario: "A cena existia, mas só nas salas *Infinity Vision*, o selo premium da Disney."}
+  - {inicio: "00:18:55.1", fim: "00:19:09.8", rotulo: "Um detalhe", comentario: "Na mesma live, ele admite: o comercial pode ter sido *escolha do cinema*."}
+  - {inicio: "00:19:48.2", fim: "00:19:54.6", rotulo: "Nossa leitura", comentario: "O incômodo vai além do comercial: é o fã virando *teste de preço*."}
+  - {inicio: "00:20:06.8", fim: "00:20:23.5", rotulo: "Nossa leitura", comentario: "Se cobrar pela cena extra funciona, *por que parar nela?*"}
+  - {inicio: "00:21:06.5", fim: "00:21:22.3", rotulo: "O desfecho", comentario: "O público reclamou. Em 21/12, *a Disney liberou a cena* para todos os cinemas."}
 
 gancho: "ELE ESPEROU A CENA E GANHOU *COMERCIAL*"
-contexto:
-  - {em: "00:16:31", texto: "Infinity Vision: selo de sala premium"}
-  - {em: "00:22:25", texto: "21/12: cena liberada em todos os cinemas"}
+contexto: []
 zooms:
   - {em: "00:18:48", dura: 3.5, escala: 1.15}
   - {em: "00:21:10.3", dura: 3, escala: 1.15}
 pergunta: "Você pagaria mais pela cena extra?"
 capa: {em: "00:18:50", texto: "CADÊ A CENA?"}
-quadro: {foco: 0.44, y_gancho: 1225, y_contexto: 1240, y_capa: 1290}   # o rosto ocupa o topo; o chat fica fora do corte
+quadro: {foco: 0.37}   # deixa o chat fora do corte
 
 legenda_revisada: true
 descricao: "Edson Castro esperou a cena pós-créditos do novo Vingadores e ganhou um comercial. Dias depois, a Disney mudou de ideia."

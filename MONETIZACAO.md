@@ -79,3 +79,45 @@ Reprovar e não publicar se qualquer item falhar:
 - [ ] Sem música licenciada embutida; IA realista rotulada
 - [ ] Sem boato como fato, dado pessoal, humilhação ou conteúdo restrito
 - [ ] Não é molde repetido: abertura/estrutura/leitura próprias deste vídeo
+
+## Regras oficiais conferidas em 26/12/2026
+
+Lidas nas páginas do TikTok, a pedido do Matheus. Os termos completos do
+programa não abriram; o que está abaixo vem da Central de Ajuda, da Academia de
+Criadores e das Diretrizes da Comunidade.
+
+**Conta:** pessoal, 18 anos ou mais, registrada em país do programa (o Brasil
+está na lista), 10 mil seguidores, 100 mil views nos últimos 30 dias, em boa
+situação e com nome e nascimento verdadeiros. Inscrição pelo app, em TikTok
+Studio; a resposta sai em cerca de 3 dias.
+
+**Vídeo:**
+- Um minuto ou mais (a Academia diz "mais de 1 minuto"; a trava usa 61 s). O
+  teto de 120 s é nosso, não do TikTok.
+- Filmado, projetado e produzido por nós, com ideia própria.
+- Enviado **depois** da entrada no programa. O que sair antes serve para juntar
+  seguidores e views, não gera recompensa.
+- Pelo menos 1.000 views qualificadas no Para Você: view de mais de 5 s, uma por
+  conta, sem view paga nem de quem marcou "não tenho interesse".
+- 1080p ou mais para a Recompensa Adicional.
+
+**Não conta como original:** Dueto e Costura; cópia ou marca d'água de outros;
+material de outra pessoa com mudança pequena (velocidade, filtro, texto fixo,
+adesivo); junção de vídeos de terceiros sem ideia nova; foto, loop ou só texto;
+música protegida por mais de 1 minuto. **Baixa qualidade:** tela dividida,
+reação sem sentido, imagem ruim, slides.
+
+**Também desqualifica:** anúncio, promoção paga ou patrocínio; clickbait;
+contato comercial ou pessoal no perfil; engajamento artificial.
+
+**Limites da conta:** 5 violações em vídeos em 30 dias desqualificam; 5
+violações de conta no total desqualificam para sempre. Volume alto de corte
+fraco põe a conta em risco, não só o vídeo.
+
+**IA:** áudio, imagem ou vídeo realista feito por IA precisa de rótulo. Rotular
+não reduz a distribuição; rotular o que não é IA é violação.
+
+Fontes: https://www.tiktok.com/support/faq_detail?id=7581821550694013452 •
+https://www.tiktok.com/creator-academy/article/creator-rewards-program •
+https://www.tiktok.com/support/faq_detail?id=7636670084747893268 •
+https://www.tiktok.com/safety/pt-BR/policies-and-engagement/integrity-authenticity

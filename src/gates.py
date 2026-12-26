@@ -47,6 +47,8 @@ def pagamento(cfg, pauta, criador, hoje=None):
     tipo, erros, hoje = pauta["monetizacao"], [], hoje or date.today()
     if tipo not in cfg["monetizacao"]["tipos"]:
         return [f"monetizacao '{tipo}' não existe; use {', '.join(cfg['monetizacao']['tipos'])}"]
+    if tipo == "recompensas" and pauta["conducao"] == "texto" and not cfg["monetizacao"]["so_texto_vale"]:
+        erros.append("sem voz nossa não entra nas Recompensas: o TikTok trata trecho de outra pessoa só com texto por cima como não original")
     camp = (criador or {}).get("campeonato") or {}
     if camp:  # a autorização destes criadores é o próprio campeonato
         if not camp.get("inscrito"):
@@ -83,12 +85,22 @@ def conducao(cfg, p):
     """O vídeo é nosso e o trecho original é a prova: dá para conferir na pauta, antes de montar."""
     m, erros = cfg["monetizacao"], []
     nossas = [bool(t["narracao"]) for t in p["trechos"]]
-    if sum(nossas) < m["narracoes_min"]:
-        erros.append(f"corte cru: {sum(nossas)} narrações nossas; o formato pede ao menos {m['narracoes_min']}")
-    if not nossas[0] or not nossas[-1]:
-        erros.append("a nossa narração precisa abrir e fechar o vídeo")
-    if all(nossas):
-        erros.append("falta o trecho original que prova o que contamos")
+    if p["conducao"] == "texto":  # podcast: só se ouve quem fala; o nosso comentário vai escrito no painel
+        ditos = [t["comentario"] for t in p["trechos"]]
+        if any(nossas):
+            erros.append("podcast não leva voz de IA por cima: troque narracao por comentario")
+        if (n := len(set(filter(None, ditos)))) < m["comentarios_min"]:
+            erros.append(f"corte cru: {n} comentários nossos; o formato pede ao menos {m['comentarios_min']}")
+        if not ditos[0] or not ditos[-1]:
+            erros.append("o nosso comentário precisa abrir e fechar o vídeo")
+        erros += [f"trecho {n}: comentário com mais de {m['comentario_palavras']} palavras não dá tempo de ler" for n, d in enumerate(ditos, 1) if len(d.split()) > m["comentario_palavras"]]
+    else:
+        if sum(nossas) < m["narracoes_min"]:
+            erros.append(f"corte cru: {sum(nossas)} narrações nossas; o formato pede ao menos {m['narracoes_min']}")
+        if not nossas[0] or not nossas[-1]:
+            erros.append("a nossa narração precisa abrir e fechar o vídeo")
+        if all(nossas):
+            erros.append("falta o trecho original que prova o que contamos")
     if not p["tese"].strip():
         erros.append("falta a tese: a nossa leitura do momento em uma frase")
     if not p["pergunta"].strip().endswith("?"):
@@ -96,12 +108,26 @@ def conducao(cfg, p):
     return erros
 
 
-def proporcao(cfg, ps):
-    """O mesmo, medido no vídeo montado: duração, parte narrada e tamanho de cada trecho original."""
+def proporcao(cfg, ps, comentarios=None):
+    """O mesmo, medido no vídeo montado: duração, parte com condução nossa e tamanho de cada trecho original.
+
+    comentarios: em podcast, o texto do painel em cada trecho, que faz o papel da narração."""
     m, total, erros = cfg["monetizacao"], ps[-1]["t1"], []
     a, b = m["duracao"]
     if not a <= total <= b:
         erros.append(f"duração de {total:.1f} s; o formato monetizável vai de {a} a {b} s")
+    if comentarios:
+        com = sum(p["t1"] - p["t0"] for p in ps if comentarios[p["trecho"]])
+        if com < total * m["comentario_min"]:
+            erros.append(f"comentário nosso em {com / total:.0%} do vídeo; o mínimo é {m['comentario_min']:.0%}")
+        seguido, atual = 0.0, None
+        for p in ps:
+            dito = comentarios[p["trecho"]]
+            seguido, atual = (seguido if dito == atual else 0.0) + p["t1"] - p["t0"], dito
+            if seguido > m["trecho_max_s"]:
+                erros.append(f"mais de {m['trecho_max_s']} s sem comentário novo: divida o trecho")
+                break
+        return erros
     narrado = sum(p["t1"] - p["t0"] for p in ps if p["voz"])
     if narrado < total * m["narracao_min"]:
         erros.append(f"narração nossa em {narrado / total:.0%} do vídeo; o mínimo é {m['narracao_min']:.0%}")
@@ -121,15 +147,15 @@ def _janelas(t, n=4):
 
 def assinatura(p):
     """O desenho do vídeo: ordem de narração, cartela e trecho."""
-    return p["formato"] + ":" + "".join("C" if t["cartela"] else "N" if t["narracao"] else "o" for t in p["trechos"])
+    return p["formato"] + ":" + "".join("C" if t["cartela"] else "N" if t["narracao"] else "T" if t["comentario"] else "o" for t in p["trechos"])
 
 
 def repetido(cfg, p, anteriores):
     """Mesmo molde trocando só o trecho é produção em massa. `anteriores`: fichas aprovadas, da mais nova para a mais velha."""
-    erros, meu = [], _janelas(" ".join(t["narracao"] for t in p["trechos"]))
+    erros, meu = [], _janelas(" ".join(t["narracao"] or t["comentario"] for t in p["trechos"]))
     if anteriores and anteriores[0].get("assinatura") == assinatura(p):
         erros.append(f"mesma estrutura do último vídeo aprovado ({anteriores[0]['id']}): varie a ordem ou as cartelas")
-    abre = " ".join(re.findall(r"\w+", p["trechos"][0]["narracao"].lower())[:4])
+    abre = " ".join(re.findall(r"\w+", (p["trechos"][0]["narracao"] or p["trechos"][0]["comentario"]).lower())[:4])
     for f in anteriores:
         dele = " ".join(f.get("roteiro") or [])
         if meu and len(meu & _janelas(dele)) / len(meu) > cfg["monetizacao"]["parecido_max"]:
@@ -159,7 +185,7 @@ def origem(cfg, pauta, criador):
 
 def textos(p):
     return [("resumo", p["resumo"]), ("tese", p["tese"]), ("gancho", p["gancho"]), *((f"contexto {n}", c["texto"]) for n, c in enumerate(p["contexto"], 1)),
-            *((f"trecho {n}", f"{t['rotulo']} {t['cartela']} {t['narracao']}") for n, t in enumerate(p["trechos"], 1)),
+            *((f"trecho {n}", f"{t['rotulo']} {t['cartela']} {t['narracao']} {t['comentario']}") for n, t in enumerate(p["trechos"], 1)),
             ("pergunta", p["pergunta"]), ("frase", p["frase"]), ("capa", p["capa"]["texto"]), ("descrição", p["descricao"])]
 
 
@@ -192,7 +218,7 @@ def edicao(cfg, p):
         if len(itens) < 3:
             erros.append("o top pede ao menos 3 itens com rótulo")
         nossa = lambda n: 0 <= n < len(p["trechos"]) and bool(p["trechos"][n]["narracao"])
-        if any(not nossa(n - 1) and not nossa(n + 1) for n in itens):
+        if any(not nossa(n - 1) and not nossa(n + 1) and not p["trechos"][n]["comentario"] for n in itens):
             erros.append("cada item do top precisa de comentário nosso antes ou depois")
     if not 1 <= len(p["capa"]["texto"].split()) <= tx["capa_palavras"]:
         erros.append(f"a capa precisa ter de 1 a {tx['capa_palavras']} palavras")

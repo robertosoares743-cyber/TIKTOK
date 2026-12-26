@@ -1,5 +1,6 @@
 # Criadores e podcasts monitorados. Quem escolhe os nomes é o Muse, pelo MESTRE.md.
 # politica: permitida | com_condicoes | proibida | nao_verificada
+# tipo: podcast proíbe voz de IA; a nossa condução vai escrita no painel
 # Só "permitida" e "com_condicoes" liberam vídeo, e as duas exigem politica_fonte (link) e verificada_em (data).
 criadores:
   coringa:
@@ -34,6 +35,7 @@ criadores:
   # Pedido do Matheus em 26/12/2026: outro criador. Autorização pública, sem inscrição. Falta o Muse dizer se entra na pauta.
   vacacast:
     nome: Vaca Cast
+    tipo: podcast
     arroba: "@vacacast"
     canais: ["https://www.youtube.com/@evelynregly", "https://www.youtube.com/@VACACAST", "https://podcasters.spotify.com/pod/show/vacacast"]
     politica: com_condicoes
@@ -45,6 +47,7 @@ criadores:
   # Melhor opção em 26/12/2026: libera cortes na descrição dos dois canais e faz live várias vezes por semana.
   edsoncastro:
     nome: Edson Castro
+    tipo: podcast
     arroba: "@edsoncastrooficial"           # perfil do YouTube
     canais: ["https://www.youtube.com/@edsoncastrooficial"]
     politica: com_condicoes
@@ -72,6 +75,7 @@ criadores:
     condicoes: "Pedir autorização por escrito"
   magiadobuteco:
     nome: A Magia do Buteco
+    tipo: podcast
     arroba: "@MAGIADOBUTECO"
     canais: ["https://www.youtube.com/@MAGIADOBUTECO"]
     politica: nao_verificada
@@ -80,6 +84,7 @@ criadores:
     condicoes: "Contato pelo Linktree que está nos episódios: linktr.ee/amagiadobuteco"
   podpah:
     nome: Podpah
+    tipo: podcast
     arroba: "@podpah"
     canais: ["https://www.youtube.com/@podpah"]
     politica: nao_verificada
@@ -88,6 +93,7 @@ criadores:
     condicoes: "Um blog cita campeonato na Real Oficial; não confirmado na fonte"
   flow:
     nome: Flow
+    tipo: podcast
     arroba: "@FlowPodcast"
     canais: ["https://www.youtube.com/@FlowPodcast"]
     politica: nao_verificada

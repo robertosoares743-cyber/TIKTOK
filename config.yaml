@@ -51,6 +51,8 @@ momentos: {antes_s: 20, depois_s: 12, vizinhanca_s: 120, quantos: 12}
 
 # MONETIZACAO.md é a lei. Regras oficiais conferidas em 26/12/2026:
 # https://www.tiktok.com/support/faq_detail?id=7581821550694013452 (Programa de Recompensas do Criador)
+# https://www.tiktok.com/creator-academy/article/creator-rewards-program (o que desqualifica vídeo e conta)
+# https://www.tiktok.com/support/faq_detail?id=7636670084747893268 (rótulo de IA: vale para áudio realista)
 # https://www.tiktok.com/safety/en/policies-and-engagement/regulated-commercial-activities (conteúdo comercial)
 monetizacao:
   tipos: [recompensas, campeonato]   # quem paga: o TikTok ou o criador. Promoção paga não entra nas recompensas
@@ -58,6 +60,11 @@ monetizacao:
   narracao_min: 0.4           # parte do vídeo com condução nossa; número nosso, o TikTok não publica um
   narracoes_min: 3            # abertura, leitura do momento e fechamento
   trecho_max_s: 25            # trecho original seguido maior que isto deixa de ser evidência
+  # Podcast não leva voz de IA (ordem do Matheus, 26/12/2026): a condução é o comentário escrito no painel
+  so_texto_vale: false        # o TikTok lista "textos fixos" como modificação pequena, que não torna o vídeo original
+  comentarios_min: 4
+  comentario_min: 0.8         # parte do vídeo com comentário nosso na tela
+  comentario_palavras: 18
   parecido_max: 0.5           # quanto o roteiro pode repetir o de um vídeo já aprovado
 
 direitos:

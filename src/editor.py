@@ -9,6 +9,7 @@ from .montagem import levar
 LETRAS = Path(__file__).parent / "letras"
 ROSTO = 820                      # altura da parte de cima na tela dividida (43%)
 DIVISOR = 6
+PAINEL = 1150                    # onde começa o painel de comentário, no layout de podcast
 Y = {"credito": 1530, "marca": 250, "legenda": 1390, "pergunta": 1180}
 
 
@@ -72,6 +73,9 @@ def imagem(pauta, ps, cfg, fps):
         return (f"[src]split[s1][s2];[s1]{recorte(q.get('cima'))}{cobrir(ROSTO)}{perto(ROSTO)}[cima];"
                 f"[s2]{recorte(q.get('baixo'))}{cobrir(1920 - ROSTO, foco)}[baixo];"
                 f"[cima][baixo]vstack,drawbox=x=0:y={ROSTO - DIVISOR // 2}:w=1080:h={DIVISOR}:color=0x{cfg['identidade']['destaque']}:t=fill[q]")
+    if tipo == "painel":
+        return (f"[src]{recorte(q.get('cheio'))}{cobrir(PAINEL, foco)}{perto(PAINEL)},pad=1080:1920:0:0:color=0x{cfg['identidade']['escuro']},"
+                f"drawbox=x=0:y={PAINEL - DIVISOR // 2}:w=1080:h={DIVISOR}:color=0x{cfg['identidade']['destaque']}:t=fill[q]")
     if tipo == "fundo":
         return (f"[src]split[s1][s2];[s1]{cobrir(1920)},gblur=sigma=32,eq=brightness=-0.18[tras];"
                 f"[s2]scale=1080:-2:flags=lanczos,setsar=1[frente];[tras][frente]overlay=0:(H-h)/2{perto(1920)}[q]")
@@ -81,8 +85,9 @@ def imagem(pauta, ps, cfg, fps):
 def alturas(pauta):
     """Onde ficam gancho e contexto. Na tela dividida eles fogem do rosto."""
     dividida = layout(pauta) == "dividida"
-    gancho = int(pauta["quadro"].get("y_gancho") or (ROSTO - 95 if dividida else 400))
-    return gancho, int(pauta["quadro"].get("y_contexto") or (ROSTO + 95 if dividida else 620))
+    painel = layout(pauta) == "painel"  # ali o rosto ocupa o alto do quadro
+    gancho = int(pauta["quadro"].get("y_gancho") or (ROSTO - 95 if dividida else 860 if painel else 400))
+    return gancho, int(pauta["quadro"].get("y_contexto") or (ROSTO + 95 if dividida else 900 if painel else 620))
 
 
 def escrever_textos(cfg, pauta, criador, ps, falas, arq):
@@ -96,7 +101,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
            "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
            estilo("Gancho", 100, branco, 7), estilo("Legenda", tx["legenda_tamanho"], branco, 6), estilo("Contexto", 44, escuro, 12, 3, destaque),
-           estilo("Credito", 32, branco, 3), estilo("Marca", 28, "&H60FFFFFF", 2), estilo("Numero", 150, destaque, 8), "",
+           estilo("Credito", 32, branco, 3), estilo("Marca", 28, "&H60FFFFFF", 2), estilo("Numero", 150, destaque, 8), estilo("Painel", 62, branco, 0), "",
            "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     linhas = []
 
@@ -105,17 +110,33 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
             linhas.append(f"Dialogue: {camada},{_hora(a)},{_hora(b)},{nome},,0,0,0,,{{\\an{an}\\pos({x},{y})}}{texto}")
 
     y_gancho, y_contexto = alturas(pauta)
+    painel = layout(pauta) == "painel"
+    y_legenda = PAINEL - 80 if painel else Y["legenda"]
     pintar = lambda t: re.sub(r"\*([^*]+)\*", lambda m: f"{{\\c{destaque}&}}{m[1]}{{\\c{branco}&}}", _limpo(t))
     livre = min(tx["gancho_s"], dur)
     por(0, livre, "Gancho", y_gancho, f"{{\\fs{100 if len(pauta['gancho']) <= 26 else 82}\\fad(0,150)}}{pintar(pauta['gancho'])}")
 
-    fim_pergunta = max(dur - 2.5, livre)
+    fim_pergunta = max(dur - (4 if painel else 2.5), livre)
     avisos = [(levar(ps, c["em"]), c["texto"]) for c in pauta["contexto"]]
     comeco = {}
     for p in ps:
         comeco.setdefault(p["trecho"], p["t0"])
     numerados = [n for n, t in enumerate(pauta["trechos"]) if t["rotulo"]]
-    if pauta["formato"] != "top":
+    if painel:  # o comentário fica à vista enquanto o trecho roda; o último cede lugar à pergunta
+        blocos = []
+        for p in ps:
+            t = pauta["trechos"][p["trecho"]]
+            if blocos and blocos[-1][2:] == [t["rotulo"], t["comentario"]]:
+                blocos[-1][1] = p["t1"]
+            else:
+                blocos.append([p["t0"], p["t1"], t["rotulo"], t["comentario"]])
+        fim_pergunta = max(fim_pergunta, (blocos[-1][0] + dur) / 2)  # num trecho final curto, a pergunta não engole o comentário
+        for a, b, rotulo, dito in blocos:
+            b = min(b, fim_pergunta)
+            por(a, b, "Contexto", PAINEL + 65, _limpo(rotulo).upper() if rotulo else "", camada=3)
+            por(a, b, "Painel", PAINEL + 215, f"{{\\fad(150,0)}}{pintar(dito)}")
+        por(fim_pergunta, dur, "Painel", PAINEL + 215, f"{{\\fs76\\c{destaque}&\\fad(150,0)}}{_limpo(pauta['pergunta'])}")
+    elif pauta["formato"] != "top":
         avisos += [(comeco[n], pauta["trechos"][n]["rotulo"]) for n in numerados]
     telas = []  # quando cada cartela fica na tela; os segundos do gancho não contam
     for p in ps:
@@ -132,14 +153,14 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
             por(max(a, livre), min(max(a, livre) + 2.5, b), "Contexto", y_contexto, _limpo(pauta["trechos"][n]["rotulo"]))
     if pauta["frase"]:  # fala-âncora fixa no topo, como nos podcasts que o público printa
         por(livre, dur, "Contexto", 320, f"{{\\fs60}}{_limpo(pauta['frase'])}")
-    if pauta["pergunta"]:
+    if pauta["pergunta"] and not painel:
         por(fim_pergunta, dur, "Contexto", Y["pergunta"], _limpo(pauta["pergunta"]))
 
     grupos = legenda.agrupar(falas, tx["legenda_palavras"], tx["legenda_letras"])
     for n, g in enumerate(grupos):
         for k, w in enumerate(g):
             fim = g[k + 1]["ini"] if k + 1 < len(g) else min(w["fim"] + .15, grupos[n + 1][0]["ini"] if n + 1 < len(grupos) else dur)
-            por(w["ini"], fim, "Legenda", Y["legenda"], camada=1, texto=" ".join(
+            por(w["ini"], fim, "Legenda", y_legenda, camada=1, texto=" ".join(
                 f"{{\\c{destaque}&}}{_limpo(x['p']).upper()}{{\\c{branco}&}}" if j == k else _limpo(x["p"]).upper() for j, x in enumerate(g)))
     forma = lambda cor, x, y, larg, alt, extra: f"{{\\an7\\pos({x},{y})\\bord0\\shad0\\1c{cor}&{extra}\\p1}}m 0 0 l {larg} 0 {larg} {alt} 0 {alt}{{\\p0}}"
     for a, b, titulo in telas:  # cartela: a imagem escurece na cor da marca e uma linha avança com a narração
@@ -216,7 +237,7 @@ def capa(cfg, pauta, ps, video, pasta):
         "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 0", "", "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
         f"Style: Capa,{ident['fonte']},150,{_cor(ident['destaque'])},{_cor(ident['escuro'])},{_cor(ident['escuro'])},1,12,3,5,80,80,0,1", "",
-        "[Events]", "Format: Layer, Start, End, Style, Text", f"Dialogue: 0,0:00:00.00,0:00:10.00,Capa,{{\\pos(540,{int(pauta['quadro'].get('y_capa') or 1000)})}}{_limpo(pauta['capa']['texto']).upper()}"]) + "\n", encoding="utf-8")
+        "[Events]", "Format: Layer, Start, End, Style, Text", f"Dialogue: 0,0:00:00.00,0:00:10.00,Capa,{{\\pos(540,{int(pauta['quadro'].get('y_capa') or (PAINEL + 215 if layout(pauta) == 'painel' else 1000))})}}{_limpo(pauta['capa']['texto']).upper()}"]) + "\n", encoding="utf-8")
     # refaz o quadro sem os outros textos: a capa sai limpa
     p = next(x for x in ps if x["t0"] <= t < x["t1"])
     limpa = {**pauta, "zooms": [], "quadro": {**pauta["quadro"], "foco": pauta["quadro"].get("foco", .5) if not isinstance(pauta["quadro"].get("foco"), list) else float(pauta["quadro"]["foco"][0]["x"])}}

@@ -76,7 +76,8 @@ class Projeto:
             if not isinstance(f, int) or not 0 <= f < len(p["fontes"]):
                 raise ErroModulo(f"trecho {n}: a fonte {f} não existe")
             trechos.append({"fonte": f, "ini": ini, "fim": fim, "narracao": fala, "rotulo": str(t.get("rotulo") or "").strip(),
-                            "cartela": str(t.get("cartela") or "").strip() if fala else ""})
+                            "cartela": str(t.get("cartela") or "").strip() if fala else "",
+                            "comentario": "" if fala else str(t.get("comentario") or "").strip()})
         if not trechos:
             raise ErroModulo("pauta sem trechos")
         c = p.get("capa") or {}
@@ -85,6 +86,9 @@ class Projeto:
             b = p["quadro"].get(lado)
             if b and not (len(b) == 4 and all(0 <= x <= 1 for x in b) and b[2] > 0 and b[3] > 0 and b[0] + b[2] <= 1.001 and b[1] + b[3] <= 1.001):
                 raise ErroModulo(f"quadro.{lado}: use [x, y, largura, altura] em frações de 0 a 1")
+        p["conducao"] = "texto" if (self.criadores.get(p["criador"]) or {}).get("tipo") == "podcast" else "voz"
+        if p["conducao"] == "texto":
+            p["quadro"] = {"layout": "painel", **p["quadro"]}
         p["_arquivos"] = [(self.raiz / str(f.get("arquivo") or "-")).resolve() for f in p["fontes"]]
         return p
 
@@ -173,7 +177,7 @@ def ao_postar(p, vozes):
         passos.append("Ligar 'Divulgar conteúdo do post' e marcar como conteúdo de marca: o criador paga pelas visualizações")
     if vozes:
         passos.append("Ligar 'Conteúdo gerado por IA': a narração é voz sintética")
-    if p["molde"]["musica"]:
+    if p["molde"]["musica"] and p["conducao"] != "texto":  # EDICAO.md, seção 3: podcast fica sem música
         passos.append(f"Música: {p['molde']['musica']}")
     return passos
 
@@ -199,11 +203,11 @@ def produzir(proj, vid):
     ps = montagem.pedacos(proj.cfg, p, p["_arquivos"], palavras, vozes, p["fps"])
     falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
     narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
-    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps))
+    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None))
     editor.montar(proj.cfg, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
     texto, som = descricao(p, criador), ff.medir_som(video)
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)
-    ficha = {"id": vid, "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "roteiro": [t["narracao"] for t in p["trechos"] if t["narracao"]],
+    ficha = {"id": vid, "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
              "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"],
              "origem": [{"url": f["url"], "canal": f["canal"], "trechos": [f"{legenda.tempo_txt(t['ini'])}" + (f" a {legenda.tempo_txt(t['fim'])}" if t["fim"] else " (narração)")
                          for t in p["trechos"] if t["fonte"] == n]} for n, f in enumerate(p["fontes"])],

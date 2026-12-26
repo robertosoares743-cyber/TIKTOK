@@ -64,6 +64,20 @@ def test_corte_cru_reprova(proj, gravar):
     assert all(tem(e, x) for x in ("corte cru", "abrir e fechar", "tese", "pergunta"))
 
 
+def test_podcast_sem_voz_de_ia(proj, gravar):
+    proj.criadores["teste"]["tipo"] = "podcast"
+    assert tem(gates.conducao(proj.cfg, gravar()), "voz de IA")
+    fala = lambda n, c: {"inicio": n, "fim": n + 2, "comentario": c}
+    boa = gravar(trechos=[fala(0, "Ele esperou."), fala(2, "O contexto."), fala(4, "A leitura."), fala(6, "O desfecho.")])
+    assert gates.conducao(proj.cfg, boa) == [] and boa["quadro"]["layout"] == "cheia" and gates.assinatura(boa) == "momento:TTTT"
+    assert gravar(quadro={})["quadro"]["layout"] == "painel"
+    assert tem(gates.pagamento(proj.cfg, boa, CRIADOR, HOJE), "não original")
+    assert tem(gates.conducao(proj.cfg, gravar(trechos=[fala(0, ""), fala(2, "Um."), fala(4, "x " * 19)])), "corte cru")
+    ps = [{"trecho": n // 2, "voz": 0, "t0": n * 10, "t1": n * 10 + 10} for n in range(8)]
+    assert gates.proporcao(proj.cfg, ps, ["a", "b", "c", "d"]) == []
+    assert tem(gates.proporcao(proj.cfg, ps, ["a", "a", "c", "d"]), "comentário novo") and tem(gates.proporcao(proj.cfg, ps, ["a", "", "", "d"]), "mínimo")
+
+
 def _ps(*partes):
     ps, t = [], 0.0
     for voz, dur in partes:

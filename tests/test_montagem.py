@@ -97,6 +97,18 @@ def test_video_inteiro(curto, gravar):
         pipeline.aprovar(curto, VID, "Revisor de Teste")
 
 
+def test_podcast_no_painel(curto, gravar):
+    curto.criadores["teste"]["tipo"] = "podcast"
+    curto.cfg["monetizacao"]["so_texto_vale"] = True  # aqui se confere o desenho do painel; a trava tem teste próprio
+    fala = lambda n, c: {"inicio": n, "fim": n + 2, "rotulo": "O contexto", "comentario": c}
+    gravar(formato="noticia", fato_fonte="https://exemplo.com/fato", quadro={}, sem_fala=True, trechos=[fala(0, "Ele *esperou*."), fala(4.7, "O contexto."), fala(7, "A leitura."), fala(9, "O desfecho.")])
+    video, ficha = pipeline.produzir(curto, VID)
+    assert ficha["gate_direitos"] == "passou" and ficha["conducao"] == "texto" and ficha["narracao_s"] == 0 and len(ficha["roteiro"]) == 4
+    assert ficha["ao_postar"] == []  # sem voz de IA para rotular e sem música
+    textos = (curto.trabalho(VID) / "textos.ass").read_text(encoding="utf-8")
+    assert "O CONTEXTO" in textos and "O desfecho." in textos and "Você pagaria essa aposta?" in textos
+
+
 def test_politica_que_cai_derruba_a_aprovacao(curto, gravar):
     p = gravar(sem_fala=True)
     pipeline.produzir(curto, VID)
