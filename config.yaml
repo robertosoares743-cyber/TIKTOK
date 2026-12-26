@@ -30,10 +30,11 @@ montagem:                     # EDICAO.md, seção 4
   silencio_db: 24             # quanto abaixo do volume médio do trecho conta como silêncio
   folga_s: 0.1                # respiro que sobra em cada ponta do corte
   emenda_ms: 8
+  imagem_max_s: 4.5           # na narração, a imagem real troca antes disso
 
 audio:                        # EDICAO.md, seção 3
   lufs: -14
-  pico_db: -1.5
+  pico_db: -2.5   # folga: a compactação do som sobe o pico em até 1 dB
   lufs_tolerancia: 1
   pico_max_db: -1
 
@@ -73,6 +74,8 @@ direitos:
     - "A fonte é a live ou o episódio original, não conta de cortes"
     - "Gancho claro, rosto grande e nenhum texto sobre o rosto"
     - "Legenda revisada, com nomes e gírias certos"
+    - "Tudo em português do Brasil; em outra língua, só nome próprio"
+    - "Imagem real do começo ao fim; nenhuma tela só com arte criada"
     - "Sem música licenciada audível nem trecho de TV, filme ou jogo como base"
     - "Sem telefone, endereço ou outro dado pessoal, e sem humilhação de pessoa comum"
     - "Nada que não foi confirmado está dito como fato"

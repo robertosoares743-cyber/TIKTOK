@@ -4,7 +4,7 @@ import subprocess
 import pytest
 
 from conftest import VID, voz_falsa
-from src import gates, momentos, montagem, pipeline, voz
+from src import editor, gates, momentos, montagem, pipeline, voz
 from src.core import ff, legenda
 from src.core.erros import ErroModulo, GateReprovado
 
@@ -109,19 +109,47 @@ def test_podcast_no_painel(curto, gravar):
     assert "O CONTEXTO" in textos and "O desfecho." in textos and "Você pagaria essa aposta?" in textos
 
 
-def test_podcast_com_voz_so_em_tela_nossa(proj, gravar, tmp_path):
+def test_podcast_com_voz_sobre_imagem_real(proj, gravar, tmp_path):
     from src import editor
     proj.criadores["teste"]["tipo"] = "podcast"
-    nossa, dele = (lambda n: {"inicio": n, "narracao": "Ele esperou.", "cartela": "SEM *CENA*"}), {"inicio": 4, "fim": 8}
+    nossa, dele = (lambda n: {"inicio": n, "narracao": "Ele esperou.", "cartela": "SEM *CENA*", "imagens": [{"em": 5}, {"em": 1}]}), {"inicio": 4, "fim": 8}
     p = gravar(trechos=[nossa(0), dele, nossa(9)])
     ps = [{"trecho": 0, "fonte": 0, "ini": 0, "fim": 4, "t0": 0, "t1": 4, "voz": True}, {"trecho": 1, "fonte": 0, "ini": 4, "fim": 8, "t0": 4, "t1": 8, "voz": False},
           {"trecho": 2, "fonte": 0, "ini": 9, "fim": 13, "t0": 8, "t1": 12, "voz": True}]
     editor.escrever_textos(proj.cfg, p, proj.criadores["teste"], ps, [], tmp_path / "t.ass")
     linhas = (tmp_path / "t.ass").read_text(encoding="utf-8").splitlines()
-    cheias = [x for x in linhas if "l 1080 0 1080 1920" in x]
-    assert [x.split(",")[1:3] for x in cheias] == [["0:00:00.00", "0:00:04.00"], ["0:00:08.00", "0:00:12.00"]]  # cobre a narração inteira
-    assert not any("\\1a" in x or "fad" in x for x in cheias)  # e não deixa ver o criador por trás
-    assert [x.split(",")[1:3] for x in linhas if ",Credito," in x] == [["0:00:04.00", "0:00:08.00"]]
+    assert not any("l 1080 0 1080 1920" in x for x in linhas)  # nenhuma tela criada cobre a imagem
+    assert [x.split(",")[1:3] for x in linhas if ",Credito," in x] == [["0:00:00.00", "0:00:02.00"], ["0:00:02.00", "0:00:04.00"], ["0:00:04.00", "0:00:08.00"],
+                                                                       ["0:00:08.00", "0:00:10.00"], ["0:00:10.00", "0:00:12.00"]]
+
+
+def test_narracao_corre_sobre_foto_e_cena(proj, gravar, tmp_path):
+    from src import editor
+    _live(proj.raiz / "fontes/live.mp4")
+    ff.ffmpeg(["-f", "lavfi", "-i", "testsrc=s=1600x1200:d=1", "-frames:v", "1", "-update", "1", proj.raiz / "fontes/foto.jpg"])
+    foto = {"foto": "fontes/foto.jpg", "url": "https://commons.wikimedia.org/wiki/File:X.jpg", "autor": "Fulana", "licenca": "CC BY 2.0"}
+    p = gravar(trechos=[{"inicio": 0, "narracao": "Ele esperou.", "cartela": "OI", "imagens": [{"em": 5}, foto]}, {"inicio": 4, "fim": 8}])
+    ps = [{"trecho": 0, "fonte": 0, "ini": 11.5, "fim": 14.5, "t0": 0, "t1": 3, "voz": True}, {"trecho": 1, "fonte": 0, "ini": 4, "fim": 8, "t0": 3, "t1": 7, "voz": False}]  # a fonte acaba em 12 s, antes do fim da narração
+    [(nome, pedaco)] = editor.narracoes(p, ps, p["_arquivos"], proj.cfg, 30, tmp_path)
+    m = ff.sondar(tmp_path / nome)
+    assert (m["largura"], m["altura"]) == (1080, 1920) and abs(m["duracao"] - 3) < .05 and pedaco is ps[0]
+    cor = [subprocess.run([ff.ferramenta("ffprobe"), "-v", "error", "-show_entries", "stream=pix_fmt,color_range,color_space,color_transfer,color_primaries,chroma_location", "-of", "csv", str(tmp_path / f"real0_{k}.mp4")],
+                          capture_output=True, text=True, check=True).stdout for k in (0, 1)]
+    assert cor[0] == cor[1] and "left" in cor[0]
+    vozes = {0: {"arquivo": "voz.wav", "frases": [{"texto": "Ele esperou.", "ini": 0, "fim": 2}], "duracao": 3}}
+    ff.ffmpeg(["-f", "lavfi", "-i", "sine=d=3", tmp_path / "voz.wav"])
+    editor.montar(proj.cfg, {**p, "fps": 30}, proj.criadores["teste"], p["_arquivos"], ps, [], vozes, tmp_path, tmp_path / "v.mp4")
+    assert abs(ff.sondar(tmp_path / "v.mp4")["imagem"] - 7) < .1  # foto e vídeo com dados de cor diferentes congelavam a imagem no meio
+    assert "\nFotos (Wikimedia Commons, recortadas): Fulana (CC BY 2.0)\n" in pipeline.descricao(p, proj.criadores["teste"])
+
+
+def test_volume_compensa_o_limitador(proj, tmp_path):
+    """Fala baixa com picos altos: o limitador corta os picos e o som saía abaixo do volume certo."""
+    subprocess.run([ff.ferramenta("ffmpeg"), "-v", "error", "-y", "-f", "lavfi", "-i", "aevalsrc='(0.1+0.6*lt(mod(t,0.5),0.04))*sin(2*PI*330*t)':d=8:s=48000", str(tmp_path / "som.wav")], check=True)
+    a = proj.cfg["audio"]
+    ff.ffmpeg(["-i", "som.wav", "-af", editor.nivelar(a, tmp_path), "-c:a", "pcm_s16le", "fim.wav"], cwd=tmp_path)
+    m = ff.medir_som(tmp_path / "fim.wav")
+    assert abs(m["input_i"] - a["lufs"]) <= a["lufs_tolerancia"] / 2 and m["input_tp"] <= a["pico_max_db"]
 
 
 def test_politica_que_cai_derruba_a_aprovacao(curto, gravar):

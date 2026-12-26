@@ -77,6 +77,7 @@ class Projeto:
                 raise ErroModulo(f"trecho {n}: a fonte {f} não existe")
             trechos.append({"fonte": f, "ini": ini, "fim": fim, "narracao": fala, "rotulo": str(t.get("rotulo") or "").strip(),
                             "cartela": str(t.get("cartela") or "").strip() if fala else "",
+                            "imagens": [{"fonte": f, "zoom": 1.0, "x": .5, **i, **({"em": seg(i["em"])} if "em" in i else {})} for i in t.get("imagens") or []] if fala else [],
                             "comentario": "" if fala else str(t.get("comentario") or "").strip()})
         if not trechos:
             raise ErroModulo("pauta sem trechos")
@@ -91,6 +92,8 @@ class Projeto:
         p["conducao"] = ("tela" if any(t["narracao"] for t in trechos) else "texto") if podcast else "voz"
         if p["conducao"] == "texto":
             p["quadro"] = {"layout": "painel", **p["quadro"]}
+        for i in (i for t in trechos for i in t["imagens"] if i.get("foto")):
+            i["_arquivo"] = (self.raiz / str(i["foto"])).resolve()
         p["_arquivos"] = [(self.raiz / str(f.get("arquivo") or "-")).resolve() for f in p["fontes"]]
         return p
 
@@ -112,7 +115,7 @@ def _antes(proj, p):
     """Travas de direito, texto e arquivo: rodam antes de ouvir, narrar ou montar qualquer coisa."""
     c = proj.criadores.get(p["criador"])
     erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.regras(p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
-             + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"])))
+             + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.imagem_real(p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"])))
     for f, arq in zip(p["fontes"], p["_arquivos"]):
         if not arq.is_file():
             erros.append(f"não achei o vídeo original {f.get('arquivo')}")
@@ -149,7 +152,13 @@ def transcrever(proj, vid, ouvir=ouvido.ouvir):
 
 
 def _creditos(p, criador):
-    return list(dict.fromkeys(editor.credito(criador, p["fontes"][t["fonte"]]) for t in p["trechos"]))
+    return list(dict.fromkeys([*(editor.credito(criador, p["fontes"][t["fonte"]]) for t in p["trechos"]), *_fotos(p)]))
+
+
+def _fotos(p):
+    """Uma linha com autor e licença de cada foto usada."""
+    usadas = list(dict.fromkeys(f"{i['autor']} ({i['licenca']})" for t in p["trechos"] for i in t["imagens"] if i.get("foto")))
+    return ["Fotos (Wikimedia Commons, recortadas): " + ", ".join(usadas)] if usadas else []
 
 
 def _marcacoes(p, criador):
@@ -168,7 +177,7 @@ def descricao(p, criador):
     tags = [("#" + re.sub(r"\W", "", str(h))) for h in p["hashtags"]]
     marcas = _marcacoes(p, criador)
     tags = list(dict.fromkeys([m for m in marcas] + [t for t in tags if t.lower() not in {m.lower() for m in marcas}]))
-    partes = [p["descricao"].strip(), "" if p["pergunta"] in p["descricao"] else p["pergunta"], *(f"Créditos: {c}" for c in _creditos(p, criador)), *_links(p, criador), " ".join(tags)]
+    partes = [p["descricao"].strip(), "" if p["pergunta"] in p["descricao"] else p["pergunta"], *(c if c.startswith("Fotos (") else f"Créditos: {c}" for c in _creditos(p, criador)), *_links(p, criador), " ".join(tags)]
     return "\n".join(x for x in partes if x) + "\n"
 
 
@@ -205,7 +214,7 @@ def produzir(proj, vid):
     ps = montagem.pedacos(proj.cfg, p, p["_arquivos"], palavras, vozes, p["fps"])
     falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
     narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
-    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None))
+    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps))
     editor.montar(proj.cfg, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
     texto, som = descricao(p, criador), ff.medir_som(video)
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)

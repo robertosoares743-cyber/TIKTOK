@@ -1,0 +1,65 @@
+id: 2026-12-26-gta-6-nota-10
+entrada: "Banco de 30 dias: slot 2, momento"
+resumo: "GTA 6 é o Jogo do Ano, mas uma jornalista com 80 horas de jogo explica por que não dá nota 10"
+criador: patife
+formato: momento
+monetizacao: recompensas
+tese: "Prêmio mede o conjunto; nota 10 mede o que a pessoa sente jogando"
+fato_fonte: "https://www.omelete.com.br/games/the-game-awards-2026-lista-de-vencedores-e-jogo-do-ano"
+
+fontes:   # só os trechos usados foram baixados; no comentário de cada trecho, o tempo no episódio completo
+  - arquivo: fontes/patife_2026-12-23_controle21_trechos.mp4
+    url: https://www.youtube.com/watch?v=bFXIlC7iMBQ
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-12-23
+
+trechos:
+  - inicio: 4
+    cartela: "JOGO DO ANO, MAS *NÃO É 10*"
+    narracao: "GTA 6 ganhou o Jogo do Ano. Mas a jornalista Bruna Penilhas, com oitenta horas de jogo, não dá nota dez."
+    imagens:
+      - {foto: fontes/fotos/gta-nova-york.jpg, x: 0.5, autor: "thewastedsmile", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_promotion_in_New_York_City.jpg"}
+      - {foto: fontes/fotos/gta4-caixa.jpg, x: 0.5, inteira: true, autor: "Michel Ngilen", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_Special_Edition.jpg"}
+      - {em: 75.85, x: 0.47}
+  - {inicio: 32.0, fim: 42.4}   # 8:18.0
+  - inicio: 84.5
+    cartela: "O PROBLEMA É *O COMBATE*"
+    narracao: "E a crítica da Bruna não é sobre a cidade nem sobre os detalhes. É sobre a hora da briga."
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+  - {inicio: 88.45, fim: 101.7}   # 12:52.5
+  - inicio: 51
+    cartela: "NA MESMA MESA, *A DEFESA*"
+    narracao: "Na mesma mesa, Vitor Conceição, do IGN Brasil, defendeu o jogo por um caminho curioso."
+    imagens:
+      - {em: 50.2, x: 0.27}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {em: 195.42, x: 0.575, vel: 0.6}
+  - {inicio: 53.6, fim: 66.6}   # 11:15.6
+  - inicio: 68
+    cartela: "PRÊMIO NÃO É *NOTA 10*"
+    narracao: "A nossa leitura: os dois têm razão. Prêmio mede o conjunto. Nota dez mede o que você sente jogando. Dá para ser o Jogo do Ano e ter um combate comum. E para você, GTA 6 é nota dez?"
+    imagens:
+      - {foto: fontes/fotos/gta4-05.jpg, x: 0.7, autor: "wetwebwork", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_05.jpg"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {em: 159.1, x: 0.27}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+
+gancho: "JOGO DO ANO SEM *NOTA 10*"
+pergunta: "GTA 6 é nota 10 para você?"
+capa: {em: 96.5, texto: "NÃO É NOTA 10?"}
+zooms:
+  - {em: 96.8, dura: 3, escala: 1.15}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 0, x: 0.47}
+    - {em: 84, x: 0.47}
+    - {em: 101.6, x: 0.47}
+    - {em: 50, x: 0.575}
+
+legenda_revisada: true
+descricao: "GTA 6 é o Jogo do Ano, mas Bruna Penilhas jogou 80 horas e não dá nota 10. O motivo está no combate."
+hashtags: [gta6, jogos, ignbrasil, jogodoano]

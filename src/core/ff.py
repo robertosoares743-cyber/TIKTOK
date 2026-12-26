@@ -34,7 +34,7 @@ def sondar(arq):
     d = json.loads(r.stdout)
     v = next((s for s in d["streams"] if s["codec_type"] == "video"), None)
     a = next((s for s in d["streams"] if s["codec_type"] == "audio"), None)
-    return {"duracao": float(d["format"]["duration"]), "largura": v and v["width"], "altura": v and v["height"],
+    return {"duracao": float(d["format"]["duration"]), "largura": v and v["width"], "altura": v and v["height"], "imagem": float((v or {}).get("duration") or d["format"]["duration"]),
             "audio": bool(a)}
 
 

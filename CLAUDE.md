@@ -15,6 +15,18 @@ Protocolo obrigatório no início de **toda** sessão do Claude Code neste proje
 5. Ao concluir, atualize o status no `MESTRE.md` para `feito`, com data, o que foi feito e o commit/PR. Se travar, marque `bloqueado` dizendo exatamente o que falta.
 6. Nunca apague entradas do `MESTRE.md`. O Mestre lê os status para saber o que já foi feito sem o Matheus repetir.
 
+## Dois repositórios, sempre iguais
+
+Ordem do Matheus em 26/12/2026: toda alteração vai para os **dois** repositórios.
+
+- `origin`: `https://github.com/Matheus-Senff/TIKTOK.git` (é onde o Mestre/Muse publica).
+- `roberto`: `https://github.com/robertosoares743-cyber/TIKTOK.git` (cópia completa).
+
+1. No início da sessão, depois do `git pull`, repasse o que o Muse publicou: `git push roberto origin/main:main`.
+2. A cada commit, envie o ramo para os dois: `git push origin <ramo>` e `git push roberto <ramo>`.
+3. Nunca use `--force`. Se o segundo repositório recusar por ter mudança própria, pare e avise o Matheus.
+4. Computador novo: `git remote add roberto https://github.com/robertosoares743-cyber/TIKTOK.git`.
+
 ## Separação dos projetos (não confundir)
 
 | | Este projeto (TIKTOK) | Projeto YOUTUBE (Império em Jogo) |
@@ -49,6 +61,18 @@ comentário nossos, trecho de terceiro só como evidência, gate aprovado) e o
 `EDICAO.md` (manual de edição: formatação, zonas seguras, layouts, legenda,
 matriz de áudio, montagem, pipeline e checklist), corrigido pela prevalência
 do `MONETIZACAO.md`. Instrução anterior em conflito com isso está revogada.
+
+## Idioma: tudo em português do Brasil
+
+O público é brasileiro (ordem do Matheus em 26/12/2026). Narração, legenda, gancho, cartela, capa, descrição, hashtags, bio e respostas saem **sempre em português do Brasil**. Só ficam em outra língua os nomes próprios, como título de jogo, estúdio e evento. Havendo palavra em português, use a em português: análise em vez de "review", jogos em vez de "games". Fala original em outra língua só entra com legenda em português.
+
+## Imagem real em todo vídeo
+
+Todo vídeo, de qualquer formato, mostra **imagem real do começo ao fim** (ordem do Matheus em 26/12/2026): cena do episódio ou da live, ou foto real do assunto. Tela só com arte criada (fundo liso, cartela, desenho) não segura o público e não entra sozinha: título, legenda e cor da marca vão **por cima** da imagem real.
+
+- Na pauta, cada narração leva `imagens`: fotos (`foto`, `url`, `autor`, `licenca`) ou cenas do original (`em`). A imagem troca em até 4,5 s e nunca fica parada.
+- Foto só com licença que libere uso comercial e edição (domínio público, CC0 ou CC BY), com crédito na tela e na descrição. Imagem feita por IA não conta como real.
+- Em podcast, a nossa voz não corre sobre quem está falando: use foto do assunto, plano aberto ou quem está ouvindo.
 
 ## Banco de 30 dias e cadência padrão
 

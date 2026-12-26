@@ -94,7 +94,7 @@ def conducao(cfg, p):
         erros += [f"trecho {n}: comentário com mais de {m['comentario_palavras']} palavras não dá tempo de ler" for n, d in enumerate(ditos, 1) if len(d.split()) > m["comentario_palavras"]]
     else:
         if p["conducao"] == "tela":
-            erros += [f"trecho {n}: podcast não leva voz de IA por cima; a narração precisa de cartela, que é tela nossa" for n, t in enumerate(p["trechos"], 1) if t["narracao"] and not t["cartela"]]
+            erros += [f"trecho {n}: podcast não leva voz de IA por cima; a narração precisa de cartela e de imagens próprias" for n, t in enumerate(p["trechos"], 1) if t["narracao"] and not t["cartela"]]
         if sum(nossas) < m["narracoes_min"]:
             erros.append(f"corte cru: {sum(nossas)} narrações nossas; o formato pede ao menos {m['narracoes_min']}")
         if not nossas[0] or not nossas[-1]:
@@ -106,6 +106,33 @@ def conducao(cfg, p):
     if not p["pergunta"].strip().endswith("?"):
         erros.append("falta a pergunta que fecha o vídeo")
     return erros
+
+
+def imagem_real(p):
+    """Tela só com arte criada não segura ninguém: toda narração corre sobre foto ou cena real (ordem de 26/12/2026)."""
+    erros = []
+    for n, t in enumerate(p["trechos"], 1):
+        if p["conducao"] == "tela" and t["narracao"] and not t["imagens"]:
+            erros.append(f"trecho {n}: narração sem imagem real; ponha em imagens fotos ou cenas do assunto")
+        for i in t["imagens"]:
+            if not i.get("foto"):
+                if "em" not in i:
+                    erros.append(f"trecho {n}: cada imagem precisa de foto ou do tempo (em) no original")
+                continue
+            if not i["_arquivo"].is_file():
+                erros.append(f"trecho {n}: não achei a foto {i['foto']}")
+            if not _host(i.get("url")) or not i.get("autor") or not i.get("licenca"):
+                erros.append(f"trecho {n}: a foto {i['foto']} precisa de url, autor e licenca")
+            elif not re.match(r"(CC0|CC BY \d|Domínio público)", str(i["licenca"])):
+                erros.append(f"trecho {n}: a licença da foto {i['foto']} não libera este uso: {i['licenca']}")
+    return erros
+
+
+def ritmo_imagem(cfg, p, ps):
+    """Imagem parada demais vira apresentação de slides."""
+    teto = cfg["montagem"]["imagem_max_s"]
+    return [f"trecho {x['trecho'] + 1}: imagem de {(x['t1'] - x['t0']) / len(i):.1f} s; o máximo é {teto} s, ponha mais imagens"
+            for x in ps if x["voz"] and (i := p["trechos"][x["trecho"]]["imagens"]) and (x["t1"] - x["t0"]) / len(i) > teto]
 
 
 def proporcao(cfg, ps, comentarios=None):
@@ -254,6 +281,8 @@ def tecnico(cfg, medida, fps, som, esperado, texto, creditos, marcacoes, com_som
         erros.append(f"{fps:.0f} quadros por segundo")
     if abs(medida["duracao"] - esperado) > .3:
         erros.append(f"o vídeo saiu com {medida['duracao']:.1f} s e deveria ter {esperado:.1f} s")
+    if abs(medida.get("imagem", esperado) - esperado) > .3:  # o som pode seguir até o fim com a imagem congelada
+        erros.append(f"a imagem para em {medida['imagem']:.1f} s e o vídeo tem {esperado:.1f} s")
     if not medida["audio"]:
         erros.append("sem áudio")
     elif com_som:

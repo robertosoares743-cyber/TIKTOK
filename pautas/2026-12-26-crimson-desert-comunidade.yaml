@@ -1,0 +1,76 @@
+id: 2026-12-26-crimson-desert-comunidade
+entrada: "Banco de 30 dias: slot 4, comunidade"
+resumo: "Crimson Desert dividiu opiniões, ouviu os jogadores e ganhou o prêmio de suporte à comunidade"
+criador: patife
+formato: noticia
+monetizacao: recompensas
+tese: "Responder rápido a quem comprou também é qualidade"
+fato_fonte: "https://www.omelete.com.br/games/the-game-awards-2026-lista-de-vencedores-e-jogo-do-ano"
+
+fontes:   # só os trechos usados foram baixados; no comentário de cada trecho, o tempo no episódio completo
+  - arquivo: fontes/patife_2026-11-04_controle14_trechos.mp4
+    url: https://www.youtube.com/watch?v=QNBCWYDOf8I
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-11-04
+
+trechos:
+  - inicio: 0.5
+    cartela: "A COMUNIDADE *RECLAMOU*"
+    narracao: "Crimson Desert dividiu opiniões no lançamento. E terminou o ano premiado justamente por ouvir quem reclamou."
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {em: 24.2, x: 0.27}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+  - {inicio: 4.0, fim: 12.0}   # 9:34.0
+  - inicio: 13
+    cartela: "17 GRANDES *ATUALIZAÇÕES*"
+    narracao: "O ritmo foi esse mesmo. Só até agosto, o estúdio Pearl Abyss contou dezessete grandes atualizações."
+    imagens:
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {em: 39.3, x: 0.4}
+  - {inicio: 12.4, fim: 21.0}   # 9:42.4
+  - inicio: 37
+    cartela: "MAS CALMA, *VEM CRÍTICA*"
+    narracao: "Mas calma, que o elogio veio com uma alfinetada."
+    imagens:
+      - {em: 53.2, x: 0.27}
+  - {inicio: 21.2, fim: 29.45}   # 9:51.2
+  - inicio: 30
+    cartela: "E O PRÊMIO *VEIO*"
+    narracao: "Isso foi em novembro. Em dezembro, no The Game Awards, o jogo levou o prêmio de melhor suporte à comunidade."
+    imagens:
+      - {em: 107.65, x: 0.27}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+  - {inicio: 30.8, fim: 36.7}   # 10:00.8
+  - inicio: 37
+    cartela: "OUVIR TAMBÉM *É QUALIDADE*"
+    narracao: "A nossa leitura: um jogo pode não ser o melhor do ano e ainda assim virar exemplo de como tratar quem comprou. Você daria uma segunda chance a um jogo que melhorou depois?"
+    imagens:
+      - {em: 69.3, x: 0.45}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {em: 42.6, x: 0.5}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+
+gancho: "RECLAMARAM E O JOGO *MUDOU*"
+pergunta: "Você daria uma segunda chance?"
+capa: {em: 14.5, texto: "MUDARAM O JOGO"}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 0, x: 0.53}
+    - {em: 4, x: 0.5}
+    - {em: 11.9, x: 0.5}
+    - {em: 12.4, x: 0.53}
+    - {em: 23.9, x: 0.53}
+    - {em: 23.97, x: 0.28}
+    - {em: 28.15, x: 0.28}
+    - {em: 28.23, x: 0.46}
+    - {em: 29.4, x: 0.46}
+    - {em: 30.8, x: 0.46}
+
+legenda_revisada: true
+descricao: "Crimson Desert dividiu opiniões, correu para corrigir e ganhou o prêmio de melhor suporte à comunidade."
+hashtags: [crimsondesert, jogos, videogame, ignbrasil]

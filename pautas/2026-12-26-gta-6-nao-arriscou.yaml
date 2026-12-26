@@ -1,0 +1,62 @@
+id: 2026-12-26-gta-6-nao-arriscou
+entrada: "Banco de 30 dias: slot 3, frase-âncora"
+resumo: "Francesco, do Omelete, explica por que um jogo caro como GTA 6 evita inovar"
+criador: patife
+formato: frase
+monetizacao: recompensas
+tese: "Quando o jogo custa uma fortuna, inovar vira risco e repetir bem vira plano de negócio"
+frase: "O investimento necessário é tão alto que não vale a pena arriscar"
+
+fontes:   # só os trechos usados foram baixados; no comentário de cada trecho, o tempo no episódio completo
+  - arquivo: fontes/patife_2026-12-23_controle21_trechos.mp4
+    url: https://www.youtube.com/watch?v=bFXIlC7iMBQ
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-12-23
+
+trechos:
+  - inicio: 201
+    cartela: "QUASE *NADA DE NOVO*"
+    narracao: "E se GTA 6 quase não tem novidade de propósito? O Francesco, do Omelete, tem uma explicação que passa pelo dinheiro."
+    imagens:
+      - {foto: fontes/fotos/gta-nova-york.jpg, x: 0.5, autor: "thewastedsmile", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_promotion_in_New_York_City.jpg"}
+      - {foto: fontes/fotos/gta4-caixa.jpg, x: 0.5, inteira: true, autor: "Michel Ngilen", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_Special_Edition.jpg"}
+      - {em: 135, x: 0.27}
+  - {inicio: 203.6, fim: 220.7}   # 40:15.6
+  - inicio: 222
+    cartela: "O CASO *DEATH STRANDING*"
+    narracao: "O exemplo é Death Stranding, que Kojima só fez depois de sair da Konami. Para o Francesco, lá dentro a conversa seria assim."
+    imagens:
+      - {foto: fontes/fotos/kojima-2018.jpg, x: 0.5, autor: "KniBaron", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
+      - {foto: fontes/fotos/kojima-2013.jpg, x: 0.6, autor: "Official GDC", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Game_Developers_Conference_2013.jpg"}
+      - {em: 283.2, x: 0.47}
+  - {inicio: 245.0, fim: 259.0}   # 40:57.0
+  - inicio: 260
+    cartela: "AGORA PENSE EM *GTA*"
+    narracao: "Agora troque esse jogo estranho por um GTA."
+    imagens:
+      - {foto: fontes/fotos/gta4-05.jpg, x: 0.7, autor: "wetwebwork", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_05.jpg"}
+  - {inicio: 268.0, fim: 280.9}   # 41:20.0
+  - inicio: 282
+    cartela: "QUEM AINDA *ARRISCA?*"
+    narracao: "A nossa leitura: quando o jogo custa uma fortuna, inovar vira risco, e repetir muito bem vira plano de negócio. Por isso tanta ideia nova hoje vem de estúdio pequeno. Você prefere um GTA perfeito e conhecido, ou um diferente que pode dar errado?"
+    imagens:
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {em: 285.3, x: 0.47, vel: 0.5}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+
+gancho: "GTA 6 NÃO INOVOU *DE PROPÓSITO?*"
+pergunta: "GTA conhecido e perfeito ou diferente e arriscado?"
+capa: {em: 272.5, texto: "MEDO DE INOVAR?"}
+zooms:
+  - {em: 272, dura: 3.5, escala: 1.15}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 200, x: 0.47}
+
+legenda_revisada: true
+descricao: "Por que GTA 6 quase não inventa nada? Francesco, do Omelete, explica o peso do dinheiro nos jogos gigantes."
+hashtags: [gta6, deathstranding, jogos, omelete]

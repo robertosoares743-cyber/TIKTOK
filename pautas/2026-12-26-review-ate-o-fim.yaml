@@ -1,0 +1,61 @@
+id: 2026-12-26-review-ate-o-fim
+entrada: "Banco de 30 dias: slot 6, bastidor"
+resumo: "Bastidor de quem faz análise de jogos: não dá para largar o jogo, e a primeira impressão engana para os dois lados"
+criador: patife
+formato: momento
+monetizacao: recompensas
+tese: "Primeira impressão engana para os dois lados"
+
+fontes:   # só os trechos usados foram baixados; no comentário de cada trecho, o tempo no episódio completo
+  - arquivo: fontes/patife_2026-11-04_controle14_trechos.mp4
+    url: https://www.youtube.com/watch?v=QNBCWYDOf8I
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-11-04
+
+trechos:
+  - inicio: 43.04
+    cartela: "LARGAR O JOGO? *NÃO PODE*"
+    narracao: "Sabe aquele jogo que você larga na primeira hora? Quem faz análise de jogo não tem essa saída."
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+  - {inicio: 58.44, fim: 75.34}   # 18:06.4
+  - inicio: 76.04
+    cartela: "ELE JÁ IA *DESISTIR*"
+    narracao: "E olha o que aconteceu com o Patife no Silent Hill deste ano."
+    imagens:
+      - {foto: fontes/fotos/silent-hill-2.jpg, x: 0.6, autor: "Michael Mol", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cosplay_-_AWA15_-_Silent_Hill_Nurse_(3981386529).jpg"}
+  - {inicio: 78.04, fim: 96.44}   # 18:26.0
+  - inicio: 97.04
+    cartela: "COM A CRÍTICA, *O CONTRÁRIO*"
+    narracao: "Já a Bárbara, que fez a análise desse mesmo jogo, viveu o contrário."
+    imagens:
+      - {foto: fontes/fotos/silent-hill-1.jpg, x: 0.5, autor: "Cristiano Betta", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:MCM_Expo_-_Silent_Hill_nurse_(4651416630).jpg"}
+      - {em: 53.2, x: 0.27}
+  - {inicio: 47.99, fim: 52.84}   # 17:56.0
+  - inicio: 98.04
+    cartela: "A PRIMEIRA HORA *ENGANA*"
+    narracao: "A nossa leitura: a primeira impressão engana para os dois lados. Quem esperava pouco saiu apaixonado, e quem esperava muito saiu com um pé atrás. Por isso vale ler a crítica de quem foi até o fim. Que jogo você quase largou e acabou amando?"
+    imagens:
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {em: 69.3, x: 0.45}
+      - {foto: fontes/fotos/silent-hill-2.jpg, x: 0.6, autor: "Michael Mol", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cosplay_-_AWA15_-_Silent_Hill_Nurse_(3981386529).jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+
+gancho: "ELE IA LARGAR *O JOGO*"
+pergunta: "Que jogo você quase largou?"
+capa: {em: 80.54, texto: "IA LARGAR O JOGO"}
+zooms:
+  - {em: 92.04, dura: 3, escala: 1.15}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 42.04, x: 0.46}
+    - {em: 57.04, x: 0.5}
+    - {em: 97.54, x: 0.46}
+
+legenda_revisada: true
+descricao: "Quem faz análise não pode largar o jogo no meio. No Silent Hill deste ano, a primeira impressão enganou os dois lados da mesa."
+hashtags: [silenthill, jogos, videogame, ignbrasil]

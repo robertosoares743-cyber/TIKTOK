@@ -9,7 +9,6 @@ from .montagem import levar
 LETRAS = Path(__file__).parent / "letras"
 ROSTO = 820                      # altura da parte de cima na tela dividida (43%)
 DIVISOR = 6
-FAIXA = "33237A"                 # roxo mais claro que o fundo, nas telas nossas
 PAINEL = 1150                    # onde começa o painel de comentário, no layout de podcast
 Y = {"credito": 1530, "marca": 250, "legenda": 1390, "pergunta": 1180}
 
@@ -30,6 +29,10 @@ def _limpo(t):
 def credito(criador, fonte):
     aviso = (criador.get("regras") or {}).get("aviso")  # há criador que exige dizer que o canal não é oficial
     return f"{criador['arroba']} • {fonte['plataforma']}" + (f" • {aviso}" if aviso else "")
+
+
+def credito_foto(i):
+    return f"Foto: {i['autor']} ({i['licenca']})"
 
 
 def layout(pauta):
@@ -63,8 +66,42 @@ def _zoom(pauta, ps):
     return e
 
 
+def narracoes(pauta, ps, arquivos, cfg, fps, pasta):
+    """Imagem real das nossas narrações: fotos do assunto e cenas mudas do original, sempre em movimento. Devolve [(arquivo, pedaço)]."""
+    saida = []
+    for p in ps:
+        imgs = pauta["trechos"][p["trecho"]]["imagens"] if p["voz"] else []
+        if not imgs:
+            continue
+        total, nome, partes = round((p["t1"] - p["t0"]) * fps), f"real{p['trecho']}.mp4", []
+        # escurece só a parte de baixo, onde ficam o título e a legenda
+        sombra = (f";color=0x{cfg['identidade']['escuro']}:s=1080x1920:r={fps},format=rgba,trim=end_frame=1,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='215*clip((Y-760)/520,0,1)',loop=-1:1[sombra];"
+                  "[f][sombra]overlay=shortest=1,scale=out_range=tv:out_color_matrix=bt709,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709:chroma_location=left,format=yuv420p[v]")  # foto e vídeo com os mesmos dados de cor: se mudam no meio, a imagem congela
+        for k, i in enumerate(imgs):  # uma por vez: juntas, as fotos grandes esgotam a memória
+            q = round(total * (k + 1) / len(imgs)) - round(total * k / len(imgs))
+            if i.get("foto"):  # aproxima ou afasta devagar, alternando
+                anda, entrada = f"{.12 / q:.6f}*on", ["-i", i["_arquivo"]]
+                cheia = f"scale=2160:3840:force_original_aspect_ratio=increase:flags=lanczos,crop=2160:3840:x='(iw-2160)*{float(i['x'])}':y=(ih-3840)/2,setsar=1"
+                if i.get("inteira"):  # objeto largo, como um console: aparece inteiro, com a própria foto desfocada atrás
+                    cheia = f"split[a][b];[a]{cheia},gblur=sigma=60,eq=brightness=-0.12[c];[b]scale=2160:-2:flags=lanczos,setsar=1[d];[c][d]overlay=0:1250-h/2"
+                filtro = (f"[0:v]trim=end_frame=1,scale=in_range=pc:out_range=tv:out_color_matrix=bt709,setparams=range=tv:colorspace=bt709,format=yuv420p,{cheia},zoompan=z='{i['zoom']}+{anda if k % 2 == 0 else f'.12-{anda}'}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':"
+                          f"d={q}:s=1080x1920:fps={fps},setpts=PTS-STARTPTS[f]")
+            else:  # cena em câmera lenta, sem o som
+                vel, alt = float(i.get("vel", .7)), round(1920 * i["zoom"] / 2) * 2
+                entrada = ["-ss", f"{i['em']:.3f}", "-t", f"{q / fps * vel + .3:.3f}", "-i", arquivos[i["fonte"]]]
+                filtro = (f"[0:v]setpts=(PTS-STARTPTS)/{vel},fps={fps},scale=-2:{alt}:flags=lanczos,crop=1080:1920:x='(iw-1080)*{float(i['x'])}':y=(ih-1920)/2,setsar=1,"
+                          f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={q},setpts=PTS-STARTPTS[f]")
+            partes.append(f"real{p['trecho']}_{k}.mp4")
+            ff.ffmpeg([*entrada, "-filter_complex", filtro + sombra, "-map", "[v]", "-frames:v", q, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-r", fps, partes[-1]], cwd=pasta)
+        (pasta / "real.txt").write_text("".join(f"file '{x}'\n" for x in partes), encoding="utf-8")
+        ff.ffmpeg(["-f", "concat", "-i", "real.txt", "-c", "copy", nome], cwd=pasta)
+        saida.append((nome, p))
+    return saida
+
+
 def imagem(pauta, ps, cfg, fps):
     """Filtros que levam [src] a [q], em 1080x1920."""
+    ps = [p for p in ps if not (p["voz"] and pauta["trechos"][p["trecho"]]["imagens"])] or ps  # foco e zoom valem para o trecho, não para a narração com imagem própria
     q, tipo, foco, zoom = pauta["quadro"], layout(pauta), _foco(pauta, ps), _zoom(pauta, ps)
     recorte = lambda b: f"crop=w=iw*{b[2]}:h=ih*{b[3]}:x=iw*{b[0]}:y=ih*{b[1]}," if b else ""
     cobrir = lambda alt, x="0.5": (f"scale=1080:{alt}:force_original_aspect_ratio=increase:flags=lanczos,"
@@ -112,11 +149,12 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
 
     y_gancho, y_contexto = alturas(pauta)
     painel = layout(pauta) == "painel"
-    nossa = pauta["conducao"] == "tela"  # podcast: enquanto a nossa voz fala, o criador sai da tela
+    nossa = pauta["conducao"] == "tela"  # podcast: a nossa voz só corre sobre imagem própria, nunca sobre quem está falando
     y_legenda = PAINEL - 80 if painel else Y["legenda"]
     pintar = lambda t: re.sub(r"\*([^*]+)\*", lambda m: f"{{\\c{destaque}&}}{m[1]}{{\\c{branco}&}}", _limpo(t))
     livre = min(tx["gancho_s"], dur)
-    por(0, livre, "Gancho", 900 if nossa else y_gancho, f"{{\\fs{100 if len(pauta['gancho']) <= 26 else 82}\\fad(0,150)}}{pintar(pauta['gancho'])}")
+    y_titulo = 1040 if nossa else 900  # com imagem própria, o título fica abaixo do rosto
+    por(0, livre, "Gancho", y_titulo if nossa else y_gancho, f"{{\\fs{100 if len(pauta['gancho']) <= 26 else 82}\\fad(0,150)}}{pintar(pauta['gancho'])}")
 
     fim_pergunta = max(dur - (4 if painel else 2.5), livre)
     avisos = [(levar(ps, c["em"]), c["texto"]) for c in pauta["contexto"]]
@@ -148,9 +186,10 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     avisos = sorted((fora(max(a, livre)), _limpo(t)) for a, t in avisos if a is not None and t.strip())
     for k, (a, t) in enumerate(avisos):
         por(a, min(a + max(2.5, .4 * len(t.split())), avisos[k + 1][0] if k + 1 < len(avisos) else dur), "Contexto", y_contexto, f"{{\\fad(100,100)}}{t}")
-    if pauta["formato"] == "top":  # contagem regressiva sempre à vista
+    if pauta["formato"] == "top":  # contagem regressiva à vista enquanto o item está na tela
         for k, n in enumerate(numerados):
             a, b = comeco[n], comeco[numerados[k + 1]] if k + 1 < len(numerados) else dur
+            b = next((p["t0"] for p in ps if p["trecho"] > n and p["voz"] and pauta["trechos"][p["trecho"]]["cartela"]), b)  # a cartela do próximo item não leva o número do anterior
             por(a, b, "Numero", 1150, str(len(numerados) - k), z["x0"] + 60, 5)
             por(max(a, livre), min(max(a, livre) + 2.5, b), "Contexto", y_contexto, _limpo(pauta["trechos"][n]["rotulo"]))
     if pauta["frase"]:  # fala-âncora fixa no topo, como nos podcasts que o público printa
@@ -167,15 +206,16 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     forma = lambda cor, x, y, larg, alt, extra: f"{{\\an7\\pos({x},{y})\\bord0\\shad0\\1c{cor}&{extra}\\p1}}m 0 0 l {larg} 0 {larg} {alt} 0 {alt}{{\\p0}}"
     for a, b, titulo in telas:  # cartela: a imagem escurece na cor da marca e uma linha avança com a narração
         linha = f"\\fscx0\\t(0,{round((b - a) * 1000)},\\fscx100)"
-        fundo = [forma(escuro, 0, 0, 1080, 1920, "" if nossa else "\\1a&H28&\\fad(0,200)")]
-        if nossa:  # faixas da marca correndo devagar: a tela é nossa e não fica parada
-            fundo += [f"{{\\an7\\move({x},{y},{x + d},{y},0,{round((b - a) * 1000)})\\bord0\\shad0\\1c{_cor(FAIXA)}&\\p1}}m 160 0 l 900 0 740 {h} 0 {h}{{\\p0}}"
-                      for x, y, d, h in ((-420, 330, 380, 190), (560, 1240, -380, 120))]
-        for desenho in (*fundo, forma(destaque, esq, 1080, z["x1"] - esq, 10, linha)):
+        fundo = [] if nossa else [forma(escuro, 0, 0, 1080, 1920, "\\1a&H78&\\fad(0,200)")]  # a imagem real continua à vista
+        for desenho in (*fundo, forma(destaque, esq, y_titulo + 85 if nossa else 1080, z["x1"] - esq, 10, linha)):
             linhas.append(f"Dialogue: 0,{_hora(a)},{_hora(b)},Legenda,,0,0,0,,{desenho}")
-        por(max(a, livre), b, "Gancho", 900, f"{{\\fs120\\fad(120,0)}}{pintar(titulo)}")
+        por(max(a, livre), b, "Gancho", y_titulo, f"{{\\fs120\\fad(120,0)}}{pintar(titulo)}")
     for p in ps:
-        if nossa and p["voz"]:
+        if p["voz"] and (imgs := pauta["trechos"][p["trecho"]]["imagens"]):  # cada imagem leva o seu crédito
+            passo = (p["t1"] - p["t0"]) / len(imgs)
+            for k, i in enumerate(imgs):
+                dito = credito_foto(i) if i.get("foto") else credito(criador, pauta["fontes"][i["fonte"]])
+                por(p["t0"] + k * passo, p["t0"] + (k + 1) * passo, "Credito", Y["credito"], _limpo(dito), esq, 4, 3)
             continue
         por(p["t0"], p["t1"], "Credito", Y["credito"], _limpo(credito(criador, pauta["fontes"][p["fonte"]])), esq, 4, 3)
     por(0, dur, "Marca", Y["marca"], cfg["canal"]["conta"], esq, 4, 3)
@@ -184,6 +224,23 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
 
 def _entradas(ps, arquivos):
     return [x for p in ps for x in ("-ss", f"{p['ini']:.4f}", "-t", f"{p['fim'] - p['ini']:.4f}", "-i", arquivos[p["fonte"]])]
+
+
+def nivelar(a, pasta):
+    """Filtro que leva pasta/som.wav ao volume do canal, já contando o que o limitador tira."""
+    m = ff.medir_som(pasta / "som.wav")
+    ganho = a["lufs"] - m["input_i"]
+    if m["input_i"] <= -70:
+        return "anull"
+    # ganho fixo preserva a dinâmica da risada; o limitador segura só os picos
+    filtro = lambda g: f"volume={g:.2f}dB,aresample=192000,alimiter=limit={10 ** (a['pico_db'] / 20):.4f}:attack=2:release=60:level=disabled,aresample=48000"
+    for _ in range(5):  # o limitador também baixa o volume: mede de novo e compensa
+        ff.ffmpeg(["-i", "som.wav", "-af", filtro(ganho), "-c:a", "pcm_s16le", "nivel.wav"], cwd=pasta)
+        falta = a["lufs"] - ff.medir_som(pasta / "nivel.wav")["input_i"]
+        if abs(falta) < .3:
+            break
+        ganho += falta
+    return filtro(ganho)
 
 
 def _som(cfg, pauta, ps, arquivos, vozes, pasta):
@@ -204,12 +261,7 @@ def _som(cfg, pauta, ps, arquivos, vozes, pasta):
                        f"afade=t=in:d={emenda},afade=t=out:st={dur - emenda:.4f}:d={emenda}[a{k}]")
     filtros.append("".join(f"[a{k}]" for k in range(len(ps))) + f"concat=n={len(ps)}:v=0:a=1[a]")
     ff.ffmpeg([*args, "-filter_complex", ";".join(filtros), "-map", "[a]", "-c:a", "pcm_s16le", "som.wav"], cwd=pasta)
-    m, a = ff.medir_som(pasta / "som.wav"), cfg["audio"]
-    ganho = a["lufs"] - m["input_i"]
-    if m["input_i"] <= -70:
-        return "anull"
-    # ganho fixo preserva a dinâmica da risada; o limitador segura só os picos
-    return f"volume={ganho:.2f}dB,aresample=192000,alimiter=limit={10 ** (a['pico_db'] / 20):.4f}:attack=2:release=60:level=disabled,aresample=48000"
+    return nivelar(cfg["audio"], pasta)
 
 
 def montar(cfg, pauta, criador, arquivos, ps, falas, vozes, pasta, saida):
@@ -225,12 +277,16 @@ def montar(cfg, pauta, criador, arquivos, ps, falas, vozes, pasta, saida):
         # no top, a passagem de um número para outro é sempre o mesmo clarão curto
         virada = ",fade=t=in:st=0:d=0.12:color=white" if pauta["formato"] == "top" and k and ps[k - 1]["trecho"] != p["trecho"] else ""
         filtros.append(f"[{k}:v]fps={fps},scale={larg}:{alt}:force_original_aspect_ratio=decrease,pad={larg}:{alt}:-1:-1,setsar=1,setpts=PTS-STARTPTS,"
-                       f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={round((p['fim'] - p['ini']) * fps)},format=yuv420p{virada}[v{k}]")
+                       f"tpad=stop_mode=clone:stop_duration={p['fim'] - p['ini'] + 1:.2f},trim=end_frame={round((p['fim'] - p['ini']) * fps)},format=yuv420p{virada}[v{k}]")
     filtros.append("".join(f"[v{k}]" for k in range(len(ps))) + f"concat=n={len(ps)}:v=1:a=0[src]")
     filtros.append(imagem(pauta, ps, cfg, fps))
-    filtros.append("[q]ass=textos.ass:fontsdir=letras,format=yuv420p[v]")
+    reais, base_q = narracoes(pauta, ps, arquivos, cfg, fps, pasta), "[q]"
+    for k, (_, p) in enumerate(reais):
+        filtros.append(f"[{len(ps) + 1 + k}:v]setpts=PTS-STARTPTS+{p['t0']:.4f}/TB[r{k}];{base_q}[r{k}]overlay=eof_action=pass:enable='between(t,{p['t0'] - .5 / fps:.4f},{p['t1'] - .5 / fps:.4f})'[q{k}]")
+        base_q = f"[q{k}]"
+    filtros.append(base_q + "ass=textos.ass:fontsdir=letras,format=yuv420p[v]")
     v = cfg["video"]
-    ff.ffmpeg([*_entradas(ps, arquivos), "-i", "som.wav", "-filter_complex", ";".join(filtros) + f";[{len(ps)}:a]{volume}[a]", "-map", "[v]", "-map", "[a]",
+    ff.ffmpeg([*_entradas(ps, arquivos), "-i", "som.wav", *(x for r, _ in reais for x in ("-i", r)), "-filter_complex", ";".join(filtros) + f";[{len(ps)}:a]{volume}[a]", "-map", "[v]", "-map", "[a]",
                "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-b:v", f"{v['bitrate_mbps']}M", "-maxrate", f"{v['bitrate_max_mbps']}M",
                "-bufsize", f"{v['bitrate_max_mbps'] * 2}M", "-r", fps, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{dur:.4f}", saida], cwd=pasta)
     capa(cfg, pauta, ps, saida, pasta)

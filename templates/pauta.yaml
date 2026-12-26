@@ -15,7 +15,7 @@ fontes:
     # publicado_em: 2026-12-20          # obrigatório quando o criador pede espera antes dos cortes
 
 # Nossa narração conduz; o trecho original é a prova. Estrutura: gancho nosso, contexto, trecho, leitura nossa, trecho, fechamento.
-# Trecho narrado dura o tempo da fala. Com "cartela", a tela é nossa; sem ela, a imagem do original corre muda.
+# Trecho narrado dura o tempo da fala. A imagem é sempre real: "cartela" é só o título por cima.
 trechos:
   - {fonte: 0, inicio: "00:09:30", narracao: "Ele apostou o pix com o chat inteiro vendo.", cartela: "A APOSTA"}
   - {fonte: 0, inicio: "00:10:05", fim: "00:10:22", rotulo: ""}
@@ -23,7 +23,13 @@ trechos:
   - {fonte: 0, inicio: "00:10:30", fim: "00:10:45"}
   - {fonte: 0, inicio: "00:10:45", narracao: "Para mim, ele já sabia que ia perder.", cartela: "ELE JÁ SABIA"}
 
-# Podcast (tipo: podcast em criadores.yaml): a nossa voz só fala em tela nossa, então toda narracao leva cartela.
+# Podcast (tipo: podcast em criadores.yaml): a nossa voz nunca corre sobre quem fala, então toda narracao leva cartela (o título) e imagens reais:
+#   - inicio: "00:09:30"
+#     narracao: "..."
+#     cartela: "A APOSTA"
+#     imagens:                 # troca em até 4,5 s; x é o ponto do quadro que fica no meio, de 0 a 1
+#       - {foto: fontes/fotos/x.jpg, x: 0.5, autor: "Fulana", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:X.jpg"}   # inteira: true mostra um objeto largo sem cortar
+#       - {em: "00:12:10", x: 0.3}   # cena muda do original: plano aberto ou quem está ouvindo
 # Sem narração, o texto vai no painel, mas esse formato não entra nas Recompensas:
 #  - {fonte: 0, inicio: "00:10:05", fim: "00:10:22", rotulo: "O contexto", comentario: "Era a *terceira aposta* da noite."}
 

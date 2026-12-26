@@ -1,6 +1,5 @@
 # Criadores e podcasts monitorados. Quem escolhe os nomes é o Muse, pelo MESTRE.md.
-# politica: permitida | com_condicoes | proibida | nao_verificada
-# tipo: podcast proíbe voz de IA; a nossa condução vai escrita no painel
+# tipo: podcast proíbe voz de IA por cima de quem fala; a nossa narração só entra em cartela, que é tela nossa
 # Só "permitida" e "com_condicoes" liberam vídeo, e as duas exigem politica_fonte (link) e verificada_em (data).
 criadores:
   coringa:
@@ -55,6 +54,18 @@ criadores:
     verificada_em: 2026-12-26
     condicoes: "Só lives e podcasts, com edição nossa; nunca a edição dele nem vídeo ou short na íntegra. Dizer bem claro que o canal não é oficial. Link do YouTube dele no nosso perfil. Esperar 24 h. O texto não fala de monetização"
     regras: {espera_h: 24, aviso: "canal não oficial", links: ["youtube.com/@edsoncastrooficial"], perfil: {link: "youtube.com/@edsoncastrooficial", feito: false}}
+
+  # Podcast de nicho do momento (âncora do banco). Licença livre marcada pelo próprio canal em cada episódio usado.
+  patife:
+    nome: Controle² (Patife e IGN Brasil)
+    tipo: podcast
+    arroba: "@gamerpatife"
+    canais: ["https://www.youtube.com/@gamerpatife"]
+    politica: com_condicoes
+    politica_fonte: "https://www.youtube.com/watch?v=bFXIlC7iMBQ"
+    verificada_em: 2026-12-26
+    condicoes: "Só episódios marcados no YouTube como Creative Commons (atribuição, reuso permitido): conferir episódio por episódio. Crédito, link do episódio, menção à licença e aviso de que os trechos foram editados. Não usar cena de jogo que apareça na tela"
+    regras: {espera_h: 24, link_episodio: true, links: ["Licença Creative Commons Atribuição (CC BY). Trechos editados."]}
 
   # Âncoras do BANCO_30_DIAS.md: procurei em 26/12/2026 e não achei regra pública de cortes de nenhuma.
   casimiro:

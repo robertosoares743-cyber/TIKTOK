@@ -1,0 +1,74 @@
+id: 2026-12-26-melhor-ano-dos-games
+entrada: "Banco de 30 dias: slot 5, top com tese"
+resumo: "Pódio dos anos que mais mudaram os videogames, e 2026 fica fora"
+criador: patife
+formato: top
+monetizacao: recompensas
+tese: "2026 teve jogos enormes, mas 1998 ensinou os outros a fazer"
+criterio: "o quanto os jogos daquele ano mudaram os que vieram depois"
+
+fontes:   # só os trechos usados foram baixados; no comentário de cada trecho, o tempo no episódio completo
+  - arquivo: fontes/patife_2026-12-23_controle21_trechos.mp4
+    url: https://www.youtube.com/watch?v=bFXIlC7iMBQ
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-12-23
+
+trechos:
+  - inicio: 151
+    cartela: "2026 FICOU *FORA*"
+    narracao: "O ano de GTA 6 não entra neste pódio. O critério é um só: quanto os jogos daquele ano mudaram os que vieram depois."
+    imagens:
+      - {foto: fontes/fotos/gta-nova-york.jpg, x: 0.5, autor: "thewastedsmile", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_promotion_in_New_York_City.jpg"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {em: 135, x: 0.27}
+  - inicio: 152
+    cartela: "3º LUGAR: *2005*"
+    narracao: "Terceiro lugar, dois mil e cinco, com Resident Evil 4, God of War e Shadow of the Colossus."
+    imagens:
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.65, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+  - {inicio: 168.1, fim: 182.3, rotulo: "3º • 2005"}   # 21:32.1
+  - inicio: 0.5
+    cartela: "2º LUGAR: *2023*"
+    narracao: "Segundo lugar, dois mil e vinte e três, por causa de Baldur's Gate 3."
+    imagens:
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {em: 75.85, x: 0.47}
+  - {inicio: 1.3, fim: 10.8, rotulo: "2º • 2023"}   # 7:47.3
+  - inicio: 285
+    cartela: "1º LUGAR: *1998*"
+    narracao: "E o primeiro é mil novecentos e noventa e oito. Zelda Ocarina of Time, Half-Life e Metal Gear Solid saíram no mesmo ano."
+    imagens:
+      - {foto: fontes/fotos/n64.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/fotos/ps1.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
+  - {inicio: 296.6, fim: 307.6, rotulo: "1º • 1998"}   # 55:24.6
+  - inicio: 308
+    cartela: "QUEM *ENSINOU*"
+    narracao: "A nossa leitura: os jogos de hoje são maiores, mas foi 1998 que ensinou todo mundo a fazer. E você, para que ano daria o troféu?"
+    imagens:
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {foto: fontes/fotos/n64.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"}
+      - {em: 283.2, x: 0.47}
+
+gancho: "O ANO QUE *MUDOU* OS JOGOS"
+pergunta: "Que ano leva o seu troféu?"
+capa: {em: 299, texto: "1998 GANHA DE 2026"}
+zooms:
+  - {em: 298, dura: 3, escala: 1.15}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 150, x: 0.47}
+    - {em: 174.4, x: 0.47}
+    - {em: 174.46, x: 0.27}
+    - {em: 177.37, x: 0.27}
+    - {em: 177.43, x: 0.47}
+    - {em: 0, x: 0.47}
+    - {em: 284, x: 0.47}
+  y_contexto: 1240
+
+legenda_revisada: true
+descricao: "O ano de GTA 6 ficou fora do nosso pódio. O critério: quanto os jogos daquele ano mudaram os que vieram depois."
+hashtags: [jogos, videogame, zelda, residentevil]

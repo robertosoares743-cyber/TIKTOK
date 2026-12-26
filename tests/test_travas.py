@@ -82,6 +82,19 @@ def test_podcast_sem_voz_de_ia(proj, gravar):
     assert tem(gates.proporcao(proj.cfg, ps, ["a", "a", "c", "d"]), "comentário novo") and tem(gates.proporcao(proj.cfg, ps, ["a", "", "", "d"]), "mínimo")
 
 
+def test_narracao_pede_imagem_real(proj, gravar):
+    proj.criadores["teste"]["tipo"] = "podcast"
+    com = lambda *i: gates.imagem_real(gravar(trechos=[{"inicio": 0, "narracao": "Ele esperou.", "cartela": "OI", "imagens": list(i)}]))
+    foto = {"foto": "fontes/foto.jpg", "url": "https://commons.wikimedia.org/wiki/File:X.jpg", "autor": "Fulana", "licenca": "CC BY 2.0"}
+    (proj.raiz / "fontes/foto.jpg").write_bytes(b"x")
+    assert tem(com(), "sem imagem real") and com(foto) == [] and com({"em": 3}) == []
+    assert tem(com({}), "precisa de foto") and tem(com({**foto, "foto": "fontes/nada.jpg"}), "não achei")
+    assert tem(com({**foto, "autor": ""}), "url, autor") and tem(com({**foto, "licenca": "CC BY-SA 4.0"}), "não libera") and tem(com({**foto, "licenca": "CC BY-NC 2.0"}), "não libera")
+    p = gravar(trechos=[{"inicio": 0, "narracao": "Ele esperou.", "cartela": "OI", "imagens": [foto]}])
+    ps = lambda s: [{"trecho": 0, "voz": True, "t0": 0, "t1": s}]
+    assert gates.ritmo_imagem(proj.cfg, p, ps(4)) == [] and tem(gates.ritmo_imagem(proj.cfg, p, ps(6)), "mais imagens")
+
+
 def _ps(*partes):
     ps, t = [], 0.0
     for voz, dur in partes:
