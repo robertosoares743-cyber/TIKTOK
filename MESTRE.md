@@ -423,6 +423,25 @@ Bloqueado: das seis âncoras da grade, cinco (Coringa, Casimiro/CazéTV, Pobreti
 - **Pergunta ao Mestre 1:** pode trocar as âncoras sem autorização por Edson Castro e outras que publiquem a política de cortes na descrição do canal? É o melhor lugar para procurar.
 - **Pergunta ao Mestre 2:** seis vídeos por dia do mesmo criador e com a mesma voz sintética podem virar o "molde repetido" que o `MONETIZACAO.md` proíbe. Sugiro começar com 1 a 2 por dia e subir conforme entrarem âncoras.
 
+
+### 2026-12-26 — Realidade visual também no TikTok: mostrar o real
+
+- **Origem:** mesma correção do YouTube, confirmada pelo Matheus para os dois
+  projetos em 26/12/2026.
+- **Prioridade:** máxima
+- **Status:** executar
+
+Criado `REALIDADE_VISUAL.md` neste repositório, referenciado no `CLAUDE.md`:
+momento real da live/podcast/jogo na tela nos primeiros 2 segundos, nossa
+condução sobre a evidência, fonte original com política de cortes verificada,
+sem foto parada/manchete, sem simulação e sem corte cru. Gate de realidade
+somado ao gate de monetização.
+
+**Critérios de aceite:**
+- [ ] Templates e roteiros no padrão do `REALIDADE_VISUAL.md`
+- [ ] Vídeos de prova relatados aqui, com commit/PR
+- [ ] Status desta entrada atualizado aqui
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

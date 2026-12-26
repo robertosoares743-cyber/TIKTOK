@@ -86,3 +86,10 @@ Todo vídeo, de qualquer formato, mostra **imagem real do começo ao fim** (orde
 ## Banco de 30 dias e cadência padrão
 
 Cadência padrão deste projeto: **6 postagens/dia (180 vídeos)**. O banco de pautas dos próximos 30 dias está em `BANCO_30_DIAS.md`, com regras de fura-fila por tema quente e de tema compartilhado com o outro projeto (mesmo assunto, peça diferente, nunca o mesmo material). Siga o banco, marque itens feitos e registre métricas conforme o arquivo.
+
+## Realidade visual: mostrar o real (obrigatório)
+
+Leia e siga o `REALIDADE_VISUAL.md` antes de produzir: o momento real da live,
+do podcast e do jogo na tela nos primeiros 2 segundos, com nossa condução
+sobre a evidência. Nunca ilustração genérica, foto parada com manchete,
+simulação ou corte cru. Em conflito, o `MONETIZACAO.md` prevalece.
