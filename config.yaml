@@ -1,0 +1,72 @@
+canal:
+  conta: "@cortesecreto.br"
+
+video:                        # EDICAO.md, seção 1
+  largura: 1080
+  altura: 1920
+  fps_min: 30                 # a saída fica em 30 ou 60, conforme a fonte
+  fps_max: 60
+  bitrate_mbps: 14
+  bitrate_max_mbps: 16
+
+zona: {x0: 60, x1: 880, y0: 220, y1: 1560}   # fora dela, a interface do TikTok cobre
+
+identidade:                   # cores do símbolo do canal; mudou aqui, muda em todos os vídeos
+  fonte: Anton
+  destaque: "D7FF3E"
+  escuro: "1C1040"
+
+texto:                        # EDICAO.md, seção 2
+  cartela_s: 4                # depois disso a imagem volta: tela só de texto não conta como produção
+  gancho_s: 3
+  gancho_palavras: 7
+  legenda_tamanho: 64
+  legenda_palavras: 4
+  legenda_letras: 24
+  capa_palavras: 4
+
+montagem:                     # EDICAO.md, seção 4
+  silencio_s: 0.4             # silêncio maior que isto sai
+  silencio_db: 24             # quanto abaixo do volume médio do trecho conta como silêncio
+  folga_s: 0.1                # respiro que sobra em cada ponta do corte
+  emenda_ms: 8
+
+audio:                        # EDICAO.md, seção 3
+  lufs: -14
+  pico_db: -1.5
+  lufs_tolerancia: 1
+  pico_max_db: -1
+
+voz:                          # a mesma do projeto YOUTUBE
+  local_modelo: supertonic-3
+  local_voz: F2
+  local_passos: 12
+  local_velocidade: 0.98
+  pausa_s: 0.32
+
+transcricao:
+  modelo: turbo               # faster-whisper, roda nesta máquina
+
+momentos: {antes_s: 20, depois_s: 12, vizinhanca_s: 120, quantos: 12}
+
+# MONETIZACAO.md é a lei. Regras oficiais conferidas em 26/12/2026:
+# https://www.tiktok.com/support/faq_detail?id=7581821550694013452 (Programa de Recompensas do Criador)
+# https://www.tiktok.com/safety/en/policies-and-engagement/regulated-commercial-activities (conteúdo comercial)
+monetizacao:
+  tipos: [recompensas, campeonato]   # quem paga: o TikTok ou o criador. Promoção paga não entra nas recompensas
+  duracao: [61, 120]
+  narracao_min: 0.4           # parte do vídeo com condução nossa; número nosso, o TikTok não publica um
+  narracoes_min: 3            # abertura, leitura do momento e fechamento
+  trecho_max_s: 25            # trecho original seguido maior que isto deixa de ser evidência
+  parecido_max: 0.5           # quanto o roteiro pode repetir o de um vídeo já aprovado
+
+direitos:
+  fontes_barradas: [tiktok.com, instagram.com, kwai.com, facebook.com]   # é onde vivem as contas de cortes
+  confirmar:                  # quem aprova confirma cada item, olhando o vídeo pronto
+    - "A fonte é a live ou o episódio original, não conta de cortes"
+    - "Gancho claro, rosto grande e nenhum texto sobre o rosto"
+    - "Legenda revisada, com nomes e gírias certos"
+    - "Sem música licenciada audível nem trecho de TV, filme ou jogo como base"
+    - "Sem telefone, endereço ou outro dado pessoal, e sem humilhação de pessoa comum"
+    - "Nada que não foi confirmado está dito como fato"
+    - "Descrição e capa entregam o que o vídeo mostra"

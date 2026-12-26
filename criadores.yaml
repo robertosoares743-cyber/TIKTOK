@@ -1,0 +1,32 @@
+# Criadores e podcasts monitorados. Quem escolhe os nomes é o Muse, pelo MESTRE.md.
+# politica: permitida | com_condicoes | proibida | nao_verificada
+# Só "permitida" e "com_condicoes" liberam vídeo, e as duas exigem politica_fonte (link) e verificada_em (data).
+criadores:
+  coringa:
+    nome: Coringa
+    arroba: "@coringa"
+    canais: ["https://www.youtube.com/@LOUDCoringa"]
+    politica: nao_verificada
+    politica_fonte: ""
+    verificada_em: ""
+    condicoes: "Em 26/12/2026 não achei regra pública de cortes. Pedir por escrito: agencia@loud.gg (contato no canal oficial)"
+
+  # Candidatos: os dois liberam cortes por escrito. Falta o Muse aprovar os nomes e o Matheus se inscrever.
+  jonvlogs:
+    nome: Jon Vlogs
+    arroba: "@jonvlogs"
+    canais: ["https://kick.com/jonvlogs", "https://www.youtube.com/@JonVlogs"]
+    politica: com_condicoes
+    politica_fonte: "https://cut.pro/pt-BR/championships/jon-vlogs-3-136189486371078144"
+    verificada_em: 2026-12-26
+    condicoes: "Só lives da Kick, vídeos recentes do YouTube dele e participações dele. Marca d'água nossa no corte"
+    campeonato: {inscrito: false, de: 2026-12-17, ate: 2027-01-16, marcacoes: ["#cutpro", "#jonvlogs"]}
+  robozinho19:
+    nome: Robozinho19
+    arroba: "@michael19robozinho"
+    canais: ["https://kick.com/robozinho19"]
+    politica: com_condicoes
+    politica_fonte: "https://cut.pro/pt-BR/championships/robozinho19-134697161035796480"
+    verificada_em: 2026-12-26
+    condicoes: "Só lives e vídeos salvos na Kick dele"
+    campeonato: {inscrito: false, ate: 2027-01-31, marcacoes: ["#cutpro", "#robozinho19", "@michael19robozinho"]}

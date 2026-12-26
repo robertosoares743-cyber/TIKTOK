@@ -1,0 +1,224 @@
+"""Do material original ao vídeo vertical, conforme o EDICAO.md."""
+import re
+import shutil
+from pathlib import Path
+
+from .core import ff, legenda
+from .montagem import levar
+
+LETRAS = Path(__file__).parent / "letras"
+ROSTO = 820                      # altura da parte de cima na tela dividida (43%)
+DIVISOR = 6
+Y = {"credito": 1530, "marca": 250, "legenda": 1390, "pergunta": 1180}
+
+
+def _cor(rgb, alfa="00"):
+    return f"&H{alfa}{rgb[4:6]}{rgb[2:4]}{rgb[0:2]}"
+
+
+def _hora(s):
+    c = max(round(s * 100), 0)
+    return f"{c // 360000}:{c // 6000 % 60:02d}:{c // 100 % 60:02d}.{c % 100:02d}"
+
+
+def _limpo(t):
+    return re.sub(r"\s+", " ", str(t)).replace("\\", "/").replace("{", "(").replace("}", ")").strip()
+
+
+def credito(criador, fonte):
+    return f"{criador['arroba']} • {fonte['plataforma']}"
+
+
+def layout(pauta):
+    return pauta["quadro"].get("layout") or pauta["molde"]["layout"]
+
+
+def _escada(valores, seco):
+    """Expressão do FFmpeg para um valor que muda no tempo: [(t, x)], em degraus ou deslizando."""
+    expr = f"{valores[-1][1]:.4f}"
+    for (a, x), (b, y) in reversed(list(zip(valores, valores[1:]))):
+        meio = f"{x:.4f}" if seco or b - a < .01 else f"({x:.4f}+({y - x:.4f})*(t-{a:.3f})/{b - a:.3f})"
+        expr = f"if(lt(t,{b:.3f}),{meio},{expr})"
+    return expr
+
+
+def _foco(pauta, ps):
+    f = pauta["quadro"].get("foco", .5)
+    if not isinstance(f, list):
+        return f"{float(f):.4f}"
+    pontos = sorted((levar(ps, legenda.tempo(k["em"])), float(k["x"])) for k in f if levar(ps, legenda.tempo(k["em"])) is not None)
+    return _escada([(0.0, pontos[0][1])] + pontos, pauta["molde"]["foco"] == "seco") if pontos else "0.5"
+
+
+def _zoom(pauta, ps):
+    """Aproximação rápida (0,25 s) nos pontos pedidos."""
+    e = "1"
+    for z in pauta["zooms"]:
+        a = levar(ps, z["em"])
+        if a is not None:
+            e += f"+{z['escala'] - 1:.3f}*clip((in_time-{a:.3f})/0.25,0,1)*clip(({a + z['dura']:.3f}-in_time)/0.25,0,1)"
+    return e
+
+
+def imagem(pauta, ps, cfg, fps):
+    """Filtros que levam [src] a [q], em 1080x1920."""
+    q, tipo, foco, zoom = pauta["quadro"], layout(pauta), _foco(pauta, ps), _zoom(pauta, ps)
+    recorte = lambda b: f"crop=w=iw*{b[2]}:h=ih*{b[3]}:x=iw*{b[0]}:y=ih*{b[1]}," if b else ""
+    cobrir = lambda alt, x="0.5": (f"scale=1080:{alt}:force_original_aspect_ratio=increase:flags=lanczos,"
+                                   f"crop=w=1080:h={alt}:x='(iw-1080)*({x})':y=(ih-{alt})/2,setsar=1")
+    perto = lambda alt: f",zoompan=z='{zoom}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x{alt}:fps={fps}" if zoom != "1" else ""
+    if tipo == "dividida":
+        return (f"[src]split[s1][s2];[s1]{recorte(q.get('cima'))}{cobrir(ROSTO)}{perto(ROSTO)}[cima];"
+                f"[s2]{recorte(q.get('baixo'))}{cobrir(1920 - ROSTO, foco)}[baixo];"
+                f"[cima][baixo]vstack,drawbox=x=0:y={ROSTO - DIVISOR // 2}:w=1080:h={DIVISOR}:color=0x{cfg['identidade']['destaque']}:t=fill[q]")
+    if tipo == "fundo":
+        return (f"[src]split[s1][s2];[s1]{cobrir(1920)},gblur=sigma=32,eq=brightness=-0.18[tras];"
+                f"[s2]scale=1080:-2:flags=lanczos,setsar=1[frente];[tras][frente]overlay=0:(H-h)/2{perto(1920)}[q]")
+    return f"[src]{recorte(q.get('cheio'))}{cobrir(1920, foco)}{perto(1920)}[q]"
+
+
+def alturas(pauta):
+    """Onde ficam gancho e contexto. Na tela dividida eles fogem do rosto."""
+    dividida = layout(pauta) == "dividida"
+    gancho = int(pauta["quadro"].get("y_gancho") or (ROSTO - 95 if dividida else 400))
+    return gancho, int(pauta["quadro"].get("y_contexto") or (ROSTO + 95 if dividida else 620))
+
+
+def escrever_textos(cfg, pauta, criador, ps, falas, arq):
+    """Todo o texto da tela em um .ass, preso à área que a interface do TikTok não cobre."""
+    ident, tx, z, dur = cfg["identidade"], cfg["texto"], cfg["zona"], ps[-1]["t1"]
+    branco, escuro, destaque = _cor("FFFFFF"), _cor(ident["escuro"]), _cor(ident["destaque"])
+    centro, esq, dir_ = (z["x0"] + z["x1"]) // 2, z["x0"], 1080 - z["x1"]
+    estilo = lambda nome, corpo, cor, borda, caixa=1, fundo=escuro: (
+        f"Style: {nome},{ident['fonte']},{corpo},{cor},{cor},{fundo},{fundo},0,0,0,0,100,100,1,0,{caixa},{borda},{0 if caixa == 3 else 2},5,{esq},{dir_},0,1")
+    cab = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "", "[V4+ Styles]",
+           "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
+           "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+           estilo("Gancho", 100, branco, 7), estilo("Legenda", tx["legenda_tamanho"], branco, 6), estilo("Contexto", 44, escuro, 12, 3, destaque),
+           estilo("Credito", 32, branco, 3), estilo("Marca", 28, "&H60FFFFFF", 2), estilo("Numero", 150, destaque, 8), "",
+           "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    linhas = []
+
+    def por(a, b, nome, y, texto, x=centro, an=5, camada=2):
+        if b - a > .01:
+            linhas.append(f"Dialogue: {camada},{_hora(a)},{_hora(b)},{nome},,0,0,0,,{{\\an{an}\\pos({x},{y})}}{texto}")
+
+    y_gancho, y_contexto = alturas(pauta)
+    pintar = lambda t: re.sub(r"\*([^*]+)\*", lambda m: f"{{\\c{destaque}&}}{m[1]}{{\\c{branco}&}}", _limpo(t))
+    livre = min(tx["gancho_s"], dur)
+    por(0, livre, "Gancho", y_gancho, f"{{\\fs{100 if len(pauta['gancho']) <= 26 else 82}\\fad(0,150)}}{pintar(pauta['gancho'])}")
+
+    fim_pergunta = max(dur - 2.5, livre)
+    avisos = [(levar(ps, c["em"]), c["texto"]) for c in pauta["contexto"]]
+    comeco = {}
+    for p in ps:
+        comeco.setdefault(p["trecho"], p["t0"])
+    numerados = [n for n, t in enumerate(pauta["trechos"]) if t["rotulo"]]
+    if pauta["formato"] != "top":
+        avisos += [(comeco[n], pauta["trechos"][n]["rotulo"]) for n in numerados]
+    telas = []  # quando cada cartela fica na tela; os segundos do gancho não contam
+    for p in ps:
+        if titulo := pauta["trechos"][p["trecho"]]["cartela"]:
+            telas.append((p["t0"], min(max(p["t0"], livre) + tx["cartela_s"], p["t1"]), titulo))
+    fora = lambda a: next((z for i, z, _ in telas if i <= a < z), a)  # aviso nunca divide a tela com a cartela
+    avisos = sorted((fora(max(a, livre)), _limpo(t)) for a, t in avisos if a is not None and t.strip())
+    for k, (a, t) in enumerate(avisos):
+        por(a, min(a + max(2.5, .4 * len(t.split())), avisos[k + 1][0] if k + 1 < len(avisos) else dur), "Contexto", y_contexto, f"{{\\fad(100,100)}}{t}")
+    if pauta["formato"] == "top":  # contagem regressiva sempre à vista
+        for k, n in enumerate(numerados):
+            a, b = comeco[n], comeco[numerados[k + 1]] if k + 1 < len(numerados) else dur
+            por(a, b, "Numero", 1150, str(len(numerados) - k), z["x0"] + 60, 5)
+            por(max(a, livre), min(max(a, livre) + 2.5, b), "Contexto", y_contexto, _limpo(pauta["trechos"][n]["rotulo"]))
+    if pauta["frase"]:  # fala-âncora fixa no topo, como nos podcasts que o público printa
+        por(livre, dur, "Contexto", 320, f"{{\\fs60}}{_limpo(pauta['frase'])}")
+    if pauta["pergunta"]:
+        por(fim_pergunta, dur, "Contexto", Y["pergunta"], _limpo(pauta["pergunta"]))
+
+    grupos = legenda.agrupar(falas, tx["legenda_palavras"], tx["legenda_letras"])
+    for n, g in enumerate(grupos):
+        for k, w in enumerate(g):
+            fim = g[k + 1]["ini"] if k + 1 < len(g) else min(w["fim"] + .15, grupos[n + 1][0]["ini"] if n + 1 < len(grupos) else dur)
+            por(w["ini"], fim, "Legenda", Y["legenda"], camada=1, texto=" ".join(
+                f"{{\\c{destaque}&}}{_limpo(x['p']).upper()}{{\\c{branco}&}}" if j == k else _limpo(x["p"]).upper() for j, x in enumerate(g)))
+    forma = lambda cor, x, y, larg, alt, extra: f"{{\\an7\\pos({x},{y})\\bord0\\shad0\\1c{cor}&{extra}\\p1}}m 0 0 l {larg} 0 {larg} {alt} 0 {alt}{{\\p0}}"
+    for a, b, titulo in telas:  # cartela: a imagem escurece na cor da marca e uma linha avança com a narração
+        linha = f"\\fscx0\\t(0,{round((b - a) * 1000)},\\fscx100)"
+        for desenho in (forma(escuro, 0, 0, 1080, 1920, "\\1a&H28&\\fad(0,200)"), forma(destaque, esq, 1080, z["x1"] - esq, 10, linha)):
+            linhas.append(f"Dialogue: 0,{_hora(a)},{_hora(b)},Legenda,,0,0,0,,{desenho}")
+        por(max(a, livre), b, "Gancho", 900, f"{{\\fs120\\fad(120,0)}}{pintar(titulo)}")
+    for p in ps:
+        por(p["t0"], p["t1"], "Credito", Y["credito"], _limpo(credito(criador, pauta["fontes"][p["fonte"]])), esq, 4, 3)
+    por(0, dur, "Marca", Y["marca"], cfg["canal"]["conta"], esq, 4, 3)
+    arq.write_text("\n".join(cab + linhas) + "\n", encoding="utf-8")
+
+
+def _entradas(ps, arquivos):
+    return [x for p in ps for x in ("-ss", f"{p['ini']:.4f}", "-t", f"{p['fim'] - p['ini']:.4f}", "-i", arquivos[p["fonte"]])]
+
+
+def _som(cfg, pauta, ps, arquivos, vozes, pasta):
+    """Som inteiro primeiro, para medir e só então levar ao volume certo."""
+    filtros, emenda = [], cfg["montagem"]["emenda_ms"] / 1000
+    tem = {n: ff.sondar(a)["audio"] for n, a in enumerate(arquivos)}
+    args, narradas = _entradas(ps, arquivos), [p for p in ps if p["voz"]]
+    for p in narradas:
+        args += ["-i", pasta / vozes[p["trecho"]]["arquivo"]]
+    for k, p in enumerate(ps):
+        dur = p["fim"] - p["ini"]
+        if p["voz"]:  # a imagem corre muda: nunca falamos por cima do criador
+            origem = f"[{len(ps) + narradas.index(p)}:a]"
+        else:
+            origem = f"[{k}:a]" if tem[p["fonte"]] else "anullsrc=r=48000:cl=stereo,"
+        limpeza = "" if p["voz"] or not tem[p["fonte"]] else "highpass=f=70,afftdn=nr=8:nf=-40,"
+        filtros.append(f"{origem}{limpeza}aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS,apad,atrim=0:{dur:.4f},"
+                       f"afade=t=in:d={emenda},afade=t=out:st={dur - emenda:.4f}:d={emenda}[a{k}]")
+    filtros.append("".join(f"[a{k}]" for k in range(len(ps))) + f"concat=n={len(ps)}:v=0:a=1[a]")
+    ff.ffmpeg([*args, "-filter_complex", ";".join(filtros), "-map", "[a]", "-c:a", "pcm_s16le", "som.wav"], cwd=pasta)
+    m, a = ff.medir_som(pasta / "som.wav"), cfg["audio"]
+    ganho = a["lufs"] - m["input_i"]
+    if m["input_i"] <= -70:
+        return "anull"
+    # ganho fixo preserva a dinâmica da risada; o limitador segura só os picos
+    return f"volume={ganho:.2f}dB,aresample=192000,alimiter=limit={10 ** (a['pico_db'] / 20):.4f}:attack=2:release=60:level=disabled,aresample=48000"
+
+
+def montar(cfg, pauta, criador, arquivos, ps, falas, vozes, pasta, saida):
+    dur, base = ps[-1]["t1"], ff.sondar(arquivos[ps[0]["fonte"]])
+    fps = pauta["fps"]
+    (pasta / "letras").mkdir(exist_ok=True)
+    shutil.copy(LETRAS / "Anton-Regular.ttf", pasta / "letras")
+    escrever_textos(cfg, pauta, criador, ps, falas, pasta / "textos.ass")
+    volume = _som(cfg, pauta, ps, arquivos, vozes, pasta)
+    larg, alt = base["largura"] // 2 * 2, base["altura"] // 2 * 2
+    filtros = []
+    for k, p in enumerate(ps):
+        # no top, a passagem de um número para outro é sempre o mesmo clarão curto
+        virada = ",fade=t=in:st=0:d=0.12:color=white" if pauta["formato"] == "top" and k and ps[k - 1]["trecho"] != p["trecho"] else ""
+        filtros.append(f"[{k}:v]fps={fps},scale={larg}:{alt}:force_original_aspect_ratio=decrease,pad={larg}:{alt}:-1:-1,setsar=1,setpts=PTS-STARTPTS,"
+                       f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={round((p['fim'] - p['ini']) * fps)},format=yuv420p{virada}[v{k}]")
+    filtros.append("".join(f"[v{k}]" for k in range(len(ps))) + f"concat=n={len(ps)}:v=1:a=0[src]")
+    filtros.append(imagem(pauta, ps, cfg, fps))
+    filtros.append("[q]ass=textos.ass:fontsdir=letras,format=yuv420p[v]")
+    v = cfg["video"]
+    ff.ffmpeg([*_entradas(ps, arquivos), "-i", "som.wav", "-filter_complex", ";".join(filtros) + f";[{len(ps)}:a]{volume}[a]", "-map", "[v]", "-map", "[a]",
+               "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-b:v", f"{v['bitrate_mbps']}M", "-maxrate", f"{v['bitrate_max_mbps']}M",
+               "-bufsize", f"{v['bitrate_max_mbps'] * 2}M", "-r", fps, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{dur:.4f}", saida], cwd=pasta)
+    capa(cfg, pauta, ps, saida, pasta)
+    ff.ffmpeg(["-i", saida, "-vf", f"fps=10/{dur:.3f},scale=300:-2,tile=5x2:padding=6", "-frames:v", "1", "-update", "1", saida.with_name(saida.stem + "_quadros.jpg")], cwd=pasta)
+    return dur
+
+
+def capa(cfg, pauta, ps, video, pasta):
+    """Quadro do pico com até 4 palavras."""
+    ident, t = cfg["identidade"], levar(ps, pauta["capa"]["em"]) or 0
+    (pasta / "capa.ass").write_text("\n".join([
+        "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 0", "", "[V4+ Styles]",
+        "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+        f"Style: Capa,{ident['fonte']},150,{_cor(ident['destaque'])},{_cor(ident['escuro'])},{_cor(ident['escuro'])},1,12,3,5,80,80,0,1", "",
+        "[Events]", "Format: Layer, Start, End, Style, Text", f"Dialogue: 0,0:00:00.00,0:00:10.00,Capa,{{\\pos(540,1000)}}{_limpo(pauta['capa']['texto']).upper()}"]) + "\n", encoding="utf-8")
+    # refaz o quadro sem os outros textos: a capa sai limpa
+    p = next(x for x in ps if x["t0"] <= t < x["t1"])
+    limpa = {**pauta, "zooms": [], "quadro": {**pauta["quadro"], "foco": pauta["quadro"].get("foco", .5) if not isinstance(pauta["quadro"].get("foco"), list) else float(pauta["quadro"]["foco"][0]["x"])}}
+    ff.ffmpeg(["-ss", f"{p['ini'] + t - p['t0']:.3f}", "-i", pauta["_arquivos"][p["fonte"]], "-filter_complex",
+               "[0:v]trim=end_frame=1,setpts=0[src];" + imagem(limpa, ps, cfg, 30) + ";[q]ass=capa.ass:fontsdir=letras[v]",
+               "-map", "[v]", "-frames:v", "1", "-update", "1", "-q:v", "2", video.with_name(video.stem + "_capa.jpg")], cwd=pasta)

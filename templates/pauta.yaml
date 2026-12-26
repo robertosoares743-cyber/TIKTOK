@@ -1,0 +1,46 @@
+# Uma pauta é um vídeo. Os tempos são sempre os do arquivo original.
+id: ID
+entrada: ""                             # título da entrada do MESTRE.md que pediu o vídeo
+resumo: ""                              # o vídeo em uma frase; se não couber, o momento está errado
+criador: ""                             # nome usado em criadores.yaml
+formato: momento                        # noticia | frase | momento | top | comunidade (templates/formatos.yaml)
+monetizacao: recompensas                # recompensas (o TikTok paga) | campeonato (o criador paga)
+tese: ""                                # a nossa leitura do momento, em uma frase
+
+fontes:
+  - arquivo: fontes/live.mp4            # a live ou o episódio original
+    url: https://kick.com/exemplo/videos/000
+    canal: https://kick.com/exemplo     # precisa estar em criadores.yaml
+    plataforma: Kick
+
+# Nossa narração conduz; o trecho original é a prova. Estrutura: gancho nosso, contexto, trecho, leitura nossa, trecho, fechamento.
+# Trecho narrado dura o tempo da fala. Com "cartela", a tela é nossa; sem ela, a imagem do original corre muda.
+trechos:
+  - {fonte: 0, inicio: "00:09:30", narracao: "Ele apostou o pix com o chat inteiro vendo.", cartela: "A APOSTA"}
+  - {fonte: 0, inicio: "00:10:05", fim: "00:10:22", rotulo: ""}
+  - {fonte: 0, inicio: "00:10:22", narracao: "Repare no que ele faz antes de responder."}
+  - {fonte: 0, inicio: "00:10:30", fim: "00:10:45"}
+  - {fonte: 0, inicio: "00:10:45", narracao: "Para mim, ele já sabia que ia perder.", cartela: "ELE JÁ SABIA"}
+
+gancho: "ELE NÃO PAGOU *O PIX*??"        # a situação, não o desfecho; até 7 palavras; *cor do canal*
+contexto: []                            # - {em: "00:10:12", texto: "Era a terceira aposta da noite"}
+zooms: []                               # - {em: "00:10:20", dura: 1.5, escala: 1.2}   escala de 1.1 a 1.3
+pergunta: ""                            # obrigatória: fecha o vídeo e pede comentário: "Você pagaria esse pix?"
+capa: {em: "00:10:20", texto: "CADÊ O PIX?"}
+
+quadro:
+  cima: [0.0, 0.0, 0.3, 0.35]           # rosto, em frações [x, y, largura, altura] do original
+  baixo: [0.3, 0.0, 0.7, 1.0]           # ação
+  foco: 0.5                             # ou lista: [{em: "00:10:05", x: 0.4}, {em: "00:10:20", x: 0.6}]
+  # layout: fundo                       # troca o layout do formato
+  # y_gancho: 340                       # muda a altura do gancho se ele cair sobre o rosto
+
+legenda: ""                             # vazio usa pautas/ID.legenda.tsv, criada pelo comando transcrever
+legenda_revisada: false                 # vira true depois de conferir nomes e gírias
+sem_fala: false                         # true dispensa a legenda
+descricao: ""                           # o crédito entra sozinho
+hashtags: []                            # de 3 a 5
+fato_fonte: ""                          # link que confirma o fato; obrigatório em noticia e quando o texto cita crime ou acusação
+frase: ""                               # só em frase: a fala-âncora, fixa no topo
+criterio: ""                            # só em top: o critério do ranking
+consentimento: ""                       # só em comunidade: como o fã autorizou aparecer

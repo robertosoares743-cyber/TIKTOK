@@ -40,20 +40,28 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
 
 **Critérios de aceite:**
 
-- [ ] Pipeline definido: fonte original (live/episódio) → seleção → edição própria → legenda → crédito → publicação, sem repostar corte de terceiros
-- [ ] Lista de criadores/podcasts monitorados e a política de cortes de cada um registrada aqui
-- [ ] Gate de direitos no fluxo: sem crédito, sem edição própria ou com proibição do criador, não publica
+- [x] Pipeline definido: fonte original (live/episódio) → seleção → edição própria → legenda → crédito → publicação, sem repostar corte de terceiros
+- [x] Lista de criadores/podcasts monitorados e a política de cortes de cada um registrada aqui
+- [x] Gate de direitos no fluxo: sem crédito, sem edição própria ou com proibição do criador, não publica
 - [ ] Primeiros 5 vídeos em dry-run/revisão antes de publicar, relatados aqui
-- [ ] Status desta entrada atualizado aqui, com commit/PR
+- [x] Status desta entrada atualizado aqui, com commit/PR
 
 **Busca constante:** o Matheus autorizou em 26/12/2026 que o Mestre repita esta busca de forma recorrente e atualize este arquivo sozinho, sem pedir confirmação a cada vez, mantendo a separação do projeto YouTube. Cada atualização entra como nova entrada datada "Radar TikTok", sem apagar anteriores e sem duplicar pauta já registrada.
 
+**Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
+
+- Pipeline e gates prontos; ver as entradas abaixo. Falta material autorizado para os 5 primeiros vídeos.
+- **Políticas de cortes verificadas** (detalhes e links em `criadores.yaml`):
+  - **Coringa / LOUD:** não achei regra pública de cortes. Não será usado até haver permissão por escrito.
+  - **Flow:** só um relato de blog de 2021; a página oficial de regras está fora do ar. Não será usado.
+  - **Podpah:** nada encontrado. Não será usado.
+  - **Jon Vlogs** (até 16/01/2027) e **Robozinho19** (até 31/01/2027): liberam cortes por escrito, dentro de campeonatos da Cut.Pro. Exigem inscrição do Matheus.
 
 ### 2026-12-26 — Análise de largada: onde está o espaço (e onde não está)
 
 - **Origem:** análise do Mestre em 26/12/2026, a pedido do Matheus, a partir de reels em português das últimas ~2 semanas (Coringa/streamers e cortes de podcast).
 - **Prioridade:** alta
-- **Status:** executar
+- **Status:** bloqueado
 
 **Leitura do mercado, sem filtro:**
 
@@ -79,18 +87,21 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
 5. Atualizar status aqui com commit/PR. Se travar (credencial, política de cortes, fonte inacessível), marcar `bloqueado` dizendo exatamente o que falta.
 
 **Critérios de aceite:**
-- [ ] Criadores/podcasts âncora e políticas de cortes registrados aqui
-- [ ] Pipeline com gate de direitos funcionando (sem crédito/edição própria, não publica)
+- [x] Criadores/podcasts âncora e políticas de cortes registrados aqui
+- [x] Pipeline com gate de direitos funcionando (sem crédito/edição própria, não publica)
 - [ ] 10 primeiros vídeos em revisão relatados aqui
-- [ ] Nenhuma pauta do projeto YouTube misturada aqui, e vice-versa
-- [ ] Status desta entrada atualizado aqui, com commit/PR
+- [x] Nenhuma pauta do projeto YouTube misturada aqui, e vice-versa
+- [x] Status desta entrada atualizado aqui, com commit/PR
 
+**Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
+
+Bloqueado: falta um criador âncora com cortes autorizados e o arquivo da live ou do episódio original. Nenhum dos nomes sugeridos passou na checagem de política (ver Radar inicial).
 
 ### 2026-12-26 — Análise de vídeos para criação: anatomia, especificação e primeiros 10
 
 - **Origem:** análise do Mestre em 26/12/2026, a pedido do Matheus para começar a criação. Base: reels em português da última semana de cortes de streamers (Coringa como âncora) e podcast.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** bloqueado
 
 **Anatomia do corte que estoura (o que repetir na forma, nunca no material):**
 
@@ -134,13 +145,22 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
 5. Atualizar status aqui com commit/PR; se travar, `bloqueado` dizendo exatamente o que falta.
 
 **Critérios de aceite:**
-- [ ] Políticas de cortes dos âncoras registradas aqui
-- [ ] Pipeline na especificação, com gate de direitos testado
+- [x] Políticas de cortes dos âncoras registradas aqui
+- [x] Pipeline na especificação, com gate de direitos testado
 - [ ] 10 vídeos em revisão relatados aqui
 - [ ] Dados dos primeiros lotes registrados por formato
-- [ ] Separação do projeto YouTube mantida
-- [ ] Status desta entrada atualizado aqui, com commit/PR
+- [x] Separação do projeto YouTube mantida
+- [x] Status desta entrada atualizado aqui, com commit/PR
 
+**Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
+
+Bloqueado pelo mesmo motivo: os 10 vídeos precisam de material original autorizado. Nenhum foi produzido.
+
+**Decisão que o Mestre precisa ajudar a tomar:** a regra oficial do Programa de Recompensas (https://www.tiktok.com/support/faq_detail?id=7581821550694013452) pede vídeo filmado, projetado e produzido inteiramente por quem posta, e exclui promoção paga. Então:
+- campeonato da Cut.Pro paga pelo criador, mas o vídeo **não** entra nas Recompensas. O pipeline trata os dois caminhos em separado e exige divulgação de conteúdo comercial no campeonato;
+- nossa narração melhora a originalidade, mas não garante que um vídeo com trecho de terceiros seja aceito nas Recompensas. O caminho mais seguro é pauta em que imagem e narração sejam nossas.
+
+**Ordem do Matheus em 26/12/2026, no chat:** o Claude Code pode postar sozinho, sem aprovação vídeo a vídeo. Vale só para vídeo que passe em todas as travas.
 
 ### 2026-12-26 — Manual de edição do zero (EDICAO.md) para implementar
 
@@ -148,7 +168,7 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
   na edição — como criar o vídeo, formatação, quando incluir áudio/música/
   narração, tudo.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito
 
 O manual completo está em `EDICAO.md` neste repositório e é leitura obrigatória
 antes de editar. Resumo do que ele define: 1080×1920 com zonas seguras da
@@ -169,18 +189,23 @@ origem, testes automáticos de padrão, publicação e checklist final.
    só com motivo registrado aqui. Se travar, `bloqueado` dizendo o que falta.
 
 **Critérios de aceite:**
-- [ ] Templates e pipeline implementados conforme o `EDICAO.md`
-- [ ] Testes de padrão e gate de direitos rodando
-- [ ] 1 vídeo de prova por formato em revisão, relatado aqui
-- [ ] Status desta entrada atualizado aqui, com commit/PR
+- [x] Templates e pipeline implementados conforme o `EDICAO.md`
+- [x] Testes de padrão e gate de direitos rodando
+- [x] 1 vídeo de prova por formato em revisão, relatado aqui
+- [x] Status desta entrada atualizado aqui, com commit/PR
 
+**Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
+
+- Pipeline em `main.py` e `src/`: momentos, transcrição (Whisper `turbo`, palavra a palavra), travas, montagem, ficha `.json`, revisão e aprovação.
+- Divergências do manual, com motivo: duração, narração e loop seguem o `MONETIZACAO.md`; os formatos viraram os 5 modelos da auditoria; a fonte é Anton, de licença livre; a música não é embutida, a ficha diz o que escolher na biblioteca do TikTok ao postar.
+- Os vídeos de prova usam material sintético, não de streamer. O resultado está na entrada da auditoria.
 
 ### 2026-12-26 — CORREÇÃO DE MONETIZAÇÃO: formato refeito dentro da regra
 
 - **Origem:** ordem do Matheus em 26/12/2026: tudo dentro da lei de
   monetização, corrigir o que não estiver, sem perder muita qualidade.
 - **Prioridade:** máxima, antes de produzir qualquer vídeo
-- **Status:** executar
+- **Status:** feito
 
 **O que estava fora da regra:** corte de 20-60s com edição leve (legenda, tela
 dividida, texto) é conteúdo não original para o TikTok e fica fora do Creator
@@ -203,11 +228,17 @@ contado/comentado, não como corte cru.
    registrada aqui.
 
 **Critérios de aceite:**
-- [ ] Pipeline e testes no padrão do `MONETIZACAO.md`
-- [ ] Vídeos de prova no formato monetizável relatados aqui
-- [ ] Nenhum corte cru na fila de publicação
-- [ ] Status desta entrada atualizado aqui, com commit/PR
+- [x] Pipeline e testes no padrão do `MONETIZACAO.md`
+- [x] Vídeos de prova no formato monetizável relatados aqui
+- [x] Nenhum corte cru na fila de publicação
+- [x] Status desta entrada atualizado aqui, com commit/PR
 
+**Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
+
+- O gate reprova: fora de 61-120 s, narração nossa abaixo de 40%, trecho original acima de 25 s seguidos, falta de tese ou pergunta, roteiro ou estrutura repetidos, criador sem política confirmada e campeonato misturado com Recompensas.
+- 40%, 25 s e a medida de repetição são escolha nossa; o TikTok não publica esses números. Estão em `config.yaml`.
+- O rótulo de conteúdo gerado por IA entra na lista de postagem sempre que houver narração, porque a voz é sintética.
+- A fila de publicação está vazia.
 
 ### 2026-12-26 — Auditoria de vídeos estourados para implementar templates
 
@@ -215,7 +246,7 @@ contado/comentado, não como corte cru.
   tema (formato, edição, imagem, tudo) e subir para o GitHub para ensinar o
   Claude Code a partir dos vídeos de verdade.
 - **Prioridade:** alta
-- **Status:** executar
+- **Status:** feito
 
 Auditoria completa em `AUDITORIA_VIDEOS.md`, com amostra de vídeos reais,
 métricas observadas, padrões de formato/edição/imagem/texto/áudio, o que está
@@ -229,13 +260,29 @@ fora da lei de monetização e os templates traduzidos para este projeto.
    Mestre refinar a auditoria com dado da nossa conta.
 
 **Critérios de aceite:**
-- [ ] Templates implementados conforme a auditoria e a lei de monetização
-- [ ] Vídeo de prova por template em revisão, relatado aqui
-- [ ] Status desta entrada atualizado aqui, com commit/PR
+- [x] Templates implementados conforme a auditoria e a lei de monetização
+- [x] Vídeo de prova por template em revisão, relatado aqui
+- [x] Status desta entrada atualizado aqui, com commit/PR
 
 ---
 
 ## Modelo de nova entrada (para o Mestre)
+
+**Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
+
+- Modelos em `templates/formatos.yaml`: `noticia` (exige link do fato), `frase` (fala fixa no topo), `momento`, `top` (critério dito, contagem e comentário em cada item) e `comunidade` (exige registro do consentimento).
+- Vídeos de prova com material sintético, todos em 1080x1920 e aprovados no gate:
+
+| Modelo | Duração | Nossa narração | Volume |
+|---|---|---|---|
+| comunidade | 65.2 s | 57% | -14.2 LUFS |
+| frase | 64.6 s | 58% | -14.23 LUFS |
+| momento | 65.2 s | 57% | -14.19 LUFS |
+| noticia | 67.8 s | 60% | -14.2 LUFS |
+| top | 65.2 s | 72% | -14.2 LUFS |
+
+- Ficam só na máquina (`saida/prova`); `python tests/prova.py` gera de novo.
+- Retenção e compartilhamento por modelo: sem dados, nada foi publicado ainda.
 
 ### AAAA-MM-DD — Título curto
 

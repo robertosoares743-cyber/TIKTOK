@@ -1,0 +1,244 @@
+"""Da pauta ao vídeo aprovado. Nada aqui publica: postar é um passo separado, depois da aprovação."""
+import hashlib
+import json
+import re
+import shutil
+from datetime import datetime
+from pathlib import Path
+
+import yaml
+
+from . import editor, gates, montagem, transcrever as ouvido, voz as narrador
+from .core import ff, legenda
+from .core.erros import ErroModulo, GateReprovado
+
+RAIZ = Path(__file__).resolve().parents[1]
+
+
+def _yaml(arq):
+    try:
+        return yaml.safe_load(arq.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        raise ErroModulo(f"arquivo não encontrado: {arq.name}") from None
+    except yaml.YAMLError as e:
+        raise ErroModulo(f"{arq.name} com erro de escrita: {str(e)[:200]}") from None
+
+
+class Projeto:
+    def __init__(self, raiz=RAIZ):
+        self.raiz = Path(raiz)
+        self.cfg = _yaml(self.raiz / "config.yaml")
+        self.moldes = _yaml(self.raiz / "templates" / "formatos.yaml")
+        self.criadores = _yaml(self.raiz / "criadores.yaml")["criadores"] or {}
+
+    @staticmethod
+    def validar(vid):
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9][a-z0-9-]{2,50}", vid):
+            raise ErroModulo(f"id inválido: {vid!r}; use AAAA-MM-DD-assunto, com letras minúsculas, números e hífen")
+
+    def trabalho(self, vid):
+        self.validar(vid)
+        p = self.raiz / "saida" / "trabalho" / vid
+        p.mkdir(parents=True, exist_ok=True)
+        return p
+
+    def nome(self, p):
+        """AAAA-MM-DD_criador_formato_slug"""
+        return f"{p['id'][:10]}_{p['criador']}_{p['formato']}_{p['id'][11:]}"
+
+    def arquivo(self, p, etapa="revisao"):
+        d = self.raiz / "saida" / etapa
+        d.mkdir(parents=True, exist_ok=True)
+        return d / f"{self.nome(p)}.mp4"
+
+    def pauta(self, vid):
+        """Lê pautas/ID.yaml e completa o que ficou de fora."""
+        self.validar(vid)
+        p, seg = _yaml(self.raiz / "pautas" / f"{vid}.yaml") or {}, legenda.tempo
+        if p.get("id") != vid:
+            raise ErroModulo(f"o id dentro de pautas/{vid}.yaml precisa ser {vid}")
+        for k in ("entrada", "resumo", "tese", "criador", "formato", "monetizacao", "gancho", "pergunta", "descricao", "fato_fonte", "legenda", "frase", "criterio", "consentimento"):
+            p[k] = str(p.get(k) or "")
+        for k in ("fontes", "contexto", "hashtags", "zooms"):
+            p[k] = p.get(k) or []
+        p["quadro"], p["sem_fala"], p["legenda_revisada"] = p.get("quadro") or {}, bool(p.get("sem_fala")), bool(p.get("legenda_revisada"))
+        if p["formato"] not in self.moldes:
+            raise ErroModulo(f"formato '{p['formato']}' não existe; use {', '.join(self.moldes)}")
+        p["molde"] = self.moldes[p["formato"]]
+        p["contexto"] = [{"em": seg(c.get("em") or 0), "texto": str(c.get("texto") or "")} for c in p["contexto"]]
+        p["zooms"] = [{"em": seg(z["em"]), "dura": seg(z.get("dura") or 1.5), "escala": float(z.get("escala") or 1.2)} for z in p["zooms"]]
+        trechos = []
+        for n, t in enumerate(p.get("trechos") or [], 1):
+            f, ini, fala = t.get("fonte", 0), seg(t.get("inicio", 0)), str(t.get("narracao") or "").strip()
+            fim = None if fala else seg(t.get("fim", 0))
+            if not fala and fim <= ini:
+                raise ErroModulo(f"trecho {n}: o fim precisa vir depois do início")
+            if not isinstance(f, int) or not 0 <= f < len(p["fontes"]):
+                raise ErroModulo(f"trecho {n}: a fonte {f} não existe")
+            trechos.append({"fonte": f, "ini": ini, "fim": fim, "narracao": fala, "rotulo": str(t.get("rotulo") or "").strip(),
+                            "cartela": str(t.get("cartela") or "").strip() if fala else ""})
+        if not trechos:
+            raise ErroModulo("pauta sem trechos")
+        c = p.get("capa") or {}
+        p["trechos"], p["capa"] = trechos, {"em": seg(c.get("em") or trechos[0]["ini"]), "texto": str(c.get("texto") or "")}
+        for lado in ("cima", "baixo", "cheio"):
+            b = p["quadro"].get(lado)
+            if b and not (len(b) == 4 and all(0 <= x <= 1 for x in b) and b[2] > 0 and b[3] > 0 and b[0] + b[2] <= 1.001 and b[1] + b[3] <= 1.001):
+                raise ErroModulo(f"quadro.{lado}: use [x, y, largura, altura] em frações de 0 a 1")
+        p["_arquivos"] = [(self.raiz / str(f.get("arquivo") or "-")).resolve() for f in p["fontes"]]
+        return p
+
+    def legenda(self, p):
+        return self.raiz / (p["legenda"] or f"pautas/{p['id']}.legenda.tsv")
+
+
+def _reprovar(motivos):
+    if motivos := list(dict.fromkeys(motivos)):
+        raise GateReprovado(motivos)
+
+
+def _aprovados(proj, menos):
+    fichas = [json.loads(a.read_text(encoding="utf-8")) for a in (proj.raiz / "saida" / "aprovados").glob("*.json")]
+    return sorted((f for f in fichas if f["id"] != menos), key=lambda f: f["aprovado_em"], reverse=True)
+
+
+def _antes(proj, p):
+    """Travas de direito, texto e arquivo: rodam antes de ouvir, narrar ou montar qualquer coisa."""
+    c = proj.criadores.get(p["criador"])
+    erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
+             + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"])))
+    for f, arq in zip(p["fontes"], p["_arquivos"]):
+        if not arq.is_file():
+            erros.append(f"não achei o vídeo original {f.get('arquivo')}")
+            continue
+        total = ff.sondar(arq)["duracao"]
+        erros += [f"trecho {n}: passa do fim de {arq.name}" for n, t in enumerate(p["trechos"], 1) if p["_arquivos"][t["fonte"]] == arq and (t["fim"] or t["ini"] + 1) > total + .1]
+    return erros
+
+
+def conferir(proj, vid):
+    p = proj.pauta(vid)
+    erros = _antes(proj, p)
+    if not p["sem_fala"] and not proj.legenda(p).exists() and any(not t["narracao"] for t in p["trechos"]):
+        erros.append("falta a legenda da fala original: rode transcrever")
+    _reprovar(erros)
+
+
+def transcrever(proj, vid, ouvir=ouvido.ouvir):
+    p = proj.pauta(vid)
+    arq = proj.legenda(p)
+    if arq.exists():
+        raise ErroModulo(f"{arq.name} já existe; apague para transcrever de novo")
+    itens = [(p["_arquivos"][t["fonte"]], t["ini"], t["fim"]) for t in p["trechos"] if not t["narracao"]]
+    if len({x[0] for x in itens}) > 1:
+        raise ErroModulo("a transcrição automática aceita uma fonte por pauta")
+    if faltam := [a.name for a, _, _ in itens if not a.is_file()]:
+        raise ErroModulo(f"não achei o vídeo original {faltam[0]}")
+    ps = ouvir(proj.cfg, itens, proj.trabalho(vid))
+    if not ps:
+        raise ErroModulo("nenhuma fala encontrada; se o trecho não tem fala, marque sem_fala: true")
+    arq.write_text("# início, fim e palavra. Corrija nomes e gírias e marque legenda_revisada: true na pauta.\n"
+                   + "".join(f"{w['ini']:.2f}\t{w['fim']:.2f}\t{w['p']}\n" for w in ps), encoding="utf-8")
+    return arq, " ".join(w["p"] for w in ps)
+
+
+def _creditos(p, criador):
+    return list(dict.fromkeys(editor.credito(criador, p["fontes"][t["fonte"]]) for t in p["trechos"]))
+
+
+def _marcacoes(p, criador):
+    return list((criador.get("campeonato") or {}).get("marcacoes") or []) if p["monetizacao"] == "campeonato" else []
+
+
+def descricao(p, criador):
+    """Texto da publicação: situação, pergunta, crédito e marcações."""
+    tags = [("#" + re.sub(r"\W", "", str(h))) for h in p["hashtags"]]
+    marcas = _marcacoes(p, criador)
+    tags = list(dict.fromkeys([m for m in marcas] + [t for t in tags if t.lower() not in {m.lower() for m in marcas}]))
+    partes = [p["descricao"].strip(), "" if p["pergunta"] in p["descricao"] else p["pergunta"], *(f"Créditos: {c}" for c in _creditos(p, criador)), " ".join(tags)]
+    return "\n".join(x for x in partes if x) + "\n"
+
+
+def ao_postar(p, vozes):
+    """O que a pessoa liga no TikTok na hora de publicar."""
+    passos = []
+    if p["monetizacao"] == "campeonato":
+        passos.append("Ligar 'Divulgar conteúdo do post' e marcar como conteúdo de marca: o criador paga pelas visualizações")
+    if vozes:
+        passos.append("Ligar 'Conteúdo gerado por IA': a narração é voz sintética")
+    if p["molde"]["musica"]:
+        passos.append(f"Música: {p['molde']['musica']}")
+    return passos
+
+
+def produzir(proj, vid):
+    """O vídeo sempre nasce em revisão."""
+    p, pasta = proj.pauta(vid), proj.trabalho(vid)
+    video = proj.arquivo(p)
+    for velho in (video, video.with_suffix(".json"), *(video.with_name(video.stem + s) for s in ("_capa.jpg", "_quadros.jpg"))):
+        velho.unlink(missing_ok=True)
+    _reprovar(_antes(proj, p))
+    criador = proj.criadores[p["criador"]]
+    arq = proj.legenda(p)
+    lidas = legenda.ler(arq) if arq.exists() and not p["sem_fala"] else []
+    if lidas and len({t["fonte"] for t in p["trechos"] if not t["narracao"]}) > 1:
+        raise ErroModulo("uma legenda só vale para uma fonte; separe em pautas ou use sem_fala")
+    palavras = {t["fonte"]: lidas for t in p["trechos"] if not t["narracao"]}
+    if not p["sem_fala"] and lidas and not p["legenda_revisada"]:
+        _reprovar(["legenda não revisada: confira nomes e gírias e marque legenda_revisada: true"])
+    vozes = {n: narrador.narrar(proj.cfg["voz"], t["narracao"], pasta, f"narracao{n}.wav") for n, t in enumerate(p["trechos"]) if t["narracao"]}
+    v = proj.cfg["video"]
+    p["fps"] = v["fps_max"] if ff.fps(p["_arquivos"][p["trechos"][0]["fonte"]]) > 45 else v["fps_min"]
+    ps = montagem.pedacos(proj.cfg, p, p["_arquivos"], palavras, vozes, p["fps"])
+    falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
+    narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
+    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps))
+    editor.montar(proj.cfg, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
+    texto, som = descricao(p, criador), ff.medir_som(video)
+    erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador), com_som=som["input_i"] > -70)
+    ficha = {"id": vid, "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "roteiro": [t["narracao"] for t in p["trechos"] if t["narracao"]],
+             "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"],
+             "origem": [{"url": f["url"], "canal": f["canal"], "trechos": [f"{legenda.tempo_txt(t['ini'])}" + (f" a {legenda.tempo_txt(t['fim'])}" if t["fim"] else " (narração)")
+                         for t in p["trechos"] if t["fonte"] == n]} for n, f in enumerate(p["fontes"])],
+             "gancho": p["gancho"].replace("*", ""), "credito": _creditos(p, criador), "politica": {k: str(criador.get(k) or "") for k in ("politica", "politica_fonte", "verificada_em", "condicoes")},
+             "duracao_s": round(dur, 2), "narracao_s": round(narrado, 2), "cortes": len(ps), "fps": p["fps"], "lufs": som["input_i"], "pico_db": som["input_tp"],
+             "descricao": texto, "ao_postar": ao_postar(p, vozes), "gate_direitos": "reprovado" if erros else "passou", "motivos": erros, "status": "em revisão", "impressao": impressao(video, texto)}
+    video.with_suffix(".json").write_text(json.dumps(ficha, ensure_ascii=False, indent=2), encoding="utf-8")
+    _reprovar(erros)
+    return video, ficha
+
+
+def impressao(video, texto):
+    """Identifica exatamente este vídeo e este texto: mudou um deles, a aprovação cai."""
+    return hashlib.sha256(video.read_bytes() + texto.encode("utf-8")).hexdigest()
+
+
+def aprovar(proj, vid, quem, hoje=None):
+    """Só quem viu o vídeo aprova. As travas de direito rodam outra vez, porque a política pode ter mudado."""
+    p = proj.pauta(vid)
+    video, criador = proj.arquivo(p), proj.criadores.get(p["criador"])
+    ficha_arq = video.with_suffix(".json")
+    if not video.exists() or not ficha_arq.exists():
+        raise ErroModulo("sem vídeo com ficha em saida/revisao; rode produzir")
+    if not quem.strip():
+        raise ErroModulo("diga quem viu e aprovou o vídeo")
+    ficha = json.loads(ficha_arq.read_text(encoding="utf-8"))
+    erros = list(ficha["motivos"]) + gates.politica(p["criador"], criador) + gates.pagamento(proj.cfg, p, criador, hoje) + gates.repetido(proj.cfg, p, _aprovados(proj, vid))
+    if ficha["impressao"] != impressao(video, ficha["descricao"]):
+        erros.append("o vídeo ou o texto mudou depois de produzido; rode produzir de novo")
+    _reprovar(erros)
+    ficha |= {"status": "aprovado", "aprovado_por": quem.strip(), "aprovado_em": datetime.now().isoformat(timespec="seconds"), "confirmou": proj.cfg["direitos"]["confirmar"]}
+    destino = proj.arquivo(p, "aprovados")
+    shutil.copy(video, destino)
+    capa = video.with_name(video.stem + "_capa.jpg")
+    shutil.copy(capa, destino.with_name(capa.name))
+    destino.with_suffix(".json").write_text(json.dumps(ficha, ensure_ascii=False, indent=2), encoding="utf-8")
+    return destino, ficha
+
+
+def situacao(proj):
+    linhas = []
+    for arq in sorted((proj.raiz / "pautas").glob("*.yaml")):
+        achados = [(e, f) for e in ("aprovados", "revisao") for f in (proj.raiz / "saida" / e).glob(f"{arq.stem[:10]}_*_{arq.stem[11:]}.json")]
+        linhas.append((arq.stem, json.loads(achados[0][1].read_text(encoding="utf-8"))["status"] if achados else "pauta"))
+    return linhas

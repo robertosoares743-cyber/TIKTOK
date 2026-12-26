@@ -1,0 +1,23 @@
+# Segredos
+.env
+.env.*
+!.env.example
+secrets/
+*client_secret*
+*token*.json
+
+# Vídeos originais e resultados: material de terceiros não vai para o Git
+fontes/*
+!fontes/.gitkeep
+saida/
+*.mp4
+*.wav
+*.srt
+*.vtt
+
+# Local
+.claude/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,108 @@
+"""As travas reprovam o que o CLAUDE.md, o EDICAO.md e o MONETIZACAO.md proíbem."""
+from datetime import date
+
+import pytest
+
+from conftest import CRIADOR
+from src import gates
+from src.core.erros import ErroModulo
+
+CAMP = {"inscrito": True, "de": date(2026, 12, 17), "ate": date(2027, 1, 16), "marcacoes": ["#cutpro"]}
+HOJE = date(2026, 12, 26)
+tem = lambda erros, texto: any(texto in e for e in erros)
+
+
+def test_pauta_boa_passa(proj, gravar):
+    p = gravar()
+    assert gates.politica("teste", CRIADOR) + gates.pagamento(proj.cfg, p, CRIADOR) + gates.origem(proj.cfg, p, CRIADOR) == []
+    assert gates.conducao(proj.cfg, p) + gates.linguagem(p) + gates.edicao(proj.cfg, p) == []
+
+
+@pytest.mark.parametrize("muda,motivo", [({"politica": "nao_verificada"}, "não foi confirmada"), ({"politica": "proibida"}, "proíbe"),
+                                         ({"politica_fonte": ""}, "sem link"), ({"arroba": ""}, "crédito"), ({"politica": "com_condicoes"}, "condições")])
+def test_politica(muda, motivo):
+    assert tem(gates.politica("teste", {**CRIADOR, **muda}), motivo)
+
+
+def test_criador_desconhecido():
+    assert tem(gates.politica("x", None), "criadores.yaml")
+
+
+def test_campeonato(proj, gravar):
+    p = gravar(monetizacao="campeonato")
+    assert gates.pagamento(proj.cfg, p, {**CRIADOR, "campeonato": CAMP}, HOJE) == []
+    assert tem(gates.pagamento(proj.cfg, p, {**CRIADOR, "campeonato": {**CAMP, "inscrito": False}}, HOJE), "inscrição")
+    assert tem(gates.pagamento(proj.cfg, p, {**CRIADOR, "campeonato": CAMP}, date(2027, 1, 17)), "não está aberto")
+    assert tem(gates.pagamento(proj.cfg, p, CRIADOR, HOJE), "não tem campeonato")
+    assert tem(gates.pagamento(proj.cfg, gravar(), {**CRIADOR, "campeonato": CAMP}, HOJE), "promoção paga")
+
+
+@pytest.mark.parametrize("url", ["https://www.tiktok.com/@cortes/video/1", "https://instagram.com/reel/1", ""])
+def test_origem_barrada(proj, gravar, url):
+    f = {"arquivo": "fontes/live.mp4", "url": url, "canal": "https://kick.com/teste", "plataforma": "Kick"}
+    assert gates.origem(proj.cfg, gravar(fontes=[f]), CRIADOR)
+    assert tem(gates.origem(proj.cfg, gravar(fontes=[{**f, "url": "https://kick.com/v/1", "canal": "https://kick.com/outro"}]), CRIADOR), "oficiais")
+
+
+def test_corte_cru_reprova(proj, gravar):
+    e = gates.conducao(proj.cfg, gravar(trechos=[{"inicio": 0, "fim": 30}], tese="", pergunta=""))
+    assert all(tem(e, x) for x in ("corte cru", "abrir e fechar", "tese", "pergunta"))
+
+
+def _ps(*partes):
+    ps, t = [], 0.0
+    for voz, dur in partes:
+        ps.append({"voz": voz, "t0": t, "t1": t + dur})
+        t += dur
+    return ps
+
+
+def test_proporcao(proj):
+    ok = _ps((1, 15), (0, 15), (1, 15), (0, 15), (1, 10))
+    assert gates.proporcao(proj.cfg, ok) == []
+    assert tem(gates.proporcao(proj.cfg, _ps((1, 30), (0, 15))), "duração")
+    assert tem(gates.proporcao(proj.cfg, _ps((1, 10), (0, 20), (1, 5), (0, 20), (1, 10))), "narração nossa")
+    assert tem(gates.proporcao(proj.cfg, _ps((1, 30), (0, 14), (0, 14), (1, 10))), "seguidos")
+
+
+def test_molde_repetido(proj, gravar):
+    p = gravar()
+    antiga = {"id": "a", "assinatura": gates.assinatura(p), "roteiro": [t["narracao"] for t in p["trechos"] if t["narracao"]]}
+    e = gates.repetido(proj.cfg, p, [antiga])
+    assert tem(e, "mesma estrutura") and tem(e, "parecido") and tem(e, "abertura")
+    assert gates.repetido(proj.cfg, p, [{"id": "b", "assinatura": "top:NoN", "roteiro": ["Outra história começa aqui."]}]) == []
+
+
+@pytest.mark.parametrize("texto,motivo", [("Você não vai acreditar nisso", "isca"), ("Liga 47 99999-1234", "telefone"), ("Ele fraudou o jogo", "acusação")])
+def test_linguagem(gravar, texto, motivo):
+    assert tem(gates.linguagem(gravar(descricao=texto)), motivo)
+
+
+def test_edicao(proj, gravar):
+    e = gates.edicao(proj.cfg, gravar(gancho="um dois três quatro cinco seis sete oito", capa={"em": 1, "texto": "a b c d e"}, hashtags=["a"], zooms=[{"em": 1, "escala": 1.6}]))
+    assert all(tem(e, x) for x in ("gancho", "capa", "hashtags", "zoom"))
+    assert tem(gates.edicao(proj.cfg, gravar(quadro={})), "quadro.cima")
+
+
+@pytest.mark.parametrize("formato,motivo", [("noticia", "fato_fonte"), ("frase", "frase"), ("top", "3 itens"), ("top", "criterio"), ("comunidade", "consentimento")])
+def test_cada_modelo_tem_exigencia(proj, gravar, formato, motivo):
+    assert tem(gates.edicao(proj.cfg, gravar(formato=formato)), motivo)
+
+
+def test_top_sem_comentario(proj, gravar):
+    o = lambda n: {"inicio": n, "fim": n + 2, "rotulo": f"Item {n}"}
+    e = gates.edicao(proj.cfg, gravar(formato="top", criterio="coragem", trechos=[{"inicio": 0, "narracao": "Abre."}, o(1), o(3), o(5), {"inicio": 8, "narracao": "Fecha."}]))
+    assert tem(e, "comentário nosso")
+
+
+def test_tecnico(proj):
+    boa, som = {"largura": 1080, "altura": 1920, "duracao": 70.0, "audio": True}, {"input_i": -14.2, "input_tp": -1.3}
+    conferir = lambda m=boa, s=som, t="Créditos: @teste • Kick": gates.tecnico(proj.cfg, m, 30, s, 70, t, ["@teste • Kick"], [])
+    assert conferir() == []
+    assert tem(conferir({**boa, "largura": 720}), "resolução") and tem(conferir(s={"input_i": -20, "input_tp": -1.3}), "volume")
+    assert tem(conferir(s={"input_i": -14, "input_tp": .5}), "pico") and tem(conferir(t="sem nada"), "descrição sem")
+
+
+def test_id_invalido(proj):
+    with pytest.raises(ErroModulo):
+        proj.pauta("../fora")

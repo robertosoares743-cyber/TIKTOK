@@ -1,0 +1,28 @@
+# Os 5 modelos do AUDITORIA_VIDEOS.md. Duração, narração e proporção valem para todos e ficam em config.yaml (MONETIZACAO.md).
+# layout: dividida (rosto em cima, ação embaixo) | cheia (corte vertical) | fundo (quadro inteiro sobre fundo desfocado)
+# foco: desliza (segue a pessoa) | seco (troca na fala). exige: campos que a pauta precisa trazer além dos comuns
+noticia:                 # fato confirmado contado por nós, com trecho curto como prova
+  layout: cheia
+  foco: desliza
+  exige: {fato_fonte: "link que confirma o fato"}
+  musica: "baixa, da biblioteca do TikTok"
+frase:                   # fala citável de podcast no centro, fixa no topo
+  layout: cheia
+  foco: seco
+  exige: {frase: "a fala-âncora, que cabe num print"}
+  musica: ""
+momento:                 # situação, contexto, trecho-chave, nossa leitura, desfecho
+  layout: dividida
+  foco: desliza
+  exige: {}
+  musica: ""
+top:                     # ranking nosso, com critério dito e comentário em cada item
+  layout: cheia
+  foco: desliza
+  exige: {criterio: "o critério do ranking, dito na narração"}
+  musica: "trilha da biblioteca do TikTok costurando os momentos"
+comunidade:              # fã ou chat como personagem
+  layout: dividida
+  foco: desliza
+  exige: {consentimento: "como a pessoa autorizou aparecer"}
+  musica: ""
