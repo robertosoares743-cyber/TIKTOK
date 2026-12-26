@@ -1,0 +1,71 @@
+id: 2026-12-26-spoiler-metal-gear
+entrada: "Extra do dia 1, pedido do Matheus: encher o primeiro dia"
+resumo: "Francesco guardava Metal Gear Solid 3 para o Natal e ouviu o final ao vivo, no meio do podcast"
+criador: patife
+formato: momento
+monetizacao: recompensas
+tese: "Spoiler não prescreve: o clássico de um é a estreia de outro"
+fato_fonte: "https://pt.wikipedia.org/wiki/Metal_Gear_Solid_3:_Snake_Eater"
+
+fontes:   # só os trechos usados foram baixados do episódio
+  - arquivo: fontes/patife_2026-12-23_controle21_trechos2.mp4
+    url: https://www.youtube.com/watch?v=bFXIlC7iMBQ
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-12-23
+
+trechos:
+  - inicio: 30.9
+    cartela: "SPOILER *AO VIVO*"
+    narracao: "Ele guardava este clássico para jogar no Natal. Aí contaram o final na cara dele, ao vivo."
+    imagens:
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {em: 47.2, x: 0.5, vel: 0.3}
+  - {inicio: 4.95, fim: 11.4}
+  - inicio: 49
+    cartela: "FOI LONGE *DEMAIS*"
+    narracao: "O jogo é Metal Gear Solid 3. O Vitor Conceição, do IGN Brasil, foi se empolgando, e a lembrança virou detalhe demais."
+    imagens:
+      - {foto: fontes/fotos/kojima-2013.jpg, x: 0.55, autor: "Official GDC", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Game_Developers_Conference_2013.jpg"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {em: 85, x: 0.27}
+  - {inicio: 21.7, fim: 44.0}
+  - inicio: 103
+    cartela: "E A *DEFESA*?"
+    narracao: "A defesa do Vitor veio na hora: para ele, já passou do prazo."
+    imagens:
+      - {em: 103, x: 0.27}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+  - {inicio: 45.0, fim: 51.0}
+  - inicio: 98
+    cartela: "SPOILER *PRESCREVE*?"
+    narracao: "E o jogo é ainda mais velho do que ele disse: saiu em dois mil e quatro. A nossa leitura: spoiler não prescreve. Sempre tem alguém jogando um clássico pela primeira vez, e metade da graça é não saber. O justo é avisar antes. E para você, spoiler de jogo antigo tem prazo?"
+    imagens:
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {foto: fontes/fotos/kojima-2018.jpg, x: 0.5, autor: "KniBaron", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {em: 107, x: 0.45, vel: 0.5}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+
+gancho: "SPOILER *NO MEIO* DO PODCAST"
+pergunta: "Spoiler de jogo antigo tem prazo?"
+capa: {em: 33, texto: "LEVOU SPOILER?"}
+zooms:
+  - {em: 32, dura: 3, escala: 1.15}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 0, x: 0.45}
+    - {em: 5.5, x: 0.68}
+    - {em: 13.65, x: 0.54}
+    - {em: 30.85, x: 0.44}
+    - {em: 34.75, x: 0.54}
+    - {em: 39.85, x: 0.44}
+    - {em: 43.68, x: 0.54}
+    - {em: 47.15, x: 0.5}
+    - {em: 48.45, x: 0.54}
+
+legenda_revisada: true
+descricao: "Francesco, do Omelete, guardava Metal Gear Solid 3 para o Natal. Vitor Conceição contou o final antes."
+hashtags: [metalgear, jogos, spoiler, ignbrasil]

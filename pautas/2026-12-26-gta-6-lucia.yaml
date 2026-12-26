@@ -1,0 +1,61 @@
+id: 2026-12-26-gta-6-lucia
+entrada: "Pedido do Matheus em 26/12/2026: três vídeos só de GTA VI com as cenas oficiais da Rockstar"
+resumo: "Lucia é a primeira mulher a puxar a história de um GTA, mas não a primeira jogável"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # a Rockstar só aceita vídeo de fã que não rende dinheiro
+tese: "Ser opção no menu é fácil; difícil é a história precisar de você"
+fato_fonte: "https://www.grandtheftwiki.com/Protagonist"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1086.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "A *PRIMEIRA* MULHER?"
+    narracao: "Dizem que a Lucia é a primeira mulher jogável da série GTA. Não é bem assim, e a história de verdade é bem melhor. Vem ver o que quase todo mundo esquece."
+    imagens:
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+  - inicio: 0.3
+    cartela: "VOLTA PARA *1997*"
+    narracao: "O primeiro GTA, de mil novecentos e noventa e sete, já deixava escolher mulheres no computador: Ulrika, Katie, Divine e Mikki. Só que era troca de figurinha. A escolha não mudava nada na aventura: a missão era a mesma, com qualquer nome."
+    imagens:
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.75, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {foto: fontes/fotos/gta4-05.jpg, x: 0.5, autor: "wetwebwork", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_05.jpg"}
+  - inicio: 0.3
+    cartela: "DEPOIS, *SÓ HOMEM*"
+    narracao: "Depois vieram Tommy, CJ, Niko, Michael, Franklin e Trevor. Por mais de vinte anos, quem carregava a história principal era sempre um homem. Mulher aparecia como namorada, chefe ou alvo, quase nunca no volante."
+    imagens:
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {foto: fontes/fotos/gta4-caixa.jpg, x: 0.5, autor: "Michel Ngilen", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_Special_Edition.jpg"}
+      - {foto: fontes/fotos/gta-nova-york.jpg, x: 0.5, autor: "thewastedsmile", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_promotion_in_New_York_City.jpg"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+  - inicio: 0.3
+    cartela: "AGORA A HISTÓRIA *É DELA*"
+    narracao: "A Lucia Caminos muda isso. Ela tem nome, passado e voz, e divide o jogo com o Jason Duval. É a primeira mulher a puxar a história de um GTA da série principal. Não é um boneco para escolher: é uma personagem."
+    imagens:
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/rockstar/Lucia_Caminos_03.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/rockstar/Lucia_Caminos_08.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "*DIVIDIR* NÃO É POUCO"
+    narracao: "A nossa leitura: dividir o jogo com ele não diminui a Lucia. Ser opção no menu é fácil. Difícil é a história precisar de você para andar. Foi isso que mudou, e demorou quase trinta anos. E para você, quem comanda melhor: Lucia ou Jason?"
+    imagens:
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_01.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {fonte: 0, em: 0.3, x: 0.5, vel: 0.7}
+
+gancho: "LUCIA É A *PRIMEIRA*? QUASE"
+pergunta: "Lucia ou Jason?"
+capa: {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, texto: "A PRIMEIRA? QUASE"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Lucia é a primeira mulher a puxar a história de um GTA da série principal. Mas em 1997 já dava para jogar com quatro."
+hashtags: [gta6, gtavi, jogos, lucia]

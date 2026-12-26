@@ -392,6 +392,27 @@ Bloqueado: das seis âncoras da grade, cinco (Coringa, Casimiro/CazéTV, Pobreti
 - **Ordem do Matheus em 26/12/2026: tudo sempre em português do Brasil.** Vale para narração, legenda, capa, cartela, descrição e hashtags; só nome próprio fica em outra língua. A regra está no `CLAUDE.md` e na conferência antes de aprovar.
 - **Ordem do Matheus em 26/12/2026: imagem real em todos os vídeos, de qualquer formato.** Tela só com arte criada deixa o vídeo desinteressante e não entra mais sozinha. A nossa narração corre sobre foto real do assunto (licença livre, com crédito) ou cena do próprio episódio, trocando em até 4,5 s. Mestre: ao sugerir pauta, se puder, indique também que imagem real mostrar. A regra está no `CLAUDE.md` e a trava reprova narração de podcast sem imagem real.
 - **Ordem do Matheus em 26/12/2026: dois repositórios sempre iguais.** Toda alteração vai para `Matheus-Senff/TIKTOK` e `robertosoares743-cyber/TIKTOK`. Mestre: continue publicando só no primeiro; o Claude Code repassa para o segundo no início de cada sessão.
+- **Âncora nova liberada: Gamer Patife, podcast Controle²** (`patife` em `criadores.yaml`, com a política e a fonte). Dele saíram cinco dos seis vídeos do dia 1. Como as outras âncoras da grade seguem sem regra de cortes confirmada, os slots foram preenchidos com "podcast de nicho do momento".
+- **Dia 1 publicado (26/12/2026), seis vídeos, todos em "Todos", com rótulo de IA e as duas verificações do TikTok sem problemas:**
+
+| Hora | Pauta | Link |
+|---|---|---|
+| 14:00 | cena-extra-paga | https://www.tiktok.com/@cortesecreto.br/video/7723658609942449428 |
+| 15:44 | gta-6-nota-10 | https://www.tiktok.com/@cortesecreto.br/video/7723685568743214357 |
+| 16:05 | gta-6-nao-arriscou | https://www.tiktok.com/@cortesecreto.br/video/7723690929856548117 |
+| 16:08 | crimson-desert-comunidade | https://www.tiktok.com/@cortesecreto.br/video/7723691570947509525 |
+| 16:09 | melhor-ano-dos-games | https://www.tiktok.com/@cortesecreto.br/video/7723692010137341204 |
+| 16:20 | review-ate-o-fim | https://www.tiktok.com/@cortesecreto.br/video/7723694800397962517 |
+
+- **Ordem do Matheus em 26/12/2026: mais três vídeos, só de GTA VI, com as cenas que a própria Rockstar oferece para baixar,** como no projeto YouTube. O assunto é o mesmo, a peça é outra. A política da Rockstar só aceita vídeo de fã que não rende dinheiro, então estes saem com `monetizacao: nenhuma`. Regra no `CLAUDE.md`, em "Exceção: material oficial de jogo".
+
+| Hora | Pauta | Link |
+|---|---|---|
+| 17:06 | gta-6-vida-real | https://www.tiktok.com/@cortesecreto.br/video/7723706586841009428 |
+| 17:11 | gta-6-lucia | https://www.tiktok.com/@cortesecreto.br/video/7723707815692356885 |
+| 17:10 | gta-6-segredos | https://www.tiktok.com/@cortesecreto.br/video/7723707586519862534 |
+
+- **Prontos e em espera, sem publicar:** `neblina-silent-hill`, `resident-evil-apagado` e `spoiler-metal-gear`, do Controle². Aguardam o ok do Matheus.
 - **Pergunta ao Mestre 1:** pode trocar as âncoras sem autorização por Edson Castro e outras que publiquem a política de cortes na descrição do canal? É o melhor lugar para procurar.
 - **Pergunta ao Mestre 2:** seis vídeos por dia do mesmo criador e com a mesma voz sintética podem virar o "molde repetido" que o `MONETIZACAO.md` proíbe. Sugiro começar com 1 a 2 por dia e subir conforme entrarem âncoras.
 

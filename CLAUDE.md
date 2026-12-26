@@ -50,6 +50,15 @@ Corte de streamer e de podcast é conteúdo de terceiros. Sem cuidado, isso derr
 - **Boato de fofoca não é fato:** tema de podcast/streamer entra como entretenimento e opinião, nunca como notícia confirmada sem fonte.
 - Segredos só em `.env`/Secrets, nunca no Git. Custos e cotas de API respeitados e registrados.
 
+### Exceção: material oficial de jogo (GTA VI)
+
+Ordem do Matheus em 26/12/2026: vídeo de GTA VI usa as cenas reais que a própria Rockstar oferece para baixar em https://www.rockstargames.com/VI/media, como no projeto YouTube.
+
+- A [política da Rockstar](https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material) só aceita vídeo de fã **que não gera dinheiro** e não estraga a história. Na pauta: `criador: rockstar` e `monetizacao: nenhuma`. Quando a conta entrar nas Recompensas, estes vídeos ficam de fora.
+- Trechos curtos, sem o som do jogo, com a origem na tela e no máximo metade do vídeo. O resto é foto real de licença livre. A voz e a leitura são nossas.
+- Nada da história ou do final, vazamento, trapaça ou mod. Rótulo do que é jogo e do que é vida real quando houver comparação.
+- As travas estão em `gates.oficial`, `gates.pagamento` e `gates.imagem_real`. Se a Rockstar pedir a remoção, o vídeo sai.
+
 ## Auditoria de vídeos estourados (referência de forma)
 
 Antes de criar formatos/templates, leia o `AUDITORIA_VIDEOS.md`: auditoria de vídeos reais em alta do tema (formato, edição, imagem, texto, áudio), o que copiar da forma, o que está fora da lei de monetização e os templates traduzidos para o projeto. Copiar forma, nunca material de terceiros.

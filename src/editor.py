@@ -4,6 +4,7 @@ import shutil
 from pathlib import Path
 
 from .core import ff, legenda
+from .gates import OFICIAL
 from .montagem import levar
 
 LETRAS = Path(__file__).parent / "letras"
@@ -32,7 +33,7 @@ def credito(criador, fonte):
 
 
 def credito_foto(i):
-    return f"Foto: {i['autor']} ({i['licenca']})"
+    return f"Imagem do jogo: {i['autor']} ({i['licenca']})" if i["licenca"] == OFICIAL else f"Foto: {i['autor']} ({i['licenca']})"
 
 
 def layout(pauta):
@@ -190,7 +191,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
         for k, n in enumerate(numerados):
             a, b = comeco[n], comeco[numerados[k + 1]] if k + 1 < len(numerados) else dur
             b = next((p["t0"] for p in ps if p["trecho"] > n and p["voz"] and pauta["trechos"][p["trecho"]]["cartela"]), b)  # a cartela do próximo item não leva o número do anterior
-            por(a, b, "Numero", 1150, str(len(numerados) - k), z["x0"] + 60, 5)
+            por(a, b, "Numero", 1190, str(len(numerados) - k), z["x0"] + 60, 5)
             por(max(a, livre), min(max(a, livre) + 2.5, b), "Contexto", y_contexto, _limpo(pauta["trechos"][n]["rotulo"]))
     if pauta["frase"]:  # fala-âncora fixa no topo, como nos podcasts que o público printa
         por(livre, dur, "Contexto", 320, f"{{\\fs60}}{_limpo(pauta['frase'])}")
@@ -212,10 +213,13 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
         por(max(a, livre), b, "Gancho", y_titulo, f"{{\\fs120\\fad(120,0)}}{pintar(titulo)}")
     for p in ps:
         if p["voz"] and (imgs := pauta["trechos"][p["trecho"]]["imagens"]):  # cada imagem leva o seu crédito
-            passo = (p["t1"] - p["t0"]) / len(imgs)
+            fps = pauta.get("fps") or 30  # a troca cai no mesmo quadro em que narracoes() troca a imagem; senão o selo erra por um instante
+            troca = lambda k: p["t0"] if not k else p["t1"] if k == len(imgs) else p["t0"] + round(round((p["t1"] - p["t0"]) * fps) * k / len(imgs)) / fps - .01
             for k, i in enumerate(imgs):
                 dito = credito_foto(i) if i.get("foto") else credito(criador, pauta["fontes"][i["fonte"]])
-                por(p["t0"] + k * passo, p["t0"] + (k + 1) * passo, "Credito", Y["credito"], _limpo(dito), esq, 4, 3)
+                por(troca(k), troca(k + 1), "Credito", Y["credito"], _limpo(dito), esq, 4, 3)
+                if i.get("selo"):  # comparação: diz o que é jogo e o que é vida real
+                    por(troca(k), troca(k + 1), "Contexto", 320, f"{{\\fs60}}{_limpo(i['selo'])}")
             continue
         por(p["t0"], p["t1"], "Credito", Y["credito"], _limpo(credito(criador, pauta["fontes"][p["fonte"]])), esq, 4, 3)
     por(0, dur, "Marca", Y["marca"], cfg["canal"]["conta"], esq, 4, 3)
@@ -302,9 +306,16 @@ def capa(cfg, pauta, ps, video, pasta):
         "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
         f"Style: Capa,{ident['fonte']},150,{_cor(ident['destaque'])},{_cor(ident['escuro'])},{_cor(ident['escuro'])},1,12,3,5,80,80,0,1", "",
         "[Events]", "Format: Layer, Start, End, Style, Text", f"Dialogue: 0,0:00:00.00,0:00:10.00,Capa,{{\\pos(540,{int(pauta['quadro'].get('y_capa') or (PAINEL + 215 if layout(pauta) == 'painel' else 1000))})}}{_limpo(pauta['capa']['texto']).upper()}"]) + "\n", encoding="utf-8")
+    if foto := pauta["capa"].get("_arquivo"):
+        ff.ffmpeg(["-i", foto, "-vf", f"scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920:x='(iw-1080)*{pauta['capa']['x']}':y=(ih-1920)/2,setsar=1,ass=capa.ass:fontsdir=letras",
+                   "-frames:v", "1", "-update", "1", "-q:v", "2", video.with_name(video.stem + "_capa.jpg")], cwd=pasta)
+        return
     # refaz o quadro sem os outros textos: a capa sai limpa
     p = next(x for x in ps if x["t0"] <= t < x["t1"])
-    limpa = {**pauta, "zooms": [], "quadro": {**pauta["quadro"], "foco": pauta["quadro"].get("foco", .5) if not isinstance(pauta["quadro"].get("foco"), list) else float(pauta["quadro"]["foco"][0]["x"])}}
+    foco = pauta["quadro"].get("foco", .5)
+    if isinstance(foco, list):  # vale o enquadramento do instante da capa, não o primeiro da lista
+        foco = float(([f for f in foco if legenda.tempo(f["em"]) <= pauta["capa"]["em"]] or foco[:1])[-1]["x"])
+    limpa = {**pauta, "zooms": [], "quadro": {**pauta["quadro"], "foco": foco}}
     ff.ffmpeg(["-ss", f"{p['ini'] + t - p['t0']:.3f}", "-i", pauta["_arquivos"][p["fonte"]], "-filter_complex",
                "[0:v]trim=end_frame=1,setpts=0[src];" + imagem(limpa, ps, cfg, 30) + ";[q]ass=capa.ass:fontsdir=letras[v]",
                "-map", "[v]", "-frames:v", "1", "-update", "1", "-q:v", "2", video.with_name(video.stem + "_capa.jpg")], cwd=pasta)

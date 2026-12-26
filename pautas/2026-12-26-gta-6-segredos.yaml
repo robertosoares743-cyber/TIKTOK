@@ -1,0 +1,62 @@
+id: 2026-12-26-gta-6-segredos
+entrada: "Pedido do Matheus em 26/12/2026: três vídeos só de GTA VI com as cenas oficiais da Rockstar"
+resumo: "Um hotel mal-assombrado, um prédio do Dexter e um cachorro de jet ski escondidos em GTA VI"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # a Rockstar só aceita vídeo de fã que não rende dinheiro
+tese: "Segredo bom não dá prêmio, dá história para contar"
+fato_fonte: "https://creativebloq.com/news/the-best-gta-6-easter-eggs-from-mario-hats-to-time-travel"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1207.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol0752.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "TEM *TERROR* EM GTA"
+    narracao: "GTA seis esconde um hotel que vira jogo de terror. Não é missão, e ninguém avisa: você só descobre se entrar. E ele não é o único segredo do mapa: separei três, sem contar nada da história."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/miami-noite-3.jpg, x: 0.55, autor: "Don Ramey Logan", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=40878299"}
+  - inicio: 0.3
+    cartela: "O HOTEL *MARBELLE*"
+    narracao: "É o hotel Marbelle. Você sobe, uma porta abre sozinha, a luz apaga e surgem símbolos na parede. Enquanto o mistério não acaba, tudo fica escuro e cheio de neblina. Quem jogou Silent Hill reconhece na hora."
+    imagens:
+      - {foto: fontes/fotos/silent-hill-1.jpg, x: 0.5, autor: "Cristiano Betta", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:MCM_Expo_-_Silent_Hill_nurse_(4651416630).jpg"}
+      - {fonte: 0, em: 0.5, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/silent-hill-2.jpg, x: 0.5, autor: "Michael Mol", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cosplay_-_AWA15_-_Silent_Hill_Nurse_(3981386529).jpg"}
+      - {foto: fontes/fotos/ps1.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
+  - inicio: 0.3
+    cartela: "O PRÉDIO DO *DEXTER*"
+    narracao: "Em Vice Beach, um prédio lembra muito o apartamento do Dexter, da série de televisão. No telhado, há uma caixa com faca, corda, fita e seringa. Faz sentido: Vice City é inspirada em Miami, e é lá que a série se passa."
+    imagens:
+      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.4, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/neon-carlyle.jpg, x: 0.5, autor: "Radomianin", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=175919926"}
+      - {foto: fontes/fotos/neon-colony-2.jpg, x: 0.5, autor: "Discoizzy", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=9360038"}
+  - inicio: 0.3
+    cartela: "CACHORRO DE *JET SKI*"
+    narracao: "E, no mar, dá para cruzar com um pastor alemão em cima de um jet ski. Dizem que é homenagem a uma cadela da Flórida, que passeia assim de verdade."
+    imagens:
+      - {foto: fontes/rockstar/Leonida_Keys_05.jpg, x: 0.2, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/miami-porto-1.jpg, x: 0.6, autor: "Don Ramey Logan", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=36810125"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/keys-ponte-3.jpg, x: 0.75, autor: "Franz Stellbrink", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=53789807"}
+  - inicio: 0.3
+    cartela: "POR QUE *ESCONDER*?"
+    narracao: "A nossa leitura: segredo bom não dá prêmio, dá história para contar. É ele que faz a gente largar a missão para abrir uma porta qualquer. E é esse achado, não a missão, que vira conversa no outro dia. Que segredo você já achou em GTA seis?"
+    imagens:
+      - {fonte: 1, em: 0.5, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+
+gancho: "GTA 6 ESCONDE *UM TERROR*"
+pergunta: "Que segredo você já achou?"
+capa: {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, texto: "TERROR EM GTA?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Três segredos de GTA VI que não contam nada da história: um hotel com neblina, um prédio do Dexter e um cachorro de jet ski."
+hashtags: [gta6, gtavi, jogos, segredos]

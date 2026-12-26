@@ -50,6 +50,8 @@ Todo vídeo nasce para poder monetizar. O momento do streamer/podcast vira
    Variar abertura, estrutura e leitura; série pode ter identidade, não forma
    idêntica em massa.
 
+> **Exceção que não monetiza:** vídeo com material oficial da Rockstar sai com `monetizacao: nenhuma` e fica fora das Recompensas. Regra completa no `CLAUDE.md`, em "Exceção: material oficial de jogo".
+
 ## O que sai do projeto (não produzir)
 
 - Corte cru ou com edição leve (legenda/texto/filtro/velocidade) como produto.

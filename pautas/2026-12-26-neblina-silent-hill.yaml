@@ -1,0 +1,66 @@
+id: 2026-12-26-neblina-silent-hill
+entrada: "Extra do dia 1, pedido do Matheus: encher o primeiro dia"
+resumo: "A neblina de Silent Hill nasceu para esconder o limite do console e virou a marca do jogo"
+criador: patife
+formato: frase
+monetizacao: recompensas
+tese: "O limite técnico deu personalidade ao jogo: o medo mora no que não se vê"
+fato_fonte: "https://www.gamespot.com/articles/silent-hill-15th-anniversary-retrospective/1100-6419889/"
+
+fontes:   # só os trechos usados foram baixados do episódio
+  - arquivo: fontes/patife_2026-12-23_controle21_trechos2.mp4
+    url: https://www.youtube.com/watch?v=bFXIlC7iMBQ
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-12-23
+
+trechos:
+  - inicio: 75
+    cartela: "A NEBLINA ERA *TRUQUE*"
+    narracao: "A neblina mais famosa dos jogos nasceu para esconder um problema do videogame."
+    imagens:
+      - {foto: fontes/fotos/silent-hill-1.jpg, x: 0.5, autor: "Cristiano Betta", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:MCM_Expo_-_Silent_Hill_nurse_(4651416630).jpg"}
+      - {em: 177, x: 0.27, vel: 0.3}
+  - {inicio: 157.4, fim: 163.6}
+  - inicio: 75
+    cartela: "UMA CIDADE *INTEIRA*"
+    narracao: "Em mil novecentos e noventa e nove, Silent Hill chegou ao primeiro PlayStation. E o aparelho não conseguia desenhar uma cidade inteira de uma vez."
+    imagens:
+      - {foto: fontes/fotos/ps1.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
+      - {foto: fontes/fotos/silent-hill-2.jpg, x: 0.5, autor: "Michael Mol", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cosplay_-_AWA15_-_Silent_Hill_Nurse_(3981386529).jpg"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+  - {inicio: 163.7, fim: 175.7}
+  - inicio: 75
+    cartela: "TODO MUNDO *IMPROVISAVA*"
+    narracao: "Quem explicou foi o Francesco, do Omelete. E, para ele, aquela geração inteira trabalhou assim."
+    imagens:
+      - {em: 107, x: 0.45, vel: 0.5}
+      - {foto: fontes/fotos/n64.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"}
+  - {inicio: 77.2, fim: 86.6}
+  - inicio: 75
+    cartela: "O MEDO DO *QUE NÃO SE VÊ*"
+    narracao: "A nossa leitura: o limite deu personalidade ao jogo. A neblina escondia a cidade e, de quebra, escondia o monstro. Hoje o videogame mostra tudo, e o medo continua morando no que você não vê. Que jogo antigo ainda te dá medo?"
+    imagens:
+      - {foto: fontes/fotos/silent-hill-2.jpg, x: 0.5, autor: "Michael Mol", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cosplay_-_AWA15_-_Silent_Hill_Nurse_(3981386529).jpg"}
+      - {em: 150.2, x: 0.5, vel: 0.2}
+      - {foto: fontes/fotos/silent-hill-1.jpg, x: 0.5, autor: "Cristiano Betta", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:MCM_Expo_-_Silent_Hill_nurse_(4651416630).jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/ps1.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
+
+gancho: "A NEBLINA QUE *ESCONDIA* TUDO"
+pergunta: "Que jogo antigo ainda te dá medo?"
+frase: "Vamos meter uma fumaça e pronto"
+capa: {em: 167, texto: "NEBLINA ERA TRUQUE?"}
+zooms:
+  - {em: 168, dura: 3, escala: 1.15}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 83.88, x: 0.48}
+    - {em: 151, x: 0.455}
+    - {em: 165.05, x: 0.49}
+    - {em: 175.45, x: 0.27}
+
+legenda_revisada: true
+descricao: "A neblina de Silent Hill escondia um limite do PlayStation e virou a marca do jogo. Francesco, do Omelete, explica."
+hashtags: [silenthill, jogos, videogame, omelete]

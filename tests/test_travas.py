@@ -95,6 +95,24 @@ def test_narracao_pede_imagem_real(proj, gravar):
     assert gates.ritmo_imagem(proj.cfg, p, ps(4)) == [] and tem(gates.ritmo_imagem(proj.cfg, p, ps(6)), "mais imagens")
 
 
+
+def test_material_oficial_de_jogo(proj, gravar):
+    """GTA VI: imagem da empresa só em vídeo que não rende dinheiro, com voz nossa e no máximo metade do tempo."""
+    proj.criadores["teste"]["tipo"] = "oficial"
+    (proj.raiz / "fontes/foto.jpg").write_bytes(b"x")
+    livre = {"foto": "fontes/foto.jpg", "url": "https://commons.wikimedia.org/wiki/File:X.jpg", "autor": "Fulana", "licenca": "CC BY 2.0"}
+    deles = {**livre, "url": "https://www.rockstargames.com/VI/media", "autor": "Rockstar Games", "licenca": "material oficial"}
+    nossa = lambda *i: {"inicio": 0, "narracao": "Ele esperou.", "cartela": "OI", "imagens": list(i)}
+    p = gravar(trechos=[nossa(livre, deles), nossa(livre, {"em": 1}), nossa(livre, livre)], monetizacao="nenhuma")
+    ps = [{"trecho": n, "voz": True, "t0": n * 8, "t1": n * 8 + 8} for n in range(3)]
+    assert gates.conducao(proj.cfg, p) == [] and gates.imagem_real(p) == [] and gates.oficial(proj.cfg, p, ps) == []
+    assert gates.pagamento(proj.cfg, p, proj.criadores["teste"]) == []
+    assert tem(gates.pagamento(proj.cfg, {**p, "monetizacao": "recompensas"}, proj.criadores["teste"]), "não rende dinheiro")
+    assert tem(gates.oficial(proj.cfg, gravar(trechos=[nossa(deles, livre), nossa(deles), nossa(livre, {"em": 1})], monetizacao="nenhuma"), ps), "imagem oficial em 67%")
+    proj.criadores["teste"]["tipo"] = "podcast"  # fora do tipo oficial, nada disso vale
+    p = gravar(trechos=[nossa(deles)], monetizacao="nenhuma")
+    assert tem(gates.imagem_real(p), "não libera") and tem(gates.pagamento(proj.cfg, p, proj.criadores["teste"]), "só para material oficial")
+
 def _ps(*partes):
     ps, t = [], 0.0
     for voz, dur in partes:

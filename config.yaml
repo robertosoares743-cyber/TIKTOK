@@ -56,7 +56,7 @@ momentos: {antes_s: 20, depois_s: 12, vizinhanca_s: 120, quantos: 12}
 # https://www.tiktok.com/support/faq_detail?id=7636670084747893268 (rótulo de IA: vale para áudio realista)
 # https://www.tiktok.com/safety/en/policies-and-engagement/regulated-commercial-activities (conteúdo comercial)
 monetizacao:
-  tipos: [recompensas, campeonato]   # quem paga: o TikTok ou o criador. Promoção paga não entra nas recompensas
+  tipos: [recompensas, campeonato, nenhuma]   # quem paga: o TikTok, o criador ou ninguém (material oficial de empresa). Promoção paga não entra nas recompensas
   duracao: [61, 120]
   narracao_min: 0.4           # parte do vídeo com condução nossa; número nosso, o TikTok não publica um
   narracoes_min: 3            # abertura, leitura do momento e fechamento
@@ -66,6 +66,7 @@ monetizacao:
   comentarios_min: 4
   comentario_min: 0.8         # parte do vídeo com comentário nosso na tela
   comentario_palavras: 18
+  oficial_max: 0.5            # parte do vídeo com imagem oficial de empresa, como a da Rockstar
   parecido_max: 0.5           # quanto o roteiro pode repetir o de um vídeo já aprovado
 
 direitos:

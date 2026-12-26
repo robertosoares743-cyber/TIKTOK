@@ -4,6 +4,7 @@ from datetime import date
 from urllib.parse import urlparse
 
 LIBERADAS = ("permitida", "com_condicoes")
+OFICIAL = "material oficial"  # imagem que a própria empresa oferece para baixar
 ISCA = r"n[ãa]o vai acreditar|\bchocante\b|\burgente\b|vai mudar tudo|\bbomba\b"
 CRIME = r"\b(fraud\w+|corrup\w+|crimin\w+|golp(?:e|ista)s?|roub(?:o|ou|ar|ada)s?|estelionat\w+|ass[ée]di\w+|agress\w+|agredi\w+|preso|presa)\b"
 PESSOAL = [(r"\(?\b\d{2}\)?\s?9?\d{4}[-\s]\d{4}\b", "telefone"), (r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b", "CPF"),
@@ -49,6 +50,8 @@ def pagamento(cfg, pauta, criador, hoje=None):
         return [f"monetizacao '{tipo}' não existe; use {', '.join(cfg['monetizacao']['tipos'])}"]
     if tipo == "recompensas" and pauta["conducao"] == "texto" and not cfg["monetizacao"]["so_texto_vale"]:
         erros.append("sem voz nossa não entra nas Recompensas: o TikTok trata trecho de outra pessoa só com texto por cima como não original")
+    if ((criador or {}).get("tipo") == "oficial") != (tipo == "nenhuma"):
+        erros.append("material oficial de empresa só entra em vídeo que não rende dinheiro: use monetizacao: nenhuma" if tipo != "nenhuma" else "monetizacao 'nenhuma' é só para material oficial de empresa")
     camp = (criador or {}).get("campeonato") or {}
     if camp:  # a autorização destes criadores é o próprio campeonato
         if not camp.get("inscrito"):
@@ -99,7 +102,7 @@ def conducao(cfg, p):
             erros.append(f"corte cru: {sum(nossas)} narrações nossas; o formato pede ao menos {m['narracoes_min']}")
         if not nossas[0] or not nossas[-1]:
             erros.append("a nossa narração precisa abrir e fechar o vídeo")
-        if all(nossas):
+        if all(nossas) and not p.get("oficial"):
             erros.append("falta o trecho original que prova o que contamos")
     if not p["tese"].strip():
         erros.append("falta a tese: a nossa leitura do momento em uma frase")
@@ -123,6 +126,8 @@ def imagem_real(p):
                 erros.append(f"trecho {n}: não achei a foto {i['foto']}")
             if not _host(i.get("url")) or not i.get("autor") or not i.get("licenca"):
                 erros.append(f"trecho {n}: a foto {i['foto']} precisa de url, autor e licenca")
+            elif i["licenca"] == OFICIAL and p.get("oficial"):
+                continue
             elif not re.match(r"(CC0|CC BY \d|Domínio público)", str(i["licenca"])):
                 erros.append(f"trecho {n}: a licença da foto {i['foto']} não libera este uso: {i['licenca']}")
     return erros
@@ -133,6 +138,18 @@ def ritmo_imagem(cfg, p, ps):
     teto = cfg["montagem"]["imagem_max_s"]
     return [f"trecho {x['trecho'] + 1}: imagem de {(x['t1'] - x['t0']) / len(i):.1f} s; o máximo é {teto} s, ponha mais imagens"
             for x in ps if x["voz"] and (i := p["trechos"][x["trecho"]]["imagens"]) and (x["t1"] - x["t0"]) / len(i) > teto]
+
+
+def oficial(cfg, p, ps):
+    """Imagem oficial de jogo é evidência do que contamos, não o vídeo: ocupa no máximo a parte definida em config.yaml."""
+    if not p.get("oficial"):
+        return []
+    total, deles = ps[-1]["t1"], 0.0
+    for x in ps:
+        i = p["trechos"][x["trecho"]]["imagens"]
+        deles += (x["t1"] - x["t0"]) * (sum(not k.get("foto") or k["licenca"] == OFICIAL for k in i) / len(i) if i else 1)
+    teto = cfg["monetizacao"]["oficial_max"]
+    return [f"imagem oficial em {deles / total:.0%} do vídeo; o máximo é {teto:.0%}"] if deles > total * teto + .05 else []
 
 
 def proporcao(cfg, ps, comentarios=None):

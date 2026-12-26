@@ -83,12 +83,16 @@ class Projeto:
             raise ErroModulo("pauta sem trechos")
         c = p.get("capa") or {}
         p["trechos"], p["capa"] = trechos, {"em": seg(c.get("em") or trechos[0]["ini"]), "texto": str(c.get("texto") or "")}
+        if c.get("foto"):
+            p["capa"].update(foto=str(c["foto"]), x=float(c.get("x", .5)), _arquivo=(self.raiz / str(c["foto"])).resolve())
         for lado in ("cima", "baixo", "cheio"):
             b = p["quadro"].get(lado)
             if b and not (len(b) == 4 and all(0 <= x <= 1 for x in b) and b[2] > 0 and b[3] > 0 and b[0] + b[2] <= 1.001 and b[1] + b[3] <= 1.001):
                 raise ErroModulo(f"quadro.{lado}: use [x, y, largura, altura] em frações de 0 a 1")
         # podcast: "tela" quando a nossa voz fala em tela própria, entre os trechos; "texto" quando só há comentário escrito
-        podcast = (self.criadores.get(p["criador"]) or {}).get("tipo") == "podcast"
+        # oficial: material de divulgação que a própria empresa oferece para baixar; só a nossa voz conduz
+        tipo = (self.criadores.get(p["criador"]) or {}).get("tipo")
+        p["oficial"], podcast = tipo == "oficial", tipo in ("podcast", "oficial")
         p["conducao"] = ("tela" if any(t["narracao"] for t in trechos) else "texto") if podcast else "voz"
         if p["conducao"] == "texto":
             p["quadro"] = {"layout": "painel", **p["quadro"]}
@@ -157,7 +161,7 @@ def _creditos(p, criador):
 
 def _fotos(p):
     """Uma linha com autor e licença de cada foto usada."""
-    usadas = list(dict.fromkeys(f"{i['autor']} ({i['licenca']})" for t in p["trechos"] for i in t["imagens"] if i.get("foto")))
+    usadas = list(dict.fromkeys(f"{i['autor']} ({i['licenca']})" for t in p["trechos"] for i in t["imagens"] if i.get("foto") and i["licenca"] != gates.OFICIAL))
     return ["Fotos (Wikimedia Commons, recortadas): " + ", ".join(usadas)] if usadas else []
 
 
@@ -214,7 +218,7 @@ def produzir(proj, vid):
     ps = montagem.pedacos(proj.cfg, p, p["_arquivos"], palavras, vozes, p["fps"])
     falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
     narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
-    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps))
+    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps) + gates.oficial(proj.cfg, p, ps))
     editor.montar(proj.cfg, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
     texto, som = descricao(p, criador), ff.medir_som(video)
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)

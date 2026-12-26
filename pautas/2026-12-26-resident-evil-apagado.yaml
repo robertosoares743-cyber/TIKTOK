@@ -1,0 +1,61 @@
+id: 2026-12-26-resident-evil-apagado
+entrada: "Extra do dia 1, pedido do Matheus: encher o primeiro dia"
+resumo: "Resident Evil 2 já tinha boa parte pronta quando a ordem foi apagar e refazer"
+criador: patife
+formato: momento
+monetizacao: recompensas
+tese: "Jogar trabalho fora dói, mas lançar um jogo morno dói mais"
+fato_fonte: "https://en.wikipedia.org/wiki/Resident_Evil_1.5"
+
+fontes:   # só os trechos usados foram baixados do episódio
+  - arquivo: fontes/patife_2026-12-23_controle21_trechos2.mp4
+    url: https://www.youtube.com/watch?v=bFXIlC7iMBQ
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-12-23
+
+trechos:
+  - inicio: 103
+    cartela: "APAGA E *FAZ DE NOVO*"
+    narracao: "Imagine fazer mais da metade de um jogo e ouvir do chefe: apaga tudo. Foi assim com Resident Evil 2."
+    imagens:
+      - {foto: fontes/fotos/ps1.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {em: 148, x: 0.27, vel: 0.4}
+  - {inicio: 119.0, fim: 134.7}
+  - inicio: 103
+    cartela: "A VERSÃO *PERDIDA*"
+    narracao: "E faltava pouco. O jogo estava com cerca de setenta por cento pronto quando foi cancelado, em mil novecentos e noventa e sete. Os fãs chamam essa versão perdida de Resident Evil um e meio."
+    imagens:
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/fotos/n64.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"}
+      - {em: 150.2, x: 0.5, vel: 0.2}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+  - {inicio: 135.0, fim: 146.2}
+  - inicio: 103
+    cartela: "QUEM *SALVOU*"
+    narracao: "O nome que faltou ao Vitor é Noboru Sugimura, roteirista de séries japonesas de heróis. Ele apontou o que não funcionava e ajudou a reescrever a história. O jogo saiu em mil novecentos e noventa e oito e virou um clássico. A nossa leitura: jogar trabalho fora dói. Lançar um jogo morno dói mais. Que jogo você mandaria refazer do zero?"
+    imagens:
+      - {foto: fontes/fotos/ps1.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
+      - {em: 109.2, x: 0.45, vel: 0.5}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {em: 107, x: 0.45, vel: 0.4}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+
+gancho: "MANDARAM *APAGAR* O JOGO INTEIRO"
+pergunta: "Que jogo você refaria do zero?"
+capa: {em: 133.4, texto: "APAGA TUDO?"}
+zooms:
+  - {em: 131.5, dura: 3, escala: 1.15}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 106.78, x: 0.45}
+    - {em: 109, x: 0.45}
+    - {em: 111.98, x: 0.545}
+    - {em: 147.85, x: 0.27}
+
+legenda_revisada: true
+descricao: "Resident Evil 2 estava cerca de 70% pronto quando foi cancelado e refeito. Vitor Conceição conta a história."
+hashtags: [residentevil, jogos, videogame, ignbrasil]

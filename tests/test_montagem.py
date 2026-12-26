@@ -119,8 +119,8 @@ def test_podcast_com_voz_sobre_imagem_real(proj, gravar, tmp_path):
     editor.escrever_textos(proj.cfg, p, proj.criadores["teste"], ps, [], tmp_path / "t.ass")
     linhas = (tmp_path / "t.ass").read_text(encoding="utf-8").splitlines()
     assert not any("l 1080 0 1080 1920" in x for x in linhas)  # nenhuma tela criada cobre a imagem
-    assert [x.split(",")[1:3] for x in linhas if ",Credito," in x] == [["0:00:00.00", "0:00:02.00"], ["0:00:02.00", "0:00:04.00"], ["0:00:04.00", "0:00:08.00"],
-                                                                       ["0:00:08.00", "0:00:10.00"], ["0:00:10.00", "0:00:12.00"]]
+    assert [x.split(",")[1:3] for x in linhas if ",Credito," in x] == [["0:00:00.00", "0:00:01.99"], ["0:00:01.99", "0:00:04.00"], ["0:00:04.00", "0:00:08.00"],
+                                                                       ["0:00:08.00", "0:00:09.99"], ["0:00:09.99", "0:00:12.00"]]  # um centésimo antes, para o crédito cair no mesmo quadro da troca
 
 
 def test_narracao_corre_sobre_foto_e_cena(proj, gravar, tmp_path):

@@ -71,6 +71,22 @@
 | 29 | Notícia: Flow | Momento: Podcast de nicho do momento | Frase-âncora: Coringa | Comunidade: Casimiro/CazéTV | Top: Free Fire (Pobretin e cena) | IRL/bastidor: Podpah |
 | 30 | Notícia: Podcast de nicho do momento | Momento: Coringa | Frase-âncora: Casimiro/CazéTV | Comunidade: Free Fire (Pobretin e cena) | Top: Podpah | IRL/bastidor: Flow |
 
+## Itens feitos
+
+Dia 1 em 26/12/2026. As âncoras da grade sem política de cortes confirmada deram lugar a podcast de nicho.
+
+| Dia | Pauta | Formato | Âncora | Link |
+|---|---|---|---|---|
+| 1 | cena-extra-paga | notícia | Edson Castro | https://www.tiktok.com/@cortesecreto.br/video/7723658609942449428 |
+| 1 | gta-6-nota-10 | momento | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723685568743214357 |
+| 1 | gta-6-nao-arriscou | frase | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723690929856548117 |
+| 1 | crimson-desert-comunidade | notícia | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723691570947509525 |
+| 1 | melhor-ano-dos-games | top | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723692010137341204 |
+| 1 | review-ate-o-fim | momento | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723694800397962517 |
+| 1 (extra, não monetiza) | gta-6-vida-real | top | material oficial da Rockstar | https://www.tiktok.com/@cortesecreto.br/video/7723706586841009428 |
+| 1 (extra, não monetiza) | gta-6-lucia | notícia | material oficial da Rockstar | https://www.tiktok.com/@cortesecreto.br/video/7723707815692356885 |
+| 1 (extra, não monetiza) | gta-6-segredos | momento | material oficial da Rockstar | https://www.tiktok.com/@cortesecreto.br/video/7723707586519862534 |
+
 ## Produção e medição
 
 - Produzir em lote por âncora quando a live/episódio render vários momentos,

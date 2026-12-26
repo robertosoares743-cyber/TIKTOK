@@ -1,0 +1,71 @@
+id: 2026-12-26-gta-6-vida-real
+entrada: "Pedido do Matheus em 26/12/2026: três vídeos só de GTA VI com as cenas oficiais da Rockstar"
+resumo: "Três lugares de GTA VI comparados com a Flórida de verdade"
+criador: rockstar
+formato: top
+monetizacao: nenhuma   # a Rockstar só aceita vídeo de fã que não rende dinheiro
+tese: "Vice City funciona porque exagera um lugar que já parece inventado"
+fato_fonte: "https://ondatravel.pl/en/gta-6-real-life-florida-miami-places/"
+criterio: "do mais difícil ao mais fácil de reconhecer"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1136.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol0986.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "JOGO OU *VIDA REAL*?"
+    narracao: "Uma destas cidades existe de verdade. A outra só existe em GTA seis. Separei três lugares do jogo que lembram a Flórida, do mais difícil ao mais fácil de reconhecer."
+    imagens:
+      - {foto: fontes/fotos/miami-noite-1.jpg, x: 0.35, autor: "Gabriel Kaplan", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=82647385", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.4, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237", selo: "VIDA REAL"}
+      - {fonte: 0, em: 2, x: 0.45, vel: 0.7, selo: "NO JOGO"}
+  - inicio: 0.3
+    cartela: "A ESTRADA *NO MAR*"
+    rotulo: "ESTRADA NO MAR"
+    narracao: "Número três: a estrada no meio do mar. Na Flórida, uma rodovia liga as ilhas das Keys por dezenas de pontes. A mais famosa tem quase onze quilômetros. No jogo, a região virou Leonida Keys."
+    imagens:
+      - {foto: fontes/fotos/keys-ponte-3.jpg, x: 0.75, autor: "Franz Stellbrink", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=53789807", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/keys-ponte-1.jpg, x: 0.35, autor: "Averette", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=6578670", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Leonida_Keys_05.jpg, x: 0.2, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/keys-ponte-4.jpg, x: 0.6, autor: "CedarBendDrive", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/?curid=29526672", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "O NEON DA *PRAIA*"
+    rotulo: "RUA DE NEON"
+    narracao: "Número dois: a rua de neon. Em Miami Beach, a Ocean Drive guarda hotéis dos anos trinta, de fachada reta e letreiro colorido. Vice City repete a receita: noite roxa, luz forte e carro feito para ser visto."
+    imagens:
+      - {foto: fontes/fotos/neon-colony-1.jpg, x: 0.55, autor: "Daderot", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=6419435", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/neon-boulevard.jpg, x: 0.5, autor: "Radomianin", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=109486171", selo: "VIDA REAL"}
+      - {fonte: 1, em: 1, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+      - {foto: fontes/fotos/neon-colony-2.jpg, x: 0.5, autor: "Discoizzy", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=9360038", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "A CIDADE NA *BAÍA*"
+    rotulo: "A CIDADE NA BAÍA"
+    narracao: "Número um: a cidade na beira da baía. Prédio alto, barco e ponte para todo lado. Vice City é a Miami da Rockstar desde o primeiro GTA, de mil novecentos e noventa e sete."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/miami-noite-3.jpg, x: 0.55, autor: "Don Ramey Logan", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=40878299", selo: "VIDA REAL"}
+      - {fonte: 2, em: 0.5, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+      - {foto: fontes/fotos/miami-porto-2.jpg, x: 0.75, autor: "rildeivygarcia", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=102340680", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "EXAGERO COM *ENDEREÇO*"
+    narracao: "A comparação é da imprensa e dos jogadores, não da Rockstar. A nossa leitura: o mapa convence porque exagera um lugar que já parece inventado. E você, que cenário de GTA seis visitaria de verdade?"
+    imagens:
+      - {foto: fontes/fotos/havana-carro.jpg, x: 0.5, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/?curid=146514074", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/neon-carlyle.jpg, x: 0.5, autor: "Radomianin", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=175919926", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/miami-noite-2.jpg, x: 0.8, autor: "Averette", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=4050855", selo: "VIDA REAL"}
+
+gancho: "GTA 6 OU *VIDA REAL*?"
+pergunta: "Que cenário você visitaria?"
+capa: {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, texto: "ISSO É MIAMI?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Três lugares de GTA VI ao lado da Flórida de verdade. A comparação é nossa e da imprensa, não da Rockstar."
+hashtags: [gta6, gtavi, jogos, miami]

@@ -67,6 +67,18 @@ criadores:
     condicoes: "Só episódios marcados no YouTube como Creative Commons (atribuição, reuso permitido): conferir episódio por episódio. Crédito, link do episódio, menção à licença e aviso de que os trechos foram editados. Não usar cena de jogo que apareça na tela"
     regras: {espera_h: 24, link_episodio: true, links: ["Licença Creative Commons Atribuição (CC BY). Trechos editados."]}
 
+  # Pedido do Matheus em 26/12/2026: vídeos de GTA VI com as cenas que a própria Rockstar oferece para baixar.
+  rockstar:
+    nome: Rockstar Games
+    tipo: oficial
+    arroba: "Rockstar Games"
+    canais: ["https://www.rockstargames.com/VI/media"]
+    politica: com_condicoes
+    politica_fonte: "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-rockstar-games-material"
+    verificada_em: 2026-12-26
+    condicoes: "Só vídeo de fã que não rende dinheiro nem promove produto; nada que conte a história ou o final; sem vazamento, cena de corte isolada, programa de TV do jogo, trapaça ou mod. Só o material da página oficial de mídia, em trechos curtos, sem o som, com origem na tela e no máximo metade do vídeo. A Rockstar pode pedir a remoção quando quiser"
+    regras: {aviso: "vídeo de fã", links: ["https://www.rockstargames.com/VI/media"]}
+
   # Âncoras do BANCO_30_DIAS.md: procurei em 26/12/2026 e não achei regra pública de cortes de nenhuma.
   casimiro:
     nome: Casimiro / CazéTV
