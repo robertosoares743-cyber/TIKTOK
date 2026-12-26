@@ -216,7 +216,7 @@ def capa(cfg, pauta, ps, video, pasta):
         "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 0", "", "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
         f"Style: Capa,{ident['fonte']},150,{_cor(ident['destaque'])},{_cor(ident['escuro'])},{_cor(ident['escuro'])},1,12,3,5,80,80,0,1", "",
-        "[Events]", "Format: Layer, Start, End, Style, Text", f"Dialogue: 0,0:00:00.00,0:00:10.00,Capa,{{\\pos(540,1000)}}{_limpo(pauta['capa']['texto']).upper()}"]) + "\n", encoding="utf-8")
+        "[Events]", "Format: Layer, Start, End, Style, Text", f"Dialogue: 0,0:00:00.00,0:00:10.00,Capa,{{\\pos(540,{int(pauta['quadro'].get('y_capa') or 1000)})}}{_limpo(pauta['capa']['texto']).upper()}"]) + "\n", encoding="utf-8")
     # refaz o quadro sem os outros textos: a capa sai limpa
     p = next(x for x in ps if x["t0"] <= t < x["t1"])
     limpa = {**pauta, "zooms": [], "quadro": {**pauta["quadro"], "foco": pauta["quadro"].get("foco", .5) if not isinstance(pauta["quadro"].get("foco"), list) else float(pauta["quadro"]["foco"][0]["x"])}}

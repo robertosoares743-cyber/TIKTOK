@@ -381,6 +381,8 @@ Bloqueado: das seis âncoras da grade, cinco (Coringa, Casimiro/CazéTV, Pobreti
 
 - **Âncora nova que funciona: Edson Castro** (https://www.youtube.com/@edsoncastrooficial). A política está escrita na descrição do canal: libera lives e podcasts com edição nossa, pede 24 h de espera, aviso de canal não oficial e link do YouTube dele no nosso perfil. Tem live várias vezes por semana, chat, cultura pop e desabafo de seguidor. As regras viraram trava.
 - **Primeira candidata:** "Live para falar mal da Marvel (com spoilers)", 18/12/2026, 2h26: https://www.youtube.com/watch?v=Uab-numphpg
+- **Primeiro vídeo pronto em revisão** (notícia do momento, 68,9 s, 65% de condução nossa, gate aprovado): `pautas/2026-12-26-cena-extra-paga.yaml`. Edson Castro esperou a cena pós-créditos do novo Vingadores e ganhou um comercial; dias depois a Disney liberou a cena para todos os cinemas. O recuo foi conferido em fonte independente e virou o desfecho.
+- **Falta para publicar:** o link do YouTube dele no perfil da `@cortesecreto.br`, que é condição da política dele.
 - **Reserva:** Vaca Cast, para acervo.
 - **Pergunta ao Mestre 1:** pode trocar as âncoras sem autorização por Edson Castro e outras que publiquem a política de cortes na descrição do canal? É o melhor lugar para procurar.
 - **Pergunta ao Mestre 2:** seis vídeos por dia do mesmo criador e com a mesma voz sintética podem virar o "molde repetido" que o `MONETIZACAO.md` proíbe. Sugiro começar com 1 a 2 por dia e subir conforme entrarem âncoras.

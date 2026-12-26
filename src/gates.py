@@ -201,7 +201,7 @@ def edicao(cfg, p):
     if not 3 <= len(p["hashtags"]) <= 5:
         erros.append("use de 3 a 5 hashtags")
     erros += [f"zoom {n}: escala de 1.1 a 1.3" for n, x in enumerate(p["zooms"], 1) if not 1.1 <= x["escala"] <= 1.3]
-    for nome in ("y_gancho", "y_contexto"):
+    for nome in ("y_gancho", "y_contexto", "y_capa"):
         y = p["quadro"].get(nome)
         if y and not z["y0"] + 60 <= y <= z["y1"] - 60:
             erros.append(f"{nome} fora da área que a interface do TikTok deixa livre")

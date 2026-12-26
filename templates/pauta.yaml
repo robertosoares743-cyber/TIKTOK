@@ -34,7 +34,7 @@ quadro:
   baixo: [0.3, 0.0, 0.7, 1.0]           # ação
   foco: 0.5                             # ou lista: [{em: "00:10:05", x: 0.4}, {em: "00:10:20", x: 0.6}]
   # layout: fundo                       # troca o layout do formato
-  # y_gancho: 340                       # muda a altura do gancho se ele cair sobre o rosto
+  # y_gancho: 340                       # muda a altura do gancho se ele cair sobre o rosto; y_contexto e y_capa também existem
 
 legenda: ""                             # vazio usa pautas/ID.legenda.tsv, criada pelo comando transcrever
 legenda_revisada: false                 # vira true depois de conferir nomes e gírias
