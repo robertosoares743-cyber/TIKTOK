@@ -109,6 +109,21 @@ def test_podcast_no_painel(curto, gravar):
     assert "O CONTEXTO" in textos and "O desfecho." in textos and "Você pagaria essa aposta?" in textos
 
 
+def test_podcast_com_voz_so_em_tela_nossa(proj, gravar, tmp_path):
+    from src import editor
+    proj.criadores["teste"]["tipo"] = "podcast"
+    nossa, dele = (lambda n: {"inicio": n, "narracao": "Ele esperou.", "cartela": "SEM *CENA*"}), {"inicio": 4, "fim": 8}
+    p = gravar(trechos=[nossa(0), dele, nossa(9)])
+    ps = [{"trecho": 0, "fonte": 0, "ini": 0, "fim": 4, "t0": 0, "t1": 4, "voz": True}, {"trecho": 1, "fonte": 0, "ini": 4, "fim": 8, "t0": 4, "t1": 8, "voz": False},
+          {"trecho": 2, "fonte": 0, "ini": 9, "fim": 13, "t0": 8, "t1": 12, "voz": True}]
+    editor.escrever_textos(proj.cfg, p, proj.criadores["teste"], ps, [], tmp_path / "t.ass")
+    linhas = (tmp_path / "t.ass").read_text(encoding="utf-8").splitlines()
+    cheias = [x for x in linhas if "l 1080 0 1080 1920" in x]
+    assert [x.split(",")[1:3] for x in cheias] == [["0:00:00.00", "0:00:04.00"], ["0:00:08.00", "0:00:12.00"]]  # cobre a narração inteira
+    assert not any("\\1a" in x or "fad" in x for x in cheias)  # e não deixa ver o criador por trás
+    assert [x.split(",")[1:3] for x in linhas if ",Credito," in x] == [["0:00:04.00", "0:00:08.00"]]
+
+
 def test_politica_que_cai_derruba_a_aprovacao(curto, gravar):
     p = gravar(sem_fala=True)
     pipeline.produzir(curto, VID)

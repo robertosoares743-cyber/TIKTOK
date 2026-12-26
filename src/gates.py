@@ -87,14 +87,14 @@ def conducao(cfg, p):
     nossas = [bool(t["narracao"]) for t in p["trechos"]]
     if p["conducao"] == "texto":  # podcast: só se ouve quem fala; o nosso comentário vai escrito no painel
         ditos = [t["comentario"] for t in p["trechos"]]
-        if any(nossas):
-            erros.append("podcast não leva voz de IA por cima: troque narracao por comentario")
         if (n := len(set(filter(None, ditos)))) < m["comentarios_min"]:
             erros.append(f"corte cru: {n} comentários nossos; o formato pede ao menos {m['comentarios_min']}")
         if not ditos[0] or not ditos[-1]:
             erros.append("o nosso comentário precisa abrir e fechar o vídeo")
         erros += [f"trecho {n}: comentário com mais de {m['comentario_palavras']} palavras não dá tempo de ler" for n, d in enumerate(ditos, 1) if len(d.split()) > m["comentario_palavras"]]
     else:
+        if p["conducao"] == "tela":
+            erros += [f"trecho {n}: podcast não leva voz de IA por cima; a narração precisa de cartela, que é tela nossa" for n, t in enumerate(p["trechos"], 1) if t["narracao"] and not t["cartela"]]
         if sum(nossas) < m["narracoes_min"]:
             erros.append(f"corte cru: {sum(nossas)} narrações nossas; o formato pede ao menos {m['narracoes_min']}")
         if not nossas[0] or not nossas[-1]:

@@ -23,7 +23,8 @@ trechos:
   - {fonte: 0, inicio: "00:10:30", fim: "00:10:45"}
   - {fonte: 0, inicio: "00:10:45", narracao: "Para mim, ele já sabia que ia perder.", cartela: "ELE JÁ SABIA"}
 
-# Podcast (tipo: podcast em criadores.yaml) não leva narração: todo trecho é original, e o nosso texto fica no painel.
+# Podcast (tipo: podcast em criadores.yaml): a nossa voz só fala em tela nossa, então toda narracao leva cartela.
+# Sem narração, o texto vai no painel, mas esse formato não entra nas Recompensas:
 #  - {fonte: 0, inicio: "00:10:05", fim: "00:10:22", rotulo: "O contexto", comentario: "Era a *terceira aposta* da noite."}
 
 gancho: "ELE NÃO PAGOU *O PIX*??"        # a situação, não o desfecho; até 7 palavras; *cor do canal*

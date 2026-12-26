@@ -9,6 +9,7 @@ from .montagem import levar
 LETRAS = Path(__file__).parent / "letras"
 ROSTO = 820                      # altura da parte de cima na tela dividida (43%)
 DIVISOR = 6
+FAIXA = "33237A"                 # roxo mais claro que o fundo, nas telas nossas
 PAINEL = 1150                    # onde começa o painel de comentário, no layout de podcast
 Y = {"credito": 1530, "marca": 250, "legenda": 1390, "pergunta": 1180}
 
@@ -111,10 +112,11 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
 
     y_gancho, y_contexto = alturas(pauta)
     painel = layout(pauta) == "painel"
+    nossa = pauta["conducao"] == "tela"  # podcast: enquanto a nossa voz fala, o criador sai da tela
     y_legenda = PAINEL - 80 if painel else Y["legenda"]
     pintar = lambda t: re.sub(r"\*([^*]+)\*", lambda m: f"{{\\c{destaque}&}}{m[1]}{{\\c{branco}&}}", _limpo(t))
     livre = min(tx["gancho_s"], dur)
-    por(0, livre, "Gancho", y_gancho, f"{{\\fs{100 if len(pauta['gancho']) <= 26 else 82}\\fad(0,150)}}{pintar(pauta['gancho'])}")
+    por(0, livre, "Gancho", 900 if nossa else y_gancho, f"{{\\fs{100 if len(pauta['gancho']) <= 26 else 82}\\fad(0,150)}}{pintar(pauta['gancho'])}")
 
     fim_pergunta = max(dur - (4 if painel else 2.5), livre)
     avisos = [(levar(ps, c["em"]), c["texto"]) for c in pauta["contexto"]]
@@ -141,8 +143,8 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     telas = []  # quando cada cartela fica na tela; os segundos do gancho não contam
     for p in ps:
         if titulo := pauta["trechos"][p["trecho"]]["cartela"]:
-            telas.append((p["t0"], min(max(p["t0"], livre) + tx["cartela_s"], p["t1"]), titulo))
-    fora = lambda a: next((z for i, z, _ in telas if i <= a < z), a)  # aviso nunca divide a tela com a cartela
+            telas.append((p["t0"], p["t1"] if nossa else min(max(p["t0"], livre) + tx["cartela_s"], p["t1"]), titulo))
+    fora = lambda a: a if nossa else next((z for i, z, _ in telas if i <= a < z), a)  # aviso não divide a tela com a cartela, salvo na tela nossa, que tem lugar para os dois
     avisos = sorted((fora(max(a, livre)), _limpo(t)) for a, t in avisos if a is not None and t.strip())
     for k, (a, t) in enumerate(avisos):
         por(a, min(a + max(2.5, .4 * len(t.split())), avisos[k + 1][0] if k + 1 < len(avisos) else dur), "Contexto", y_contexto, f"{{\\fad(100,100)}}{t}")
@@ -165,10 +167,16 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     forma = lambda cor, x, y, larg, alt, extra: f"{{\\an7\\pos({x},{y})\\bord0\\shad0\\1c{cor}&{extra}\\p1}}m 0 0 l {larg} 0 {larg} {alt} 0 {alt}{{\\p0}}"
     for a, b, titulo in telas:  # cartela: a imagem escurece na cor da marca e uma linha avança com a narração
         linha = f"\\fscx0\\t(0,{round((b - a) * 1000)},\\fscx100)"
-        for desenho in (forma(escuro, 0, 0, 1080, 1920, "\\1a&H28&\\fad(0,200)"), forma(destaque, esq, 1080, z["x1"] - esq, 10, linha)):
+        fundo = [forma(escuro, 0, 0, 1080, 1920, "" if nossa else "\\1a&H28&\\fad(0,200)")]
+        if nossa:  # faixas da marca correndo devagar: a tela é nossa e não fica parada
+            fundo += [f"{{\\an7\\move({x},{y},{x + d},{y},0,{round((b - a) * 1000)})\\bord0\\shad0\\1c{_cor(FAIXA)}&\\p1}}m 160 0 l 900 0 740 {h} 0 {h}{{\\p0}}"
+                      for x, y, d, h in ((-420, 330, 380, 190), (560, 1240, -380, 120))]
+        for desenho in (*fundo, forma(destaque, esq, 1080, z["x1"] - esq, 10, linha)):
             linhas.append(f"Dialogue: 0,{_hora(a)},{_hora(b)},Legenda,,0,0,0,,{desenho}")
         por(max(a, livre), b, "Gancho", 900, f"{{\\fs120\\fad(120,0)}}{pintar(titulo)}")
     for p in ps:
+        if nossa and p["voz"]:
+            continue
         por(p["t0"], p["t1"], "Credito", Y["credito"], _limpo(credito(criador, pauta["fontes"][p["fonte"]])), esq, 4, 3)
     por(0, dur, "Marca", Y["marca"], cfg["canal"]["conta"], esq, 4, 3)
     arq.write_text("\n".join(cab + linhas) + "\n", encoding="utf-8")

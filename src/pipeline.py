@@ -86,7 +86,9 @@ class Projeto:
             b = p["quadro"].get(lado)
             if b and not (len(b) == 4 and all(0 <= x <= 1 for x in b) and b[2] > 0 and b[3] > 0 and b[0] + b[2] <= 1.001 and b[1] + b[3] <= 1.001):
                 raise ErroModulo(f"quadro.{lado}: use [x, y, largura, altura] em frações de 0 a 1")
-        p["conducao"] = "texto" if (self.criadores.get(p["criador"]) or {}).get("tipo") == "podcast" else "voz"
+        # podcast: "tela" quando a nossa voz fala em tela própria, entre os trechos; "texto" quando só há comentário escrito
+        podcast = (self.criadores.get(p["criador"]) or {}).get("tipo") == "podcast"
+        p["conducao"] = ("tela" if any(t["narracao"] for t in trechos) else "texto") if podcast else "voz"
         if p["conducao"] == "texto":
             p["quadro"] = {"layout": "painel", **p["quadro"]}
         p["_arquivos"] = [(self.raiz / str(f.get("arquivo") or "-")).resolve() for f in p["fontes"]]
@@ -177,7 +179,7 @@ def ao_postar(p, vozes):
         passos.append("Ligar 'Divulgar conteúdo do post' e marcar como conteúdo de marca: o criador paga pelas visualizações")
     if vozes:
         passos.append("Ligar 'Conteúdo gerado por IA': a narração é voz sintética")
-    if p["molde"]["musica"] and p["conducao"] != "texto":  # EDICAO.md, seção 3: podcast fica sem música
+    if p["molde"]["musica"] and p["conducao"] == "voz":  # EDICAO.md, seção 3: podcast fica sem música
         passos.append(f"Música: {p['molde']['musica']}")
     return passos
 
