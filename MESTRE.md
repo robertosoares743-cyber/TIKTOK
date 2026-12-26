@@ -332,6 +332,25 @@ como peças diferentes, sem repetir vídeo, roteiro ou material). Tudo dentro do
 - [ ] Itens marcados e métricas registradas
 - [ ] Status desta entrada atualizado aqui, com commit/PR
 
+
+### 2026-12-26 — Realidade visual também no TikTok: mostrar o real
+
+- **Origem:** mesma correção do YouTube, confirmada pelo Matheus para os dois
+  projetos em 26/12/2026.
+- **Prioridade:** máxima
+- **Status:** executar
+
+Criado `REALIDADE_VISUAL.md` neste repositório, referenciado no `CLAUDE.md`:
+momento real da live/podcast/jogo na tela nos primeiros 2 segundos, nossa
+condução sobre a evidência, fonte original com política de cortes verificada,
+sem foto parada/manchete, sem simulação e sem corte cru. Gate de realidade
+somado ao gate de monetização.
+
+**Critérios de aceite:**
+- [ ] Templates e roteiros no padrão do `REALIDADE_VISUAL.md`
+- [ ] Vídeos de prova relatados aqui, com commit/PR
+- [ ] Status desta entrada atualizado aqui
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
