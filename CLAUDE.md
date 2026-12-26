@@ -50,3 +50,6 @@ comentário nossos, trecho de terceiro só como evidência, gate aprovado) e o
 matriz de áudio, montagem, pipeline e checklist), corrigido pela prevalência
 do `MONETIZACAO.md`. Instrução anterior em conflito com isso está revogada.
 
+## Banco de 30 dias e cadência padrão
+
+Cadência padrão deste projeto: **6 postagens/dia (180 vídeos)**. O banco de pautas dos próximos 30 dias está em `BANCO_30_DIAS.md`, com regras de fura-fila por tema quente e de tema compartilhado com o outro projeto (mesmo assunto, peça diferente, nunca o mesmo material). Siga o banco, marque itens feitos e registre métricas conforme o arquivo.
