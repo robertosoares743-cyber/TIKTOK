@@ -174,6 +174,40 @@ origem, testes automáticos de padrão, publicação e checklist final.
 - [ ] 1 vídeo de prova por formato em revisão, relatado aqui
 - [ ] Status desta entrada atualizado aqui, com commit/PR
 
+
+### 2026-12-26 — CORREÇÃO DE MONETIZAÇÃO: formato refeito dentro da regra
+
+- **Origem:** ordem do Matheus em 26/12/2026: tudo dentro da lei de
+  monetização, corrigir o que não estiver, sem perder muita qualidade.
+- **Prioridade:** máxima, antes de produzir qualquer vídeo
+- **Status:** executar
+
+**O que estava fora da regra:** corte de 20-60s com edição leve (legenda, tela
+dividida, texto) é conteúdo não original para o TikTok e fica fora do Creator
+Rewards, que só paga vídeo original com mais de 1 minuto. Crédito/permissão
+não resolve originalidade.
+
+**Correção aplicada:** criado `MONETIZACAO.md` como lei do projeto e referenciado
+no `CLAUDE.md`; `EDICAO.md` corrigido por prevalência. Novo padrão: 61-120s,
+condução e comentário nossos substanciais, trecho do streamer/podcast como
+evidência intercalada, direitos e crédito, sem música licenciada embutida, IA
+realista rotulada, gate de monetização automático. Briefings anteriores dos 10
+vídeos continuam como temas, mas cada um deve ser produzido neste formato
+contado/comentado, não como corte cru.
+
+**Ordem para o Claude Code:**
+1. Ler `MONETIZACAO.md` e ajustar templates/pipeline/testes ao novo padrão
+   (duração, roteiro de condução registrado, gate de monetização).
+2. Refazer os vídeos de prova já no formato monetizável e relatar aqui.
+3. Nenhum vídeo fora do gate é publicado. Divergência só com ordem do Matheus
+   registrada aqui.
+
+**Critérios de aceite:**
+- [ ] Pipeline e testes no padrão do `MONETIZACAO.md`
+- [ ] Vídeos de prova no formato monetizável relatados aqui
+- [ ] Nenhum corte cru na fila de publicação
+- [ ] Status desta entrada atualizado aqui, com commit/PR
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

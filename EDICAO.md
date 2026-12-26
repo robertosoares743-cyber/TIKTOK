@@ -5,6 +5,12 @@
 > Leia inteiro antes de editar o primeiro vídeo. Em caso de conflito com uma
 > entrada do `MESTRE.md`, vale a entrada mais recente; em caso de conflito com
 > a trava de direitos do `CLAUDE.md`, vale a trava.
+>
+> **Correção de monetização (2026-12-26):** o `MONETIZACAO.md` prevalece sobre
+> este manual. Onde aqui diz 20-60s e áudio original protagonista sem condução
+> nossa, vale o formato monetizável: 61-120s, narração/comentário nosso
+> conduzindo, trecho original como evidência. Formatação, legenda, ritmo,
+> zonas seguras, identidade e checklist deste manual continuam valendo.
 
 ## 0. Princípios (não negociáveis)
 
