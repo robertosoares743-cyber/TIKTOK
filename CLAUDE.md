@@ -41,3 +41,15 @@ Corte de streamer e de podcast é conteúdo de terceiros. Sem cuidado, isso derr
 ## Auditoria de vídeos estourados (referência de forma)
 
 Antes de criar formatos/templates, leia o `AUDITORIA_VIDEOS.md`: auditoria de vídeos reais em alta do tema (formato, edição, imagem, texto, áudio), o que copiar da forma, o que está fora da lei de monetização e os templates traduzidos para o projeto. Copiar forma, nunca material de terceiros.
+## Monetização e edição: leitura obrigatória (prevalece sobre tudo)
+
+Antes de produzir qualquer vídeo, leia e siga o `MONETIZACAO.md` (lei de
+monetização: nada de corte cru ou edição leve; 61-120s com condução e
+comentário nossos, trecho de terceiro só como evidência, gate aprovado) e o
+`EDICAO.md` (manual de edição: formatação, zonas seguras, layouts, legenda,
+matriz de áudio, montagem, pipeline e checklist), corrigido pela prevalência
+do `MONETIZACAO.md`. Instrução anterior em conflito com isso está revogada.
+
+## Banco de 30 dias e cadência padrão
+
+Cadência padrão deste projeto: **6 postagens/dia (180 vídeos)**. O banco de pautas dos próximos 30 dias está em `BANCO_30_DIAS.md`, com regras de fura-fila por tema quente e de tema compartilhado com o outro projeto (mesmo assunto, peça diferente, nunca o mesmo material). Siga o banco, marque itens feitos e registre métricas conforme o arquivo.
