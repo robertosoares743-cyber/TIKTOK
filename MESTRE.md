@@ -85,6 +85,62 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
 - [ ] Nenhuma pauta do projeto YouTube misturada aqui, e vice-versa
 - [ ] Status desta entrada atualizado aqui, com commit/PR
 
+
+### 2026-12-26 — Análise de vídeos para criação: anatomia, especificação e primeiros 10
+
+- **Origem:** análise do Mestre em 26/12/2026, a pedido do Matheus para começar a criação. Base: reels em português da última semana de cortes de streamers (Coringa como âncora) e podcast.
+- **Prioridade:** máxima
+- **Status:** executar
+
+**Anatomia do corte que estoura (o que repetir na forma, nunca no material):**
+
+1. **Gancho nos 2 primeiros segundos:** texto grande na tela anunciando a situação antes dela acontecer ("ELE NÃO PAGOU O PIX??", "CORINGA CORTOU O CABELO NA BEIRA DA PISCINA!"). Quem não entende o contexto em 2s, sai.
+2. **Personagem > jogo:** os maiores números são IRL/pessoal (praia, barbeiro na piscina, amigo secreto, tatuagem em live), não gameplay. Reação e risada são o produto; o jogo é cenário.
+3. **Tela dividida com função:** streamer reagindo em cima, acontecimento embaixo. Só funciona se a reação adiciona; tela dividida vazia é molde saturado.
+4. **Um momento, um vídeo:** corte bom é uma situação com começo, tensão e desfecho em 20-45s. Compilação só com tese (top 5, melhores reações) e ritmo próprio.
+5. **Legenda palavra a palavra** e texto de contexto próprio: é o que diferencia edição própria de repost e segura quem assiste sem som.
+6. **Final que volta ao começo** (loop) ou pergunta que pede comentário específico. CTA genérico não funciona.
+
+**Especificação de produção (padrão de todo vídeo):**
+
+- Vertical 9:16, 1080×1920, 20-60s (compilação até 90s), rosto do streamer sempre visível e grande.
+- Texto de gancho nos 2 primeiros segundos, legenda palavra a palavra, crédito do criador e da plataforma na tela e na descrição.
+- Fonte: live/episódio original. Proibido baixar corte de outra conta. Edição, seleção, contexto e ritmo próprios.
+- Sem música licenciada fora da biblioteca do TikTok; sem dado pessoal exposto; sem humilhação de pessoa comum; boato nunca como fato.
+- Título/descrição: situação + personagem + tensão, sem clickbait que o vídeo não entrega. Hashtags do criador + do tema, sem spam.
+- Cadência de largada: 2-3 vídeos/dia nos primeiros 14 dias para testar formato, depois ajustar pelo dado. Velocidade no momento novo vale mais que volume de momento velho.
+
+**Primeiros 10 vídeos (briefings para criar, nesta ordem):**
+
+1. **Reação/risada âncora** — melhor momento de risada da live mais recente do Coringa, gancho de texto anunciando a situação, loop no final.
+2. **IRL fora do setup** — momento pessoal recente (barbeiro, piscina, rua, restaurante), contexto em texto próprio.
+3. **Top 5 com tese** — 5 melhores reações da semana de um streamer, ranking com contagem regressiva e narração/texto próprio.
+4. **Fã interagindo** — call, live Pix ou fã imitando, com a comunidade como personagem.
+5. **Corte de podcast pelo ângulo** — fala forte de episódio recente que as contas grandes não cortaram, legenda palavra a palavra, crédito do podcast.
+6. **Tela dividida comentada** — acontecimento embaixo, reação em cima, contexto próprio em texto (só se a reação adiciona).
+7. **Momento GTA RP/cidade** — cena com personagem e conflito, não gameplay solto.
+8. **Compilação temática** — "perdendo pra própria risada" ou tema equivalente, seleção e ritmo próprios.
+9. **Bastidor/grupo** — amigos/equipe do streamer (amigo secreto, viagem, desafio), personagem em grupo.
+10. **Tema do momento** — o assunto de live/podcast mais comentado do dia, cortado da fonte com contexto próprio e enquadramento de entretenimento.
+
+**Medição (registrar aqui a cada lote):** retenção média, % que assistiu até o fim, compartilhamentos e comentários por formato (reação, IRL, compilação, podcast, RP). Formato sem retenção sai da grade; formato com compartilhamento ganha série fixa. Sem dado, sem achismo.
+
+**Ordem para o Claude Code:**
+
+1. Confirmar criadores/podcasts âncora e política de cortes de cada um; registrar aqui. Sem política clara, não usa aquele criador.
+2. Montar pipeline conforme a especificação acima, com gate de direitos automático (sem fonte original, sem crédito ou sem edição própria, não publica).
+3. Produzir os 10 vídeos dos briefings em revisão (dry-run) e relatar aqui antes de publicar.
+4. Publicar na cadência de largada só depois da revisão aprovada pelo Matheus; medir e registrar os dados por formato aqui.
+5. Atualizar status aqui com commit/PR; se travar, `bloqueado` dizendo exatamente o que falta.
+
+**Critérios de aceite:**
+- [ ] Políticas de cortes dos âncoras registradas aqui
+- [ ] Pipeline na especificação, com gate de direitos testado
+- [ ] 10 vídeos em revisão relatados aqui
+- [ ] Dados dos primeiros lotes registrados por formato
+- [ ] Separação do projeto YouTube mantida
+- [ ] Status desta entrada atualizado aqui, com commit/PR
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
