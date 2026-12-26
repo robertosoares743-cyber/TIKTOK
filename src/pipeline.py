@@ -105,7 +105,7 @@ def _aprovados(proj, menos):
 def _antes(proj, p):
     """Travas de direito, texto e arquivo: rodam antes de ouvir, narrar ou montar qualquer coisa."""
     c = proj.criadores.get(p["criador"])
-    erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
+    erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.regras(p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
              + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"])))
     for f, arq in zip(p["fontes"], p["_arquivos"]):
         if not arq.is_file():
@@ -150,12 +150,19 @@ def _marcacoes(p, criador):
     return list((criador.get("campeonato") or {}).get("marcacoes") or []) if p["monetizacao"] == "campeonato" else []
 
 
+def _links(p, criador):
+    """Links que o criador exige na descrição: o episódio usado e os canais dele."""
+    r = criador.get("regras") or {}
+    usados = [p["fontes"][t["fonte"]]["url"] for t in p["trechos"]] if r.get("link_episodio") else []
+    return list(dict.fromkeys([*usados, *(r.get("links") or [])]))
+
+
 def descricao(p, criador):
-    """Texto da publicação: situação, pergunta, crédito e marcações."""
+    """Texto da publicação: situação, pergunta, crédito, links exigidos e marcações."""
     tags = [("#" + re.sub(r"\W", "", str(h))) for h in p["hashtags"]]
     marcas = _marcacoes(p, criador)
     tags = list(dict.fromkeys([m for m in marcas] + [t for t in tags if t.lower() not in {m.lower() for m in marcas}]))
-    partes = [p["descricao"].strip(), "" if p["pergunta"] in p["descricao"] else p["pergunta"], *(f"Créditos: {c}" for c in _creditos(p, criador)), " ".join(tags)]
+    partes = [p["descricao"].strip(), "" if p["pergunta"] in p["descricao"] else p["pergunta"], *(f"Créditos: {c}" for c in _creditos(p, criador)), *_links(p, criador), " ".join(tags)]
     return "\n".join(x for x in partes if x) + "\n"
 
 
@@ -195,7 +202,7 @@ def produzir(proj, vid):
     _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps))
     editor.montar(proj.cfg, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
     texto, som = descricao(p, criador), ff.medir_som(video)
-    erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador), com_som=som["input_i"] > -70)
+    erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)
     ficha = {"id": vid, "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "roteiro": [t["narracao"] for t in p["trechos"] if t["narracao"]],
              "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"],
              "origem": [{"url": f["url"], "canal": f["canal"], "trechos": [f"{legenda.tempo_txt(t['ini'])}" + (f" a {legenda.tempo_txt(t['fim'])}" if t["fim"] else " (narração)")
@@ -223,7 +230,7 @@ def aprovar(proj, vid, quem, hoje=None):
     if not quem.strip():
         raise ErroModulo("diga quem viu e aprovou o vídeo")
     ficha = json.loads(ficha_arq.read_text(encoding="utf-8"))
-    erros = list(ficha["motivos"]) + gates.politica(p["criador"], criador) + gates.pagamento(proj.cfg, p, criador, hoje) + gates.repetido(proj.cfg, p, _aprovados(proj, vid))
+    erros = list(ficha["motivos"]) + gates.politica(p["criador"], criador) + gates.pagamento(proj.cfg, p, criador, hoje) + gates.regras(p, criador, hoje) + gates.repetido(proj.cfg, p, _aprovados(proj, vid))
     if ficha["impressao"] != impressao(video, ficha["descricao"]):
         erros.append("o vídeo ou o texto mudou depois de produzido; rode produzir de novo")
     _reprovar(erros)

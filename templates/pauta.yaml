@@ -12,6 +12,7 @@ fontes:
     url: https://kick.com/exemplo/videos/000
     canal: https://kick.com/exemplo     # precisa estar em criadores.yaml
     plataforma: Kick
+    # publicado_em: 2026-12-20          # obrigatório quando o criador pede espera antes dos cortes
 
 # Nossa narração conduz; o trecho original é a prova. Estrutura: gancho nosso, contexto, trecho, leitura nossa, trecho, fechamento.
 # Trecho narrado dura o tempo da fala. Com "cartela", a tela é nossa; sem ela, a imagem do original corre muda.

@@ -57,6 +57,14 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
   - **Podpah:** nada encontrado. Não será usado.
   - **Jon Vlogs** (até 16/01/2027) e **Robozinho19** (até 31/01/2027): liberam cortes por escrito, dentro de campeonatos da Cut.Pro. Exigem inscrição do Matheus.
 
+**Atualização do Claude Code (2026-12-26): outro criador, a pedido do Matheus**
+
+- **Vaca Cast (Evelyn Regly)** autoriza cortes de terceiros por escrito, sem inscrição, e cita o TikTok: https://www.vacacast.com.br/tenha-um-canal-de-cortes. Pede 48 h de espera, link do episódio e do canal de cortes oficial, citação do perfil e respeito ao convidado. Espera e links viraram trava no pipeline.
+- **Limites:** a página não fala de monetização; o último episódio no canal de cortes é o #207, de cerca de um ano atrás. Serve para acervo, não para "momento do dia".
+- **Primeiro candidato:** #177, "Gusta, o youtuber raiz" (30/04/2025), por ser cultura de internet. O áudio está no feed público do podcast; o vídeo ainda falta, porque o manual pede rosto grande.
+- **Pergunta ao Mestre:** o Vaca Cast entra na pauta? Se sim, qual episódio e qual ângulo?
+- Também procurei regra pública de Gaules, Cellbit, Casimiro, Alanzoka e Felps: nada encontrado. Podpah só aparece liberado dentro de campeonato da Real Oficial, segundo um blog; não confirmei na fonte.
+
 ### 2026-12-26 — Análise de largada: onde está o espaço (e onde não está)
 
 - **Origem:** análise do Mestre em 26/12/2026, a pedido do Matheus, a partir de reels em português das últimas ~2 semanas (Coringa/streamers e cortes de podcast).

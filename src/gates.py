@@ -60,6 +60,22 @@ def pagamento(cfg, pauta, criador, hoje=None):
     return erros
 
 
+def regras(pauta, criador, hoje=None):
+    """O que o próprio criador escreveu sobre cortes e dá para conferir por data."""
+    r, erros, hoje = (criador or {}).get("regras") or {}, [], hoje or date.today()
+    if not (espera := r.get("espera_h")):
+        return erros
+    for n, f in enumerate(pauta["fontes"], 1):
+        try:
+            dias = (hoje - _data(f.get("publicado_em"))).days
+        except ValueError:
+            erros.append(f"fonte {n}: falta publicado_em (AAAA-MM-DD); {criador['nome']} pede {espera} h de espera")
+            continue
+        if (dias - 1) * 24 < espera:  # sem a hora exata, o primeiro dia não conta
+            erros.append(f"fonte {n}: {criador['nome']} pede {espera} h depois do episódio antes de publicar cortes")
+    return erros
+
+
 def conducao(cfg, p):
     """O vídeo é nosso e o trecho original é a prova: dá para conferir na pauta, antes de montar."""
     m, erros = cfg["monetizacao"], []

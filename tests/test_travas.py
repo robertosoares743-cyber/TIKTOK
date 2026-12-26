@@ -6,6 +6,7 @@ import pytest
 from conftest import CRIADOR
 from src import gates
 from src.core.erros import ErroModulo
+from src.pipeline import descricao
 
 CAMP = {"inscrito": True, "de": date(2026, 12, 17), "ate": date(2027, 1, 16), "marcacoes": ["#cutpro"]}
 HOJE = date(2026, 12, 26)
@@ -35,6 +36,16 @@ def test_campeonato(proj, gravar):
     assert tem(gates.pagamento(proj.cfg, p, {**CRIADOR, "campeonato": CAMP}, date(2027, 1, 17)), "não está aberto")
     assert tem(gates.pagamento(proj.cfg, p, CRIADOR, HOJE), "não tem campeonato")
     assert tem(gates.pagamento(proj.cfg, gravar(), {**CRIADOR, "campeonato": CAMP}, HOJE), "promoção paga")
+
+
+def test_regras_do_criador(gravar):
+    c = {**CRIADOR, "regras": {"espera_h": 48, "link_episodio": True, "links": ["https://exemplo.com/cortes"]}}
+    f = gravar()["fontes"][0]
+    espera = lambda dia: gates.regras(gravar(fontes=[{**f, "publicado_em": dia}]), c, HOJE)
+    assert espera("2026-12-23") == [] and tem(espera("2026-12-24"), "48 h") and tem(espera("ontem"), "publicado_em")
+    assert tem(gates.regras(gravar(), c, HOJE), "publicado_em") and gates.regras(gravar(), CRIADOR, HOJE) == []
+    texto = descricao(gravar(), c)
+    assert f["url"] in texto and "https://exemplo.com/cortes" in texto and f["url"] not in descricao(gravar(), CRIADOR)
 
 
 @pytest.mark.parametrize("url", ["https://www.tiktok.com/@cortes/video/1", "https://instagram.com/reel/1", ""])
