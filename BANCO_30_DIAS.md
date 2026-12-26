@@ -86,6 +86,9 @@ Dia 1 em 26/12/2026. As âncoras da grade sem política de cortes confirmada der
 | 1 (extra, não monetiza) | gta-6-vida-real | top | material oficial da Rockstar | https://www.tiktok.com/@cortesecreto.br/video/7723706586841009428 |
 | 1 (extra, não monetiza) | gta-6-lucia | notícia | material oficial da Rockstar | https://www.tiktok.com/@cortesecreto.br/video/7723707815692356885 |
 | 1 (extra, não monetiza) | gta-6-segredos | momento | material oficial da Rockstar | https://www.tiktok.com/@cortesecreto.br/video/7723707586519862534 |
+| 1 (extra) | resident-evil-apagado | momento | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723725675512843541 |
+| 1 (extra) | spoiler-metal-gear | momento | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723725999426260276 |
+| 1 (extra) | neblina-silent-hill | frase | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723727981302123777 |
 
 ## Produção e medição
 

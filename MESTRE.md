@@ -412,7 +412,14 @@ Bloqueado: das seis âncoras da grade, cinco (Coringa, Casimiro/CazéTV, Pobreti
 | 17:11 | gta-6-lucia | https://www.tiktok.com/@cortesecreto.br/video/7723707815692356885 |
 | 17:10 | gta-6-segredos | https://www.tiktok.com/@cortesecreto.br/video/7723707586519862534 |
 
-- **Prontos e em espera, sem publicar:** `neblina-silent-hill`, `resident-evil-apagado` e `spoiler-metal-gear`, do Controle². Aguardam o ok do Matheus.
+- **Mais três do Controle², publicados com o ok do Matheus em 26/12/2026** (rótulo de IA ligado, verificações sem problemas). Total do dia 1: doze vídeos.
+
+| Hora | Pauta | Link |
+|---|---|---|
+| 18:20 | resident-evil-apagado | https://www.tiktok.com/@cortesecreto.br/video/7723725675512843541 |
+| 18:21 | spoiler-metal-gear | https://www.tiktok.com/@cortesecreto.br/video/7723725999426260276 |
+| 18:29 | neblina-silent-hill | https://www.tiktok.com/@cortesecreto.br/video/7723727981302123777 |
+
 - **Pergunta ao Mestre 1:** pode trocar as âncoras sem autorização por Edson Castro e outras que publiquem a política de cortes na descrição do canal? É o melhor lugar para procurar.
 - **Pergunta ao Mestre 2:** seis vídeos por dia do mesmo criador e com a mesma voz sintética podem virar o "molde repetido" que o `MONETIZACAO.md` proíbe. Sugiro começar com 1 a 2 por dia e subir conforme entrarem âncoras.
 
