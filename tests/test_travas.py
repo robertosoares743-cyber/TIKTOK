@@ -44,6 +44,10 @@ def test_regras_do_criador(gravar):
     espera = lambda dia: gates.regras(gravar(fontes=[{**f, "publicado_em": dia}]), c, HOJE)
     assert espera("2026-12-23") == [] and tem(espera("2026-12-24"), "48 h") and tem(espera("ontem"), "publicado_em")
     assert tem(gates.regras(gravar(), c, HOJE), "publicado_em") and gates.regras(gravar(), CRIADOR, HOJE) == []
+    c["regras"] |= {"aviso": "canal não oficial", "perfil": {"link": "youtube.com/@x", "feito": False}}
+    ok = gravar(fontes=[{**f, "publicado_em": "2026-12-20"}])
+    assert gates.regras(ok, c, HOJE) == [] and tem(gates.regras(ok, c, HOJE, publicar=True), "no perfil")
+    assert "@teste • Kick • canal não oficial" in descricao(gravar(), c)
     texto = descricao(gravar(), c)
     assert f["url"] in texto and "https://exemplo.com/cortes" in texto and f["url"] not in descricao(gravar(), CRIADOR)
 

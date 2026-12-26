@@ -41,3 +41,56 @@ criadores:
     verificada_em: 2026-12-26
     condicoes: "Trecho, título, capa e descrição nossos, sem copiar os cortes oficiais; nada que constranja o convidado; nunca faltar com a verdade; citar o perfil na legenda. A página não fala de monetização e avisa que as regras podem mudar: reler antes de postar"
     regras: {espera_h: 48, link_episodio: true, links: ["https://www.youtube.com/@VACACAST"]}
+
+  # Melhor opção em 26/12/2026: libera cortes na descrição dos dois canais e faz live várias vezes por semana.
+  edsoncastro:
+    nome: Edson Castro
+    arroba: "@edsoncastrooficial"           # perfil do YouTube
+    canais: ["https://www.youtube.com/@edsoncastrooficial"]
+    politica: com_condicoes
+    politica_fonte: "https://www.youtube.com/@edsoncastrooficial"
+    verificada_em: 2026-12-26
+    condicoes: "Só lives e podcasts, com edição nossa; nunca a edição dele nem vídeo ou short na íntegra. Dizer bem claro que o canal não é oficial. Link do YouTube dele no nosso perfil. Esperar 24 h. O texto não fala de monetização"
+    regras: {espera_h: 24, aviso: "canal não oficial", perfil: {link: "youtube.com/@edsoncastrooficial", feito: false}}
+
+  # Âncoras do BANCO_30_DIAS.md: procurei em 26/12/2026 e não achei regra pública de cortes de nenhuma.
+  casimiro:
+    nome: Casimiro / CazéTV
+    arroba: "@CazeTV"
+    canais: ["https://www.youtube.com/@CazeTV", "https://www.youtube.com/@CasimiroMiguel"]
+    politica: nao_verificada
+    politica_fonte: ""
+    verificada_em: ""
+    condicoes: "Tem canais de cortes próprios. Nunca usar imagem de transmissão esportiva"
+  pobretion:
+    nome: Pobretion
+    arroba: "@pobretin"
+    canais: ["https://www.youtube.com/@pobretin"]
+    politica: nao_verificada
+    politica_fonte: ""
+    verificada_em: ""
+    condicoes: "Pedir autorização por escrito"
+  magiadobuteco:
+    nome: A Magia do Buteco
+    arroba: "@MAGIADOBUTECO"
+    canais: ["https://www.youtube.com/@MAGIADOBUTECO"]
+    politica: nao_verificada
+    politica_fonte: ""
+    verificada_em: ""
+    condicoes: "Contato pelo Linktree que está nos episódios: linktr.ee/amagiadobuteco"
+  podpah:
+    nome: Podpah
+    arroba: "@podpah"
+    canais: ["https://www.youtube.com/@podpah"]
+    politica: nao_verificada
+    politica_fonte: ""
+    verificada_em: ""
+    condicoes: "Um blog cita campeonato na Real Oficial; não confirmado na fonte"
+  flow:
+    nome: Flow
+    arroba: "@FlowPodcast"
+    canais: ["https://www.youtube.com/@FlowPodcast"]
+    politica: nao_verificada
+    politica_fonte: ""
+    verificada_em: ""
+    condicoes: "Falou de regras para canais de cortes em episódio de 2021; sem página oficial atual. Contato: comercial@grupoflow.media"

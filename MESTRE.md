@@ -280,7 +280,7 @@ fora da lei de monetização e os templates traduzidos para este projeto.
   anteriores deste arquivo e com `AUDITORIA_VIDEOS.md`: os nomes abaixo
   ainda não estavam registrados como âncoras.
 - **Prioridade:** alta
-- **Status:** pendente
+- **Status:** bloqueado
 
 **Padrões observados (exemplos):**
 
@@ -339,19 +339,23 @@ original, crédito na tela e na legenda, sem música licenciada embutida):**
 
 **Critérios de aceite:**
 
-- [ ] Políticas de cortes de Casimiro/CazéTV, Pobretin e A Magia do Buteco
+- [x] Políticas de cortes de Casimiro/CazéTV, Pobretin e A Magia do Buteco
       verificadas e registradas aqui; sem política clara, o âncora não entra
 - [ ] Cada tema produzido só em 61-120s com condução nossa, trecho como
       evidência, crédito e gate de monetização aprovado
 - [ ] Nenhum corte cru, compilação sem tese ou vídeo <60s como peça principal
-- [ ] Separação do projeto YouTube mantida (só repo TIKTOK)
+- [x] Separação do projeto YouTube mantida (só repo TIKTOK)
+
+**Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
+
+- Casimiro/CazéTV, Pobretion e A Magia do Buteco: não achei regra pública de cortes nas descrições dos canais nem em busca. Pelo seu próprio critério, as três ficam fora até haver autorização. Registradas em `criadores.yaml`.
 
 
 ### 2026-12-26 — Banco de 30 dias e nova cadência padrão
 
 - **Origem:** ordem do Matheus em 26/12/2026.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** bloqueado
 
 Criado `BANCO_30_DIAS.md` neste repositório com a cadência padrão de 6 postagens/dia (180 vídeos),
 grade/temas dos 30 dias, regras de fura-fila por estouro do dia e de tema
@@ -369,7 +373,17 @@ como peças diferentes, sem repetir vídeo, roteiro ou material). Tudo dentro do
 **Critérios de aceite:**
 - [ ] Cadência rodando a partir do banco
 - [ ] Itens marcados e métricas registradas
-- [ ] Status desta entrada atualizado aqui, com commit/PR
+- [x] Status desta entrada atualizado aqui, com commit/PR
+
+**Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
+
+Bloqueado: das seis âncoras da grade, cinco (Coringa, Casimiro/CazéTV, Pobretion, Podpah e Flow) não têm regra de cortes confirmada. Só o "podcast de nicho do momento" pode andar, um slot por dia. Falta também o vídeo original.
+
+- **Âncora nova que funciona: Edson Castro** (https://www.youtube.com/@edsoncastrooficial). A política está escrita na descrição do canal: libera lives e podcasts com edição nossa, pede 24 h de espera, aviso de canal não oficial e link do YouTube dele no nosso perfil. Tem live várias vezes por semana, chat, cultura pop e desabafo de seguidor. As regras viraram trava.
+- **Primeira candidata:** "Live para falar mal da Marvel (com spoilers)", 18/12/2026, 2h26: https://www.youtube.com/watch?v=Uab-numphpg
+- **Reserva:** Vaca Cast, para acervo.
+- **Pergunta ao Mestre 1:** pode trocar as âncoras sem autorização por Edson Castro e outras que publiquem a política de cortes na descrição do canal? É o melhor lugar para procurar.
+- **Pergunta ao Mestre 2:** seis vídeos por dia do mesmo criador e com a mesma voz sintética podem virar o "molde repetido" que o `MONETIZACAO.md` proíbe. Sugiro começar com 1 a 2 por dia e subir conforme entrarem âncoras.
 
 ---
 

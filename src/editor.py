@@ -26,7 +26,8 @@ def _limpo(t):
 
 
 def credito(criador, fonte):
-    return f"{criador['arroba']} • {fonte['plataforma']}"
+    aviso = (criador.get("regras") or {}).get("aviso")  # há criador que exige dizer que o canal não é oficial
+    return f"{criador['arroba']} • {fonte['plataforma']}" + (f" • {aviso}" if aviso else "")
 
 
 def layout(pauta):

@@ -230,7 +230,7 @@ def aprovar(proj, vid, quem, hoje=None):
     if not quem.strip():
         raise ErroModulo("diga quem viu e aprovou o vídeo")
     ficha = json.loads(ficha_arq.read_text(encoding="utf-8"))
-    erros = list(ficha["motivos"]) + gates.politica(p["criador"], criador) + gates.pagamento(proj.cfg, p, criador, hoje) + gates.regras(p, criador, hoje) + gates.repetido(proj.cfg, p, _aprovados(proj, vid))
+    erros = list(ficha["motivos"]) + gates.politica(p["criador"], criador) + gates.pagamento(proj.cfg, p, criador, hoje) + gates.regras(p, criador, hoje, publicar=True) + gates.repetido(proj.cfg, p, _aprovados(proj, vid))
     if ficha["impressao"] != impressao(video, ficha["descricao"]):
         erros.append("o vídeo ou o texto mudou depois de produzido; rode produzir de novo")
     _reprovar(erros)

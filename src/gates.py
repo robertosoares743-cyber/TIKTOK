@@ -60,9 +60,12 @@ def pagamento(cfg, pauta, criador, hoje=None):
     return erros
 
 
-def regras(pauta, criador, hoje=None):
-    """O que o próprio criador escreveu sobre cortes e dá para conferir por data."""
+def regras(pauta, criador, hoje=None, publicar=False):
+    """O que o próprio criador escreveu sobre cortes: espera depois do episódio e, para publicar, o link no nosso perfil."""
     r, erros, hoje = (criador or {}).get("regras") or {}, [], hoje or date.today()
+    perfil = r.get("perfil") or {}
+    if publicar and perfil and not perfil.get("feito"):
+        erros.append(f"{criador['nome']} exige {perfil['link']} no perfil da nossa conta")
     if not (espera := r.get("espera_h")):
         return erros
     for n, f in enumerate(pauta["fontes"], 1):
