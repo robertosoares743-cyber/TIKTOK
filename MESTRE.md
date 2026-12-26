@@ -272,6 +272,80 @@ fora da lei de monetização e os templates traduzidos para este projeto.
 - [x] Vídeo de prova por template em revisão, relatado aqui
 - [x] Status desta entrada atualizado aqui, com commit/PR
 
+### 2026-12-26 — Radar TikTok: Casimiro/CazéTV e Free Fire lideram a semana
+
+- **Origem:** radar recorrente do Mestre (autorizado pelo Matheus em
+  26/12/2026). Busca social no Instagram, reels em português de 19 a
+  26/12/2026, ordenados por engajamento. Comparado com as entradas
+  anteriores deste arquivo e com `AUDITORIA_VIDEOS.md`: os nomes abaixo
+  ainda não estavam registrados como âncoras.
+- **Prioridade:** alta
+- **Status:** pendente
+
+**Padrões observados (exemplos):**
+
+1. **Casimiro/CazéTV é âncora do tamanho do Coringa e estava fora do radar**
+   — @cazetv, 22/12, ~150 mil curtidas e ~1 mil comentários: a live lendo e
+   reagindo a um comentário do chat (reclamação dos palavrões na transmissão).
+   @cortesdocasimiro, 24/12, ~37 mil curtidas/~130 comentários (humor de
+   personagem, "Homens são tão complicados") e outro reel no mesmo dia com
+   ~15 mil curtidas (leitura de mensagens com gorro de Papai Noel). Não é um
+   pico isolado: é consistência de personagem + comunidade como personagem,
+   o mesmo motor já registrado para o Coringa, em outro público (esporte/
+   humor). Links: https://www.instagram.com/reel/DhRVyg6iWSO/ ·
+   https://www.instagram.com/reel/DhVC8ELhrZU/ ·
+   https://www.instagram.com/reel/DhWXRo5hh4c/
+2. **Free Fire aparece forte e o pilar "jogos" estava só em GTA RP** —
+   @pobretion (Pobretin), 23/12, ~33 mil curtidas e ~830 comentários, tela
+   dividida reação + gameplay de Free Fire. Comunidade mobile grande e
+   menos saturada de contas de cortes comentados que GTA RP.
+   Link: https://www.instagram.com/reel/DhS120Lgtxc/
+3. **Podcast fora do eixo Flow/Podpah rende sem a saturação registrada** —
+   @paradomagia ("A Magia do Buteco"), 23/12, ~19 mil curtidas/~300
+   comentários, mesa de bar com microfones e frase âncora. Podcast de nicho
+   com identidade visual própria é pauta menos repetida que o trecho que
+   dezenas de contas já postaram. Link:
+   https://www.instagram.com/reel/DhSs-C0I1yz/
+4. **Sazonal de Natal em live/IRL (janela já fechando)** — @botinho.games de
+   Papai Noel reagindo a donate, 25/12, ~7,8 mil curtidas; compilação de
+   live entregando panetone (@kakashigoti), 24/12, ~2,7 mil. Não vale
+   produzir Natal agora; vale registrar o padrão para a próxima data
+   sazonal (ano novo, Carnaval): personagem em figurino/IRL + interação do
+   chat. Links: https://www.instagram.com/reel/DhYUX9QBWAu/ ·
+   https://www.instagram.com/reel/DhWPYdCtevE/
+
+**Descartado nesta rodada (trava de direitos/monetização):** corte de
+podcast político/polemica partidária em alta na amostra (risco e saturação),
+fofoca de criador sem verificação e qualquer repost de corte cru das contas
+acima. Números de reels são sinal de pauta, não promessa de views/receita.
+
+**Temas candidatos — já no formato monetizável (`MONETIZACAO.md`: 61-120s,
+condução e comentário nossos substanciais, trecho só como evidência, fonte
+original, crédito na tela e na legenda, sem música licenciada embutida):**
+
+1. **"O chat virou personagem da live" (Casimiro/CazéTV)** — condução nossa
+   analisando por que a interação chat↔streamer segura retenção, com trechos
+   curtos da live original como evidência. Verificar antes: política de
+   cortes da CazéTV/Casimiro; nunca usar imagem de transmissão esportiva
+   (direito de imagem do evento é de terceiros).
+2. **"Free Fire é o pilar de jogos menos disputado" (Pobretin)** — vídeo
+   comentado com tese (comparar saturação GTA RP × Free Fire), momentos da
+   live original como evidência intercalada, nada de compilação sem tese.
+   Verificar antes: política de cortes do criador e fonte original da live.
+3. **"Podcast de nicho > podcast gigante saturado" (A Magia do Buteco)** —
+   condução nossa sobre identidade/formato do podcast, frase âncora do
+   episódio original como evidência. Verificar antes: episódio-fonte e
+   política de cortes do podcast.
+
+**Critérios de aceite:**
+
+- [ ] Políticas de cortes de Casimiro/CazéTV, Pobretin e A Magia do Buteco
+      verificadas e registradas aqui; sem política clara, o âncora não entra
+- [ ] Cada tema produzido só em 61-120s com condução nossa, trecho como
+      evidência, crédito e gate de monetização aprovado
+- [ ] Nenhum corte cru, compilação sem tese ou vídeo <60s como peça principal
+- [ ] Separação do projeto YouTube mantida (só repo TIKTOK)
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
