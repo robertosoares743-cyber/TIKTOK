@@ -141,6 +141,39 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
 - [ ] Separação do projeto YouTube mantida
 - [ ] Status desta entrada atualizado aqui, com commit/PR
 
+
+### 2026-12-26 — Manual de edição do zero (EDICAO.md) para implementar
+
+- **Origem:** pedido do Matheus em 26/12/2026: ensinar o Claude Code do zero
+  na edição — como criar o vídeo, formatação, quando incluir áudio/música/
+  narração, tudo.
+- **Prioridade:** máxima
+- **Status:** executar
+
+O manual completo está em `EDICAO.md` neste repositório e é leitura obrigatória
+antes de editar. Resumo do que ele define: 1080×1920 com zonas seguras da
+interface, layouts por formato (tela dividida, IRL, podcast, reação,
+compilação), identidade visual fixa, gancho em texto nos 2s, legenda palavra a
+palavra revisada, matriz de áudio por formato (original protagonista; música só
+da biblioteca do TikTok e baixa; narração só quando adiciona contexto; SFX
+pontual), normalização ~-14 LUFS, montagem passo a passo, pipeline
+Python+FFmpeg+Whisper com templates versionados, nome de arquivo + `.json` de
+origem, testes automáticos de padrão, publicação e checklist final.
+
+**Ordem para o Claude Code:**
+1. Ler o `EDICAO.md` inteiro e implementar os templates de formato e o pipeline
+   conforme o manual, com o gate de direitos e os testes de padrão.
+2. Gerar 1 vídeo de prova por formato (reação, IRL, podcast, compilação) em
+   revisão, mostrando que o padrão foi atingido, antes do lote dos 10.
+3. Registrar aqui o que foi implementado, com commit/PR; divergência do manual
+   só com motivo registrado aqui. Se travar, `bloqueado` dizendo o que falta.
+
+**Critérios de aceite:**
+- [ ] Templates e pipeline implementados conforme o `EDICAO.md`
+- [ ] Testes de padrão e gate de direitos rodando
+- [ ] 1 vídeo de prova por formato em revisão, relatado aqui
+- [ ] Status desta entrada atualizado aqui, com commit/PR
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
