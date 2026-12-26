@@ -37,3 +37,7 @@ Corte de streamer e de podcast é conteúdo de terceiros. Sem cuidado, isso derr
 - **Sem exposição de dados pessoais** (telefone vazado, endereço), sem humilhação/assédio a pessoa comum, sem conteúdo que o TikTok restringe por idade se a conta busca monetização.
 - **Boato de fofoca não é fato:** tema de podcast/streamer entra como entretenimento e opinião, nunca como notícia confirmada sem fonte.
 - Segredos só em `.env`/Secrets, nunca no Git. Custos e cotas de API respeitados e registrados.
+
+## Auditoria de vídeos estourados (referência de forma)
+
+Antes de criar formatos/templates, leia o `AUDITORIA_VIDEOS.md`: auditoria de vídeos reais em alta do tema (formato, edição, imagem, texto, áudio), o que copiar da forma, o que está fora da lei de monetização e os templates traduzidos para o projeto. Copiar forma, nunca material de terceiros.
