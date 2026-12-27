@@ -32,6 +32,7 @@ Como usar:
 | GTA VI | "utilize a mesma ideia da sessão youtube que pegou cenas reais disponibilizadas pela propria rockstar" | Só material oficial baixável, no máximo metade do vídeo, sem som do jogo, e o vídeo nunca monetiza. | `CLAUDE.md`, `gates.oficial` |
 | Criadores | "Quero outro criador"; "Ta liberado, pode criar dois do coringa, 2 do casimiro, 1 do podpah e um do flow"; "É decisão minha" | Coringa, Casimiro, Podpah e Flow entram por decisão dele, sem autorização escrita deles. Qualquer outro nome sem política pública: perguntar antes. | `criadores.yaml` (`decisao_do_dono`) |
 | Downloads | "Pode baixar" (quatro vezes, uma para cada lote) | Cada lote novo de download pede o ok dele, com nome, origem e tamanho. O ok de um lote não vale para o seguinte. | esta auditoria |
+| Downloads liberados | "tudo o que for liberado sem perder monetização voce pode baixar automatico" (27/12/2026) | Material de licença livre (domínio público, CC0, CC BY) e de criador com autorização pública de cortes desce sem perguntar, e eu aviso depois com nome, origem, tamanho e licença. A linha de cima segue valendo para o resto: Rockstar, criador em `decisao_do_dono` ou não verificado, campeonato e licença duvidosa. | `CLAUDE.md` |
 | Esta auditoria | "Faça uma auditoria completa nos erros e pedidos que fiz, suba tudo no github e aqui de forma que voce utilize isso como base para todo pedido" | Este arquivo, citado no `CLAUDE.md` e na memória. | `CLAUDE.md`, memória |
 
 ## 2. Erros da sessão e a regra que evita cada um
@@ -114,7 +115,7 @@ Como usar:
 
 ## 4. O que sempre pede o ok do Matheus
 
-- Baixar arquivo novo (dizer nome, origem e tamanho).
+- Baixar arquivo novo que não seja liberado sem perder monetização (dizer nome, origem e tamanho). O que é liberado desce sozinho desde 27/12/2026: ver "Downloads" no `CLAUDE.md`.
 - Usar criador que não esteja liberado, ou foto sem licença clara.
 - Mudar perfil, bio ou configuração da conta.
 - Apagar ou despublicar vídeo.
@@ -129,3 +130,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 |---|---|
 | 26/12/2026 | Primeira versão, sobre o dia 1 (18 vídeos publicados). |
 | 27/12/2026 | Ordem nova: juntar ao `main` sem PR. Ramo `feat/pipeline-cortes` juntado ao `main` nos dois repositórios, já com a fila prioritária de GTA VI que o Muse publicou no mesmo dia. |
+| 27/12/2026 | Ordem nova: download automático do que é liberado sem perder monetização. Antes, todo lote pedia o ok. |

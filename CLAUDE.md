@@ -36,6 +36,29 @@ Ordem do Matheus em 26/12/2026: toda alteração vai para os **dois** repositór
 4. Computador novo: `git remote add roberto https://github.com/robertosoares743-cyber/TIKTOK.git`.
 5. Juntar ao `main` (ordem do Matheus em 27/12/2026): merge direto pelo `git` local, sem PR. Antes, `git fetch`, juntar o `main` novo no ramo e rodar os testes; depois, enviar o `main` aos dois repositórios.
 
+## Downloads: o que baixo sozinho e o que pede ok
+
+Ordem do Matheus em 27/12/2026: tudo o que for liberado sem perder monetização pode ser baixado sem perguntar.
+
+**Baixo sozinho** o material que pode entrar em vídeo com `monetizacao: recompensas` e passa nas travas:
+
+- Foto, vídeo ou áudio em domínio público, CC0 ou CC BY (as mesmas licenças que `gates.imagem_real` aceita).
+- Episódio que o próprio canal marcou como Creative Commons, conferido episódio por episódio.
+- Episódio ou live de criador com autorização pública de cortes em `criadores.yaml` (`permitida` ou `com_condicoes`), dentro das condições dele.
+
+**Continua pedindo o ok**, com nome, origem e tamanho:
+
+- Material oficial de empresa, como as cenas da Rockstar: é liberado, mas o vídeo fica fora da monetização.
+- Criador em `decisao_do_dono` ou `nao_verificada`, e criador cuja autorização depende de campeonato.
+- Licença que não esteja clara na página de origem. Na dúvida, pergunto.
+
+Limites que valem sempre:
+
+1. Só imagem, vídeo e áudio. Programa, instalador e script nunca entram nesta regra.
+2. Nunca uso login, cookie nem resolvo verificação de robô para conseguir baixar.
+3. Depois de cada lote baixado sozinho, registro nome, origem, tamanho e licença na pauta e aviso o Matheus.
+4. Só o Matheus amplia esta lista. Em sessão nova, confirmo uma vez no início se a liberação continua valendo.
+
 ## Separação dos projetos (não confundir)
 
 | | Este projeto (TIKTOK) | Projeto YOUTUBE (Império em Jogo) |
