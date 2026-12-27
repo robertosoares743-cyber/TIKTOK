@@ -116,3 +116,14 @@
 - **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
 - **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
 - **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
+
+## GTA VI é só alcance, fora da monetização (decisão do Matheus, 2026-12-27)
+
+Mesma regra já registrada no YouTube: conteúdo de GTA VI neste projeto é pauta
+de **alcance**, não de receita. A Rockstar/Take-Two só tolera uso não comercial
+do material, então vídeo de GTA VI **não entra no Creator Rewards** nem é
+contado como peça monetizável do banco. A fila de 60 vídeos de GTA VI continua
+valendo como alcance e crescimento de conta; a monetização é carregada pelo
+resto do banco (podcast, streamers e jogos com liberação comercial).
+Marcar cada vídeo de GTA VI como `sem_receita` no registro e nunca misturar
+material de GTA em peça que se pretende monetizar.

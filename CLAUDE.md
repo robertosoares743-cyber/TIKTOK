@@ -137,3 +137,14 @@ simulação ou corte cru. Em conflito, o `MONETIZACAO.md` prevalece.
 ## Fila prioritária GTA VI
 
 Antes do banco de 30 dias, execute a fila de 10 conteúdos só de GTA VI em `GTA_VI_10_CONTEUDOS.md` (60 vídeos de GTA VI (6/dia por 10 dias, 61-120s com condução própria)), dentro do `MONETIZACAO.md` e do `REALIDADE_VISUAL.md`.
+
+## GTA VI é só alcance, fora da monetização (decisão do Matheus, 2026-12-27)
+
+Mesma regra já registrada no YouTube: conteúdo de GTA VI neste projeto é pauta
+de **alcance**, não de receita. A Rockstar/Take-Two só tolera uso não comercial
+do material, então vídeo de GTA VI **não entra no Creator Rewards** nem é
+contado como peça monetizável do banco. A fila de 60 vídeos de GTA VI continua
+valendo como alcance e crescimento de conta; a monetização é carregada pelo
+resto do banco (podcast, streamers e jogos com liberação comercial).
+Marcar cada vídeo de GTA VI como `sem_receita` no registro e nunca misturar
+material de GTA em peça que se pretende monetizar.

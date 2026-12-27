@@ -478,6 +478,30 @@ produto continua fora pelo gate de direitos.
 - [ ] Itens marcados com link/data e métricas registradas
 - [ ] Status desta entrada atualizado aqui, com commit/PR
 
+
+### 2026-12-27 — DECISÃO: GTA VI só alcance, fora da monetização
+
+- **Origem:** decisão do Matheus em 27/12/2026, mesma regra do YouTube.
+- **Prioridade:** máxima, antes de produzir a fila GTA VI
+- **Status:** executar
+
+GTA VI neste projeto é pauta de alcance, não de receita: a Rockstar/Take-Two só
+tolera uso não comercial do material, então os 60 vídeos da fila GTA VI não
+entram no Creator Rewards nem contam como peças monetizáveis. A fila continua
+como crescimento de conta; quem carrega a monetização é o resto do banco
+(podcast, streamers e jogos com liberação comercial). Regra registrada também
+no `CLAUDE.md` e no `GTA_VI_10_CONTEUDOS.md`.
+
+**Ordem para o Claude Code:**
+1. Marcar todo vídeo de GTA VI como `sem_receita` no registro/pipeline.
+2. Nunca misturar material de GTA em peça pretendida como monetizável.
+3. Relatar aqui a aplicação da regra, com commit.
+
+**Critérios de aceite:**
+- [ ] Pipeline/registro marcando GTA VI como sem receita
+- [ ] Nenhuma peça monetizável com material de GTA
+- [ ] Status desta entrada atualizado aqui, com commit
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
