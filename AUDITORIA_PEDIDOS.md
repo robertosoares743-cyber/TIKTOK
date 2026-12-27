@@ -28,6 +28,7 @@ Como usar:
 | Postagem | "Faça postagem sozinho"; "Pode postar tudo conforme fique pronto"; "Siga a regra do github e poste a quantidade diária"; "Mantenha no ar" | Passou nas travas e eu vi o vídeo: publico sem perguntar. Não despublico nada sem ordem. | memória, `BANCO_30_DIAS.md` |
 | Descrição | "A descrição voce incluiu no canal e não no video, corrija"; "Tire da bio e inclua uma descrição generica porem clean" | Texto do vídeo vai no campo Descrição do envio. A bio do perfil é genérica e só muda a pedido. | esta auditoria |
 | Repositórios | "Toda e qualquer alteração deve ser atualizada em ambos os repositórios"; "repasse as atualizações do muse [...] para o outro repositório" | Cada commit vai para `origin` e `roberto`. No início da sessão, `git push roberto origin/main:main`. Nunca `--force`. | `CLAUDE.md` |
+| Juntar ao principal | "Não precisa de PR, só merge"; "Faça merge automatico" | Quando ele mandar juntar, junto o ramo direto no `main` pelo `git` local, sem PR e sem formulário, e envio o `main` aos dois repositórios. Antes: `git fetch`, juntar o `main` novo no ramo e rodar os testes. | `CLAUDE.md` |
 | GTA VI | "utilize a mesma ideia da sessão youtube que pegou cenas reais disponibilizadas pela propria rockstar" | Só material oficial baixável, no máximo metade do vídeo, sem som do jogo, e o vídeo nunca monetiza. | `CLAUDE.md`, `gates.oficial` |
 | Criadores | "Quero outro criador"; "Ta liberado, pode criar dois do coringa, 2 do casimiro, 1 do podpah e um do flow"; "É decisão minha" | Coringa, Casimiro, Podpah e Flow entram por decisão dele, sem autorização escrita deles. Qualquer outro nome sem política pública: perguntar antes. | `criadores.yaml` (`decisao_do_dono`) |
 | Downloads | "Pode baixar" (quatro vezes, uma para cada lote) | Cada lote novo de download pede o ok dele, com nome, origem e tamanho. O ok de um lote não vale para o seguinte. | esta auditoria |
@@ -43,6 +44,7 @@ Como usar:
 | Descrição no lugar errado | Pus o texto do vídeo na bio do canal. | Texto de vídeo só no campo Descrição do envio. Ler o campo de volta depois de digitar. Perfil da conta só muda com pedido explícito. |
 | Voz de IA sobre quem fala | Montei podcast com a narração por cima do convidado. | Virou trava: em podcast a narração só corre sobre imagem sem fala. O vídeo errado não foi postado. |
 | Nome antigo | Continuei usando "Matheus Senff" depois da troca. | Nome e conta valem a última ordem: `cortesecreto.br`. |
+| PR que ele não queria | Ofereci e abri o formulário de PR; ele precisou dizer duas vezes que era só juntar. | Juntar ao `main` é merge direto. PR só se ele pedir com essa palavra depois de 27/12/2026. |
 | Regra nova sem eu ver | Ele avisou mais de uma vez que o Muse tinha publicado. | `git fetch` antes de cada etapa e sempre que ele citar o GitHub. |
 
 ### Achados por mim na conferência (antes de publicar)
@@ -126,3 +128,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | Data | Mudança |
 |---|---|
 | 26/12/2026 | Primeira versão, sobre o dia 1 (18 vídeos publicados). |
+| 27/12/2026 | Ordem nova: juntar ao `main` sem PR. Ramo `feat/pipeline-cortes` juntado ao `main` nos dois repositórios, já com a fila prioritária de GTA VI que o Muse publicou no mesmo dia. |

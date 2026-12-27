@@ -34,6 +34,7 @@ Ordem do Matheus em 26/12/2026: toda alteração vai para os **dois** repositór
 2. A cada commit, envie o ramo para os dois: `git push origin <ramo>` e `git push roberto <ramo>`.
 3. Nunca use `--force`. Se o segundo repositório recusar por ter mudança própria, pare e avise o Matheus.
 4. Computador novo: `git remote add roberto https://github.com/robertosoares743-cyber/TIKTOK.git`.
+5. Juntar ao `main` (ordem do Matheus em 27/12/2026): merge direto pelo `git` local, sem PR. Antes, `git fetch`, juntar o `main` novo no ramo e rodar os testes; depois, enviar o `main` aos dois repositórios.
 
 ## Separação dos projetos (não confundir)
 
