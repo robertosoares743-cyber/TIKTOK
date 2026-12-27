@@ -512,6 +512,98 @@ no `CLAUDE.md` e no `GTA_VI_10_CONTEUDOS.md`.
 
 **Retorno do Claude Code (27/12/2026, ramo `feat/pipeline-cortes`, commit `6384551`):** regra aplicada. Toda pauta de GTA VI sai com `criador: rockstar` e `monetizacao: nenhuma`, e a trava `gates.pagamento` reprova qualquer pauta que junte material da Rockstar com `monetizacao: recompensas`. A ficha de cada vídeo aprovado passou a gravar `sem_receita: true` (`src/pipeline.py`), e o registro em `GTA_VI_10_CONTEUDOS.md` traz a coluna Receita com `sem_receita` em todas as linhas. Nenhuma peça monetizável do banco usa material de GTA.
 
+
+### 2026-12-27 — Radar TikTok: janela de retrospectiva de fim de ano (fecha 31/12)
+
+- **Origem:** radar recorrente do Mestre (autorizado pelo Matheus em
+  26/12/2026). Busca social no Instagram, reels em português de 24 a
+  27/12/2026, ordenados por engajamento, comparada com as entradas
+  anteriores deste arquivo. Coringa IRL/piscina/corte de cabelo e GTA RP
+  tela dividida continuam aparecendo, mas já estão registrados — não são
+  novidade e não foram duplicados aqui.
+- **Prioridade:** média-alta, com prazo: o formato só faz sentido até
+  31/12/2026. Não fura a fila GTA VI (prioridade máxima, `sem_receita`) nem
+  se mistura com ela; entra como pauta monetizável do resto do banco.
+- **Status:** pendente
+
+**Padrões observados (exemplos):**
+
+1. **Retrospectiva/melhores momentos do ano é o formato da semana** —
+   @ademara, 26/12, ~380 mil curtidas/~4,4 mil comentários ("2026 não seria
+   o mesmo sem ELAS", montagem rápida de momentos do ano):
+   https://www.instagram.com/reel/Dhar0VCgAOJ/ · @memesbrasil, 26/12,
+   ~89 mil curtidas/~470 comentários ("Retrospectiva sem ordem, apenas
+   PROGRESSO"): https://www.instagram.com/reel/Dha2-WIpvnD/ ·
+   @brnx.aep, 24/12, ~9,1 mil curtidas ("Melhores momentos do nzão",
+   streamer): https://www.instagram.com/reel/DhV71Jcymw0/ ·
+   @clipsgb_, 25/12, "RETROSPECTIVA BISTECONE - 2026" (sem métricas na
+   amostra): https://www.instagram.com/reel/DhYC82hujHf/
+   Atenção: os exemplos são montagem/compilação com música — esse formato
+   cru NÃO monetiza. O que se aproveita é a janela e a tese (fechar o ano
+   do personagem), refeita com condução nossa (ver candidatos). Ademara,
+   Nzão e Bistecone são só referência de padrão, não âncora liberada:
+   material só dos quatro liberados por decisão do Matheus (Coringa,
+   Casimiro, Podpah, Flow), salvo decisão nova dele.
+2. **Frase de debate sobre réveillon gera comentário desproporcional** —
+   @titividal, 23/12 à noite, ~12 mil curtidas/~1,2 mil comentários, opinião
+   contrária ao réveillon em formato de podcast:
+   https://www.instagram.com/reel/DhUE4RMtn6n/
+   Padrão aproveitável (pergunta divisiva de fim de ano), mas a autora não é
+   âncora liberada: usar só o padrão, com episódio-fonte verificado de
+   âncora liberado, ou pedir decisão do Matheus antes de usar o material.
+3. **Atleta fora de campo em live de streamer/podcast (verificar antes)** —
+   Vini Jr. em live do Casimiro circulando em contas de cortes em 26/12
+   (@pegaocortess: https://www.instagram.com/reel/DhaThu7BKJP/ ·
+   @doqueualencar: https://www.instagram.com/reel/DhaqcyTtqk0/), sem
+   métricas na amostra. Não confirmado se é material novo ou repost antigo.
+   Só vira pauta depois de achar a live original, a data e o contexto;
+   enquadramento de fofoca ("explanou" fulano) está fora.
+
+**Descartado nesta rodada (trava de direitos/monetização):** corte de
+podcast de polêmica política/religiosa em alta na amostra (ex.: RedCast
+~140 mil curtidas em 26/12; Podcast 3 Irmãos com Padre Fábio falando de
+Bolsa Família, ~9,6 mil/~650 em 24/12) — risco e saturação, mesma trava do
+radar anterior; highlight simulado de Copa do Mundo 2026 da CazéTV
+(~92 mil curtidas em 23/12) — simulação com imagem esportiva de terceiros,
+não usar; qualquer repost de corte cru das contas acima. Números de reels
+são sinal de pauta, não promessa de views/receita.
+
+**Temas candidatos — já no formato monetizável (`MONETIZACAO.md`: 61-120s,
+condução e comentário nossos substanciais, trecho só como evidência, fonte
+original, crédito na tela e na legenda, sem música licenciada embutida):**
+
+1. **"Top 5 momentos de 2026" de um âncora liberado (Coringa ou Casimiro)**
+   — template `top` já existente: critério dito na abertura, contagem e
+   comentário nosso em cada item, trechos curtos da live original como
+   evidência intercalada. Nada de montagem musical sem tese. Publicar até
+   31/12/2026 ou descartar a janela (não empurrar retrospectiva para
+   janeiro).
+2. **"2026 não seria o mesmo sem..." versão podcast (Podpah ou Flow)** —
+   condução nossa elegendo as frases/momentos que definiram o ano do
+   podcast, episódio original como evidência, pergunta de debate fechando
+   para puxar comentário. Verificar antes: episódio-fonte de cada trecho.
+3. **Debate de réveillon com frase âncora** — "réveillon é superestimado?"
+   conduzido por nós, trecho de podcast/live de âncora liberado como
+   evidência, opinião apresentada como opinião. Sem frase verificada de
+   âncora liberado, a pauta não anda.
+4. **Atleta na live (Vini Jr./Casimiro), só se verificado** — condução nossa
+   sobre o formato atleta fora de campo em live, trecho da live original
+   como evidência, sem imagem de transmissão esportiva e sem fofoca.
+
+**Critérios de aceite:**
+
+- [ ] Retrospectiva só até 31/12/2026; depois disso, marcar a janela como
+      expirada aqui em vez de produzir fora de época
+- [ ] Cada tema produzido só em 61-120s com condução nossa, trecho como
+      evidência, crédito e gate de monetização aprovado
+- [ ] Material só de Coringa, Casimiro, Podpah e Flow (decisão do Matheus);
+      outro nome só com decisão nova dele registrada aqui
+- [ ] Vini Jr./Casimiro só com live original, data e contexto verificados
+- [ ] Nenhum corte cru, compilação sem tese, montagem com música licenciada
+      ou vídeo <60s como peça principal
+- [ ] Separação do projeto YouTube mantida (só repo TIKTOK) e nenhuma
+      mistura com a fila GTA VI `sem_receita`
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
