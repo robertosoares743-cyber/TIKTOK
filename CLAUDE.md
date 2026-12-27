@@ -60,3 +60,7 @@ Leia e siga o `REALIDADE_VISUAL.md` antes de produzir: o momento real da live,
 do podcast e do jogo na tela nos primeiros 2 segundos, com nossa condução
 sobre a evidência. Nunca ilustração genérica, foto parada com manchete,
 simulação ou corte cru. Em conflito, o `MONETIZACAO.md` prevalece.
+
+## Fila prioritária GTA VI
+
+Antes do banco de 30 dias, execute a fila de 10 conteúdos só de GTA VI em `GTA_VI_10_CONTEUDOS.md` (60 vídeos de GTA VI (6/dia por 10 dias, 61-120s com condução própria)), dentro do `MONETIZACAO.md` e do `REALIDADE_VISUAL.md`.

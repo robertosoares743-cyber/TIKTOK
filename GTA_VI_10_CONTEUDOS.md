@@ -1,0 +1,118 @@
+# GTA_VI_10_CONTEUDOS.md — Fila prioritária GTA VI (TikTok)
+
+> Ordem do Matheus em 2026-12-27: 10 conteúdos só de GTA VI na frente da lista
+> atual. **10 dias x 6 postagens = 60 vídeos**, todos 61-120s com nossa
+> condução, momento real na tela nos primeiros 2 segundos, trecho só como
+> evidência, dentro do `MONETIZACAO.md` e do `REALIDADE_VISUAL.md`.
+> Peças diferentes das do YouTube: aqui é momento contado/comentado e reação
+> da comunidade; lá, análise/documentário. Nunca o mesmo roteiro/material.
+
+## Dia 1 — GTA VI virou uma indústria
+
+**Ângulo TikTok:** O maior lançamento do entretenimento não é só um jogo, é uma operação financeira.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tela de loja/preço, gráfico nosso com fonte, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tela de loja/preço, gráfico nosso com fonte, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tela de loja/preço, gráfico nosso com fonte, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tela de loja/preço, gráfico nosso com fonte, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tela de loja/preço, gráfico nosso com fonte, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tela de loja/preço, gráfico nosso com fonte, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+
+## Dia 2 — R$ 449,90
+
+**Ângulo TikTok:** O brasileiro pagou, e isso ensinou o mercado inteiro a cobrar mais.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (captura real das lojas, tabela nossa, comparação de preços), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (captura real das lojas, tabela nossa, comparação de preços), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (captura real das lojas, tabela nossa, comparação de preços), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (captura real das lojas, tabela nossa, comparação de preços), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (captura real das lojas, tabela nossa, comparação de preços), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (captura real das lojas, tabela nossa, comparação de preços), nossa leitura e pergunta específica de fechamento.
+
+## Dia 3 — GTA VI no PC
+
+**Ângulo TikTok:** Não existe data oficial, e é exatamente esse vazio que os golpistas ocupam.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (página oficial, linha do tempo nossa, tela de alerta própria), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (página oficial, linha do tempo nossa, tela de alerta própria), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (página oficial, linha do tempo nossa, tela de alerta própria), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (página oficial, linha do tempo nossa, tela de alerta própria), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (página oficial, linha do tempo nossa, tela de alerta própria), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (página oficial, linha do tempo nossa, tela de alerta própria), nossa leitura e pergunta específica de fechamento.
+
+## Dia 4 — Cadê o GTA VI Online? A estratégia de segurar o multiplayer
+
+**Ângulo TikTok:** Segurar o Online não é atraso, é desenho de negócio.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo, gráfico nosso, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo, gráfico nosso, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo, gráfico nosso, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo, gráfico nosso, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo, gráfico nosso, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo, gráfico nosso, trecho oficial curto comentado), nossa leitura e pergunta específica de fechamento.
+
+## Dia 5 — A caixa vazia
+
+**Ângulo TikTok:** Você compra a caixa, mas o jogo não está dentro dela.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (foto/tela real do produto, comparação nossa), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (foto/tela real do produto, comparação nossa), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (foto/tela real do produto, comparação nossa), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (foto/tela real do produto, comparação nossa), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (foto/tela real do produto, comparação nossa), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (foto/tela real do produto, comparação nossa), nossa leitura e pergunta específica de fechamento.
+
+## Dia 6 — 61 milhões ou 32 milhões? A guerra dos números do GTA VI
+
+**Ângulo TikTok:** Dois números circulam e só um deles é oficial.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (gráfico nosso com fontes, manchetes como evidência curta), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (gráfico nosso com fontes, manchetes como evidência curta), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (gráfico nosso com fontes, manchetes como evidência curta), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (gráfico nosso com fontes, manchetes como evidência curta), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (gráfico nosso com fontes, manchetes como evidência curta), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (gráfico nosso com fontes, manchetes como evidência curta), nossa leitura e pergunta específica de fechamento.
+
+## Dia 7 — Vice City 2002 x GTA VI
+
+**Ângulo TikTok:** Comparar as duas Vice City mostra 24 anos de indústria.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (comparação lado a lado comentada, mapa esquemático nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (comparação lado a lado comentada, mapa esquemático nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (comparação lado a lado comentada, mapa esquemático nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (comparação lado a lado comentada, mapa esquemático nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (comparação lado a lado comentada, mapa esquemático nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (comparação lado a lado comentada, mapa esquemático nosso), nossa leitura e pergunta específica de fechamento.
+
+## Dia 8 — Os segredos de Leonida viraram o verdadeiro jogo social
+
+**Ângulo TikTok:** O fenômeno não é o segredo, é milhões caçando juntos.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tendência na tela sem copiar guia de terceiro, gráfico nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tendência na tela sem copiar guia de terceiro, gráfico nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tendência na tela sem copiar guia de terceiro, gráfico nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tendência na tela sem copiar guia de terceiro, gráfico nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tendência na tela sem copiar guia de terceiro, gráfico nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (tendência na tela sem copiar guia de terceiro, gráfico nosso), nossa leitura e pergunta específica de fechamento.
+
+## Dia 9 — NPC com IA generativa no GTA VI
+
+**Ângulo TikTok:** A promessa que mais circula é a que a própria empresa negou.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (declaração oficial na tela, fact-check nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (declaração oficial na tela, fact-check nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (declaração oficial na tela, fact-check nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (declaração oficial na tela, fact-check nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (declaração oficial na tela, fact-check nosso), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (declaração oficial na tela, fact-check nosso), nossa leitura e pergunta específica de fechamento.
+
+## Dia 10 — Um mês de GTA VI
+
+**Ângulo TikTok:** O primeiro mês corrigiu, premiou e deixou duas perguntas abertas.
+
+- **Slot 1 (notícia conduzida):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
+- **Slot 2 (momento contado):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
+- **Slot 3 (fact-check rápido):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
+- **Slot 4 (top com tese):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
+- **Slot 5 (comunidade reage):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
+- **Slot 6 (pergunta polêmica com fato):** gancho com o real na tela, contexto em 1 frase, evidência curta comentada (linha do tempo nossa, fontes na tela), nossa leitura e pergunta específica de fechamento.
