@@ -604,6 +604,18 @@ original, crédito na tela e na legenda, sem música licenciada embutida):**
 - [ ] Separação do projeto YouTube mantida (só repo TIKTOK) e nenhuma
       mistura com a fila GTA VI `sem_receita`
 
+### 2026-12-27 — Envio automático pausado (ordem do Matheus)
+
+- **Origem:** Matheus, no Claude Code, em 27/12/2026: "Pause o envio automatico ate segunda ordem".
+- **Prioridade:** máxima, acima de qualquer fila
+- **Status:** em vigor até segunda ordem dele
+
+Nenhum vídeo sai por este projeto enquanto a pausa valer: nem a fila de GTA VI
+(30 de 60 no ar), nem o banco de 30 dias, nem o radar de retrospectiva acima,
+cuja janela fecha em 31/12/2026. O Mestre pode continuar registrando pautas.
+O Matheus vai conectar o TikTok e o YouTube da conta do segundo repositório; o
+que cada conta nova vai postar ainda depende de decisão dele.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
