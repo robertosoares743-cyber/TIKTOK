@@ -36,6 +36,7 @@ trechos:
     imagens:
       - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
       - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
       - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
   - inicio: 0.3
     cartela: "*ZERO* NO GTA"

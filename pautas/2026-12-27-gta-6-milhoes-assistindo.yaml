@@ -34,7 +34,7 @@ trechos:
     cartela: "TEM *BRASILEIRO*"
     narracao: "E tem brasileiro nessa conta. O canal do alanzoka somou mais de três milhões de horas assistidas, segundo o mesmo levantamento. Um país que paga caro pelo jogo também lota a transmissão."
     imagens:
-      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
       - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
       - {foto: fontes/fotos/twitch-1.jpg, x: 0.7, autor: "dronepicr", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Twitch_Gamescom_(36042431203).jpg"}
       - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
@@ -47,7 +47,7 @@ trechos:
       - {foto: fontes/fotos/subestacao-3.jpg, x: 0.5, autor: "Sanqui", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Kabli,_substation.jpg"}
       - {fonte: 1, em: 0.8, x: 0.5, vel: 0.7}
       - {foto: fontes/fotos/akihabara-1.jpg, x: 0.6, autor: "Dick Thomas Johnson", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Akihabara_(52646809589).jpg"}
-      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
   - inicio: 0.3
     cartela: "O JOGO *SOCIAL*"
     narracao: "A nossa leitura: o fenômeno não é o segredo, é milhões de pessoas caçando juntas. O GTA seis virou programa de auditório, com o chat no lugar da plateia. Você assistiu a alguma transmissão no lançamento?"

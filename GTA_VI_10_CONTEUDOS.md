@@ -130,7 +130,7 @@ material de GTA em peça que se pretende monetizar.
 
 ## Registro de execução
 
-Vagas já publicadas na `@cortesecreto.br`: 10 de 60. Todas com `criador: rockstar`,
+Vagas já publicadas na `@cortesecreto.br`: 20 de 60. Todas com `criador: rockstar`,
 `monetizacao: nenhuma` na pauta e `sem_receita: true` na ficha, material só da
 página oficial (até metade do vídeo, sem o som do jogo) e fotos reais de
 licença livre. Cada fato tem a fonte em `fato_fonte` na pauta. Métricas entram
@@ -138,13 +138,23 @@ aqui quando o TikTok tiver números de pelo menos 24 horas.
 
 | Dia | Vaga | Pauta | Formato | Duração | Receita | Publicado | Link |
 |---|---|---|---|---|---|---|---|
+| 1 | pergunta polêmica com fato | custou-1-bilhao | noticia | 78 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723981954391084296 |
 | 1 | notícia conduzida | um-dia-3-bilhoes | noticia | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723957628921023796 |
 | 2 | pergunta polêmica com fato | 449-reais | momento | 88 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723962074598214918 |
+| 2 | top com tese | quanto-pagaram | top | 78 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723987836147387654 |
 | 3 | checagem rápida | pc-golpe | noticia | 92 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723963741083028744 |
+| 3 | momento contado | tamanho-do-golpe | momento | 78 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723984283144178996 |
 | 4 | momento contado | cade-o-online | momento | 76 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723965028340157697 |
+| 4 | checagem rápida | data-do-online | noticia | 84 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723990854800510260 |
 | 5 | lista com tese | caixa-sem-disco | top | 73 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723969094197792052 |
+| 5 | comunidade reage | reclamaram-e-compraram | momento | 76 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723993316353756468 |
 | 6 | checagem rápida | 61-ou-32-milhoes | noticia | 71 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723970549096992006 |
+| 6 | top com tese | escada-da-estimativa | top | 81 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723993997437308212 |
 | 7 | lista com tese | vice-city-2002 | top | 82 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723971381309738241 |
+| 7 | notícia conduzida | vice-city-vendeu | noticia | 73 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723997740866276616 |
+| 8 | notícia conduzida | milhoes-assistindo | momento | 76 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723999269040016646 |
 | 8 | comunidade reage | portal-da-usina | momento | 75 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723974426760318214 |
 | 9 | checagem rápida | ia-nos-personagens | noticia | 87 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723977818580847879 |
+| 9 | top com tese | ia-tres-fatos | top | 85 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724001177842568454 |
+| 10 | pergunta polêmica com fato | nota-do-publico | noticia | 71 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724002115068103937 |
 | 10 | lista com tese | um-mes | top | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723979058148691207 |
