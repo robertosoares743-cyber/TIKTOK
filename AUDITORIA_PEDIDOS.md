@@ -98,6 +98,7 @@ Como usar:
 | A verificação de conteúdo falhou duas vezes seguidas no mesmo vídeo (27/12, vídeo 21) | Aplicada a regra: rascunho salvo e aviso ao Matheus. Não tentar uma terceira vez no mesmo envio. |
 | Publiquei com a opção "Remix" marcada (27/12, vídeo 30, quem-faz-a-voz), mesmo com a regra acima mandando desmarcar: vi a tela e não agi. Depois de publicado, nem a edição do TikTok Studio nem a página do vídeo no computador mostram essa opção. | Conferir "Remix" no mesmo olhar do rótulo de IA, antes do clique em Publicar. Ela não aparece em todos os envios; quando aparecer, desmarcar. Avisar o Matheus do que ficou. |
 | A guia abriu no outro perfil do Chrome (27/12), e o Matheus corrigiu de novo. Os nomes "Browser 1" e "Browser 2" trocam entre si quando a conexão cai. | Antes de abrir a primeira guia, listar os navegadores e escolher pelo identificador que começa com `95a516af`, nunca pelo nome. Depois, ver na tela a conta `@cortesecreto.br`. |
+| O mesmo perfil do Chrome (`95a516af`) passou a abrir outra conta (27/12): o TikTok agora entra como `@eduu343` e o YouTube Studio no canal "edu santos" (`@edusantos-g2l`), porque o Matheus conectou as contas do segundo repositório ali. | O identificador do perfil não prova mais a conta. Antes de cada envio, abrir `tiktok.com/profile` e ler o @ na tela; no YouTube, ler o nome do canal no Studio. Conta diferente da conta do pedido: parar e avisar o Matheus, nunca trocar sozinho. |
 | A lista do TikTok Studio às vezes carrega zerada ("Publicações 0", "Rascunhos 0") (27/12) | É falha de carregamento, não perda de vídeo. Recarregar antes de concluir qualquer coisa e antes de clicar. |
 | Só as visualizações das Análises não dão o total do momento (27/12) | As Análises vão até o dia anterior. Para o total de agora, somar vídeo a vídeo na lista de conteúdo, rolando até o fim e conferindo que a quantidade lida bate com o total de publicações. |
 
@@ -124,7 +125,8 @@ Como usar:
 
 **Antes de publicar**
 
-- [ ] Conta `@cortesecreto.br` na tela.
+- [ ] Pausa de envio suspensa pelo Matheus.
+- [ ] O @ na tela é o da conta do pedido (`@cortesecreto.br` ou `@eduu343`), lido em `tiktok.com/profile` naquela hora. O perfil do Chrome sozinho não prova a conta.
 - [ ] Envios do dia contados: perto de 24, a verificação de conteúdo do TikTok para até o dia seguinte.
 - [ ] Arquivo de envio completo (duração e tamanho conferidos).
 - [ ] Descrição lida de volta no campo; capa enviada; rótulo de IA ligado; "Remix" desmarcado se aparecer.
@@ -159,3 +161,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 27/12/2026 | Terceiro lote da fila de GTA VI: dez vídeos aprovados, um publicado (21 de 60) e nove em rascunho no TikTok por causa do limite diário de verificações de conteúdo. Entraram 2 achados de conferência (rosto de personagem junto do nome de outra pessoa, três vídeos com a mesma estrutura no lote), 3 do ambiente (limite diário de verificações, busca do campo de envio, verificação que falha duas vezes) e um item no roteiro fixo (contar os envios do dia). Lote baixado sozinho: 19 fotos do Wikimedia Commons (domínio público, CC0 e CC BY), cerca de 9,4 MB, registradas em `fontes/fotos/fotos.json`. |
 | 27/12/2026 | Ordem do Matheus ("Publique agora"): os nove rascunhos de GTA VI foram publicados só com a verificação de música, porque a de conteúdo seguia no limite diário; 30 de 60 no ar. A ordem vale para estes nove; a regra das duas verificações continua para os próximos. Entraram 4 linhas do ambiente (Remix marcado, perfil do Chrome pelo identificador, lista zerada, total de visualizações) e "Remix" no roteiro fixo. |
 | 27/12/2026 | Ordem do Matheus: envio automático pausado até segunda ordem. Ele vai conectar o TikTok e o YouTube da conta do segundo repositório (`robertosoares743-cyber`), e eu confiro se tudo abriu. Conferido no dia: não havia tarefa agendada nem fila de envio rodando neste projeto. |
+| 27/12/2026 | Contas do segundo repositório conferidas sem postar nada: TikTok `@eduu343` e YouTube "edu santos" (`@edusantos-g2l`), as duas com a página de envio abrindo. No YouTube, os recursos intermediários (vídeo com mais de 15 minutos e miniatura personalizada) aparecem como "Qualificado", ainda não "Ativado". A pausa continua. |
