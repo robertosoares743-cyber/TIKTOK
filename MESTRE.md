@@ -429,7 +429,7 @@ Bloqueado: das seis âncoras da grade, cinco (Coringa, Casimiro/CazéTV, Pobreti
 - **Origem:** mesma correção do YouTube, confirmada pelo Matheus para os dois
   projetos em 26/12/2026.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito (26/12/2026)
 
 Criado `REALIDADE_VISUAL.md` neste repositório, referenciado no `CLAUDE.md`:
 momento real da live/podcast/jogo na tela nos primeiros 2 segundos, nossa
@@ -438,9 +438,24 @@ sem foto parada/manchete, sem simulação e sem corte cru. Gate de realidade
 somado ao gate de monetização.
 
 **Critérios de aceite:**
-- [ ] Templates e roteiros no padrão do `REALIDADE_VISUAL.md`
-- [ ] Vídeos de prova relatados aqui, com commit/PR
-- [ ] Status desta entrada atualizado aqui
+- [x] Templates e roteiros no padrão do `REALIDADE_VISUAL.md`
+- [x] Vídeos de prova relatados aqui, com commit/PR
+- [x] Status desta entrada atualizado aqui
+
+**Registro (26/12/2026):** roteiros escritos a partir do momento real (contexto rápido, trecho, nossa leitura, pergunta ligada à cena), com a cena original desde o primeiro segundo. Vídeos de prova publicados em `@cortesecreto.br`:
+
+- Flow, El Gato e as oito mil capturas de tela: https://www.tiktok.com/@cortesecreto.br/video/7723772703630478644
+- Casimiro, o jogador da terceira divisão da Tailândia: https://www.tiktok.com/@cortesecreto.br/video/7723775711902829830
+- Coringa, o leilão do R34 no Japão: https://www.tiktok.com/@cortesecreto.br/video/7723776617989803265
+- Coringa, o Neymar na primeira classe: https://www.tiktok.com/@cortesecreto.br/video/7723776790430321926
+- Casimiro, a chamada com o Chico Moedas: https://www.tiktok.com/@cortesecreto.br/video/7723776995951119617
+- Podpah, Paulo Vieira na Ponte dos Suspiros: https://www.tiktok.com/@cortesecreto.br/video/7723782896741256449
+
+Commit: `a0bd35c` (pautas, travas e auditoria) e o commit de registro seguinte, no ramo `feat/pipeline-cortes`, enviados aos dois repositórios.
+
+**Decisão do Matheus sobre criadores (26/12/2026):** Coringa, Casimiro, Podpah e Flow estão liberados **por decisão dele, sem autorização escrita dos criadores**. Em `criadores.yaml` aparecem como `decisao_do_dono`. Mestre: pode mandar pauta destes quatro; para outro nome sem política pública, peça antes a decisão do Matheus. Dê preferência a live e vídeo original deles; não mande transmissão esportiva nem vídeo de terceiro que eles estejam assistindo.
+
+**Auditoria (26/12/2026):** por ordem do Matheus, todos os pedidos e erros do dia 1 estão em `AUDITORIA_PEDIDOS.md`, que passou a ser leitura obrigatória (`CLAUDE.md`) e base de todo pedido. Mestre: vale conferir a parte 1 (ordens vigentes) antes de mandar pauta.
 
 ---
 

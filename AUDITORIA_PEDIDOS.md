@@ -125,4 +125,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 
 | Data | Mudança |
 |---|---|
-| 26/12/2026 | Primeira versão, sobre o dia 1 (17 vídeos publicados). |
+| 26/12/2026 | Primeira versão, sobre o dia 1 (18 vídeos publicados). |

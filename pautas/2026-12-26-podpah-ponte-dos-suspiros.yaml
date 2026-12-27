@@ -1,0 +1,62 @@
+id: 2026-12-26-podpah-ponte-dos-suspiros
+entrada: "Pedido do Matheus em 26/12/2026: um do Podpah, com roteiro (REALIDADE_VISUAL.md)"
+resumo: "Paulo Vieira decorou um texto para emocionar a esposa na Ponte dos Suspiros e um poema do Bukowski; nenhum saiu como ensaiado"
+criador: podpah
+formato: momento
+monetizacao: recompensas
+tese: "Declaração ensaiada vira monólogo: a graça está na resposta que ninguém ensaiou"
+fato_fonte: "https://www.italia.it/pt/veneto/veneza/ponte-dos-suspiros"
+
+fontes:   # só o trecho usado foi baixado do episódio
+  - arquivo: fontes/podpah_2026-12-07_1116_trecho.mp4
+    url: https://www.youtube.com/watch?v=HT_GHvmJhf0
+    canal: https://www.youtube.com/@podpah
+    plataforma: YouTube
+    publicado_em: 2026-12-07
+
+trechos:
+  - inicio: 83.3
+    cartela: "TEXTO *DECORADO*"
+    narracao: "Paulo Vieira decorou um texto para emocionar a esposa em Veneza. Só não contava com o vinho no caminho."
+    imagens:
+      - {em: 83.3, x: 0.72, vel: 0.4}
+      - {em: 28.35, x: 0.82, vel: 0.33}
+      - {em: 95.5, x: 0.34, vel: 0.4}
+  - {inicio: 57.74, fim: 82.3}
+  - inicio: 98.6
+    cartela: "A PONTE *É REAL*"
+    narracao: "A história confere: segundo a tradição, o nome vem do suspiro dos presos, que viam Veneza dali pela última vez. E ele tentou de novo. Decorou O Pássaro Azul, do Bukowski, e esperou o clima certo."
+    imagens:
+      - {em: 98.6, x: 0.53, vel: 0.4}
+      - {em: 140.2, x: 0.69, vel: 0.25}
+      - {em: 28.35, x: 0.21, vel: 0.33}
+      - {em: 95.5, x: 0.88, vel: 0.4}
+  - {inicio: 119.72, fim: 137.7}
+  - inicio: 142.05
+    cartela: "ROTEIRO *DEMAIS*"
+    narracao: "A nossa leitura: declaração ensaiada vira monólogo, porque a outra pessoa não recebeu o roteiro. No fim, a resposta torta da Ilana é a parte que todo mundo guarda. Qual declaração sua já deu errado?"
+    imagens:
+      - {em: 142.0, x: 0.53, vel: 0.22}
+      - {em: 83.25, x: 0.7, vel: 0.38}
+      - {em: 98.75, x: 0.55, vel: 0.35}
+      - {em: 140.2, x: 0.69, vel: 0.22}
+
+gancho: "ELE DECOROU. ELA *RESPONDEU ASSIM*"
+pergunta: "Qual declaração sua já deu errado?"
+capa: {em: 64.67, texto: "V DE VIBE"}
+zooms:
+  - {em: 80.0, dura: 1.6, escala: 1.12}
+quadro:
+  layout: cheia
+  y_capa: 1300
+  foco:
+    - {em: 0, x: 0.44}
+    - {em: 119, x: 0.40}
+    - {em: 128.5, x: 0.5}
+    - {em: 130.2, x: 0.40}
+    - {em: 133.3, x: 0.47}
+    - {em: 135, x: 0.40}
+
+legenda_revisada: true
+descricao: "Paulo Vieira contou no Podpah: decorou um texto para a esposa em Veneza e um poema do Bukowski. Nenhum saiu como ensaiado."
+hashtags: [podpah, paulovieira, veneza, humor]

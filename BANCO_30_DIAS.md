@@ -89,6 +89,12 @@ Dia 1 em 26/12/2026. As âncoras da grade sem política de cortes confirmada der
 | 1 (extra) | resident-evil-apagado | momento | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723725675512843541 |
 | 1 (extra) | spoiler-metal-gear | momento | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723725999426260276 |
 | 1 (extra) | neblina-silent-hill | frase | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7723727981302123777 |
+| 1 (extra) | flow-oito-mil-capturas | momento | Flow | https://www.tiktok.com/@cortesecreto.br/video/7723772703630478644 |
+| 1 (extra) | casimiro-jogador-tailandia | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7723775711902829830 |
+| 1 (extra) | coringa-leilao-r34 | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7723776617989803265 |
+| 1 (extra) | coringa-neymar-pijama | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7723776790430321926 |
+| 1 (extra) | casimiro-suporte-tecnico | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7723776995951119617 |
+| 1 (extra) | podpah-ponte-dos-suspiros | momento | Podpah | https://www.tiktok.com/@cortesecreto.br/video/7723782896741256449 |
 
 ## Produção e medição
 
