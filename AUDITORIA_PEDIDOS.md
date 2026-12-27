@@ -95,6 +95,10 @@ Como usar:
 | Limite diário de verificações de conteúdo do TikTok (27/12): depois de cerca de 24 envios no dia, a "verificação de conteúdo simples" passou a responder "Você atingiu o limite de verificações para hoje. Tente novamente amanhã." A de música continuou funcionando. | Contar os envios do dia. Passou de 20, avisar o Matheus antes de montar lote novo para o mesmo dia. Ao bater no limite: não publicar, deixar cada vídeo pronto como rascunho (descrição, capa, rótulo de IA, verificação de música) e publicar quando o limite renovar. Publicar sem a verificação de conteúdo só com ordem do Matheus. |
 | Busca do campo de envio do vídeo não achou nada com a frase "Selecionar vídeo" (27/12) | Procurar pelo campo de arquivo do envio de vídeo (tipo `file`). O campo de "Carregar capa" muda de referência de um envio para o outro: buscar de novo em cada vídeo e nunca reaproveitar a referência anterior. |
 | A verificação de conteúdo falhou duas vezes seguidas no mesmo vídeo (27/12, vídeo 21) | Aplicada a regra: rascunho salvo e aviso ao Matheus. Não tentar uma terceira vez no mesmo envio. |
+| Publiquei com a opção "Remix" marcada (27/12, vídeo 30, quem-faz-a-voz), mesmo com a regra acima mandando desmarcar: vi a tela e não agi. Depois de publicado, nem a edição do TikTok Studio nem a página do vídeo no computador mostram essa opção. | Conferir "Remix" no mesmo olhar do rótulo de IA, antes do clique em Publicar. Ela não aparece em todos os envios; quando aparecer, desmarcar. Avisar o Matheus do que ficou. |
+| A guia abriu no outro perfil do Chrome (27/12), e o Matheus corrigiu de novo. Os nomes "Browser 1" e "Browser 2" trocam entre si quando a conexão cai. | Antes de abrir a primeira guia, listar os navegadores e escolher pelo identificador que começa com `95a516af`, nunca pelo nome. Depois, ver na tela a conta `@cortesecreto.br`. |
+| A lista do TikTok Studio às vezes carrega zerada ("Publicações 0", "Rascunhos 0") (27/12) | É falha de carregamento, não perda de vídeo. Recarregar antes de concluir qualquer coisa e antes de clicar. |
+| Só as visualizações das Análises não dão o total do momento (27/12) | As Análises vão até o dia anterior. Para o total de agora, somar vídeo a vídeo na lista de conteúdo, rolando até o fim e conferindo que a quantidade lida bate com o total de publicações. |
 
 ## 3. Roteiro fixo de todo pedido
 
@@ -122,7 +126,7 @@ Como usar:
 - [ ] Conta `@cortesecreto.br` na tela.
 - [ ] Envios do dia contados: perto de 24, a verificação de conteúdo do TikTok para até o dia seguinte.
 - [ ] Arquivo de envio completo (duração e tamanho conferidos).
-- [ ] Descrição lida de volta no campo; capa enviada; rótulo de IA ligado.
+- [ ] Descrição lida de volta no campo; capa enviada; rótulo de IA ligado; "Remix" desmarcado se aparecer.
 - [ ] As duas verificações do TikTok com "Nenhum problema encontrado".
 
 **Depois**
@@ -152,3 +156,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 27/12/2026 | Fila prioritária de GTA VI em execução: registro por vídeo em `GTA_VI_10_CONTEUDOS.md`. Todo vídeo de GTA VI sai com `monetizacao: nenhuma` e a ficha passou a gravar `sem_receita` (`src/pipeline.py`). Entraram 4 achados de conferência e 4 do ambiente (estrutura repetida, crédito em outro alfabeto, rosto errado para o nome, transcrição do conferente; caixa de saída, Remix, demora da verificação, "Conteúdo sob análise"). Primeiro lote baixado sozinho pela regra nova: 54 fotos do Wikimedia Commons (domínio público, CC0 e CC BY), 35 MB, registradas em `fontes/fotos/fotos.json`. |
 | 27/12/2026 | Segundo lote da fila de GTA VI: mais dez vídeos publicados, 20 de 60. Entraram 2 achados de conferência (rosto de anônimo junto de um nome, bloco com imagem de menos) e 2 do ambiente (Publicar é a última ação do lote; verificação do TikTok que falha pede nova tentativa). |
 | 27/12/2026 | Terceiro lote da fila de GTA VI: dez vídeos aprovados, um publicado (21 de 60) e nove em rascunho no TikTok por causa do limite diário de verificações de conteúdo. Entraram 2 achados de conferência (rosto de personagem junto do nome de outra pessoa, três vídeos com a mesma estrutura no lote), 3 do ambiente (limite diário de verificações, busca do campo de envio, verificação que falha duas vezes) e um item no roteiro fixo (contar os envios do dia). Lote baixado sozinho: 19 fotos do Wikimedia Commons (domínio público, CC0 e CC BY), cerca de 9,4 MB, registradas em `fontes/fotos/fotos.json`. |
+| 27/12/2026 | Ordem do Matheus ("Publique agora"): os nove rascunhos de GTA VI foram publicados só com a verificação de música, porque a de conteúdo seguia no limite diário; 30 de 60 no ar. A ordem vale para estes nove; a regra das duas verificações continua para os próximos. Entraram 4 linhas do ambiente (Remix marcado, perfil do Chrome pelo identificador, lista zerada, total de visualizações) e "Remix" no roteiro fixo. |
