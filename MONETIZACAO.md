@@ -51,6 +51,8 @@ Todo vídeo nasce para poder monetizar. O momento do streamer/podcast vira
    idêntica em massa.
 
 > **Exceção que não monetiza:** vídeo com material oficial da Rockstar sai com `monetizacao: nenhuma` e fica fora das Recompensas. Regra completa no `CLAUDE.md`, em "Exceção: material oficial de jogo".
+>
+> **Decisão do Matheus sem autorização do criador** (Coringa, Casimiro, Podpah e Flow): as regras de formato desta lei continuam valendo inteiras. Condições no `CLAUDE.md`.
 
 ## O que sai do projeto (não produzir)
 

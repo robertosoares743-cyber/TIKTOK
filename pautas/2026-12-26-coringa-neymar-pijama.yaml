@@ -1,0 +1,67 @@
+id: 2026-12-26-coringa-neymar-pijama
+entrada: "Pedido do Matheus em 26/12/2026: dois do Coringa, com roteiro (REALIDADE_VISUAL.md)"
+resumo: "Na primeira classe para o Japão, Coringa encontra o Neymar de pijama e abre com ele uma caixa de cartas que dá errado"
+criador: coringa
+formato: momento
+monetizacao: recompensas
+tese: "O plano caro deu errado, e foi isso que deixou o encontro bom"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-08_primeiraclasse.mp4
+    url: https://www.youtube.com/watch?v=4IAy_HwSi9c
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-08
+
+trechos:
+  - inicio: 480
+    narracao: "Coringa subiu para a primeira classe e deu de cara com o Neymar, os dois de pijama igual."
+    imagens:
+      - {em: 480.6, x: 0.3, vel: 0.7}
+      - {em: 502, x: 0.42, vel: 0.6}
+  - {inicio: 65.9, fim: 75.7}
+  - inicio: 40
+    narracao: "Quinze mil para mudar de lugar. Parece muito, só que a passagem cheia custava perto de cem mil reais, como ele mesmo conta. E o melhor da viagem nem estava no preço."
+    imagens:
+      - {em: 44, x: 0.42, vel: 0.7}
+      - {em: 444.2, x: 0.53, vel: 0.7}
+      - {em: 462.4, x: 0.62, vel: 0.7}
+      - {em: 474.2, x: 0.5, vel: 0.7}
+  - {inicio: 512.9, fim: 515.05}
+  - inicio: 530
+    narracao: "O plano era ótimo: uma caixa fechada de cartas do Liverpool, aberta com o Neymar do lado, para render uma hora de vídeo. Olha quanto durou."
+    imagens:
+      - {em: 528.4, x: 0.5, vel: 0.7}
+      - {em: 539, x: 0.55, vel: 0.7}
+      - {em: 490, x: 0.45, vel: 0.7}
+  - {inicio: 543.2, fim: 545.7}
+  - {inicio: 558.5, fim: 563.1}
+  - {inicio: 597.2, fim: 601.6}
+  - {inicio: 610.7, fim: 613.8}
+  - inicio: 632
+    cartela: "BARCA *FURADA*"
+    narracao: "Barca furada, nas palavras deles. A nossa leitura: se a caixa viesse cheia de carta rara, seria só mais um vídeo de caixa. Deu errado, e virou dois caras de pijama rindo do próprio azar. Você trocaria a caixa inteira por essa conversa?"
+    imagens:
+      - {em: 631.5, x: 0.55, vel: 0.7}
+      - {em: 601.6, x: 0.5, vel: 0.6}
+      - {em: 482.4, x: 0.3, vel: 0.6}
+      - {em: 476, x: 0.6, vel: 0.6}
+      - {em: 492, x: 0.4, vel: 0.6}
+
+gancho: "O NEYMAR *NO MESMO* VOO"
+pergunta: "Você trocaria a caixa inteira por essa conversa?"
+capa: {em: 482, texto: "NEYMAR DE PIJAMA"}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 0, x: 0.45}
+    - {em: 512, x: 0.9}
+    - {em: 514.6, x: 0.68}
+    - {em: 543, x: 0.6}
+    - {em: 597, x: 0.42}
+    - {em: 610, x: 0.0}
+    - {em: 612.1, x: 0.5}
+
+legenda_revisada: true
+descricao: "Coringa achou o Neymar na primeira classe, os dois de pijama. A caixa de cartas não ajudou."
+hashtags: [coringa, neymar, japao, viagem]

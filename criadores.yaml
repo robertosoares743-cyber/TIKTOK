@@ -1,15 +1,17 @@
 # Criadores e podcasts monitorados. Quem escolhe os nomes é o Muse, pelo MESTRE.md.
 # tipo: podcast proíbe voz de IA por cima de quem fala; a nossa narração só entra em cartela, que é tela nossa
-# Só "permitida" e "com_condicoes" liberam vídeo, e as duas exigem politica_fonte (link) e verificada_em (data).
+# "permitida" e "com_condicoes" liberam vídeo e exigem politica_fonte (link) e verificada_em (data).
+# "decisao_do_dono" libera sem regra do criador: exige quem decidiu e quando (ordem). Não é autorização do criador.
 criadores:
   coringa:
     nome: Coringa
-    arroba: "@coringa"
+    arroba: "@LOUDCoringa"
     canais: ["https://www.youtube.com/@LOUDCoringa"]
-    politica: nao_verificada
+    politica: decisao_do_dono   # o criador não autorizou por escrito; ordem do Matheus, que assume o risco
+    ordem: {por: "Matheus", em: 2026-12-26}
     politica_fonte: ""
     verificada_em: ""
-    condicoes: "Em 26/12/2026 não achei regra pública de cortes. Pedir por escrito: agencia@loud.gg (contato no canal oficial)"
+    condicoes: "Trechos curtos como prova, com a nossa narração conduzindo e crédito na tela e na descrição. Se pedir remoção, o vídeo sai e o criador volta a ficar bloqueado. Em 26/12/2026 não achei regra pública de cortes. Contato: agencia@loud.gg"
 
   # Candidatos: os dois liberam cortes por escrito. Falta o Muse aprovar os nomes e o Matheus se inscrever.
   jonvlogs:
@@ -80,14 +82,16 @@ criadores:
     regras: {aviso: "vídeo de fã", links: ["https://www.rockstargames.com/VI/media"]}
 
   # Âncoras do BANCO_30_DIAS.md: procurei em 26/12/2026 e não achei regra pública de cortes de nenhuma.
+  # Casimiro, Podpah, Flow e Coringa entraram por decisão do Matheus no mesmo dia.
   casimiro:
     nome: Casimiro / CazéTV
-    arroba: "@CazeTV"
+    arroba: "@CasimiroMiguel"
     canais: ["https://www.youtube.com/@CazeTV", "https://www.youtube.com/@CasimiroMiguel"]
-    politica: nao_verificada
+    politica: decisao_do_dono   # o criador não autorizou por escrito; ordem do Matheus, que assume o risco
+    ordem: {por: "Matheus", em: 2026-12-26}
     politica_fonte: ""
     verificada_em: ""
-    condicoes: "Tem canais de cortes próprios. Nunca usar imagem de transmissão esportiva"
+    condicoes: "Trechos curtos como prova, com a nossa narração conduzindo e crédito na tela e na descrição. Se pedir remoção, o vídeo sai e o criador volta a ficar bloqueado. Em 26/12/2026 não achei regra pública; ele tem canal de cortes oficial. Nunca usar imagem de transmissão esportiva nem vídeo de terceiro que ele esteja assistindo. Contato: casimiro@livemode.net"
   pobretion:
     nome: Pobretion
     arroba: "@pobretin"
@@ -110,16 +114,18 @@ criadores:
     tipo: podcast
     arroba: "@podpah"
     canais: ["https://www.youtube.com/@podpah"]
-    politica: nao_verificada
-    politica_fonte: ""
-    verificada_em: ""
-    condicoes: "Um blog cita campeonato na Real Oficial; não confirmado na fonte"
+    politica: decisao_do_dono   # o criador não autorizou por escrito; ordem do Matheus, que assume o risco
+    ordem: {por: "Matheus", em: 2026-12-26}
+    politica_fonte: "https://realoficial.com.br/c/campeonato-podpah3-y50820"
+    verificada_em: 2026-12-26
+    condicoes: "Trechos curtos como prova, com a nossa narração conduzindo e crédito na tela e na descrição. Se pedir remoção, o vídeo sai e o criador volta a ficar bloqueado. Há campeonato aberto de cortes do Podpah na Real Oficial até 31/12/2026, só com conteúdo de 2026 e marca d'água alheia proibida; a página convida a fazer cortes, mas não traz autorização expressa e não estamos inscritos"
   flow:
     nome: Flow
     tipo: podcast
     arroba: "@FlowPodcast"
     canais: ["https://www.youtube.com/@FlowPodcast"]
-    politica: nao_verificada
+    politica: decisao_do_dono   # o criador não autorizou por escrito; ordem do Matheus, que assume o risco
+    ordem: {por: "Matheus", em: 2026-12-26}
     politica_fonte: ""
     verificada_em: ""
-    condicoes: "Falou de regras para canais de cortes em episódio de 2021; sem página oficial atual. Contato: comercial@grupoflow.media"
+    condicoes: "Trechos curtos como prova, com a nossa narração conduzindo e crédito na tela e na descrição. Se pedir remoção, o vídeo sai e o criador volta a ficar bloqueado. Falou de regras para canais de cortes em 2021; sem página oficial atual. Contato: comercial@grupoflow.media"

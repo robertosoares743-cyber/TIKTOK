@@ -1,0 +1,128 @@
+# Auditoria de pedidos e erros (base de todo pedido)
+
+Feita em 26/12/2026 a pedido do Matheus, sobre toda a sessão do dia 1 do
+`@cortesecreto.br`. Vale como **base de todo pedido**: é lida no início de toda
+sessão, junto com o `MESTRE.md`, e consultada antes de qualquer entrega.
+
+Como usar:
+
+1. Pedido novo é conferido contra as **ordens vigentes** (parte 1). Se bater de
+   frente com uma delas, vale a mais nova, e a mudança é registrada aqui.
+2. Antes de entregar, passar pela **lista de erros** (parte 2) e pelo
+   **roteiro fixo** (parte 3).
+3. Correção nova do Matheus ou erro novo meu entra aqui no mesmo dia. Nada é
+   apagado: o que deixar de valer fica marcado como revogado, com data.
+
+## 1. Ordens vigentes do Matheus
+
+| Tema | Ordem, nas palavras dele | Na prática | Onde está travado |
+|---|---|---|---|
+| Quem manda na pauta | "As entradas são do Muse, ele que vai te passar os temas e forma de video"; "siga a risca"; "Muse esta constantemente atualizando regras no github, fique de olho" | `git fetch` antes de cada etapa, não só no começo. O que o Muse publicar entra e corrige o que já existe. | `CLAUDE.md` (ponte com o Mestre), memória |
+| Base de forma | "Utilize como base a forma ensinada no repositório youtube, porem, respeitando as ideias do muse"; "Utilize a mesma [voz] que o repositório youtube usa" | Mesma voz e mesmo cuidado do projeto YouTube; o conteúdo dos dois nunca se mistura. | `CLAUDE.md`, `EDICAO.md` |
+| Conta e navegador | "Voce deve abrir claude in chrome no perfil Matheus Senff"; depois: "O nome é cortesecreto.br e nao mais matheus senff" | Claude in Chrome no perfil logado em `@cortesecreto.br`. Conferir a conta na tela antes de agir. Aprovação registrada como `--por "cortesecreto.br"`. | memória |
+| Monetização | "vamos fazer tudo dentro da lei de monetização, corrija caso algo nao esteja nessa regra"; "precisa entrar na regra pra um dia conseguir monetizar" | 61 a 120 s, condução nossa em pelo menos 40%, trecho de terceiro curto e como prova, rótulo de IA ligado, as duas verificações do TikTok antes de publicar. | `MONETIZACAO.md`, `src/gates.py` |
+| Podcast | "PODCAST NAO DEVE TER VOZ DA IA EM CIMA"; "Inclua voz da IA antes do video, uma intro rapida" | A voz sintética só entra entre os trechos e sobre imagem em que ninguém está falando: quem ouve, plano aberto ou foto do assunto. Toda narração de podcast leva cartela. | `gates` (condução "tela"), testes |
+| Idioma | "tudo sempre em portugues, publico é PT BR" | Narração, legenda, capa, descrição e hashtags em português do Brasil. Só nome próprio fica em outra língua. | `CLAUDE.md`, `gates` |
+| Imagem | "Todo e qualquer tipo de conteudo [...] deve ter imagem real" | Imagem real do começo ao fim, trocando em até 4,5 s. Arte criada só por cima da imagem real. | `CLAUDE.md`, `gates.imagem_real` |
+| Roteiro | "conteudo de cada um deve ser estourado, algo com roteiro" | Momento real nos 2 primeiros segundos; contexto rápido, trecho, nossa leitura, consequência, pergunta ligada à cena. | `REALIDADE_VISUAL.md` |
+| Postagem | "Faça postagem sozinho"; "Pode postar tudo conforme fique pronto"; "Siga a regra do github e poste a quantidade diária"; "Mantenha no ar" | Passou nas travas e eu vi o vídeo: publico sem perguntar. Não despublico nada sem ordem. | memória, `BANCO_30_DIAS.md` |
+| Descrição | "A descrição voce incluiu no canal e não no video, corrija"; "Tire da bio e inclua uma descrição generica porem clean" | Texto do vídeo vai no campo Descrição do envio. A bio do perfil é genérica e só muda a pedido. | esta auditoria |
+| Repositórios | "Toda e qualquer alteração deve ser atualizada em ambos os repositórios"; "repasse as atualizações do muse [...] para o outro repositório" | Cada commit vai para `origin` e `roberto`. No início da sessão, `git push roberto origin/main:main`. Nunca `--force`. | `CLAUDE.md` |
+| GTA VI | "utilize a mesma ideia da sessão youtube que pegou cenas reais disponibilizadas pela propria rockstar" | Só material oficial baixável, no máximo metade do vídeo, sem som do jogo, e o vídeo nunca monetiza. | `CLAUDE.md`, `gates.oficial` |
+| Criadores | "Quero outro criador"; "Ta liberado, pode criar dois do coringa, 2 do casimiro, 1 do podpah e um do flow"; "É decisão minha" | Coringa, Casimiro, Podpah e Flow entram por decisão dele, sem autorização escrita deles. Qualquer outro nome sem política pública: perguntar antes. | `criadores.yaml` (`decisao_do_dono`) |
+| Downloads | "Pode baixar" (quatro vezes, uma para cada lote) | Cada lote novo de download pede o ok dele, com nome, origem e tamanho. O ok de um lote não vale para o seguinte. | esta auditoria |
+| Esta auditoria | "Faça uma auditoria completa nos erros e pedidos que fiz, suba tudo no github e aqui de forma que voce utilize isso como base para todo pedido" | Este arquivo, citado no `CLAUDE.md` e na memória. | `CLAUDE.md`, memória |
+
+## 2. Erros da sessão e a regra que evita cada um
+
+### Corrigidos pelo Matheus (os mais graves: ele precisou repetir ou corrigir)
+
+| Erro | O que aconteceu | Regra |
+|---|---|---|
+| Perfil errado no Chrome | Abri o navegador fora do perfil dele; ele corrigiu duas vezes, a segunda com imagem. | Antes da primeira ação no navegador, conferir na tela que a conta é `@cortesecreto.br`. Se não for, parar e avisar. |
+| Descrição no lugar errado | Pus o texto do vídeo na bio do canal. | Texto de vídeo só no campo Descrição do envio. Ler o campo de volta depois de digitar. Perfil da conta só muda com pedido explícito. |
+| Voz de IA sobre quem fala | Montei podcast com a narração por cima do convidado. | Virou trava: em podcast a narração só corre sobre imagem sem fala. O vídeo errado não foi postado. |
+| Nome antigo | Continuei usando "Matheus Senff" depois da troca. | Nome e conta valem a última ordem: `cortesecreto.br`. |
+| Regra nova sem eu ver | Ele avisou mais de uma vez que o Muse tinha publicado. | `git fetch` antes de cada etapa e sempre que ele citar o GitHub. |
+
+### Achados por mim na conferência (antes de publicar)
+
+| Erro | O que aconteceu | Regra |
+|---|---|---|
+| Crédito errado | A ficha dizia `@CazeTV` e `@coringa`; os vídeos são de `@CasimiroMiguel` e `@LOUDCoringa`. | O crédito é o canal de onde o vídeo saiu. Conferir pela URL da fonte, não pelo nome do criador. |
+| Fato errado no roteiro | Escrevi que era "o último carro"; ele tinha dito que iria "até trinta no máximo". | Cada afirmação da narração é conferida na transcrição do original antes de montar. O que foi deduzido fica marcado como dedução. |
+| Arquivo enviado pela metade | Subi o vídeo antes de a compressão terminar (8,7 de 9,7 MB). O TikTok mostrou duração zero. | Só enviar depois que o comando terminou. Conferir duração e tamanho do arquivo final antes do envio. |
+| Comando morto pelo limite de tempo | Um limite curto matou um download que estava descendo bem e uma compressão. | Tarefa longa roda em segundo plano, sem limite curto. Esperar o aviso de término da tarefa certa. |
+| Aviso de outra tarefa | Tomei o fim de uma tarefa pelo fim de outra. | Conferir o identificador da tarefa e o arquivo de saída antes de seguir. |
+| Abertura escura | A cartela escureceu o rosto no primeiro segundo. | Vídeo de live não leva cartela na primeira narração. |
+| Enquadramento | Rosto cortado, plano sem ninguém, trecho quase preto, imagem borrada de transição. | Ver a tira de quadros do vídeo inteiro e a capa antes de aprovar. Medir a posição do rosto no quadro original, não no olho. |
+| Capa fraca | Rosto virado ou cortado, texto vago, capa com 5 palavras. | Capa com rosto de frente, até 4 palavras, vista em tamanho pequeno. |
+| Imagem parada | Uma imagem ficou 4,6 s e a trava reprovou. | Contar as imagens de cada narração: uma a cada 3 ou 4 s. |
+| Legenda | Ajuste automático trocou palavras vizinhas; nomes e gírias vieram errados. | Legenda revisada palavra a palavra contra o som. Correção por tempo exato, nunca por aproximação. |
+| Palavrão no original | Havia palavrão em quatro dos originais. | Cortar fora do trecho e ouvir o vídeo final por transcrição antes de aprovar. |
+| Vídeo de terceiro dentro da live | O streamer assistia a uma gravação de outra pessoa. | Só a reação dele entra. Vídeo de terceiro e transmissão esportiva ficam fora. |
+| Defeitos do editor | Número do item anterior na cartela seguinte; fonte acabando antes da narração; selo errando um quadro; faixas cinza; aviso na tela errada. | Todo defeito achado vira correção no editor com teste, não remendo no vídeo. |
+| Fotos reprovadas | `kratos.jpg` e `gta4-06.jpg` não serviram. | Não usar as duas. Foto só com licença livre e crédito. |
+
+### Do ambiente (não são erro de conteúdo, mas custaram tempo)
+
+| Situação | Regra |
+|---|---|
+| Computador a 100% por outra sessão (projeto YouTube) | Não mexer nos processos da outra sessão. Montagens em fila, navegador com poucas abas. |
+| Página do TikTok travada, digitação interrompida no meio | Digitar a descrição em partes e ler o campo de volta. Página travada: fechar e abrir outra, nunca repetir clique às cegas. |
+| Aba fora do grupo da sessão | Pedir a lista de abas de novo antes de agir. |
+| YouTube pediu verificação de robô; Wikimedia e GitHub pediram para ir devagar | Nunca contornar com login, cookie ou resolução de verificação. Pausa longa e nova tentativa; se não der, avisar que ficou pendente. |
+| API do GitHub respondeu 404 no repositório | Usar o `git` local, que tem o acesso. |
+| Pedido de PR abre formulário para ele confirmar | PR só existe depois que ele confirma. Não dizer que foi criado antes disso. |
+| Testes de vídeo não cabiam no tempo com o computador carregado | Rodar os testes lentos separados e em paralelo, em segundo plano. Nunca pular. |
+
+## 3. Roteiro fixo de todo pedido
+
+**Antes de começar**
+
+- [ ] `git fetch origin`; se houver novidade, `git pull` e `git push roberto origin/main:main`.
+- [ ] Ler `MESTRE.md` (itens `novo`, `pendente`, `executar`) e esta auditoria.
+- [ ] Conferir o pedido contra as ordens vigentes. Dúvida sobre direito de uso: perguntar.
+
+**Antes de montar**
+
+- [ ] Criador liberado em `criadores.yaml`; crédito igual ao canal da fonte.
+- [ ] Cada frase da narração conferida no original; fato externo com fonte na pauta.
+- [ ] Trechos sem palavrão, sem vídeo de terceiro, sem transmissão esportiva.
+- [ ] Legenda revisada; `conferir` passou.
+
+**Antes de aprovar**
+
+- [ ] Tira de quadros do vídeo inteiro e capa vistas.
+- [ ] Som do vídeo final ouvido por transcrição.
+- [ ] Assinatura diferente da do último aprovado.
+
+**Antes de publicar**
+
+- [ ] Conta `@cortesecreto.br` na tela.
+- [ ] Arquivo de envio completo (duração e tamanho conferidos).
+- [ ] Descrição lida de volta no campo; capa enviada; rótulo de IA ligado.
+- [ ] As duas verificações do TikTok com "Nenhum problema encontrado".
+
+**Depois**
+
+- [ ] Link conferido como "Todos"; abas fechadas.
+- [ ] `MESTRE.md` e `BANCO_30_DIAS.md` atualizados, sem apagar nada.
+- [ ] Testes rodados; commit; `git push origin <ramo>` e `git push roberto <ramo>`.
+
+## 4. O que sempre pede o ok do Matheus
+
+- Baixar arquivo novo (dizer nome, origem e tamanho).
+- Usar criador que não esteja liberado, ou foto sem licença clara.
+- Mudar perfil, bio ou configuração da conta.
+- Apagar ou despublicar vídeo.
+- Qualquer coisa que as regras do Muse e uma ordem dele deixem em conflito.
+
+Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
+`--force`, pôr segredo no Git.
+
+## 5. Registro de mudanças
+
+| Data | Mudança |
+|---|---|
+| 26/12/2026 | Primeira versão, sobre o dia 1 (17 vídeos publicados). |

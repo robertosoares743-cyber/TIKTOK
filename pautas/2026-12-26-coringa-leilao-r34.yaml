@@ -1,0 +1,75 @@
+id: 2026-12-26-coringa-leilao-r34
+entrada: "Pedido do Matheus em 26/12/2026: dois do Coringa, com roteiro (REALIDADE_VISUAL.md)"
+resumo: "Coringa perde um leilão atrás do outro no Japão e disputa lance a lance um R34"
+criador: coringa
+formato: momento
+monetizacao: recompensas
+tese: "Leilão vende o medo de perder; o que segura é o limite marcado antes"
+fato_fonte: "https://www.gtrusablog.com/2010/02/nissan-skyline-gt-r-r34-production.html"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-11_r34.mp4
+    url: https://www.youtube.com/watch?v=Sm35aBnjiTY
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-11
+
+trechos:
+  - inicio: 386
+    narracao: "Essa é a cara do Coringa depois de perder um leilão atrás do outro e, desta vez, não largar."
+    imagens:
+      - {em: 387.6, x: 0.55, vel: 0.8}
+      - {em: 319, x: 0.12, vel: 0.8}
+  - {inicio: 145.6, fim: 156.7}
+  - inicio: 660
+    narracao: "O carro é o Nissan Skyline R34, ídolo de filme e de jogo de corrida. Saíram menos de doze mil GT-R desse modelo, e o último é de dois mil e dois. Por isso cada lance dói."
+    imagens:
+      - {em: 699, x: 0.3, vel: 0.5}
+      - {em: 668.5, x: 0.8, vel: 0.7}
+      - {em: 671.2, x: 0.95, vel: 0.7}
+      - {em: 666.2, x: 0.9, vel: 0.7}
+  - {inicio: 316.0, fim: 335.5}
+  - inicio: 341
+    narracao: "Repare no que mudou: a briga já não é pelo preço, é contra o outro comprador. O leilão não vende só o carro. Vende o medo de perder."
+    imagens:
+      - {em: 321.3, x: 0.14, zoom: 1.0, vel: 0.7}
+      - {em: 337.4, x: 0.0, vel: 0.7}
+      - {em: 351.6, x: 0.62, vel: 0.7}
+  - {inicio: 348.7, fim: 354.6}
+  - {inicio: 698.2, fim: 701.0}
+  - inicio: 676
+    narracao: "Levou por cerca de vinte e cinco milhões de ienes, fora as taxas. E tem um detalhe: antes da disputa, ele tinha dito que iria até trinta, no máximo. A nossa leitura: sonho caro só cabe com limite marcado antes. Você teria largado nos vinte e cinco?"
+    imagens:
+      - {em: 355.4, x: 0.57, vel: 0.6}
+      - {em: 389.5, x: 0.45, vel: 0.7}
+      - {em: 688.6, x: 0.35, vel: 0.7}
+      - {em: 672, x: 0.35, vel: 0.7}
+      - {em: 700.6, x: 0.3, vel: 0.3}
+
+gancho: "ELE *NÃO LARGOU* O R34"
+pergunta: "Você teria largado nos vinte e cinco?"
+capa: {em: 389.4, texto: "NÃO LARGOU"}
+zooms:
+  - {em: 327.3, dura: 3, escala: 1.15}
+quadro:
+  layout: cheia
+  foco:
+    - {em: 0, x: 0.62}
+    - {em: 150.3, x: 0.68}
+    - {em: 151.3, x: 0.55}
+    - {em: 152.8, x: 0.47}
+    - {em: 154.3, x: 0.52}
+    - {em: 155.2, x: 0.62}
+    - {em: 316, x: 0.13}
+    - {em: 326.3, x: 0.0}
+    - {em: 348, x: 0.2}
+    - {em: 349.6, x: 0.48}
+    - {em: 351.4, x: 0.58}
+    - {em: 353.2, x: 0.75}
+    - {em: 354.3, x: 0.5}
+    - {em: 698, x: 0.9}
+    - {em: 698.8, x: 0.3}
+
+legenda_revisada: true
+descricao: "Coringa perdia um leilão atrás do outro no Japão. Aí veio um R34, e a disputa foi lance a lance."
+hashtags: [coringa, r34, nissan, carros]

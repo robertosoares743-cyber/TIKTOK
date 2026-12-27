@@ -170,3 +170,10 @@ def test_tecnico(proj):
 def test_id_invalido(proj):
     with pytest.raises(ErroModulo):
         proj.pauta("../fora")
+
+
+def test_decisao_do_dono_exige_quem_e_quando():
+    c = {**CRIADOR, "politica": "decisao_do_dono", "politica_fonte": "", "condicoes": "trecho curto e crédito"}
+    assert tem(gates.politica("teste", c), "quem decidiu")
+    assert gates.politica("teste", {**c, "ordem": {"por": "Matheus", "em": "2026-12-26"}}) == []
+    assert tem(gates.politica("teste", {**c, "ordem": {"por": "Matheus", "em": "2026-12-26"}, "arroba": ""}), "crédito")

@@ -1,0 +1,73 @@
+id: 2026-12-26-casimiro-jogador-tailandia
+entrada: "Pedido do Matheus em 26/12/2026: dois do Casimiro, com roteiro (REALIDADE_VISUAL.md)"
+resumo: "Um jogador da terceira divisão da Tailândia fala no chat, o Casimiro duvida e pede prova, e o jogador entrega"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "Casimiro transforma um comentário em missão, e é isso que prende a live"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 57.3
+    narracao: "Um jogador da terceira divisão da Tailândia apareceu no chat do Casimiro pedindo boa sorte. A resposta foi esta."
+    imagens:
+      - {em: 57.3, x: 0.5, vel: 0.7}
+      - {em: 42.5, x: 0.52, vel: 0.8}
+  - {inicio: 45.0, fim: 57.1}
+  - inicio: 303
+    narracao: "O nome dele é Aroldinho, atacante brasileiro. Lá eram nove da manhã, e ele estava indo para um amistoso. Só que o Casimiro não quis saber de conversa: quis prova."
+    imagens:
+      - {em: 303.6, x: 0.55, vel: 0.7}
+      - {em: 60.2, x: 0.5, vel: 0.7}
+      - {em: 87.8, x: 0.52, vel: 0.7}
+  - {inicio: 83.55, fim: 94.1}
+  - inicio: 306
+    narracao: "Repare no truque. Outro streamer leria a mensagem e seguiria a vida. Ele fez do comentário uma missão, e a live inteira ficou esperando. Até que..."
+    imagens:
+      - {em: 77.3, x: 0.76, vel: 0.7}
+      - {em: 72.2, x: 0.78, vel: 0.7}
+      - {em: 91.3, x: 0.52, vel: 0.7}
+  - {inicio: 615.0, fim: 616.3}
+  - inicio: 622
+    narracao: "Ele gravou a caminho do jogo, mandou abraço e confirmou: é da terceirinha mesmo."
+    imagens:
+      - {em: 621, x: 0.86, zoom: 1.3, vel: 0.8}
+      - {em: 661.9, x: 0.5, vel: 0.4}
+  - {inicio: 666.0, fim: 668.5}
+  - inicio: 200
+    narracao: "Era verdade desde o começo. A nossa leitura: quem duvida brincando dá ao outro a chance de brilhar, e o Aroldinho ganhou uma torcida que nem conhece. Você teria coragem de gravar o vídeo?"
+    imagens:
+      - {em: 249, x: 0.72, vel: 0.7}
+      - {em: 192.6, x: 0.72, vel: 0.7}
+      - {em: 281.8, x: 0.8, vel: 0.7}
+      - {em: 57.6, x: 0.5, vel: 0.6}
+
+gancho: "ELE *DUVIDOU* DO JOGADOR"
+pergunta: "Você teria coragem de gravar o vídeo?"
+capa: {em: 43.6, texto: "É MENTIRA?"}
+zooms:
+  - {em: 92.6, dura: 1.6, escala: 1.15}
+quadro:
+  layout: cheia
+  y_capa: 1300
+  foco:
+    - {em: 0, x: 0.52}
+    - {em: 46.2, x: 0.68}
+    - {em: 57.2, x: 0.5}
+    - {em: 77, x: 0.76}
+    - {em: 85.0, x: 0.52}
+    - {em: 611, x: 0.64}
+    - {em: 613.2, x: 0.45}
+    - {em: 614.3, x: 0.88}
+    - {em: 661, x: 0.5}
+    - {em: 664.4, x: 0.78}
+
+legenda_revisada: true
+descricao: "Um jogador da terceira divisão da Tailândia falou no chat. Casimiro pediu prova, e a prova chegou."
+hashtags: [casimiro, futebol, tailandia, live]

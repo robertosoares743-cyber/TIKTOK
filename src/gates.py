@@ -4,6 +4,7 @@ from datetime import date
 from urllib.parse import urlparse
 
 LIBERADAS = ("permitida", "com_condicoes")
+ORDEM = "decisao_do_dono"  # o criador não publicou regra; o dono do canal decidiu usar e assume o risco
 OFICIAL = "material oficial"  # imagem que a própria empresa oferece para baixar
 ISCA = r"n[ãa]o vai acreditar|\bchocante\b|\burgente\b|vai mudar tudo|\bbomba\b"
 CRIME = r"\b(fraud\w+|corrup\w+|crimin\w+|golp(?:e|ista)s?|roub(?:o|ou|ar|ada)s?|estelionat\w+|ass[ée]di\w+|agress\w+|agredi\w+|preso|presa)\b"
@@ -32,6 +33,15 @@ def politica(nome, criador):
     p, erros = criador.get("politica"), []
     if p == "proibida":
         return [f"{criador['nome']} proíbe cortes"]
+    if p == ORDEM:
+        o = criador.get("ordem") or {}
+        if not o.get("por") or not o.get("em"):
+            erros.append(f"{criador['nome']}: a decisão do dono precisa dizer quem decidiu e quando (ordem: por, em)")
+        if not criador.get("condicoes"):
+            erros.append(f"política de {criador['nome']} tem condições, mas elas não estão escritas")
+        if not criador.get("arroba"):
+            erros.append(f"{criador['nome']} sem o @ que vai no crédito")
+        return erros
     if p not in LIBERADAS:
         return [f"política de cortes de {criador['nome']} ainda não foi confirmada"]
     if not _host(criador.get("politica_fonte")) or not criador.get("verificada_em"):

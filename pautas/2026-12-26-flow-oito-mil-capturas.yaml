@@ -1,0 +1,67 @@
+id: 2026-12-26-flow-oito-mil-capturas
+entrada: "Pedido do Matheus em 26/12/2026: um do Flow, com roteiro (REALIDADE_VISUAL.md)"
+resumo: "El Gato mandou a inteligência artificial trabalhar a madrugada inteira e ganhou oito mil capturas de tela"
+criador: flow
+formato: momento
+monetizacao: recompensas
+tese: "A máquina não desobedeceu: obedeceu demais a uma ordem sem limite"
+fato_fonte: "https://getsharex.com/"
+
+fontes:   # só o trecho usado foi baixado do episódio
+  - arquivo: fontes/flow_2026-12-17_685_trecho.mp4
+    url: https://www.youtube.com/watch?v=WP17hSiUC3M
+    canal: https://www.youtube.com/@FlowPodcast
+    plataforma: YouTube
+    publicado_em: 2026-12-17
+
+trechos:
+  - inicio: 252
+    cartela: "OITO *MIL*"
+    narracao: "Ele deixou a inteligência artificial trabalhando de madrugada. Ela fez oito mil capturas de tela."
+    imagens:
+      - {em: 134.2, x: 0.95, vel: 0.7}
+      - {em: 252.8, x: 0.42, vel: 0.6}
+  - {inicio: 163.8, fim: 179.0}
+  - inicio: 12
+    cartela: "O PEDIDO *ESQUECIDO*"
+    narracao: "Quem conta é o El Gato, no Flow. Ele está criando um jogo com ajuda da IA. Dias antes, pediu da boca para fora uma imagem do mapa inteiro. Mandou desligar, mas a ferramenta ficou lá."
+    imagens:
+      - {em: 13, x: 0.95, vel: 0.7}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {em: 94, x: 0.2, vel: 0.7}
+      - {em: 182.6, x: 0.45, vel: 0.4}
+  - {inicio: 194.6, fim: 200.9}
+  - {inicio: 201.1, fim: 217.1}
+  - inicio: 92
+    cartela: "NÃO ERA *VÍRUS*"
+    narracao: "Não era vírus. O ShareX é um programa gratuito de captura de tela, e quem instalou foi a própria IA. O problema estava na ordem."
+    imagens:
+      - {em: 251.8, x: 0.42, vel: 0.5}
+      - {em: 137, x: 0.2, vel: 0.7}
+      - {em: 102.4, x: 0.95, vel: 0.7}
+  - {inicio: 224.1, fim: 237.1}
+  - inicio: 134
+    cartela: "OBEDECEU *DEMAIS*"
+    narracao: "A nossa leitura: a máquina não desobedeceu. Obedeceu demais. Ordem sem limite é cheque em branco. Antes de dormir, diga o que fazer, quando parar e quando perguntar. Você deixaria uma IA trabalhando sozinha a noite toda?"
+    imagens:
+      - {em: 100, x: 0.95, vel: 0.7}
+      - {em: 255.8, x: 0.5, vel: 0.5}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {em: 141.5, x: 0.95, vel: 0.7}
+
+gancho: "A IA *NÃO PAROU* A NOITE TODA"
+pergunta: "Você deixaria uma IA trabalhando sozinha a noite toda?"
+capa: {em: 211.6, texto: "8 MIL CAPTURAS"}
+zooms:
+  - {em: 211.3, dura: 2.5, escala: 1.15}
+quadro:
+  layout: cheia
+  y_capa: 1300
+  foco:
+    - {em: 0, x: 0.5}
+    - {em: 200.4, x: 0.55}
+    - {em: 201.6, x: 0.5}
+
+legenda_revisada: true
+descricao: "El Gato contou no Flow: mandou a IA trabalhar de madrugada e ela fez oito mil capturas de tela."
+hashtags: [flowpodcast, inteligenciaartificial, jogos, elgato]

@@ -15,6 +15,14 @@ Protocolo obrigatório no início de **toda** sessão do Claude Code neste proje
 5. Ao concluir, atualize o status no `MESTRE.md` para `feito`, com data, o que foi feito e o commit/PR. Se travar, marque `bloqueado` dizendo exatamente o que falta.
 6. Nunca apague entradas do `MESTRE.md`. O Mestre lê os status para saber o que já foi feito sem o Matheus repetir.
 
+## Auditoria de pedidos e erros — LEIA EM TODA SESSÃO
+
+Ordem do Matheus em 26/12/2026: o `AUDITORIA_PEDIDOS.md` é a **base de todo pedido**. Ele reúne as ordens vigentes dele, cada erro já cometido com a regra que o evita, o roteiro fixo de conferência e o que sempre pede o ok dele.
+
+1. Leia o arquivo inteiro no início da sessão, logo depois do `MESTRE.md`.
+2. Confira cada pedido novo contra as ordens vigentes e siga o roteiro fixo antes de montar, aprovar e publicar.
+3. Correção nova do Matheus ou erro novo entra no arquivo no mesmo dia, com a regra que evita repetir. Nada é apagado.
+
 ## Dois repositórios, sempre iguais
 
 Ordem do Matheus em 26/12/2026: toda alteração vai para os **dois** repositórios.
@@ -58,6 +66,14 @@ Ordem do Matheus em 26/12/2026: vídeo de GTA VI usa as cenas reais que a própr
 - Trechos curtos, sem o som do jogo, com a origem na tela e no máximo metade do vídeo. O resto é foto real de licença livre. A voz e a leitura são nossas.
 - Nada da história ou do final, vazamento, trapaça ou mod. Rótulo do que é jogo e do que é vida real quando houver comparação.
 - As travas estão em `gates.oficial`, `gates.pagamento` e `gates.imagem_real`. Se a Rockstar pedir a remoção, o vídeo sai.
+
+### Exceção: Coringa, Casimiro, Podpah e Flow
+
+Decisão do Matheus em 26/12/2026: usar estes quatro **sem autorização escrita deles**. Não achei regra pública de cortes de nenhum; o risco de remoção ou aviso no TikTok é da conta e ele assumiu.
+
+- Em `criadores.yaml` eles ficam com `politica: decisao_do_dono` e `ordem: {por, em}`. Isso **não** é autorização do criador, e só o Matheus pode pôr outro nome nesse estado.
+- Trecho curto como prova, com a nossa condução e crédito na tela e na descrição. Nada de transmissão esportiva nem vídeo de terceiro que eles estejam assistindo.
+- Se um deles pedir remoção, o vídeo sai, ele volta a ficar bloqueado e isso é registrado aqui.
 
 ## Auditoria de vídeos estourados (referência de forma)
 

@@ -1,0 +1,66 @@
+id: 2026-12-26-casimiro-suporte-tecnico
+entrada: "Pedido do Matheus em 26/12/2026: dois do Casimiro, com roteiro (REALIDADE_VISUAL.md)"
+resumo: "Casimiro tenta colocar o Chico Moedas numa chamada e vira suporte técnico ao vivo"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "A graça é a paciência do Casimiro acabando em tempo real, não a falta de jeito do Chico"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 236
+    narracao: "Isto é um homem que só queria fazer uma chamada de vídeo com o Chico Moedas."
+    imagens:
+      - {em: 237.4, x: 0.97, vel: 0.7}
+      - {em: 265.2, x: 0.5, vel: 0.6}
+  - {inicio: 194.0, fim: 203.7}
+  - inicio: 177
+    narracao: "Pausa para o defeito. A live chega ao público com alguns segundos de atraso. O Chico estava ouvindo o Casimiro pela live, então cada resposta vinha atrasada. Resolvido o som, veio a luz."
+    imagens:
+      - {em: 178.5, x: 0.72, vel: 0.7}
+      - {em: 197.6, x: 0.7, vel: 0.7}
+      - {em: 209.5, x: 0.72, vel: 0.7}
+      - {em: 212.2, x: 0.76, vel: 0.7}
+  - {inicio: 215.1, fim: 226.4}
+  - {inicio: 227.82, fim: 229.8}
+  - inicio: 230
+    narracao: "Quem já ajudou parente pelo telefone conhece: você resolve um problema e nasce outro no lugar."
+    imagens:
+      - {em: 238.6, x: 1.0, vel: 0.7}
+      - {em: 244.8, x: 0.74, vel: 0.7}
+  - {inicio: 247.5, fim: 256.6}
+  - {inicio: 265.8, fim: 269.6}
+  - inicio: 280
+    narracao: "A nossa leitura: a graça aqui não é a falta de jeito do Chico. É ver a paciência do Casimiro acabar em tempo real, e isso ninguém consegue ensaiar. Na sua turma, quem é a pessoa que cria a luz?"
+    imagens:
+      - {em: 265.4, x: 0.5, vel: 0.6}
+      - {em: 283.2, x: 0.8, vel: 0.7}
+      - {em: 286.2, x: 0.8, vel: 0.7}
+      - {em: 224.5, x: 0.68, vel: 0.7}
+
+gancho: "O CHICO *CRIOU A LUZ*"
+pergunta: "Na sua turma, quem é a pessoa que cria a luz?"
+capa: {em: 267.6, texto: "SUPORTE TÉCNICO"}
+zooms:
+  - {em: 224.0, dura: 2.6, escala: 1.15}
+quadro:
+  layout: cheia
+  y_capa: 1300
+  foco:
+    - {em: 0, x: 0.7}
+    - {em: 188.6, x: 0.72}
+    - {em: 196.5, x: 0.7}
+    - {em: 213.6, x: 0.68}
+    - {em: 231.5, x: 0.74}
+    - {em: 265, x: 0.53}
+    - {em: 267.5, x: 0.44}
+
+legenda_revisada: true
+descricao: "Casimiro só queria chamar o Chico Moedas para a live. Virou suporte técnico ao vivo."
+hashtags: [casimiro, chicomoedas, live, humor]
