@@ -1,0 +1,74 @@
+id: 2026-12-27-gta-6-escada-da-estimativa
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 6 (top com tese)"
+resumo: "A mesma empresa estimou as vendas do GTA VI cinco vezes em três semanas, de 44,9 a 61,4 milhões; o oficial continua em 32,5"
+criador: rockstar
+formato: top
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Estimativa boa é útil, mas não é placar"
+fato_fonte: "https://finance.yahoo.com/media-advertising/articles/third-party-estimate-puts-gta-191949740.html"
+criterio: "três datas em ordem"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0986.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1111.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "A CONTA *SUBIU*"
+    narracao: "Quarenta e quatro vírgula nove. Cinquenta e três. Cinquenta e sete. Sessenta. Sessenta e um vírgula quatro. É a mesma empresa estimando as vendas do GTA seis, em milhões, cinco vezes em três semanas. Vamos por três datas, em ordem."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/registradora.jpg, x: 0.5, autor: "Dean Hochman", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg"}
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "*44,9* MILHÕES"
+    rotulo: "23 DE NOVEMBRO"
+    narracao: "Vinte e três de novembro: a Alinea Analytics estima quarenta e quatro vírgula nove milhões de cópias, quatro dias depois do lançamento. Guarde esse nome. Ela não é a Take-Two, é uma empresa de análise que calcula de fora."
+    imagens:
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.5, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+  - inicio: 0.3
+    cartela: "*57* MILHÕES"
+    rotulo: "1º DE DEZEMBRO"
+    narracao: "Primeiro de dezembro: a mesma Alinea já fala em cinquenta e sete milhões. Outra empresa, a GameDiscoverCo, estimava cinquenta e oito vírgula cinco milhões só até o fim de novembro. Duas contas, dois resultados."
+    imagens:
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.35, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+  - inicio: 0.3
+    cartela: "*61,4* MILHÕES"
+    rotulo: "14 DE DEZEMBRO"
+    narracao: "Catorze de dezembro: sessenta e um vírgula quatro milhões, sendo quarenta e seis vírgula oito no PlayStation cinco e catorze vírgula seis no Xbox. É esse o número que virou manchete."
+    imagens:
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/fotos/xbox-1.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648118708).jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {fonte: 1, em: 5.2, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "E O *OFICIAL*?"
+    narracao: "E a Take-Two? Confirmou um número só: trinta e dois milhões e meio de unidades vendidas antes do lançamento. Depois disso, silêncio. O próximo dado oficial vem no balanço da empresa."
+    imagens:
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/zelnick.jpg, x: 0.5, autor: "Christopher Michel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg"}
+  - inicio: 0.3
+    cartela: "NÃO É *PLACAR*"
+    narracao: "A nossa leitura: estimativa boa é útil, mas não é placar. Quando duas empresas sérias chegam a números diferentes, o certo é dizer quem calculou. Você confia em estimativa ou só no oficial?"
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/registradora.jpg, x: 0.5, autor: "Dean Hochman", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "A CONTA *SUBIU* CINCO VEZES"
+pergunta: "Estimativa ou só o oficial?"
+capa: {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, texto: "A CONTA SUBIU"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "44,9, 53, 57, 60 e 61,4 milhões: a mesma empresa estimou as vendas do GTA VI cinco vezes em três semanas. O número oficial segue sendo só o da pré-venda."
+hashtags: [gta6, gtavi, jogos, rockstar]

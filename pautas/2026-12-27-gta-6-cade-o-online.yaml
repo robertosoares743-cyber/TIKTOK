@@ -1,0 +1,73 @@
+id: 2026-12-27-gta-6-cade-o-online
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 4 (momento contado)"
+resumo: "GTA VI chegou sem modo online, como o GTA V em 2013, e é esse modo que sustenta a dona do jogo"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Segurar o online não é atraso, é desenho de negócio"
+fato_fonte: "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1086.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1119.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "CADÊ O *ONLINE*?"
+    narracao: "O maior lançamento da história chegou sem modo online. Na página oficial da PlayStation, GTA seis aparece como jogo para um jogador. Parece atraso. A história da Rockstar diz outra coisa."
+    imagens:
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+  - inicio: 0.3
+    cartela: "EM 2013 FOI *PARECIDO*"
+    narracao: "Volta para dois mil e treze. O GTA cinco saiu em dezessete de setembro. O GTA Online só abriu em primeiro de outubro, catorze dias depois. Primeiro a campanha, depois o modo que nunca termina."
+    imagens:
+      - {foto: fontes/fotos/pax.jpg, x: 0.75, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {fonte: 1, em: 0.5, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "DE ONDE VEM *O DINHEIRO*"
+    narracao: "E é esse tipo de modo que paga a conta. No último balanço antes do lançamento, oitenta e um por cento das vendas da Take-Two vieram de gasto recorrente, aquele dinheiro que o jogador coloca depois de comprar o jogo. O número é da empresa inteira, não só de GTA."
+    imagens:
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.35, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "*SEM DATA* OFICIAL"
+    narracao: "A Rockstar ainda não deu nome, data nem detalhe do novo online. O que existe é reportagem: a Bloomberg fala em dois mil e vinte e sete. As datas exatas que circulam por aí são boato."
+    imagens:
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.5, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {fonte: 2, em: 5.0, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "O ANTIGO *CONTINUA*"
+    narracao: "Enquanto isso, o GTA Online antigo segue no ar, e o presidente da Take-Two disse que pretende continuar dando suporte a ele."
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/zelnick.jpg, x: 0.5, autor: "Christopher Michel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg"}
+  - inicio: 0.3
+    cartela: "ATRASO OU *PLANO*?"
+    narracao: "A nossa leitura: segurar o online não é atraso, é desenho de negócio. Primeiro o mundo inteiro joga a história. Depois abre a parte que rende por anos, como rendeu a anterior. E você, quer o online logo ou prefere que ele chegue pronto?"
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.3, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {fonte: 0, em: 5.3, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/xbox-2.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648958937).jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.3, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+
+gancho: "CADÊ O *GTA ONLINE*?"
+pergunta: "Online logo ou online pronto?"
+capa: {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, texto: "CADÊ O ONLINE?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "GTA VI chegou sem modo online e sem data para ele. Em 2013 foi parecido: o GTA Online abriu 14 dias depois do GTA V."
+hashtags: [gta6, gtavi, gtaonline, jogos]

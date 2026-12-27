@@ -1,0 +1,67 @@
+id: 2026-12-27-gta-6-milhoes-assistindo
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 8 (notícia conduzida)"
+resumo: "As transmissões de GTA VI tiveram pico de 7,91 milhões de pessoas ao mesmo tempo no lançamento, e os segredos do mapa ajudam a explicar"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "O fenômeno não é o segredo, é milhões de pessoas caçando juntas"
+fato_fonte: "https://www.invenglobal.com/articles/28854/gta-vi-sets-livestreaming-records-with-791m-peak-viewers-on-launch-day"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1119.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1207.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1136.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "*7,91 MILHÕES* AO VIVO"
+    narracao: "Sete milhões, novecentas e dez mil pessoas ao mesmo tempo. Esse foi o pico de audiência das transmissões de GTA seis no dia do lançamento, segundo a Streams Charts. Não jogando. Assistindo outra pessoa jogar."
+    imagens:
+      - {foto: fontes/fotos/twitch-3.jpg, x: 0.5, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2016_-_Twitch_sign_(24354667699).jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.5, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {fonte: 0, em: 5.0, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "ONDE *ASSISTIRAM*"
+    narracao: "A conta se dividiu assim: três milhões e trezentos mil na Twitch, três milhões e duzentos mil no YouTube e um milhão e meio na Kick. Em vinte e quatro horas, foram mais de cento e vinte e cinco milhões de horas assistidas."
+    imagens:
+      - {foto: fontes/fotos/twitch-1.jpg, x: 0.3, autor: "dronepicr", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Twitch_Gamescom_(36042431203).jpg"}
+      - {foto: fontes/fotos/twitch-5.jpg, x: 0.5, autor: "Tarcil Tarcil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:E3_2013_Twitch_(9031702394).jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.7, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.75, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+  - inicio: 0.3
+    cartela: "TEM *BRASILEIRO*"
+    narracao: "E tem brasileiro nessa conta. O canal do alanzoka somou mais de três milhões de horas assistidas, segundo o mesmo levantamento. Um país que paga caro pelo jogo também lota a transmissão."
+    imagens:
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitch-1.jpg, x: 0.7, autor: "dronepicr", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Twitch_Gamescom_(36042431203).jpg"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+  - inicio: 0.3
+    cartela: "POR QUE *ASSISTIR*?"
+    narracao: "Por que tanta gente assiste em vez de jogar? Parte da resposta está nos segredos. O mapa tem enigmas que ninguém resolve sozinho, como o das doze subestações elétricas. Uma pessoa acha a pista, e a transmissão inteira ajuda a pensar. Uma criadora japonesa usou um desses segredos para escapar de uma perseguição de seis estrelas."
+    imagens:
+      - {foto: fontes/fotos/subestacao-1.jpg, x: 0.5, autor: "inyucho", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Electrical_substation_(1518051669).jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/subestacao-3.jpg, x: 0.5, autor: "Sanqui", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Kabli,_substation.jpg"}
+      - {fonte: 1, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/akihabara-1.jpg, x: 0.6, autor: "Dick Thomas Johnson", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Akihabara_(52646809589).jpg"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+  - inicio: 0.3
+    cartela: "O JOGO *SOCIAL*"
+    narracao: "A nossa leitura: o fenômeno não é o segredo, é milhões de pessoas caçando juntas. O GTA seis virou programa de auditório, com o chat no lugar da plateia. Você assistiu a alguma transmissão no lançamento?"
+    imagens:
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.3, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitch-5.jpg, x: 0.5, autor: "Tarcil Tarcil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:E3_2013_Twitch_(9031702394).jpg"}
+      - {fonte: 2, em: 2.0, x: 0.5, vel: 0.7}
+
+gancho: "*7,91 MILHÕES* SÓ ASSISTINDO"
+pergunta: "Você assistiu no lançamento?"
+capa: {foto: fontes/fotos/twitch-3.jpg, x: 0.5, texto: "7,91 MILHÕES ASSISTINDO"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "No lançamento, 7,91 milhões de pessoas assistiram a transmissões de GTA VI ao mesmo tempo, segundo a Streams Charts. Os segredos do mapa ajudam a explicar."
+hashtags: [gta6, gtavi, jogos, live]

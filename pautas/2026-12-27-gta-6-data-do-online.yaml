@@ -1,0 +1,73 @@
+id: 2026-12-27-gta-6-data-do-online
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 4 (checagem rápida)"
+resumo: "As datas que circulam para o modo online do GTA VI não saíram da Rockstar: o que é oficial, o que é reportagem e o que é invenção"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Data sem fonte é palpite com cara de notícia"
+fato_fonte: "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1086.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1136.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "ONLINE EM *MARÇO*?"
+    narracao: "Tem data circulando para o modo online do GTA seis. Primeiro foi três de dezembro. Agora é março de dois mil e vinte e sete. Nenhuma das duas saiu da Rockstar. Vamos separar o que é oficial, o que é reportagem e o que é invenção."
+    imagens:
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.5, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.75, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+  - inicio: 0.3
+    cartela: "O *OFICIAL*"
+    narracao: "Oficial: o jogo foi lançado sem modo online. A página da PlayStation descreve GTA seis como experiência para um jogador. A Rockstar não deu nome, data nem detalhe do que vem depois. É só isso que existe com assinatura da empresa."
+    imagens:
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_16.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "A *REPORTAGEM*"
+    narracao: "Reportagem: em outubro, a Bloomberg publicou que o multijogador era esperado para dois mil e vinte e sete. Em dezembro, o Kotaku disse que é improvável antes do meio do ano. São jornalistas com fontes, não anúncio. Pode mudar."
+    imagens:
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+  - inicio: 0.3
+    cartela: "A *INVENÇÃO*"
+    narracao: "Invenção: o dia três de dezembro passou e nada aconteceu. Março de dois mil e vinte e sete segue o mesmo caminho, sem fonte identificada por trás. Data exata, até agora, ninguém com crédito publicou."
+    imagens:
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {fonte: 1, em: 0.5, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/teclados-feira.jpg, x: 0.35, autor: "Syced", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Keyboards_at_Tokyo_Game_Show_2026.jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_06.jpg, x: 0.6, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "E O *ANTIGO*?"
+    narracao: "Enquanto isso, o GTA Online antigo continua funcionando. A última grande atualização saiu em julho, e o presidente da Take-Two disse que pretende continuar dando suporte. Não é pouca coisa: o modo cresceu seis por cento no último ano fiscal."
+    imagens:
+      - {foto: fontes/fotos/zelnick.jpg, x: 0.5, autor: "Christopher Michel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {fonte: 2, em: 2.0, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "DATA SÓ *COM FONTE*"
+    narracao: "A nossa leitura: data sem fonte é palpite com cara de notícia. Quando a Rockstar marcar o dia, vai estar na página dela. Até lá, desconfie de calendário pronto. Qual data você já recebeu no grupo?"
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.3, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {foto: fontes/fotos/xbox-1.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648118708).jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "ONLINE EM *MARÇO*? CALMA"
+pergunta: "Qual data chegou no seu grupo?"
+capa: {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, texto: "ONLINE EM MARÇO?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Tem data circulando para o modo online do GTA VI. Nenhuma saiu da Rockstar. Separamos o oficial, a reportagem e a invenção."
+hashtags: [gta6, gtavi, gtaonline, jogos]

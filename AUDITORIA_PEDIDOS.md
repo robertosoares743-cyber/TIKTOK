@@ -66,6 +66,10 @@ Como usar:
 | Vídeo de terceiro dentro da live | O streamer assistia a uma gravação de outra pessoa. | Só a reação dele entra. Vídeo de terceiro e transmissão esportiva ficam fora. |
 | Defeitos do editor | Número do item anterior na cartela seguinte; fonte acabando antes da narração; selo errando um quadro; faixas cinza; aviso na tela errada. | Todo defeito achado vira correção no editor com teste, não remendo no vídeo. |
 | Fotos reprovadas | `kratos.jpg` e `gta4-06.jpg` não serviram. | Não usar as duas. Foto só com licença livre e crédito. |
+| Estrutura repetida (27/12) | Duas listas de cinco blocos ficaram uma atrás da outra e a trava reprovou a segunda. | Montar e aprovar em ordem que alterne o formato ou o número de blocos. Conferir a pauta de novo depois de cada aprovação. |
+| Crédito em outro alfabeto (27/12) | Duas fotos livres tinham o nome do autor em caracteres chineses, que a letra do vídeo pode não ter. | Antes de gerar a pauta, ler o nome do autor no registro. Se não estiver em alfabeto latino, trocar a foto. |
+| Rosto errado para o nome (27/12) | Quase usei a foto do presidente da Take-Two num bloco que cita outra executiva. | Foto de pessoa só entra quando a narração fala dela. |
+| Transcrição do conferente (27/12) | A transcrição ouviu "Testudo" no lugar de TechTudo e inventou palavras depois do fim. | A transcrição serve para achar erro de som. O texto certo é o do roteiro: comparar os dois antes de aprovar. |
 
 ### Do ambiente (não são erro de conteúdo, mas custaram tempo)
 
@@ -78,6 +82,10 @@ Como usar:
 | API do GitHub respondeu 404 no repositório | Usar o `git` local, que tem o acesso. |
 | Pedido de PR abre formulário para ele confirmar | PR só existe depois que ele confirma. Não dizer que foi criado antes disso. |
 | Testes de vídeo não cabiam no tempo com o computador carregado | Rodar os testes lentos separados e em paralelo, em segundo plano. Nunca pular. |
+| Caixa "Tem certeza que deseja sair?" logo depois de clicar em Publicar (27/12) | Clicar em Cancelar e conferir a lista de conteúdo. Nunca clicar em Publicar de novo sem ver a lista: o vídeo pode já ter subido. |
+| Opção "Remix" vem marcada em alguns envios (27/12) | Abrir "Exibir mais" em todo envio e desmarcar. O vídeo tem material de terceiros e não é nosso para liberar. "Reutilização de conteúdo" fica desmarcada. |
+| Verificação de conteúdo do TikTok leva de segundos a mais de dez minutos (27/12) | Esperar o "Nenhum problema encontrado" das duas verificações antes de publicar. Usar a espera para revisar o vídeo seguinte. |
+| Vídeo recém-publicado aparece como "Conteúdo sob análise", visível só para a conta (27/12) | É a análise do TikTok. Conferir a lista minutos depois: tem de passar para "Todos". Se não passar, avisar o Matheus. |
 
 ## 3. Roteiro fixo de todo pedido
 
@@ -131,3 +139,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 26/12/2026 | Primeira versão, sobre o dia 1 (18 vídeos publicados). |
 | 27/12/2026 | Ordem nova: juntar ao `main` sem PR. Ramo `feat/pipeline-cortes` juntado ao `main` nos dois repositórios, já com a fila prioritária de GTA VI que o Muse publicou no mesmo dia. |
 | 27/12/2026 | Ordem nova: download automático do que é liberado sem perder monetização. Antes, todo lote pedia o ok. |
+| 27/12/2026 | Fila prioritária de GTA VI em execução: registro por vídeo em `GTA_VI_10_CONTEUDOS.md`. Todo vídeo de GTA VI sai com `monetizacao: nenhuma` e a ficha passou a gravar `sem_receita` (`src/pipeline.py`). Entraram 4 achados de conferência e 4 do ambiente (estrutura repetida, crédito em outro alfabeto, rosto errado para o nome, transcrição do conferente; caixa de saída, Remix, demora da verificação, "Conteúdo sob análise"). Primeiro lote baixado sozinho pela regra nova: 54 fotos do Wikimedia Commons (domínio público, CC0 e CC BY), 35 MB, registradas em `fontes/fotos/fotos.json`. |

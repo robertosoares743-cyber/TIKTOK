@@ -1,0 +1,67 @@
+id: 2026-12-27-gta-6-portal-da-usina
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 8 (comunidade reage)"
+resumo: "Jogadores resolveram juntos o enigma das doze subestações de GTA VI, que abre um portal para uma boate com cara de PlayStation 2"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "O segredo importa pouco; o que prende é milhões de pessoas caçando juntas"
+fato_fonte: "https://www.dexerto.com/gta/japanese-vtuber-actually-escapes-gta-6s-impossible-6-star-wanted-level-3431071/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1207.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1119.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1136.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "O *PORTAL* ESCONDIDO"
+    narracao: "Doze subestações de energia, uma usina e um portal que só abre à noite. Esse é um dos segredos mais elaborados de GTA seis, e quem resolveu foram os jogadores, juntos. Sem contar nada da história."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/subestacao-2.jpg, x: 0.5, autor: "JrawX", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Fenced_transformer.jpg", selo: "VIDA REAL"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+      - {foto: fontes/fotos/subestacao-3.jpg, x: 0.5, autor: "Sanqui", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Kabli,_substation.jpg", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "A BOATE DE *2002*"
+    narracao: "O enigma espalha doze subestações elétricas pelo mapa. Resolvido, ele abre uma passagem na usina de Turtle Head, entre sete da noite e seis da manhã no relógio do jogo. Do outro lado está uma boate Malibu com cara de PlayStation dois, como na Vice City antiga."
+    imagens:
+      - {foto: fontes/fotos/subestacao-1.jpg, x: 0.5, autor: "inyucho", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Electrical_substation_(1518051669).jpg", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/subestacao-4.jpg, x: 0.4, autor: "booledozer", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Hydro_transformer_station,_Lower_Sherbourne,_2021_12_03_(51722940138).jpg", selo: "VIDA REAL"}
+      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
+      - {foto: fontes/fotos/ps2-deitado.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_(19452491266).jpg"}
+  - inicio: 0.3
+    cartela: "FUGA DE *SEIS ESTRELAS*"
+    narracao: "A comunidade não parou aí. Uma criadora japonesa usou o portal para escapar do nível máximo de procurado, as seis estrelas, que parecia impossível. A jogada virou notícia em vinte e quatro de novembro."
+    imagens:
+      - {fonte: 1, em: 5.0, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.5, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+  - inicio: 0.3
+    cartela: "A CASA DE *2021*"
+    narracao: "E tem a casa do disco voador. Em dois mil e vinte e um, uma foto escondida num relançamento de San Andreas mostrava uma casa que ninguém reconhecia. No dia do lançamento, um jogador achou a mesma casa dentro de GTA seis."
+    imagens:
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {foto: fontes/rockstar/Grassrivers_02.jpg, x: 0.55, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_16.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.75, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+  - inicio: 0.3
+    cartela: "O JOGO É *A CAÇADA*"
+    narracao: "A nossa leitura: o segredo em si importa pouco. O que prende é milhões de pessoas caçando juntas. No lançamento, quase oito milhões assistiam ao jogo ao vivo ao mesmo tempo, segundo a Streams Charts. Que mistério de GTA seis você ainda quer ver resolvido?"
+    imagens:
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.3, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {fonte: 2, em: 2.0, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+      - {foto: fontes/fotos/teclados-feira.jpg, x: 0.35, autor: "Syced", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Keyboards_at_Tokyo_Game_Show_2026.jpg"}
+
+gancho: "O *PORTAL* ESCONDIDO DE GTA 6"
+pergunta: "Que mistério falta resolver?"
+capa: {foto: fontes/rockstar/Jason_and_Lucia_16.jpg, x: 0.35, texto: "O PORTAL ESCONDIDO"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O enigma das doze subestações de GTA VI abre um portal para uma boate com cara de PlayStation 2. Quem resolveu foram os jogadores. Sem nada da história."
+hashtags: [gta6, gtavi, segredos, jogos]

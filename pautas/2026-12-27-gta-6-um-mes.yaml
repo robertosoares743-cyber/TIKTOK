@@ -1,0 +1,71 @@
+id: 2026-12-27-gta-6-um-mes
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 10 (lista com tese)"
+resumo: "O primeiro mês de GTA VI em três números: três atualizações, oito prêmios e onze por cento de campanhas terminadas"
+criador: rockstar
+formato: top
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "O primeiro mês foi de consertar e colecionar prêmio; o segundo ato ainda não começou"
+fato_fonte: "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+criterio: "do menor número para o maior"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1569.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1111.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "*UM MÊS* DE GTA 6"
+    narracao: "GTA seis completou um mês, e o balanço cabe em três números, do menor para o maior. Antes, o contexto: foram três vírgula setenta e nove bilhões de dólares em vendas no primeiro dia, pela conta da própria empresa. O que veio depois disso?"
+    imagens:
+      - {fonte: 0, em: 0.5, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.35, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/fotos/gamestop-fachada.jpg, x: 0.5, autor: "Mike Mozart", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(14666287269).jpg"}
+  - inicio: 0.3
+    cartela: "*3* ATUALIZAÇÕES"
+    rotulo: "3 ATUALIZAÇÕES"
+    narracao: "Três: são as atualizações que o jogo recebeu até oito de dezembro. Todas de correção. A primeira saiu quatro dias depois do lançamento. A maior, de trinta de novembro, trouxe cento e dezessete ajustes, segundo a imprensa. Conteúdo novo, nenhum."
+    imagens:
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/pc-gamer-1.jpg, x: 0.5, autor: "Prolete", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Informatique_gaming_pc.jpg"}
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.5, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+  - inicio: 0.3
+    cartela: "*8* PRÊMIOS"
+    rotulo: "8 PRÊMIOS"
+    narracao: "Oito: são os prêmios no The Game Awards, de nove categorias disputadas. Levou Jogo do Ano, direção, narrativa e o voto do público. Só perdeu em direção de arte. A nota da crítica ficou em noventa e oito no Metacritic."
+    imagens:
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.5, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.75, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+  - inicio: 0.3
+    cartela: "*11%* TERMINARAM"
+    rotulo: "11% TERMINARAM"
+    narracao: "Onze: é a porcentagem de jogadores que tinham terminado a campanha até vinte e um de dezembro, segundo um relatório citado pela Rolling Stone Brasil. Quase nove em cada dez ainda não chegaram ao fim. Ou seja: cuidado com o que você comenta por aí."
+    imagens:
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {fonte: 1, em: 5.2, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+  - inicio: 0.3
+    cartela: "DUAS *PERGUNTAS*"
+    narracao: "Ficam duas perguntas em aberto: quando sai a versão de computador e quando chega o modo online. Nenhuma tem data oficial. A nossa leitura: o primeiro mês foi de consertar e colecionar prêmio. O segundo ato ainda nem começou. Qual das duas respostas você mais espera?"
+    imagens:
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {fonte: 2, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+
+gancho: "*UM MÊS* DE GTA 6"
+pergunta: "Computador ou online: o que você espera?"
+capa: {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, texto: "UM MÊS DE GTA"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O primeiro mês de GTA VI em três números: três atualizações, oito prêmios e 11% de campanhas terminadas. E duas perguntas sem resposta."
+hashtags: [gta6, gtavi, jogos, thegameawards]

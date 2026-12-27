@@ -1,0 +1,77 @@
+id: 2026-12-27-gta-6-vice-city-2002
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 7 (lista com tese)"
+resumo: "Três números separam a Vice City de 2002 da Vice City de GTA VI: o mapa, a equipe e o dinheiro"
+criador: rockstar
+formato: top
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "A receita é a mesma; o que mudou foi a escala da indústria"
+fato_fonte: "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City"
+criterio: "do menor salto para o maior"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol0752.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "VICE CITY, *24 ANOS* DEPOIS"
+    narracao: "A primeira Vice City em três dimensões saiu em dois mil e dois, no PlayStation dois. A nova saiu em dois mil e vinte e seis. Separei três números que mostram o que mudou em vinte e quatro anos de indústria, do menor salto para o maior."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
+      - {foto: fontes/fotos/neon-colony-1.jpg, x: 0.55, autor: "Daderot", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=6419435", selo: "VIDA REAL"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+      - {foto: fontes/fotos/ps2-deitado.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_(19452491266).jpg"}
+  - inicio: 0.3
+    cartela: "O *MAPA*"
+    rotulo: "O MAPA"
+    narracao: "Número três: o mapa. A Vice City de dois mil e dois tinha pouco mais de quatro quilômetros quadrados, pela estimativa do diretor de arte da época. Na nova, a cidade é só um pedaço do estado de Leonida, que tem seis regiões anunciadas. O tamanho oficial, a Rockstar não divulgou."
+    imagens:
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/miami-noite-3.jpg, x: 0.55, autor: "Don Ramey Logan", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=40878299", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Grassrivers_02.jpg, x: 0.55, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/airboat-1970.jpg, x: 0.4, autor: "Fred Ward", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:AIR_BOAT_FOR_TOURISTS_ALONG_TAMIAMI_TRAIL_THROUGH_EVERGLADES_-_NARA_-_544534.jpg", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/keys-ponte-3.jpg, x: 0.75, autor: "Franz Stellbrink", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=53789807", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "A *EQUIPE*"
+    rotulo: "A EQUIPE"
+    narracao: "Número dois: a equipe. O jogo de dois mil e dois foi feito por um núcleo de cinquenta pessoas em dezoito meses. O GTA seis chegou treze anos depois do GTA cinco, e o tamanho do time não é público."
+    imagens:
+      - {foto: fontes/fotos/ps2-fino.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-70001-Console-BR.jpg"}
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+  - inicio: 0.3
+    cartela: "O *DINHEIRO*"
+    rotulo: "O DINHEIRO"
+    narracao: "Número um: o dinheiro. Vice City custou cinco milhões de dólares para ser desenvolvido. Do GTA seis não existe valor oficial, mas as estimativas falam em mais de um bilhão. Se estiverem certas, é duzentas vezes mais."
+    imagens:
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.35, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
+  - inicio: 0.3
+    cartela: "O QUE *NÃO MUDOU*"
+    narracao: "E o que não mudou? A receita. Sol, neon, crime e uma Miami exagerada. Em dois mil e dois ela olhava para os anos oitenta. Agora olha para o presente."
+    imagens:
+      - {foto: fontes/fotos/artdeco-1.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Art_Deco_Building.jpg", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/neon-boulevard.jpg, x: 0.5, autor: "Radomianin", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=109486171", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "OUTRA *ESCALA*"
+    narracao: "A nossa leitura: Vice City virou a régua da indústria. O que cabia num estúdio de cinquenta pessoas hoje pede cifra de superprodução de cinema. Qual das duas Vice City marcou mais você?"
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/artdeco-3.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_1428_Collins_Avenue.jpg", selo: "VIDA REAL"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+      - {foto: fontes/fotos/miami-noite-1.jpg, x: 0.35, autor: "Gabriel Kaplan", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=82647385", selo: "VIDA REAL"}
+
+gancho: "VICE CITY, *24 ANOS* DEPOIS"
+pergunta: "Qual Vice City marcou você?"
+capa: {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, texto: "2002 X 2026"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Três números que separam a Vice City de 2002 da Vice City de GTA VI. Do GTA VI, só o que é oficial ou estimativa dita como estimativa."
+hashtags: [gta6, gtavi, vicecity, jogos]

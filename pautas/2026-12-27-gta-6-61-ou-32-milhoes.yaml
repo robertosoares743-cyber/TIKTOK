@@ -1,0 +1,65 @@
+id: 2026-12-27-gta-6-61-ou-32-milhoes
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 6 (checagem rápida)"
+resumo: "Dos números de venda de GTA VI que circulam, 32,5 milhões é o oficial e conta só a pré-venda; 61,4 milhões é estimativa"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Nenhum número é mentira; cada um mede uma coisa"
+fato_fonte: "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0986.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1111.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "*61* OU *32* MILHÕES?"
+    narracao: "GTA seis vendeu sessenta e um milhões de cópias ou trinta e dois milhões? Os dois números estão rodando por aí, e só um deles é oficial. A diferença entre eles ensina a ler qualquer manchete sobre o jogo."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.35, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.76, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+  - inicio: 0.3
+    cartela: "*32,5*: O OFICIAL"
+    narracao: "Trinta e dois milhões e meio é o número da Take-Two. Mas preste atenção no que ele conta: unidades vendidas antes do lançamento. É a pré-venda. Não inclui nem o primeiro dia."
+    imagens:
+      - {foto: fontes/fotos/gamestop-fachada.jpg, x: 0.5, autor: "Mike Mozart", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(14666287269).jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "*61,4*: A ESTIMATIVA"
+    narracao: "Sessenta e um milhões e quatrocentos mil é uma estimativa da Alinea Analytics, uma empresa de análise, com dados até catorze de dezembro. Pode estar certa, mas a Take-Two não confirmou. A mesma empresa falava em quase quarenta e cinco milhões em novembro e foi subindo a conta."
+    imagens:
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {fonte: 1, em: 5.2, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "E OS *39* MILHÕES?"
+    narracao: "Tem ainda um terceiro número: trinta e nove milhões. Esse é da Sony e conta jogadores no PlayStation cinco, não cópias. Jogador não é cópia: o mesmo jogo pode passar por mais de uma pessoa na mesma casa."
+    imagens:
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+  - inicio: 0.3
+    cartela: "QUEM *CONTOU*?"
+    narracao: "A nossa leitura: nenhum dos três é mentira. Cada um mede uma coisa. Antes de espalhar um número, pergunte quem contou e o que foi contado. O próximo dado oficial só vem no balanço da Take-Two. Qual desses números você tinha visto?"
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.75, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+
+gancho: "*61* OU *32* MILHÕES?"
+pergunta: "Qual número você tinha visto?"
+capa: {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, texto: "61 OU 32 MILHÕES?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "GTA VI vendeu 61 ou 32 milhões? Um número é oficial e conta só a pré-venda. O outro é estimativa de uma empresa de análise."
+hashtags: [gta6, gtavi, jogos, rockstar]

@@ -127,3 +127,24 @@ valendo como alcance e crescimento de conta; a monetização é carregada pelo
 resto do banco (podcast, streamers e jogos com liberação comercial).
 Marcar cada vídeo de GTA VI como `sem_receita` no registro e nunca misturar
 material de GTA em peça que se pretende monetizar.
+
+## Registro de execução
+
+Vagas já publicadas na `@cortesecreto.br`: 10 de 60. Todas com `criador: rockstar`,
+`monetizacao: nenhuma` na pauta e `sem_receita: true` na ficha, material só da
+página oficial (até metade do vídeo, sem o som do jogo) e fotos reais de
+licença livre. Cada fato tem a fonte em `fato_fonte` na pauta. Métricas entram
+aqui quando o TikTok tiver números de pelo menos 24 horas.
+
+| Dia | Vaga | Pauta | Formato | Duração | Receita | Publicado | Link |
+|---|---|---|---|---|---|---|---|
+| 1 | notícia conduzida | um-dia-3-bilhoes | noticia | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723957628921023796 |
+| 2 | pergunta polêmica com fato | 449-reais | momento | 88 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723962074598214918 |
+| 3 | checagem rápida | pc-golpe | noticia | 92 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723963741083028744 |
+| 4 | momento contado | cade-o-online | momento | 76 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723965028340157697 |
+| 5 | lista com tese | caixa-sem-disco | top | 73 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723969094197792052 |
+| 6 | checagem rápida | 61-ou-32-milhoes | noticia | 71 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723970549096992006 |
+| 7 | lista com tese | vice-city-2002 | top | 82 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723971381309738241 |
+| 8 | comunidade reage | portal-da-usina | momento | 75 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723974426760318214 |
+| 9 | checagem rápida | ia-nos-personagens | noticia | 87 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723977818580847879 |
+| 10 | lista com tese | um-mes | top | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723979058148691207 |

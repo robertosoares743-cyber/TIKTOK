@@ -102,6 +102,8 @@ Dia 1 em 26/12/2026. As âncoras da grade sem política de cortes confirmada der
 | 1 (extra) | casimiro-suporte-tecnico | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7723776995951119617 |
 | 1 (extra) | podpah-ponte-dos-suspiros | momento | Podpah | https://www.tiktok.com/@cortesecreto.br/video/7723782896741256449 |
 
+Dia 2 em 27/12/2026: fila prioritária de GTA VI, na frente deste banco. São vídeos só de alcance (`sem_receita`, fora das Recompensas), por isso não contam como peça monetizável. O registro por vídeo, com vaga, duração e link, fica em `GTA_VI_10_CONTEUDOS.md`, na seção "Registro de execução".
+
 ## Produção e medição
 
 - Produzir em lote por âncora quando a live/episódio render vários momentos,
