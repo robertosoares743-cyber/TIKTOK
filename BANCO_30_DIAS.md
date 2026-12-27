@@ -1,3 +1,9 @@
+## FILA PRIORITÁRIA GTA VI — executar antes de tudo (2026-12-27)
+
+Os próximos 10 dias são só GTA VI: 60 vídeos de GTA VI (6/dia por 10 dias, 61-120s com condução própria). Roteiros e peças em `GTA_VI_10_CONTEUDOS.md`. A lista abaixo continua depois, sem apagar nem reordenar o restante.
+
+---
+
 # BANCO_30_DIAS.md — Banco de conteúdo de 30 dias (TikTok)
 
 > Montado pelo Mestre em 2026-12-26 a pedido do Matheus. **Cadência padrão:
