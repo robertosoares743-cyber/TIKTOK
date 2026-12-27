@@ -1,0 +1,66 @@
+id: 2026-12-27-gta-6-passa-o-gta-5
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 6 (pergunta polêmica com fato)"
+resumo: "O GTA V vendeu quase 235 milhões de unidades em treze anos; a estimativa de 61,4 milhões do GTA VI em menos de um mês já seria mais de um quarto disso"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Largada não é corrida: o GTA V venceu por nunca parar de vender"
+fato_fonte: "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0752.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1136.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "PASSA O *GTA 5*?"
+    narracao: "Duzentos e trinta e cinco milhões de cópias. Esse é o tamanho do GTA cinco, a marca que o GTA seis precisa alcançar para ser o maior da série. A pergunta é simples: dá para passar? Vamos aos números que existem."
+    imagens:
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps3.jpg, x: 0.5, autor: "Chlebek1f", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS3_slim_with_a_sixaxis_controller.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "*235 MILHÕES* EM 13 ANOS"
+    narracao: "O número do GTA cinco é oficial, da Take-Two: quase duzentos e trinta e cinco milhões de unidades. Só que ele levou treze anos para chegar lá, passando por três gerações de console e pelo computador. A série inteira soma quase quatrocentos e oitenta milhões."
+    imagens:
+      - {foto: fontes/fotos/ps3-modelos.jpg, x: 0.5, inteira: true, autor: "Evan-Amos (original photos)", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS3_consoles_montage.jpg"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/fotos/pc-gamer-1.jpg, x: 0.5, autor: "Prolete", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Informatique_gaming_pc.jpg"}
+  - inicio: 0.3
+    cartela: "O *GTA 6* ATÉ AGORA"
+    narracao: "Do GTA seis, o único número oficial é o da pré-venda: trinta e dois milhões e meio. A estimativa mais citada, da Alinea Analytics, fala em sessenta e um vírgula quatro milhões até catorze de dezembro. Se estiver certa, é mais de um quarto de tudo o que o antecessor vendeu, em menos de um mês."
+    imagens:
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.3, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/registradora.jpg, x: 0.5, autor: "Dean Hochman", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg"}
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/gamestop-loja.jpg, x: 0.4, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(32858105194).jpg"}
+  - inicio: 0.3
+    cartela: "O QUE *FALTA*"
+    narracao: "E repare no que ainda falta. O GTA seis não saiu para computador e não tem modo online. O GTA cinco ganhou as duas coisas depois do lançamento, e seguiu vendendo por mais de uma década."
+    imagens:
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {foto: fontes/fotos/twitch-5.jpg, x: 0.5, autor: "Tarcil Tarcil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:E3_2013_Twitch_(9031702394).jpg"}
+  - inicio: 0.3
+    cartela: "LARGADA NÃO É *CORRIDA*"
+    narracao: "A nossa leitura: no ritmo da largada, passar é questão de tempo. Mas largada não é corrida. O GTA cinco não venceu pela estreia, venceu por nunca parar de vender. Você acha que o seis passa o cinco em quantos anos?"
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps123.jpg, x: 0.5, autor: "Hlynz", licenca: "CC BY 2.5", url: "https://commons.wikimedia.org/wiki/File:PlayStation_1,_2_and_3.jpg"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "O 6 PASSA O *GTA 5*?"
+pergunta: "Passa em quantos anos?"
+capa: {foto: fontes/fotos/ps4.jpg, x: 0.5, texto: "PASSA O GTA 5?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O GTA V vendeu quase 235 milhões de unidades em treze anos. O GTA VI, pela estimativa mais citada, já teria mais de um quarto disso em menos de um mês."
+hashtags: [gta6, gtavi, gta5, jogos]

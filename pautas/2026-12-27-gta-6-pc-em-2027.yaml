@@ -1,0 +1,74 @@
+id: 2026-12-27-gta-6-pc-em-2027
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 3 (pergunta polêmica com fato)"
+resumo: "A data de começo de 2027 para o GTA VI no computador vem de reportagem com fontes anônimas; pelos intervalos anteriores da Rockstar, seria um recorde de rapidez"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "A versão de computador vem, porque sempre veio; a data é que ninguém de fora sabe"
+fato_fonte: "https://gamesbeat.com/grand-theft-auto-vis-pc-release-is-slated-for-q1-2027/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1119.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol0986.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "COMPUTADOR EM *2027*?"
+    narracao: "GTA seis para computador no começo de dois mil e vinte e sete. Essa data está rodando por aí. Ela tem origem, mas não tem confirmação. E o histórico da Rockstar ajuda a medir se ela faz sentido."
+    imagens:
+      - {foto: fontes/fotos/pc-gamer-1.jpg, x: 0.5, autor: "Prolete", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Informatique_gaming_pc.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "DE ONDE *VEIO*"
+    narracao: "A data veio de uma reportagem de outubro do site GamesBeat, com quatro fontes anônimas, apontando o primeiro trimestre de dois mil e vinte e sete. A Rockstar não respondeu. Oficialmente, o jogo existe só para PlayStation cinco e Xbox Series."
+    imagens:
+      - {foto: fontes/fotos/teclados-feira.jpg, x: 0.35, autor: "Syced", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Keyboards_at_Tokyo_Game_Show_2026.jpg"}
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+  - inicio: 0.3
+    cartela: "UM SIM *SEM DATA*"
+    narracao: "O presidente da Take-Two, Strauss Zelnick, já falou do assunto mais de uma vez. Disse que a Rockstar sempre começa pelo console, e que quase todos os sucessos da empresa chegam a todas as plataformas com o tempo. É um sim sem data."
+    imagens:
+      - {foto: fontes/fotos/zelnick.jpg, x: 0.5, autor: "Christopher Michel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/fotos/xbox-2.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648958937).jpg"}
+  - inicio: 0.3
+    cartela: "A *CONTA*"
+    narracao: "Agora a conta. Dos três últimos grandes jogos do estúdio, o intervalo mais curto foi o do GTA quatro: duzentos e dezessete dias entre console e computador. Repetido agora, daria junho de dois mil e vinte e sete. O mais longo foi o do GTA cinco: quinhentos e setenta e quatro dias. Daria junho de dois mil e vinte e oito."
+    imagens:
+      - {foto: fontes/fotos/gta4-caixa.jpg, x: 0.45, autor: "Michel Ngilen", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_Special_Edition.jpg"}
+      - {foto: fontes/fotos/gta-nova-york.jpg, x: 0.5, autor: "thewastedsmile", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_promotion_in_New_York_City.jpg"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {fonte: 1, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.6, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+  - inicio: 0.3
+    cartela: "MARÇO SERIA *RECORDE*"
+    narracao: "Ou seja: para sair até março, a Rockstar teria que bater com folga o próprio recorde de rapidez. Não é impossível. Só nunca aconteceu."
+    imagens:
+      - {foto: fontes/fotos/teclado.jpg, x: 0.3, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/pc-gamer-1.jpg, x: 0.35, autor: "Prolete", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Informatique_gaming_pc.jpg"}
+  - inicio: 0.3
+    cartela: "QUANDO, *NINGUÉM SABE*"
+    narracao: "A nossa leitura: a versão de computador vem, porque sempre veio. A data é que ninguém de fora sabe. E lembre: até o anúncio, não existe instalador oficial em lugar nenhum. Você aposta em dois mil e vinte e sete ou em dois mil e vinte e oito?"
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/fotos/teclados-feira.jpg, x: 0.5, autor: "Syced", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Keyboards_at_Tokyo_Game_Show_2026.jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+
+gancho: "COMPUTADOR EM *2027*?"
+pergunta: "2027 ou 2028?"
+capa: {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, texto: "COMPUTADOR EM 2027?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "GTA VI no computador no começo de 2027? A data vem de uma reportagem com fontes anônimas. A Rockstar não confirmou, e a conta dos jogos anteriores aponta outra coisa."
+hashtags: [gta6, gtavi, jogos, pcgamer]

@@ -462,7 +462,7 @@ Commit: `a0bd35c` (pautas, travas e auditoria) e o commit de registro seguinte, 
 
 - **Origem:** ordem do Matheus em 27/12/2026.
 - **Prioridade:** máxima, antes do banco de 30 dias
-- **Status:** executar (em andamento: 20 de 60 publicados em 27/12/2026)
+- **Status:** executar (em andamento: 21 de 60 publicados em 27/12/2026 e 9 prontos em rascunho, à espera da verificação de conteúdo do TikTok)
 
 Criado `GTA_VI_10_CONTEUDOS.md` com 60 vídeos de GTA VI (6/dia por 10 dias, 61-120s com condução própria), roteiro/ângulo de cada peça e
 evidência real exigida. Fila inserida na frente do `BANCO_30_DIAS.md` sem
@@ -481,6 +481,8 @@ produto continua fora pelo gate de direitos.
 **Retorno do Claude Code (27/12/2026, ramo `feat/pipeline-cortes`, commit `6384551`):** fila em execução, na frente do banco de 30 dias. Dez vídeos publicados na `@cortesecreto.br` em 27/12/2026, um por dia da fila (dias 1 a 10), alternando notícia, momento e lista. O registro com vaga, duração e link de cada um está em `GTA_VI_10_CONTEUDOS.md`, seção "Registro de execução". Cada peça passou nas travas (61 a 120 s, imagem real do começo ao fim, material oficial da Rockstar em até metade do vídeo e sem o som do jogo, fato com fonte em `fato_fonte`) e nas duas verificações do TikTok antes de publicar. Mais dez pautas já estão aprovadas e em montagem. Faltam as outras vagas e as métricas, que entram quando o TikTok tiver números de pelo menos 24 horas; por isso a entrada segue em `executar`.
 
 **Retorno do Claude Code (27/12/2026, segundo lote):** mais dez vídeos publicados na `@cortesecreto.br`, total de 20 de 60. Cada um dos dez dias da fila já tem duas das seis vagas no ar. O registro com vaga, duração e link de cada um está em `GTA_VI_10_CONTEUDOS.md`, seção "Registro de execução". Todos saíram com `criador: rockstar`, `monetizacao: nenhuma` e `sem_receita` na ficha, passaram nas travas e nas duas verificações do TikTok antes de publicar. Material novo: só fotos de licença livre do Wikimedia Commons (domínio público, CC0 e CC BY); nenhuma cena nova da Rockstar foi baixada. Faltam 40 vagas e as métricas, que entram quando o TikTok tiver números de pelo menos 24 horas; a entrada segue em `executar`.
+
+**Retorno do Claude Code (27/12/2026, terceiro lote):** mais dez vídeos montados, revisados e aprovados; cada dia da fila tem agora três das seis vagas prontas. Um foi publicado na `@cortesecreto.br` (total de 21 de 60) e nove estão salvos como rascunho na conta, com descrição, capa, rótulo de conteúdo gerado por IA e verificação de música sem problema. O motivo: depois de cerca de 24 envios no dia, o TikTok respondeu "Você atingiu o limite de verificações para hoje. Tente novamente amanhã." na verificação de conteúdo, e a regra do `AUDITORIA_PEDIDOS.md` é não publicar sem as duas verificações. Os nove saem quando o limite renovar ou quando o Matheus decidir publicar só com a verificação de música. A lista dos dois grupos está em `GTA_VI_10_CONTEUDOS.md`, seção "Registro de execução". Todos com `criador: rockstar`, `monetizacao: nenhuma` e `sem_receita` na ficha. Material novo: 19 fotos de licença livre do Wikimedia Commons (domínio público, CC0 e CC BY), cerca de 9,4 MB; nenhuma cena nova da Rockstar foi baixada. Para o planejamento do Mestre: o limite de verificações do TikTok segura a conta em cerca de 24 envios por dia, somando todos os temas. Faltam 30 vagas e as métricas; a entrada segue em `executar`.
 
 
 ### 2026-12-27 — DECISÃO: GTA VI só alcance, fora da monetização

@@ -1,0 +1,68 @@
+id: 2026-12-27-gta-6-misterios-que-duram
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 8 (top com tese)"
+resumo: "Três mistérios da Rockstar que duraram mais que o jogo de origem: o mural do Monte Chiliad, a aranha do Red Dead Redemption 2 e a casa da foto de 2021"
+criador: rockstar
+formato: top
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Os mistérios são o jogo fora do jogo: a pista é plantada num título e colhida no seguinte"
+fato_fonte: "https://www.dexerto.com/gta/red-dead-redemption-2s-biggest-mystery-continues-in-gta-6-as-new-clues-discovered-3434473/"
+criterio: "três mistérios do mais antigo ao mais novo"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1136.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "MISTÉRIO QUE DURA *ANOS*"
+    narracao: "A Rockstar tem um costume: esconder mistério que dura mais que o próprio jogo. E o GTA seis herdou pelo menos dois. Separei três casos, do mais antigo ao mais novo, sem contar nada da história."
+    imagens:
+      - {foto: fontes/rockstar/Grassrivers_04.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/teia-2.jpg, x: 0.5, autor: "cogdogblog", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:2011-365-281_Beware_of_The_Web_(6224399685).jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_16.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/subestacao-3.jpg, x: 0.5, autor: "Sanqui", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Kabli,_substation.jpg"}
+  - inicio: 0.3
+    cartela: "O MURAL DE *2013*"
+    rotulo: "O MURAL, 2013"
+    narracao: "Número três: o mural do Monte Chiliad, no GTA cinco. Um desenho numa parede que os jogadores discutem desde dois mil e treze. Só em agosto de dois mil e vinte e cinco um criador publicou uma explicação que a imprensa tratou como solução. Doze anos depois."
+    imagens:
+      - {foto: fontes/fotos/ps3.jpg, x: 0.5, autor: "Chlebek1f", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS3_slim_with_a_sixaxis_controller.jpg"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_06.jpg, x: 0.6, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/keys-ponte-3.jpg, x: 0.5, autor: "Franz Stellbrink", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=53789807"}
+      - {foto: fontes/fotos/ps3-modelos.jpg, x: 0.5, inteira: true, autor: "Evan-Amos (original photos)", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS3_consoles_montage.jpg"}
+  - inicio: 0.3
+    cartela: "A ARANHA DE *2018*"
+    rotulo: "A ARANHA, 2018"
+    narracao: "Número dois: o mistério que os fãs chamam de aranha, do Red Dead Redemption dois, de dois mil e dezoito. Em dezembro, jogadores acharam pistas novas dele dentro do GTA seis. Até a última notícia que lemos, ninguém tinha resolvido."
+    imagens:
+      - {foto: fontes/fotos/teia-1.jpg, x: 0.5, autor: "cogdogblog", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:2016-366-292_The_Web_is_a_Tentative_Thing_(30420326115).jpg"}
+      - {foto: fontes/rockstar/Grassrivers_03.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jacares.jpg, x: 0.5, autor: "Amaury Laporte", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Alligator_Babies_Bunched_Up_1.jpg"}
+      - {foto: fontes/fotos/airboat-2.jpg, x: 0.5, autor: "Michael Seeley", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Airboat_returns_at_sunset_(22344608645).jpg"}
+  - inicio: 0.3
+    cartela: "A FOTO DE *2021*"
+    rotulo: "A FOTO, 2021"
+    narracao: "Número um: a casa da foto. Em dois mil e vinte e um, uma imagem escondida num relançamento de San Andreas mostrava uma casa que não existia em jogo nenhum. Cinco anos depois, no dia do lançamento do GTA seis, um mapeador da comunidade achou a mesma casa no mapa novo."
+    imagens:
+      - {foto: fontes/fotos/casa-futuro.jpg, x: 0.5, autor: "Reclus", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Witten_Futuro-Haus.jpg", selo: "VIDA REAL"}
+      - {fonte: 0, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/keys-ponte-1.jpg, x: 0.5, autor: "Averette", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=6578670"}
+      - {foto: fontes/rockstar/Grassrivers_02.jpg, x: 0.55, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/airboat-1.jpg, x: 0.5, autor: "qwesy qwesy", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Airboat_in_the_Everglades_-_panoramio.jpg"}
+  - inicio: 0.3
+    cartela: "O JOGO *FORA DO JOGO*"
+    narracao: "A nossa leitura: esses mistérios são o jogo fora do jogo. A Rockstar planta a pista num título e colhe no seguinte, e a comunidade passa anos investigando por conta própria. Qual desses você acha que vai durar mais?"
+    imagens:
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/subestacao-1.jpg, x: 0.5, autor: "inyucho", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Electrical_substation_(1518051669).jpg"}
+      - {foto: fontes/fotos/teia-2.jpg, x: 0.5, autor: "cogdogblog", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:2011-365-281_Beware_of_The_Web_(6224399685).jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "MISTÉRIO QUE DURA *ANOS*"
+pergunta: "Qual mistério dura mais?"
+capa: {foto: fontes/fotos/teia-1.jpg, x: 0.5, texto: "MISTÉRIO DE 12 ANOS"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "A Rockstar esconde mistério que dura mais que o próprio jogo. Três casos, do mais antigo ao mais novo, e dois deles continuam no GTA VI. Sem nada da história."
+hashtags: [gta6, gtavi, segredos, jogos]

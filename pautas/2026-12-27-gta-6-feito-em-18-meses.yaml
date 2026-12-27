@@ -1,0 +1,73 @@
+id: 2026-12-27-gta-6-feito-em-18-meses
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 7 (momento contado)"
+resumo: "O Vice City de 2002 foi feito em dezoito meses por um núcleo de cinquenta pessoas, com cinco milhões de dólares; o GTA VI chegou treze anos depois do GTA V"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "O tempo entre um jogo e outro virou a medida de quanto a indústria cresceu"
+fato_fonte: "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol0752.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "FEITO EM *18 MESES*"
+    narracao: "Dezoito meses. Foi o tempo que a Rockstar levou para fazer o GTA Vice City, em dois mil e dois. Hoje, um ano e meio não dá nem para anunciar a data de um GTA. Essa diferença conta a história da indústria."
+    imagens:
+      - {foto: fontes/fotos/ps2-novo.jpg, x: 0.5, inteira: true, autor: "Perchybits", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Sony_PlayStation_2.png", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/ps2-caixa.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_(frente)_Original_box_(front)_(18857576203).jpg", selo: "VIDA REAL"}
+      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "*50 PESSOAS*"
+    narracao: "A produção engatou no fim de dois mil e um, quando o GTA três estava ficando pronto. O núcleo da equipe tinha cinquenta pessoas na Rockstar North. O orçamento de desenvolvimento foi de cinco milhões de dólares. A propaganda custou mais que o jogo: treze milhões."
+    imagens:
+      - {foto: fontes/fotos/ps2-deitado.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_(19452491266).jpg", selo: "VIDA REAL"}
+      - {foto: fontes/fotos/artdeco-1.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Art_Deco_Building.jpg", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg", selo: "VIDA REAL"}
+      - {foto: fontes/fotos/registradora.jpg, x: 0.5, autor: "Dean Hochman", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "OUTUBRO DE *2002*"
+    narracao: "O jogo chegou ao PlayStation dois em vinte e nove de outubro de dois mil e dois, um ano depois do antecessor. No total, passou de dezessete milhões e meio de cópias vendidas."
+    imagens:
+      - {foto: fontes/fotos/ps2-fino.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-70001-Console-BR.jpg", selo: "VIDA REAL"}
+      - {foto: fontes/fotos/neon-colony-1.jpg, x: 0.55, autor: "Daderot", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=6419435", selo: "VIDA REAL"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+      - {foto: fontes/fotos/miami-noite-3.jpg, x: 0.55, autor: "Don Ramey Logan", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=40878299", selo: "VIDA REAL"}
+  - inicio: 0.3
+    cartela: "*13 ANOS* DE ESPERA"
+    narracao: "Agora o outro lado. O GTA cinco saiu em dois mil e treze. O GTA seis, em novembro de dois mil e vinte e seis. Treze anos entre um e outro. No tempo dessa espera, cabiam oito produções iguais à do Vice City, uma atrás da outra."
+    imagens:
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655", selo: "VIDA REAL"}
+      - {foto: fontes/fotos/ps123.jpg, x: 0.5, autor: "Hlynz", licenca: "CC BY 2.5", url: "https://commons.wikimedia.org/wiki/File:PlayStation_1,_2_and_3.jpg", selo: "VIDA REAL"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7, selo: "NO JOGO"}
+  - inicio: 0.3
+    cartela: "A NOVA *VICE CITY*"
+    narracao: "E a cidade voltou maior. Na nova versão, Vice City é uma de seis regiões do estado de Leonida. O tamanho da equipe e o custo, a Rockstar não divulga."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/miami-noite-1.jpg, x: 0.5, autor: "Gabriel Kaplan", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=82647385", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+  - inicio: 0.3
+    cartela: "O *TEMPO* É A MEDIDA"
+    narracao: "A nossa leitura: o tempo entre um jogo e outro virou a medida de quanto a indústria cresceu. Antes era um por ano. Agora é um por geração de console. Você prefere esperar treze anos por um jogo assim ou ter um menor a cada dois?"
+    imagens:
+      - {foto: fontes/fotos/neon-boulevard.jpg, x: 0.5, autor: "Radomianin", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=109486171", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/artdeco-2.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Lily_Leon_Hotel.jpg", selo: "VIDA REAL"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media", selo: "NO JOGO"}
+      - {foto: fontes/fotos/ps2-novo.jpg, x: 0.5, inteira: true, autor: "Perchybits", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Sony_PlayStation_2.png", selo: "VIDA REAL"}
+
+gancho: "VICE CITY EM *18 MESES*"
+pergunta: "Esperar treze anos vale?"
+capa: {foto: fontes/fotos/ps2-caixa.jpg, x: 0.5, texto: "FEITO EM 18 MESES"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O Vice City de 2002 foi feito em dezoito meses por um núcleo de cinquenta pessoas. O GTA VI chegou treze anos depois do GTA V."
+hashtags: [gta6, gtavi, vicecity, jogos]

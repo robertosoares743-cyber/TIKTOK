@@ -72,6 +72,8 @@ Como usar:
 | Transcrição do conferente (27/12) | A transcrição ouviu "Testudo" no lugar de TechTudo e inventou palavras depois do fim. | A transcrição serve para achar erro de som. O texto certo é o do roteiro: comparar os dois antes de aprovar. |
 | Rosto de anônimo junto de um nome (27/12) | Num vídeo já montado, a foto de jogadores anônimos entrava bem na hora em que a narração citava um streamer pelo nome, e outra aparecia quando o texto falava de uma criadora. Quem assiste acharia que eram eles. Peguei na tira de quadros, troquei as fotos e montei de novo. | Em bloco que cita alguém pelo nome ou pela função, só entra foto da própria pessoa ou imagem sem rosto. Na tira de quadros, ler a legenda de cada foto com rosto. Foto de pessoa comum também não fica na tela enquanto a legenda fala de golpe, crime ou erro. |
 | Bloco com imagem de menos (27/12) | Um bloco da pauta tinha imagens de menos para o tempo da narração: uma foto ficaria 5,0 s na tela e a montagem foi reprovada no meio da fila. O `conferir` da pauta não mede isso, só a produção. | Antes de pôr na fila, contar as imagens de cada bloco contra a duração da narração (nenhuma passa de 4,5 s). Mexeu no texto de um bloco, refazer a conta. |
+| Rosto de personagem junto do nome de outra pessoa (27/12) | No vídeo do álbum, a imagem da Lucia ficava na tela enquanto a narração dizia que a Anitta faz a voz de uma médica do jogo. Quem assiste entenderia que a Lucia é a personagem da Anitta. Peguei na tira de quadros, troquei por uma cena da cidade, montei e revisei de novo. | A regra do rosto vale também para personagem: rosto de personagem só entra quando a frase fala dele. Frase sobre outra pessoa ou outro papel leva cenário, objeto ou a foto da própria pessoa. |
+| Três vídeos com a mesma estrutura no lote (27/12) | Três pautas do lote tinham a mesma assinatura (`noticia` com seis blocos). A trava compara com o último aprovado tanto no `produzir` quanto no `aprovar`, então dois deles seguidos seriam reprovados. | Antes de montar, listar a assinatura de cada pauta do lote e definir a ordem de aprovação que intercala as iguais. Só aprovar a primeira das repetidas depois que todas as repetidas estiverem montadas. |
 
 ### Do ambiente (não são erro de conteúdo, mas custaram tempo)
 
@@ -90,6 +92,9 @@ Como usar:
 | Opção "Remix" vem marcada em alguns envios (27/12) | Abrir "Exibir mais" em todo envio e desmarcar. O vídeo tem material de terceiros e não é nosso para liberar. "Reutilização de conteúdo" fica desmarcada. |
 | Verificação de conteúdo do TikTok leva de segundos a mais de dez minutos (27/12) | Esperar o "Nenhum problema encontrado" das duas verificações antes de publicar. Usar a espera para revisar o vídeo seguinte. |
 | Vídeo recém-publicado aparece como "Conteúdo sob análise", visível só para a conta (27/12) | É a análise do TikTok. Conferir a lista minutos depois: tem de passar para "Todos". Se não passar, avisar o Matheus. |
+| Limite diário de verificações de conteúdo do TikTok (27/12): depois de cerca de 24 envios no dia, a "verificação de conteúdo simples" passou a responder "Você atingiu o limite de verificações para hoje. Tente novamente amanhã." A de música continuou funcionando. | Contar os envios do dia. Passou de 20, avisar o Matheus antes de montar lote novo para o mesmo dia. Ao bater no limite: não publicar, deixar cada vídeo pronto como rascunho (descrição, capa, rótulo de IA, verificação de música) e publicar quando o limite renovar. Publicar sem a verificação de conteúdo só com ordem do Matheus. |
+| Busca do campo de envio do vídeo não achou nada com a frase "Selecionar vídeo" (27/12) | Procurar pelo campo de arquivo do envio de vídeo (tipo `file`). O campo de "Carregar capa" muda de referência de um envio para o outro: buscar de novo em cada vídeo e nunca reaproveitar a referência anterior. |
+| A verificação de conteúdo falhou duas vezes seguidas no mesmo vídeo (27/12, vídeo 21) | Aplicada a regra: rascunho salvo e aviso ao Matheus. Não tentar uma terceira vez no mesmo envio. |
 
 ## 3. Roteiro fixo de todo pedido
 
@@ -115,6 +120,7 @@ Como usar:
 **Antes de publicar**
 
 - [ ] Conta `@cortesecreto.br` na tela.
+- [ ] Envios do dia contados: perto de 24, a verificação de conteúdo do TikTok para até o dia seguinte.
 - [ ] Arquivo de envio completo (duração e tamanho conferidos).
 - [ ] Descrição lida de volta no campo; capa enviada; rótulo de IA ligado.
 - [ ] As duas verificações do TikTok com "Nenhum problema encontrado".
@@ -145,3 +151,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 27/12/2026 | Ordem nova: download automático do que é liberado sem perder monetização. Antes, todo lote pedia o ok. |
 | 27/12/2026 | Fila prioritária de GTA VI em execução: registro por vídeo em `GTA_VI_10_CONTEUDOS.md`. Todo vídeo de GTA VI sai com `monetizacao: nenhuma` e a ficha passou a gravar `sem_receita` (`src/pipeline.py`). Entraram 4 achados de conferência e 4 do ambiente (estrutura repetida, crédito em outro alfabeto, rosto errado para o nome, transcrição do conferente; caixa de saída, Remix, demora da verificação, "Conteúdo sob análise"). Primeiro lote baixado sozinho pela regra nova: 54 fotos do Wikimedia Commons (domínio público, CC0 e CC BY), 35 MB, registradas em `fontes/fotos/fotos.json`. |
 | 27/12/2026 | Segundo lote da fila de GTA VI: mais dez vídeos publicados, 20 de 60. Entraram 2 achados de conferência (rosto de anônimo junto de um nome, bloco com imagem de menos) e 2 do ambiente (Publicar é a última ação do lote; verificação do TikTok que falha pede nova tentativa). |
+| 27/12/2026 | Terceiro lote da fila de GTA VI: dez vídeos aprovados, um publicado (21 de 60) e nove em rascunho no TikTok por causa do limite diário de verificações de conteúdo. Entraram 2 achados de conferência (rosto de personagem junto do nome de outra pessoa, três vídeos com a mesma estrutura no lote), 3 do ambiente (limite diário de verificações, busca do campo de envio, verificação que falha duas vezes) e um item no roteiro fixo (contar os envios do dia). Lote baixado sozinho: 19 fotos do Wikimedia Commons (domínio público, CC0 e CC BY), cerca de 9,4 MB, registradas em `fontes/fotos/fotos.json`. |

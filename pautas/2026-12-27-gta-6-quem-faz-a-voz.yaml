@@ -1,0 +1,70 @@
+id: 2026-12-27-gta-6-quem-faz-a-voz
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 9 (notícia conduzida)"
+resumo: "Os créditos do GTA VI mostram quem faz Jason e Lucia: Dylan Rourke e Manni L. Perez; a Take-Two diz que os mundos da Rockstar são feitos à mão"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "O boato da inteligência artificial erra porque subestima quanto trabalho humano existe no jogo"
+fato_fonte: "https://www.bostonglobe.com/2026/11/20/arts/gta-6-voice-actors/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0495.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "NÃO É IA, É *ATOR*"
+    narracao: "Tem gente jurando que os personagens do GTA seis foram feitos por inteligência artificial. Os créditos do jogo mostram outra coisa. Jason e Lucia têm nome e sobrenome de gente de verdade."
+    imagens:
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mic-antigo.jpg, x: 0.5, autor: "Josephenus P. Riley", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:EMI_RM-1B_microphone_(1930s),_Abbey_Road_Studios.jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mocap-1.jpg, x: 0.7, autor: "Raíssa Ruschel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg"}
+  - inicio: 0.3
+    cartela: "*JASON* E *LUCIA*"
+    narracao: "O elenco apareceu nos créditos, no dia do lançamento. Jason é interpretado por Dylan Rourke. Lucia, por Manni L. Perez. O jornal Boston Globe publicou a lista no dia seguinte, e os dois atores confirmaram o trabalho."
+    imagens:
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_03.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mocap-3.jpg, x: 0.5, autor: "Mbrickn", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:2010_Motion_Capture_Suit.jpg"}
+      - {foto: fontes/fotos/radio-estudio.jpg, x: 0.5, autor: "Archives of the Finnish Broadcasting Company Yle", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:The_smaller_radio_studio_at_Aleksanterinkatu_46_(29495079345).jpg"}
+  - inicio: 0.3
+    cartela: "NOMES *CONHECIDOS*"
+    narracao: "O elenco tem nomes conhecidos de fora dos jogos, como o comediante Bobby Moynihan e o ator Stephen Root. Por anos, a internet tentou adivinhar quem eram as vozes. A resposta só veio com o jogo na rua."
+    imagens:
+      - {foto: fontes/fotos/radio-estudio.jpg, x: 0.3, autor: "Archives of the Finnish Broadcasting Company Yle", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:The_smaller_radio_studio_at_Aleksanterinkatu_46_(29495079345).jpg"}
+      - {fonte: 0, em: 0.5, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/mic-antigo.jpg, x: 0.3, autor: "Josephenus P. Riley", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:EMI_RM-1B_microphone_(1930s),_Abbey_Road_Studios.jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "*FEITO À MÃO*"
+    narracao: "Isso combina com o que a empresa diz. Em maio, o presidente da Take-Two, Strauss Zelnick, afirmou que os mundos da Rockstar são feitos à mão. E que não há evidência de que ferramentas de inteligência artificial, sozinhas, criem um sucesso."
+    imagens:
+      - {foto: fontes/fotos/zelnick.jpg, x: 0.5, autor: "Christopher Michel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/artdeco-2.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Lily_Leon_Hotel.jpg"}
+      - {foto: fontes/fotos/miami-noite-2.jpg, x: 0.5, autor: "Averette", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=4050855"}
+  - inicio: 0.3
+    cartela: "ONDE TEM *IA*"
+    narracao: "A empresa usa a tecnologia, sim: são cerca de duzentos projetos internos, segundo a mesma reportagem. Mas, no que a Rockstar constrói, a parte da inteligência artificial generativa é zero, nas palavras dele."
+    imagens:
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.5, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+  - inicio: 0.3
+    cartela: "TEM *GENTE* ALI"
+    narracao: "A nossa leitura: o boato erra porque subestima quanto trabalho humano existe ali. As falas dos protagonistas foram gravadas por atores, e eles têm nome nos créditos. Você sabia quem fazia a voz do Jason e da Lucia?"
+    imagens:
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.6, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {foto: fontes/fotos/mocap-1.jpg, x: 0.7, autor: "Raíssa Ruschel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg"}
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "NÃO É IA, É *ATOR*"
+pergunta: "Sabia quem fazia as vozes?"
+capa: {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.42, texto: "QUEM FAZ A VOZ?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Jason e Lucia têm nome e sobrenome: Dylan Rourke e Manni L. Perez estão nos créditos do GTA VI. E a Take-Two diz que os mundos da Rockstar são feitos à mão."
+hashtags: [gta6, gtavi, jogos, inteligenciaartificial]

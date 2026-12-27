@@ -1,0 +1,65 @@
+id: 2026-12-27-gta-6-album-numero-1
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 10 (notícia conduzida)"
+resumo: "O álbum do GTA VI foi a primeira trilha de jogo a estrear em primeiro lugar na Billboard 200, e as rádios do jogo tocam Sepultura, Azymuth e Anitta"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "O rádio do GTA virou vitrine: entrar ali é ser ouvido por milhões de pessoas"
+fato_fonte: "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "TRILHA EM *1º LUGAR*"
+    narracao: "Um álbum de videogame no topo da principal parada de discos dos Estados Unidos. Nunca tinha acontecido. Aconteceu com a trilha do GTA seis, e tem artista brasileiro tocando nas rádios do jogo."
+    imagens:
+      - {foto: fontes/fotos/vinil-3.jpg, x: 0.5, inteira: true, autor: "DiscoA340", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:A%26M_Records_12%22_LP_(Side_1).jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/toca-discos-1.jpg, x: 0.5, autor: "R. Henrik Nilsson", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Late_1970s_AKAI_AP_100_semi_automatic_belt_drive_turntable_with_auto_return_Akai_Electric_Japan.jpg"}
+      - {fonte: 0, em: 5.5, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "*165 MIL* NA SEMANA"
+    narracao: "O disco se chama Grand Theft Auto seis, The Album, e tem trinta e quatro faixas. Estreou em primeiro lugar na Billboard duzentos, com cento e sessenta e cinco mil unidades equivalentes na primeira semana. Antes dele, nenhuma trilha de jogo tinha chegado nem às vinte primeiras posições."
+    imagens:
+      - {foto: fontes/fotos/loja-vinil.jpg, x: 0.5, autor: "Mr Cup / Fabien Barral iammrcup", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Vinyl_collection_at_a_record_store_(Unsplash).jpg"}
+      - {foto: fontes/fotos/discos-pilha.jpg, x: 0.5, autor: "oatsy40", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:A_pile_of_CDs_(36646534013).jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jukebox.jpg, x: 0.5, autor: "Davide Cavalli", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Jukebox_(201551937).jpeg"}
+      - {foto: fontes/fotos/vinil-1.jpg, x: 0.5, autor: "cogdogblog", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:2012-366-260_Can_You_Dig_It%3F_(7995115971).jpg"}
+  - inicio: 0.3
+    cartela: "*57 MIL* EM VINIL"
+    narracao: "Um detalhe curioso: das oitenta e cinco mil cópias vendidas como álbum, cinquenta e sete mil foram em disco de vinil. O jogo vem numa caixa sem disco. A trilha vendeu disco de verdade."
+    imagens:
+      - {foto: fontes/fotos/toca-discos-2.jpg, x: 0.5, autor: "R. Henrik Nilsson", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Ca_1964_Bang_Olufsen_Beogram_42V_record_player_Denmark.jpg"}
+      - {foto: fontes/fotos/vinil-3.jpg, x: 0.5, inteira: true, autor: "DiscoA340", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:A%26M_Records_12%22_LP_(Side_1).jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/loja-vinil.jpg, x: 0.3, autor: "Mr Cup / Fabien Barral iammrcup", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Vinyl_collection_at_a_record_store_(Unsplash).jpg"}
+  - inicio: 0.3
+    cartela: "TEM *BRASIL* NO RÁDIO"
+    narracao: "Agora a parte brasileira. Nas rádios do jogo tocam Sepultura, Azymuth e Anitta, segundo levantamento do Omelete. A Anitta ainda faz a voz de uma personagem: uma médica que apresenta um programa numa das estações. E há rádios inteiras de música latina, com nomes como Bad Bunny e Celia Cruz."
+    imagens:
+      - {foto: fontes/fotos/sepultura-1.jpg, x: 0.5, autor: "Silvio Tanaka", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sepultura_@_Maquin%C3%A1ria_Festival_02.jpg"}
+      - {foto: fontes/fotos/radio-estudio.jpg, x: 0.5, autor: "Archives of the Finnish Broadcasting Company Yle", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:The_smaller_radio_studio_at_Aleksanterinkatu_46_(29495079345).jpg"}
+      - {foto: fontes/fotos/anitta.jpg, x: 0.5, autor: "11JORN", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Anitta_Porto_Alegre_Equilibrium_Tour_10.jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_05.jpg, x: 0.2, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "O RÁDIO É *VITRINE*"
+    narracao: "A nossa leitura: o rádio do GTA virou vitrine. Entrar ali é ser ouvido por milhões de pessoas, durante horas. Para um artista brasileiro, é um palco que poucas turnês dão. Qual música brasileira você colocaria no jogo?"
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jukebox.jpg, x: 0.5, autor: "Davide Cavalli", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Jukebox_(201551937).jpeg"}
+      - {foto: fontes/fotos/toca-discos-1.jpg, x: 0.5, autor: "R. Henrik Nilsson", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Late_1970s_AKAI_AP_100_semi_automatic_belt_drive_turntable_with_auto_return_Akai_Electric_Japan.jpg"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "TRILHA DE JOGO EM *1º LUGAR*"
+pergunta: "Qual música brasileira você colocaria?"
+capa: {foto: fontes/fotos/toca-discos-1.jpg, x: 0.5, texto: "TRILHA EM 1º LUGAR"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O álbum do GTA VI foi a primeira trilha de jogo a estrear em primeiro lugar na Billboard 200. E nas rádios do jogo tocam Sepultura, Azymuth e Anitta."
+hashtags: [gta6, gtavi, jogos, musica]

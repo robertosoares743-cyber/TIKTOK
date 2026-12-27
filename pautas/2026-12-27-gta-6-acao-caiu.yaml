@@ -1,0 +1,67 @@
+id: 2026-12-27-gta-6-acao-caiu
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 4 (notícia conduzida)"
+resumo: "A ação da Take-Two caiu no dia seguinte ao recorde do GTA VI: 81% das vendas da empresa vêm de gasto recorrente, e o jogo chegou sem modo online"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "A Rockstar joga o jogo longo: primeiro a história, depois a parte que rende por anos"
+fato_fonte: "https://finance.yahoo.com/markets/stocks/articles/gta-vi-broke-every-record-192803953.html"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1569.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1207.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "RECORDE, E A AÇÃO *CAIU*"
+    narracao: "O GTA seis teve o maior lançamento da história, e no pregão seguinte a ação da dona do jogo caiu. Parece contradição. É um recado sobre a única coisa que faltou no lançamento: o modo online."
+    imagens:
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/bolsa-rua.jpg, x: 0.5, autor: "Luca Nebuloni", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:New_York_(7134995765).jpg"}
+      - {fonte: 0, em: 0.5, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "*US$ 210*"
+    narracao: "Os números: em vinte de novembro, a ação da Take-Two fechou a duzentos e dez dólares, queda de três por cento no dia. No acumulado do ano, a baixa passava de dezessete por cento. Isso com um jogo que vendeu três vírgula setenta e nove bilhões de dólares em vinte e quatro horas."
+    imagens:
+      - {foto: fontes/fotos/bolsa-rua.jpg, x: 0.7, autor: "Luca Nebuloni", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:New_York_(7134995765).jpg"}
+      - {foto: fontes/fotos/registradora.jpg, x: 0.5, autor: "Dean Hochman", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/fotos/gamestop-fachada.jpg, x: 0.5, autor: "Mike Mozart", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(14666287269).jpg"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "*81%* VEM DEPOIS"
+    narracao: "A explicação está no balanço da própria empresa. No trimestre encerrado em setembro, oitenta e um por cento das vendas vieram de gasto recorrente: o dinheiro que o jogador coloca depois de comprar o jogo. A cópia vendida é o começo. O que sustenta a conta vem depois."
+    imagens:
+      - {foto: fontes/fotos/carteira.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Bank_cards_in_a_leather_wallet_beside_a_wristwatch_on_a_brown_surface.jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/compra-1.jpg, x: 0.5, autor: "Bogdan Hoyaux / European Commission", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg"}
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.5, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+      - {foto: fontes/fotos/compra-2.jpg, x: 0.65, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_looking_at_a_credit_card_while_working_on_her_laptop.jpg"}
+  - inicio: 0.3
+    cartela: "O ONLINE *NÃO VEIO*"
+    narracao: "E é aí que entra o online. O GTA seis chegou só com a campanha, sem data para o modo com outros jogadores. Enquanto isso, o GTA Online antigo, de dois mil e treze, ainda cresceu seis por cento no último ano fiscal."
+    imagens:
+      - {foto: fontes/fotos/twitch-5.jpg, x: 0.5, autor: "Tarcil Tarcil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:E3_2013_Twitch_(9031702394).jpg"}
+      - {fonte: 1, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+  - inicio: 0.3
+    cartela: "O JOGO *LONGO*"
+    narracao: "A nossa leitura: a Rockstar joga o jogo longo. Primeiro a história, depois a parte que rende por anos. Quem investe queria as duas coisas no mesmo dia. Você pagaria por conteúdo no online ou fica só na campanha?"
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "RECORDE, E A AÇÃO *CAIU*"
+pergunta: "Pagaria por conteúdo no online?"
+capa: {foto: fontes/fotos/bolsa-rua.jpg, x: 0.5, texto: "RECORDE E QUEDA"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O GTA VI bateu recorde e, no dia seguinte, a ação da Take-Two caiu. O motivo está no balanço: 81% das vendas vêm de gasto recorrente, e o modo online não veio."
+hashtags: [gta6, gtavi, gtaonline, jogos]
