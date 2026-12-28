@@ -628,6 +628,10 @@ passam nas travas e nas duas verificações do TikTok. Vagas e links em
 `GTA_VI_10_CONTEUDOS.md`. Fora destes dez, a pausa continua. **Feito em
 28/12/2026:** os dez estão no ar, 46 das 60 vagas usadas. A exceção acabou.
 
+**Ordem do Matheus em 28/12/2026:** "Cancele as automações dessa sessão, volta
+somente quando eu pedir". O Claude Code só volta a criar lote ou postar com pedido
+novo dele, mesmo havendo item `executar` aqui.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
