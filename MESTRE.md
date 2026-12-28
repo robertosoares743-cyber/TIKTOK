@@ -656,7 +656,8 @@ outros 6 estão prontos como rascunho no TikTok Studio, porque o TikTok atingiu 
 diário de verificações de conteúdo: `bangalo-brasileiros`, `azul-petroleo`,
 `kojima-chato-de-proposito`, `expulso-da-creche`, `pedra-de-ataque` e
 `chorou-sem-entender`. Saem quando o limite renovar ou se o Matheus mandar publicar sem
-a verificação. Vagas e links em `BANCO_30_DIAS.md`, "Itens feitos". A exceção vale só
+a verificação. Há um sétimo rascunho: a versão corrigida de `que-ego-e-esse`, que entra no
+lugar da publicada ("Pode trocar", 28/12/2026). Vagas e links em `BANCO_30_DIAS.md`, "Itens feitos". A exceção vale só
 para estes 21; fora deles, a pausa continua.
 
 
