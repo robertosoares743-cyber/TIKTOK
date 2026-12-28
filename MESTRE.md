@@ -698,6 +698,116 @@ primeiro frame como capa nos vídeos curtos, direitos e gates do projeto.
   `saida/capas-novas/eduu343/` neste computador; quem troca é a sessão daquela conta,
   até 02/01/2027.
 
+### 2026-12-28 — Radar TikTok: série numerada, álbum mês a mês e debate com dados
+
+- **Origem:** radar recorrente do Mestre (autorizado pelo Matheus em
+  26/12/2026). Busca social no Instagram, reels em português de 26 a
+  28/12/2026, ordenados por engajamento, mais conferência web do debate
+  Coringa x Paulinho, comparada com as entradas anteriores. A onda de
+  retrospectiva registrada em 27/12 continua, mas não foi duplicada: o que
+  entra aqui são três desdobramentos novos dela. Coringa IRL/piscina,
+  GTA RP tela dividida e Free Fire tela dividida seguem aparecendo sem
+  momento novo forte — já registrados, fora desta entrada.
+- **Prioridade:** média. A fila GTA VI fechou em 28/12 (60 de 60,
+  `sem_receita`) e a pausa de envio automático continua para o resto:
+  isto é registro de pauta, não ordem de postar, e o próximo lote depende
+  de pedido do Matheus. A parte de retrospectiva fecha
+  em 31/12/2026; a série numerada, se aprovada, vale também para o banco
+  de janeiro.
+- **Status:** pendente
+
+**Padrões observados (exemplos):**
+
+1. **Retrospectiva virando série numerada diária** — a própria CazéTV
+   fatiou o ano em partes contadas: @cazetv, 27/12, ~28 mil curtidas/~87
+   comentários ("Melhores momentos do Brasileirão 2026 5/10"):
+   https://www.instagram.com/reel/Dhd54N4DHze/ · @cazetv, 27/12, ~35 mil
+   curtidas/~150 comentários ("Melhores momentos da Copa do Mundo 2026
+   10/20"): https://www.instagram.com/reel/DheCoPZlAix/
+   O número no título cria compromisso de voltar amanhã e transforma um
+   tema só em vários dias de pauta. Atenção: o material dos exemplos é
+   imagem de transmissão esportiva de terceiros — NÃO usar. Aproveita-se
+   só a mecânica (parte x/y, um momento por peça), com material de âncora
+   liberado e condução nossa. Podcast oficial também entrou no formato:
+   @poddelas, 28/12, ~630 curtidas ("Retrospectiva Poddelas 2026"):
+   https://www.instagram.com/reel/Dhfj55GsaHR/ — sinal de saturação da
+   janela, não âncora liberada.
+2. **Álbum "Memórias de 2026" mês a mês** — formato de scrapbook
+   (janeiro a dezembro, página por mês) inundando a amostra, inclusive
+   em conta de games: @pngamerr, 28/12, momentos de games de janeiro a
+   novembro (sem métricas na amostra):
+   https://www.instagram.com/reel/DhfJwFQhoGi/
+   É estrutura diferente do top 5 de ontem: a graça é a linha do tempo,
+   não o ranking. Os exemplos são montagem com música — esse formato cru
+   NÃO monetiza; a estrutura mês a mês refeita com condução nossa, sim.
+3. **Debate "quem foi maior em 2026" com dado verificável** —
+   @telasconews, 27/12, ~1,8 mil curtidas, repercutindo fala do Luqueta
+   comparando Paulinho e Coringa ("não é maior como influenciador, mas é
+   como streamer"): https://www.instagram.com/reel/DhdJZIlBOKU/
+   A fala em si é opinião de terceiro e não foi verificada na fonte —
+   não usar como fato. O que sustenta a pauta é o dado público do
+   Streams Charts (série de fim de ano, dados até 24/12/2026):
+   https://streamscharts.com/news/top-brazilian-streamers-2026
+   Coringa em 3º em horas assistidas no Brasil (61.979.904h) contra
+   Paulinho em 7º (26.716.425h); no pico de audiência simultânea inverte:
+   Paulinho 453.205 contra Coringa 405.512. Critério muda o vencedor —
+   é isso que gera comentário, sem precisar de fofoca. Paulinho e Luqueta
+   não são âncoras liberados: material em tela só do Coringa (liberado),
+   números e condução nossos; usar material do Paulinho só com decisão
+   nova do Matheus. Os picos citados nasceram de lives de GTA VI: citar o
+   número é pauta de dados, mas nenhum material de GTA entra na peça
+   monetizável (regra `sem_receita`).
+
+**Descartado nesta rodada (trava de direitos/monetização):** imagem de
+transmissão esportiva da CazéTV/Palmeiras em alta na amostra (ex.:
+@palmeiras, 27/12, ~78 mil curtidas/~520 comentários) — direito de
+terceiros, fora; montagem "Memórias de 2026" com música licenciada e
+corte cru de qualquer conta acima; enquadramento de treta/fofoca do
+debate Coringa x Paulinho sem o dado. Números de reels são sinal de
+pauta, não promessa de views/receita.
+
+**Temas candidatos — já no formato monetizável (`MONETIZACAO.md`: 61-120s,
+condução e comentário nossos substanciais, trecho só como evidência, fonte
+original, crédito na tela e na legenda, sem música licenciada embutida,
+capa com o assunto real conforme `THUMBNAIL.md`):**
+
+1. **Série numerada de um âncora liberado (ex.: "10 momentos do Coringa
+   em 2026 — parte 3/10")** — uma peça por dia, critério dito na abertura,
+   condução nossa contando por que aquele momento entra, trecho curto da
+   live original como evidência, gancho da próxima parte no fecho. Se a
+   pausa de envio impedir fechar a série até 31/12, não começar a
+   retrospectiva: guardar a mecânica para uma série do banco de janeiro
+   (ex.: momentos/frases de Podpah ou Flow), em vez de série pela metade.
+2. **"O ano do [Coringa/Casimiro] mês a mês"** — álbum narrado por nós:
+   um fato por mês, tela/foto real do momento, comentário nosso ligando
+   os meses. Janela até 31/12/2026; depois, expirar como a entrada de
+   27/12 manda.
+3. **"Quem foi maior em 2026: Coringa ou Paulinho?" com os números na
+   tela** — condução nossa apresentando os dois critérios (horas
+   assistidas x pico), fonte citada na tela e na legenda, trecho só do
+   Coringa como evidência, pergunta fechando para o comentário decidir o
+   critério. Sem material do Paulinho/Luqueta sem decisão nova do
+   Matheus, sem imagem de GTA e sem tratar opinião de terceiro como fato.
+
+**Critérios de aceite:**
+
+- [ ] Nada postado por esta entrada enquanto a pausa de envio valer;
+      produção só com liberação do Matheus (fila GTA VI já completa)
+- [ ] Retrospectiva (série ou mês a mês) só até 31/12/2026; série que não
+      fecha na janela não começa — mecânica reaproveitada em janeiro
+- [ ] Cada tema produzido só em 61-120s com condução nossa, trecho como
+      evidência, crédito, capa com assunto real e gate de monetização
+      aprovado
+- [ ] Material só de Coringa, Casimiro, Podpah e Flow (decisão do
+      Matheus); Paulinho, Luqueta, Poddelas ou outro nome só com decisão
+      nova dele registrada aqui
+- [ ] Debate com números conferidos na fonte (Streams Charts, dados até
+      24/12/2026) e critério dito na peça; nenhum material de GTA em peça
+      monetizável
+- [ ] Nenhum corte cru, compilação sem tese, imagem de transmissão
+      esportiva, montagem com música licenciada ou vídeo <60s como peça
+      principal; separação do projeto YouTube mantida (só repo TIKTOK)
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
