@@ -1,0 +1,69 @@
+id: 2026-12-28-gta-6-vazamento-falso
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 9 (momento contado)"
+resumo: "Em 2025, um vídeo falso de GTA VI passou de 8 milhões de visualizações em pouco mais de um dia; o dono da conta admitiu que era tudo feito por IA"
+conta: "@eduu343"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Vídeo falso não precisa ser perfeito, só precisa chegar antes da dúvida"
+fato_fonte: "https://www.gosugamers.net/entertainment/news/77649-gta-fans-blindsided-as-gta-vi-ai-leak-hits-8-million-views-before-being-exposed-and-deleted"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1111.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1569.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "*8 MILHÕES* ENGANADOS?"
+    narracao: "Oito milhões de visualizações em pouco mais de um dia. O vídeo prometia cenas vazadas do GTA seis. Era tudo falso, e foi o próprio dono da conta que confessou."
+    imagens:
+      - {foto: fontes/fotos/pc-gamer-1.jpg, x: 0.5, autor: "Prolete", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Informatique_gaming_pc.jpg"}
+      - {foto: fontes/fotos/mesa-gamer.jpg, x: 0.3, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+  - inicio: 0.3
+    cartela: "O *ALERTA*"
+    narracao: "Aconteceu em dois mil e vinte e cinco, antes do lançamento. A postagem abria com um alerta em letras maiúsculas: situação extremamente séria. É a receita clássica de quem quer que você compartilhe antes de pensar."
+    imagens:
+      - {foto: fontes/fotos/teclados-feira.jpg, x: 0.5, autor: "Syced", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Keyboards_at_Tokyo_Game_Show_2026.jpg"}
+      - {foto: fontes/fotos/mesa-gamer.jpg, x: 0.6, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.3, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+  - inicio: 0.3
+    cartela: "O AVISO *NÃO BASTOU*"
+    narracao: "Muitos fãs desconfiaram logo. Estranharam o visual, as animações e o momento da publicação. O vídeo ganhou até um aviso da comunidade, colado nele. Não adiantou: continuou rodando."
+    imagens:
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+  - inicio: 0.3
+    cartela: "A *CONFISSÃO*"
+    narracao: "Depois veio a confissão. O dono disse que não tinha informação vazada nenhuma, e que tudo ali foi gerado por inteligência artificial. Pela conta dele, metade do público acreditou. Os vídeos saíram do ar, e o perfil mudou de nome."
+    imagens:
+      - {foto: fontes/fotos/mesa-gamer.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"}
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.7, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+  - inicio: 0.3
+    cartela: "A *IRONIA*"
+    narracao: "Repare na ironia: segundo o presidente da Take-Two, a inteligência artificial generativa não entra no que a Rockstar constrói. A cena feita por máquina estava no boato, não no jogo."
+    imagens:
+      - {foto: fontes/fotos/zelnick.jpg, x: 0.5, autor: "Christopher Michel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/rockstar/Lucia_Caminos_08.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "*TRÊS* SINAIS"
+    narracao: "Três sinais para guardar: urgência demais, fonte de menos e conta que você nunca viu. A nossa leitura: vídeo falso não precisa ser perfeito, só precisa chegar antes da dúvida. Você já caiu em algum vídeo feito por inteligência artificial?"
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.3, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+
+gancho: "8 MILHÕES VIRAM UMA *MENTIRA*"
+pergunta: "Já caiu em vídeo feito por IA?"
+capa: {foto: fontes/fotos/mesa-gamer.jpg, x: 0.3, texto: "ERA TUDO FALSO"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Em 2025, um vídeo com cenas falsas de GTA VI passou de 8 milhões de visualizações em pouco mais de um dia. O dono da conta admitiu: era tudo inteligência artificial."
+hashtags: [gta6, gtavi, inteligenciaartificial, fakenews]

@@ -1,0 +1,72 @@
+id: 2026-12-28-gta-6-espera-do-online
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 4 (top com tese)"
+resumo: "GTA IV, GTA V e Red Dead Redemption 2 ganharam modo online em 0, 14 e 32 dias; o GTA VI já passou de 39"
+conta: "@eduu343"
+criador: rockstar
+formato: top
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "A cada jogo, a Rockstar prefere abrir o online mais tarde"
+fato_fonte: "https://gematsu.com/2018/11/read-dead-online-beta-early-access-begins-november-27-full-public-access-begins-november-30"
+criterio: "da espera mais curta para a mais longa"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0986.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1119.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "*39 DIAS* E NADA"
+    narracao: "Trinta e nove dias de GTA seis e nada de modo online. Já passou da espera dos três grandes jogos anteriores da Rockstar. Olha a lista, da espera mais curta para a mais longa."
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+  - inicio: 0.3
+    cartela: "GTA IV: *NO MESMO DIA*"
+    rotulo: "ESPERA: ZERO"
+    narracao: "Três: espera zero. Em dois mil e oito, o GTA quatro já chegou com multijogador no primeiro dia, para até dezesseis pessoas nos consoles. Bastava pegar o celular do personagem e entrar na partida."
+    imagens:
+      - {foto: fontes/fotos/gta4-caixa.jpg, x: 0.5, inteira: true, autor: "Michel Ngilen", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_Special_Edition.jpg"}
+      - {foto: fontes/fotos/gta-nova-york.jpg, x: 0.5, autor: "thewastedsmile", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_promotion_in_New_York_City.jpg"}
+      - {foto: fontes/fotos/ps3.jpg, x: 0.5, autor: "Chlebek1f", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS3_slim_with_a_sixaxis_controller.jpg"}
+      - {foto: fontes/fotos/xbox-1.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648118708).jpg"}
+  - inicio: 0.3
+    cartela: "GTA V: *14 DIAS*"
+    rotulo: "ESPERA: 14 DIAS"
+    narracao: "Dois: catorze dias. O GTA cinco saiu em dezessete de setembro de dois mil e treze, e o GTA Online abriu em primeiro de outubro. Abriu mal, com servidor caindo e personagem perdido. A Rockstar prometeu quinhentos mil, em dinheiro do jogo, para compensar."
+    imagens:
+      - {foto: fontes/fotos/ps3-modelos.jpg, x: 0.5, inteira: true, autor: "Evan-Amos (original photos)", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS3_consoles_montage.jpg"}
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.5, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+  - inicio: 0.3
+    cartela: "RED DEAD 2: *32 DIAS*"
+    rotulo: "ESPERA: 32 DIAS"
+    narracao: "Um: trinta e dois dias. Red Dead Redemption dois saiu em vinte e seis de outubro de dois mil e dezoito. O modo online começou a abrir em vinte e sete de novembro, em fase de teste e liberado por grupos, aos poucos."
+    imagens:
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.3, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {foto: fontes/fotos/xbox-2.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648958937).jpg"}
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.6, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+  - inicio: 0.3
+    cartela: "A *ESCADA*"
+    narracao: "Repare na escada: zero, catorze, trinta e dois e, agora, trinta e nove e contando. A Rockstar ainda não deu data, e as reportagens apontam para dois mil e vinte e sete. A nossa leitura: a cada jogo, a empresa prefere abrir mais tarde e tentar abrir direito. Você prefere esperar ou jogaria mesmo quebrado?"
+    imagens:
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.4, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/pc-gamer-1.jpg, x: 0.5, autor: "Prolete", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Informatique_gaming_pc.jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+
+gancho: "A MAIOR *ESPERA* DA ROCKSTAR"
+pergunta: "Esperaria ou jogaria mesmo quebrado?"
+capa: {foto: fontes/fotos/servidor-1.jpg, x: 0.5, texto: "39 DIAS SEM ONLINE"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "GTA IV: zero dia. GTA V: 14. Red Dead Redemption 2: 32. GTA VI: 39 dias em 28 de dezembro, e ainda sem data para o modo online."
+hashtags: [gta6, gtavi, gtaonline, rockstargames]

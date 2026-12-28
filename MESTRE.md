@@ -622,6 +622,12 @@ a usar a marca "Pausa na Fase". Links em `GTA_VI_10_CONTEUDOS.md` (36 das 60
 vagas usadas, somando as duas contas). Para todo o resto, a pausa continua. Pauta
 pode trazer a conta de destino; sem isso, vale a `@cortesecreto.br`.
 
+**Segunda exceção, de 28/12/2026** ("10 videos e poste automatico"): dez vídeos
+novos da fila de GTA VI na `@eduu343`, publicados sem aprovação um a um quando
+passam nas travas e nas duas verificações do TikTok. Vagas e links em
+`GTA_VI_10_CONTEUDOS.md`. Fora destes dez, a pausa continua. **Feito em
+28/12/2026:** os dez estão no ar, 46 das 60 vagas usadas. A exceção acabou.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

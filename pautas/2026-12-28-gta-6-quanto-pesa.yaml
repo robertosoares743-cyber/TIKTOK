@@ -1,0 +1,71 @@
+id: 2026-12-28-gta-6-quanto-pesa
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 10 (checagem rápida)"
+resumo: "GTA VI pede cerca de 225 GB no Xbox e 223 GB no PS5; no Series S, leva mais da metade do espaço para jogos"
+conta: "@eduu343"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Jogo desse tamanho virou conta de espaço, não só de dinheiro"
+fato_fonte: "https://rankedboost.com/gta/file-size/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1119.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1207.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "*225 GIGAS*"
+    narracao: "Duzentos e vinte e cinco gigabytes. É o tamanho do GTA seis no Xbox, pela loja oficial. Antes de clicar em comprar, vale fazer três contas rápidas."
+    imagens:
+      - {foto: fontes/fotos/xbox-1.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648118708).jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/xbox-2.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648958937).jpg"}
+  - inicio: 0.3
+    cartela: "CONTA 1: O *ESPAÇO*"
+    narracao: "Conta um: o console. No PlayStation cinco original, sobram uns seiscentos e sessenta e sete gigas para jogos. O GTA leva um terço. No Xbox Series S, o mais barato, são cerca de trezentos e sessenta e quatro. Ele leva mais da metade."
+    imagens:
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/rockstar/Leonida_Keys_06.jpg, x: 0.6, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps5-caixa.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg"}
+      - {foto: fontes/fotos/xbox-1.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648118708).jpg"}
+      - {foto: fontes/fotos/xbox-2.jpg, x: 0.4, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648958937).jpg"}
+  - inicio: 0.3
+    cartela: "CONTA 2: A *INTERNET*"
+    narracao: "Conta dois: a internet. Com cem mega de velocidade cheia, o download leva perto de cinco horas. Com trezentos, menos de duas. Com trinta, prepare-se: quase dezessete horas."
+    imagens:
+      - {foto: fontes/fotos/roteador-2.jpg, x: 0.5, autor: "Syced", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:ELECOM_WRC-300FEBK_WPS_WiFi_router.jpg"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "CONTA 3: A *CAIXA*"
+    narracao: "Conta três: a caixa. Comprou na loja física para fugir do download? Não foge. Dentro dela só tem um código, e o jogo inteiro desce pela internet do mesmo jeito."
+    imagens:
+      - {foto: fontes/fotos/gamestop-loja.jpg, x: 0.4, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(32858105194).jpg"}
+      - {foto: fontes/fotos/ps5-caixa.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg"}
+      - {foto: fontes/fotos/gamestop-fachada.jpg, x: 0.5, autor: "Mike Mozart", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(14666287269).jpg"}
+  - inicio: 0.3
+    cartela: "*210* OU *225*?"
+    narracao: "E por que aparece duzentos e dez em alguns lugares? É praticamente o mesmo arquivo. Muda o jeito de contar o giga: de mil em mil, como na embalagem do aparelho, ou de mil e vinte e quatro em mil e vinte e quatro, como o sistema costuma fazer."
+    imagens:
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {foto: fontes/fotos/roteador-2.jpg, x: 0.3, autor: "Syced", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:ELECOM_WRC-300FEBK_WPS_WiFi_router.jpg"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.3, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/fotos/mesa-gamer.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"}
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.5, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+  - inicio: 0.3
+    cartela: "QUEM *FICA*, QUEM SAI"
+    narracao: "A nossa leitura: jogo desse tamanho virou conta de espaço, não só de dinheiro. Quem tem console menor precisa escolher o que fica e o que sai. O que você apagou para caber o GTA seis?"
+    imagens:
+      - {foto: fontes/fotos/discos-pilha.jpg, x: 0.5, autor: "oatsy40", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:A_pile_of_CDs_(36646534013).jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "VAI *CABER* NO SEU CONSOLE?"
+pergunta: "O que você apagou para caber?"
+capa: {foto: fontes/fotos/xbox-1.jpg, x: 0.5, texto: "225 GIGAS"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "GTA VI ocupa cerca de 225 GB no Xbox e 223 GB no PS5, pelas lojas oficiais. Três contas rápidas: o espaço, a internet e a caixa que não tem disco."
+hashtags: [gta6, gtavi, xbox, playstation]

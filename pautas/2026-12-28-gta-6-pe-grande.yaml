@@ -1,0 +1,70 @@
+id: 2026-12-28-gta-6-pe-grande
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 8 (checagem rápida)"
+resumo: "Em 2005 a Rockstar negou o Pé-grande em San Andreas; em 2026, o GTA VI traz uma criatura inspirada numa lenda real da Flórida"
+conta: "@eduu343"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "A Rockstar ouviu a piada por vinte anos e respondeu dentro do jogo"
+fato_fonte: "https://en.wikipedia.org/wiki/Skunk_ape"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0752.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1086.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "O PÉ-GRANDE *EXISTE*?"
+    narracao: "Não existe Pé-grande, igual na vida real. Foi assim que a Rockstar respondeu, em dois mil e cinco, ao boato mais famoso de San Andreas. Vinte e um anos depois, uma criatura dessas apareceu no GTA seis."
+    imagens:
+      - {foto: fontes/fotos/ps2-novo.jpg, x: 0.5, inteira: true, autor: "Perchybits", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Sony_PlayStation_2.png"}
+      - {foto: fontes/fotos/urso-negro.jpg, x: 0.45, autor: "Rex Parker", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Black_Bear_on_Big_Creek.jpg"}
+      - {foto: fontes/rockstar/Grassrivers_03.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps2-caixa.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_(frente)_Original_box_(front)_(18857576203).jpg"}
+  - inicio: 0.3
+    cartela: "O *BOATO* DE 2004"
+    narracao: "O boato nasceu com o jogo, em dois mil e quatro. Jogadores juravam ter visto um vulto peludo no meio da floresta. Quem negou foi Terry Donovan, então chefe na Rockstar, numa entrevista de janeiro do ano seguinte."
+    imagens:
+      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
+      - {foto: fontes/fotos/urso-negro.jpg, x: 0.7, autor: "Rex Parker", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Black_Bear_on_Big_Creek.jpg"}
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {foto: fontes/fotos/caixa-cd.jpg, x: 0.5, autor: "DiscoA340", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Audio_CD_with_Copy_Protection_(Open_Jewel_Case_%E2%80%93_With_Compact_Disc).jpg"}
+  - inicio: 0.3
+    cartela: "O *ROSNADO*"
+    narracao: "E o rosnado que muita gente ouvia no Monte Chiliad? Um antigo diretor técnico do estúdio, Obbe Vermeij, explicou anos depois: era o barulho da barriga do personagem, com fome."
+    imagens:
+      - {foto: fontes/fotos/ps2-deitado.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_(19452491266).jpg"}
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.3, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {foto: fontes/fotos/ps123.jpg, x: 0.5, autor: "Hlynz", licenca: "CC BY 2.5", url: "https://commons.wikimedia.org/wiki/File:PlayStation_1,_2_and_3.jpg"}
+  - inicio: 0.3
+    cartela: "A LENDA DA *FLÓRIDA*"
+    narracao: "No GTA seis, a conversa é outra. O bicho do pântano vem de uma lenda de verdade da Flórida, a do macaco-gambá. É um primo do Pé-grande, peludo e malcheiroso, que aparece em relatos desde o século dezenove."
+    imagens:
+      - {foto: fontes/rockstar/Grassrivers_04.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/airboat-1.jpg, x: 0.5, autor: "qwesy qwesy", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Airboat_in_the_Everglades_-_panoramio.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jacares.jpg, x: 0.5, autor: "Amaury Laporte", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Alligator_Babies_Bunched_Up_1.jpg"}
+  - inicio: 0.3
+    cartela: "E NA *VIDA REAL*?"
+    narracao: "Na vida real, o Serviço Nacional de Parques dos Estados Unidos trata o macaco-gambá como farsa. Um pesquisador aposta em urso-negro mal visto de longe."
+    imagens:
+      - {foto: fontes/fotos/airboat-2.jpg, x: 0.5, autor: "Michael Seeley", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Airboat_returns_at_sunset_(22344608645).jpg"}
+      - {foto: fontes/fotos/urso-negro.jpg, x: 0.45, autor: "Rex Parker", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Black_Bear_on_Big_Creek.jpg"}
+      - {foto: fontes/fotos/airboat-1970.jpg, x: 0.5, autor: "Fred Ward", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:AIR_BOAT_FOR_TOURISTS_ALONG_TAMIAMI_TRAIL_THROUGH_EVERGLADES_-_NARA_-_544534.jpg"}
+  - inicio: 0.3
+    cartela: "MITO E *RESPOSTA*"
+    narracao: "Veredito: em San Andreas, era mito. No seis, existe, e não vamos contar onde. A nossa leitura: a Rockstar ouviu a piada por vinte anos e resolveu responder dentro do jogo. Qual lenda antiga de GTA você quer ver virar verdade?"
+    imagens:
+      - {foto: fontes/rockstar/Grassrivers_02.jpg, x: 0.55, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps2-caixa.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_(frente)_Original_box_(front)_(18857576203).jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+
+gancho: "O PÉ-GRANDE *EXISTE*?"
+pergunta: "Que lenda de GTA deveria virar verdade?"
+capa: {foto: fontes/rockstar/Grassrivers_02.jpg, x: 0.55, texto: "O PÉ-GRANDE EXISTE?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Em 2005, a Rockstar disse que não havia Pé-grande em San Andreas, igual na vida real. No GTA VI, a criatura do pântano vem de uma lenda da Flórida. Sem dizer onde ela aparece."
+hashtags: [gta6, gtavi, sanandreas, lendas]

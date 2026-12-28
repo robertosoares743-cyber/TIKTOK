@@ -169,17 +169,28 @@ aqui quando o TikTok tiver números de pelo menos 24 horas.
 | 10 | pergunta polêmica com fato | nota-do-publico | noticia | 71 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724002115068103937 |
 | 10 | lista com tese | um-mes | top | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723979058148691207 |
 
-### Publicados na `@eduu343` (6)
+### Publicados na `@eduu343` (16)
 
 Marca "Pausa na Fase" no vídeo. Liberados pelo Matheus em 27/12/2026 ("Pode
-publicar os seis quando ficarem prontos"). Nenhum destes temas saiu na
-`@cortesecreto.br`. Somando as duas contas, 36 das 60 vagas estão usadas.
+publicar os seis quando ficarem prontos") e em 28/12/2026 ("10 videos e poste
+automatico"). Nenhum destes temas saiu na `@cortesecreto.br`. Somando as duas
+contas, 46 das 60 vagas estão usadas.
 
 | Dia | Vaga | Pauta | Formato | Duração | Receita | Publicado | Link |
 |---|---|---|---|---|---|---|---|
+| 1 | checagem rápida | maior-que-o-cinema | noticia | 72 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724317363918671156 |
+| 1 | comunidade reage | faltou-ao-trabalho | momento | 79 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724319687840042292 |
+| 2 | checagem rápida | preco-de-2013 | noticia | 67 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724319269302897926 |
 | 4 | pergunta polêmica com fato | online-antigo-acaba | noticia | 75 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724135928599448833 |
+| 4 | top com tese | espera-do-online | top | 75 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724314546734763316 |
 | 5 | pergunta polêmica com fato | fim-do-disco | momento | 73 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724137830317821185 |
+| 6 | momento contado | ps5-no-japao | momento | 76 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724317777917529345 |
 | 6 | notícia conduzida | gta-5-ainda-ganha | top | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724132681444789522 |
+| 7 | checagem rápida | dobro-do-mapa | noticia | 74 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724314459279396148 |
+| 8 | checagem rápida | pe-grande | noticia | 77 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724316670554033409 |
 | 8 | momento contado | casa-da-foto | momento | 75 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724137291400187137 |
+| 9 | momento contado | vazamento-falso | momento | 78 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724320060529003784 |
+| 9 | pergunta polêmica com fato | sem-dublagem | noticia | 73 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724319771478543668 |
+| 10 | checagem rápida | quanto-pesa | noticia | 73 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@eduu343/video/7724318289522101510 |
 | 10 | comunidade reage | so-11-terminaram | momento | 75 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724133445517020422 |
 | 10 | momento contado | proibido-no-iraque | noticia | 73 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724136961920814337 |
