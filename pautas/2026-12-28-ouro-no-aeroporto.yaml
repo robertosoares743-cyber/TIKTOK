@@ -1,0 +1,64 @@
+id: 2026-12-28-ouro-no-aeroporto
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 7, vaga 1: notícia, Coringa"
+resumo: "Coringa se espanta com barra de ouro à venda em Dubai, e a gente mostra quanto vende"
+criador: coringa
+formato: noticia
+monetizacao: recompensas
+tese: "Ouro no aeroporto parece bizarro, mas é o produto perfeito para quem vai embarcar"
+fato_fonte: "https://gulfnews.com/business/retail/dubai-duty-free-breaks-records-with-dhs868-billion-in-2025-sales-1.500396112"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-08_primeiraclasse.mp4
+    url: https://www.youtube.com/watch?v=4IAy_HwSi9c
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-08
+
+trechos:
+  - inicio: 5
+    cartela: "OURO *NA VITRINE*"
+    narracao: "Aeroporto costuma vender chocolate, perfume e lembrancinha na saída. No de Dubai, dá para levar uma barra de ouro."
+    imagens:
+      - {fonte: 0, em: 777, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 768, x: 0.529, vel: 0.7}
+      - {foto: fontes/fotos/compra-1.jpg, x: 0.5, autor: "Bogdan Hoyaux / European Commission", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg"}
+  - {inicio: 749.4, fim: 760.1}
+  - inicio: 5
+    cartela: "*US$ 240 MILHÕES* EM OURO"
+    narracao: "E não é enfeite de vitrine. Em dois mil e vinte e cinco, a loja do aeroporto vendeu oitocentos e noventa e seis milhões de dirrãs em ouro. São mais de duzentos e quarenta milhões de dólares em um ano, numa loja que a pessoa visita de mochila nas costas, esperando o voo."
+    imagens:
+      - {fonte: 0, em: 756, x: 0.427, vel: 0.7}
+      - {foto: fontes/fotos/registradora.jpg, x: 0.5, autor: "Dean Hochman", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg"}
+      - {fonte: 0, em: 784, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/carteira.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Bank_cards_in_a_leather_wallet_beside_a_wristwatch_on_a_brown_surface.jpg"}
+      - {fonte: 0, em: 688, x: 0.5, vel: 0.7}
+  - inicio: 5
+    narracao: "Isso põe o ouro em terceiro lugar na loja inteira. Na frente dele, só perfume e bebida. Ficou atrás dele até o cigarro, campeão antigo desse tipo de loja."
+    imagens:
+      - {fonte: 0, em: 772, x: 0.529, vel: 0.7}
+      - {foto: fontes/fotos/mercado.jpg, x: 0.5, autor: "Mateus S. Figueiredo", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Air_conditioning_in_chocolate_aisle_during_heat_wave.jpg"}
+      - {fonte: 0, em: 735, x: 0.383, vel: 0.7}
+  - inicio: 5
+    cartela: "CABE *NO BOLSO*"
+    narracao: "A nossa leitura: loja de aeroporto vive do que cabe na mala, não estraga e vale muito. Nessa prova, o ouro ganha do chocolate com folga. Bizarro é a primeira impressão. Depois da conta, faz todo o sentido. Se o preço fosse bom, você levaria a barrinha ou o perfume?"
+    imagens:
+      - {fonte: 0, em: 711.5, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/compra-2.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_looking_at_a_credit_card_while_working_on_her_laptop.jpg"}
+      - {fonte: 0, em: 704, x: 0.427, vel: 0.7}
+      - {foto: fontes/fotos/bolsa-rua.jpg, x: 0.5, autor: "Luca Nebuloni", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:New_York_(7134995765).jpg"}
+      - {fonte: 0, em: 752, x: 0.427, vel: 0.7}
+      - {fonte: 0, em: 706.5, x: 0.5, vel: 0.7}
+
+gancho: "BARRA DE OURO *NO AEROPORTO*"
+pergunta: "Você levaria a barrinha ou o perfume?"
+capa: {em: 756, texto: "OURO NO AEROPORTO"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.427}
+
+legenda_revisada: true
+descricao: "Barra de ouro na loja do aeroporto. O Coringa achou bizarro, e o balanço da loja mostra que vende muito. Valores da Dubai Duty Free, publicados pelo Gulf News."
+hashtags: [coringa, dubai, ouro, curiosidades]

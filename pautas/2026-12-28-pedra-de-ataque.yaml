@@ -1,0 +1,78 @@
+id: 2026-12-28-pedra-de-ataque
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 11, vaga 6: bastidor, Casimiro"
+resumo: "Casimiro e Chico Moedas discutem se pedra de casa é de proteção ou de ataque, e a gente conta o teste com cristal falso"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "A pedra não faz nada sozinha: a sensação vem de quem acredita"
+fato_fonte: "https://www.skeptic.org.uk/?p=40532"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-26_chico.mp4
+    url: https://www.youtube.com/watch?v=mWErlkKIaCI
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-26
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 5
+    narracao: "Pedra de proteção na sala funciona mesmo? O Casimiro achou um uso em que ninguém tinha pensado, ao vivo, com o Chico Moedas."
+    imagens:
+      - {fonte: 0, em: 9, x: 0.5, vel: 0.7}
+      - {fonte: 1, em: 545, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
+  - {inicio: 225.25, fim: 235.1}
+  - inicio: 5
+    cartela: "PROTEÇÃO *OU ATAQUE?*"
+    narracao: "Para quem perdeu: a pedra protege, e também ataca, se você jogar em alguém. É a única teoria sobre cristal que ninguém consegue desmentir."
+    imagens:
+      - {fonte: 1, em: 268, x: 0.412, vel: 0.7}
+      - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
+      - {fonte: 1, em: 272, x: 0.573, vel: 0.7}
+  - inicio: 5
+    cartela: "A PEDRA *ERA FALSA*"
+    narracao: "Porque a outra parte já testaram. Em Londres, um pesquisador entregou cristal verdadeiro para alguns voluntários e imitação de vidro para outros. Todo mundo meditou cinco minutos segurando a pedra. Quem estava com a falsa sentiu a mesma coisa: calor e formigamento, do mesmo jeito."
+    imagens:
+      - {foto: fontes/fotos/londres-rua.jpg, x: 0.5, autor: "DiscoA340", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Oxford_Street,_London_(August_2023)_18.jpg"}
+      - {fonte: 0, em: 33, x: 0.471, vel: 0.7}
+      - {foto: fontes/fotos/londres-onibus.jpg, x: 0.5, autor: "It's No Game", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:London_buses,_New_Oxford_Street,_18_December_2021.jpg"}
+      - {fonte: 1, em: 208, x: 0.646, vel: 0.7}
+      - {fonte: 1, em: 252, x: 0.719, vel: 0.7}
+  - inicio: 5
+    narracao: "A nossa leitura: a pedra não faz nada sozinha, mas quem acredita sente alguma coisa. Isso diz mais sobre a gente do que sobre ela, e não tem vergonha nenhuma nisso. Deixar uma bonita na estante não faz mal a ninguém. Só não troque o médico por ela. E, na dúvida, guarde longe da janela do vizinho. Você teria uma pedra dessas em casa ou acha tudo bobagem?"
+    imagens:
+      - {fonte: 0, em: 20, x: 0.646, vel: 0.7}
+      - {fonte: 1, em: 575, x: 0.573, vel: 0.7}
+      - {fonte: 1, em: 560, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 80, x: 0.675, vel: 0.7}
+      - {fonte: 1, em: 566, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 304, x: 0.719, vel: 0.7}
+      - {fonte: 1, em: 60, x: 0.5, vel: 0.7}
+
+gancho: "PEDRA *DE ATAQUE*"
+pergunta: "Você teria uma pedra dessas em casa ou acha tudo bobagem?"
+capa: {em: 234, texto: "PROTEÇÃO OU ATAQUE?"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  cheio: [0, 0.03, 1, 0.66]
+  foco:
+    - {em: 225, x: 0.737}
+    - {em: 227.045, x: 0.737}
+    - {em: 227.05, x: 0.325}
+    - {em: 228.325, x: 0.325}
+    - {em: 228.33, x: 0.737}
+    - {em: 230.365, x: 0.737}
+    - {em: 230.37, x: 0.325}
+    - {em: 232.215, x: 0.325}
+    - {em: 232.22, x: 0.775}
+
+legenda_revisada: true
+descricao: "Pedra de proteção também serve de ataque? A teoria do Casimiro com o Chico Moedas, e o teste que trocou o cristal por vidro."
+hashtags: [casimiro, chicomoedas, cristais, humor]

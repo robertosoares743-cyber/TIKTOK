@@ -104,6 +104,32 @@ Dia 1 em 26/12/2026. As âncoras da grade sem política de cortes confirmada der
 
 Dia 2 em 27/12/2026: fila prioritária de GTA VI, na frente deste banco. São vídeos só de alcance (`sem_receita`, fora das Recompensas), por isso não contam como peça monetizável. O registro por vídeo, com vaga, duração e link, fica em `GTA_VI_10_CONTEUDOS.md`, na seção "Registro de execução".
 
+Lote de 28/12/2026 na `@cortesecreto.br`, com vagas adiantadas de vários dias da grade (a vaga cita dia e número). Os rascunhos estão completos no TikTok Studio e só faltam publicar.
+
+| Vaga | Pauta | Formato | Âncora | Link |
+|---|---|---|---|---|
+| radar de 28/12, tema 3 | coringa-ou-paulinho | noticia | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724406825780563201 |
+| dia 6, vaga 2 | saiu-de-noite | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724409940143623425 |
+| dia 7, vaga 1 | ouro-no-aeroporto | noticia | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724411283176525057 |
+| dia 12, vaga 2 | 500-autografos | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724412833877757190 |
+| dia 13, vaga 1 | r34-raro-mesmo | noticia | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724416934120344839 |
+| dia 14, vaga 6 | patio-do-leilao | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724416961534315828 |
+| dia 8, vaga 6 | luxo-incomoda | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724418826753936646 |
+| dia 21, vaga 4 | star-fox-no-cartucho | momento | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7724420809141406977 |
+| dia 18, vaga 2 | coragem-emprestada | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724422004698352897 |
+| dia 13, vaga 2 | casa-ao-vivo | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724423270090493190 |
+| dia 12, vaga 3 | adestrador | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724423423484497204 |
+| dia 9, vaga 6 | zona-sul-ou-barra | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724423459442347316 |
+| dia 6, vaga 3 | que-ego-e-esse | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724425916205534465 |
+| dia 5, vaga 4 | live-ao-contrario | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724426604713168180 |
+| dia 2, vaga 6 | banho-no-aviao | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724429184797347124 |
+| dia 9, vaga 2 | bangalo-brasileiros | momento | Podpah | rascunho |
+| dia 19, vaga 2 | azul-petroleo | momento | Casimiro | rascunho |
+| dia 10, vaga 3 | kojima-chato-de-proposito | momento | Controle² | rascunho |
+| dia 18, vaga 3 | expulso-da-creche | momento | Casimiro | rascunho |
+| dia 11, vaga 6 | pedra-de-ataque | momento | Casimiro | rascunho |
+| dia 18, vaga 1 | chorou-sem-entender | momento | Controle² | rascunho |
+
 ## Produção e medição
 
 - Produzir em lote por âncora quando a live/episódio render vários momentos,

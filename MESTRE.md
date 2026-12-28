@@ -648,6 +648,17 @@ vagas acima, na `@cortesecreto.br`. **Feito em 28/12/2026:** `caixa-sem-codigo`,
 `pc-sem-pressa`, `ate-o-zuckerberg` e `hotel-do-tommy`. A fila de 60 está completa, a
 exceção acabou e a pausa continua. O próximo lote depende de pedido do Matheus.
 
+**Quinta exceção, de 28/12/2026** ("crie o vídeo do Coringa ou Paulinho e poste";
+"Verifique a fila que o muse passou, deixe 20 videos da fila pronto"; "Quando pronto pode
+postar"): o debate do radar de 28/12 e vinte vídeos do banco de 30 dias, na
+`@cortesecreto.br`. **Situação em 28/12/2026:** o debate e 14 dos 20 estão no ar. Os
+outros 6 estão prontos como rascunho no TikTok Studio, porque o TikTok atingiu o limite
+diário de verificações de conteúdo: `bangalo-brasileiros`, `azul-petroleo`,
+`kojima-chato-de-proposito`, `expulso-da-creche`, `pedra-de-ataque` e
+`chorou-sem-entender`. Saem quando o limite renovar ou se o Matheus mandar publicar sem
+a verificação. Vagas e links em `BANCO_30_DIAS.md`, "Itens feitos". A exceção vale só
+para estes 21; fora deles, a pausa continua.
+
 
 ### 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica
 
@@ -714,7 +725,7 @@ primeiro frame como capa nos vídeos curtos, direitos e gates do projeto.
   de pedido do Matheus. A parte de retrospectiva fecha
   em 31/12/2026; a série numerada, se aprovada, vale também para o banco
   de janeiro.
-- **Status:** pendente
+- **Status:** tema 3 feito em 28/12/2026 (commit "Vinte vídeos do banco e o debate Coringa ou Paulinho"); temas 1 e 2 pendentes, com prazo em 31/12/2026
 
 **Padrões observados (exemplos):**
 
@@ -807,6 +818,11 @@ capa com o assunto real conforme `THUMBNAIL.md`):**
 - [ ] Nenhum corte cru, compilação sem tese, imagem de transmissão
       esportiva, montagem com música licenciada ou vídeo <60s como peça
       principal; separação do projeto YouTube mantida (só repo TIKTOK)
+
+**Retorno do Claude Code (28/12/2026):** "Coringa ou Paulinho" publicado na
+`@cortesecreto.br` a pedido do Matheus: https://www.tiktok.com/@cortesecreto.br/video/7724406825780563201. Números do Streams Charts
+na tela e na legenda, imagem só do Coringa e de licença livre, sem GTA. A série numerada e o
+ano mês a mês não foram feitos e dependem de pedido dele até 31/12/2026.
 
 ---
 

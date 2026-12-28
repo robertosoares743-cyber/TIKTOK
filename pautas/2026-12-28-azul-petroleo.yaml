@@ -1,0 +1,72 @@
+id: 2026-12-28-azul-petroleo
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 19, vaga 2: momento, Casimiro"
+resumo: "Casimiro e Chico Moedas brigam pelo nome de uma cor"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "Ninguém queria saber a cor: queriam ter razão"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-26_chico.mp4
+    url: https://www.youtube.com/watch?v=mWErlkKIaCI
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-26
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 5
+    cartela: "AZUL *PETRÓLEO?*"
+    narracao: "Uma parede verde, dois amigos e uma briga que nasceu do nada. Um jurou que era azul-petróleo. O outro não deixou passar."
+    imagens:
+      - {fonte: 0, em: 3, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
+      - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
+  - {inicio: 144.15, fim: 148.95}
+  - inicio: 5
+    narracao: "Antes de escolher um lado, a regra. Azul-petróleo é escuro, puxado para o verde. Ciano é claro e aceso, o mesmo C dos cartuchos de impressora. Aí veio a revelação: era armadilha."
+    imagens:
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {fonte: 0, em: 80, x: 0.675, vel: 0.7}
+      - {fonte: 1, em: 25, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 33, x: 0.471, vel: 0.7}
+  - {inicio: 150.8, fim: 157.8}
+  - inicio: 5
+    cartela: "ERRO *OU ARMADILHA?*"
+    narracao: "Será? Errar de propósito é a desculpa mais velha do mundo. Só que funciona: quando alguém diz a resposta errada com confiança, o outro larga tudo para corrigir. É assim que comentário explode na internet: ninguém resiste a dizer que o outro está errado."
+    imagens:
+      - {fonte: 1, em: 572, x: 0.573, vel: 0.7}
+      - {fonte: 1, em: 268, x: 0.412, vel: 0.7}
+      - {fonte: 0, em: 104, x: 0.675, vel: 0.7}
+      - {fonte: 1, em: 176, x: 0.5, vel: 0.7}
+      - {fonte: 1, em: 252, x: 0.719, vel: 0.7}
+  - inicio: 5
+    narracao: "A nossa leitura: ninguém ali queria saber a cor da parede. Queriam ter razão. E, sendo justo, a cor da tela muda de aparelho para aparelho, então os dois podem dormir tranquilos. Amizade antiga é isso: brigar por uma parede como se fosse final de campeonato, e rir da briga na semana seguinte. Qual discussão boba você nunca aceitou perder?"
+    imagens:
+      - {fonte: 0, em: 20, x: 0.646, vel: 0.7}
+      - {fonte: 1, em: 560, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 9, x: 0.5, vel: 0.7}
+      - {fonte: 1, em: 206, x: 0.646, vel: 0.7}
+      - {fonte: 1, em: 66, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 110, x: 0.675, vel: 0.7}
+      - {fonte: 1, em: 272, x: 0.573, vel: 0.7}
+      - {fonte: 1, em: 268, x: 0.412, vel: 0.7}
+
+gancho: "ISSO *NÃO É* AZUL"
+pergunta: "Qual discussão boba você nunca aceitou perder?"
+capa: {em: 316, texto: "QUE COR É ESSA?"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  cheio: [0, 0.05, 1, 0.69]
+  foco:
+    - {em: 0, x: 0.215}
+
+legenda_revisada: true
+descricao: "Azul-petróleo ou ciano? Casimiro e Chico Moedas brigando pelo nome de uma cor é o retrato de qualquer grupo de amigos."
+hashtags: [casimiro, chicomoedas, cores, humor]

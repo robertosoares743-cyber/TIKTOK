@@ -1,0 +1,78 @@
+id: 2026-12-28-coringa-ou-paulinho
+conta: "@cortesecreto.br"
+entrada: "Radar TikTok 28/12/2026, tema 3 (MESTRE.md); pedido do Matheus em 28/12/2026"
+resumo: "Coringa ganha em horas assistidas, Paulinho ganha no pico, e a média por hora ao vivo quase empata"
+criador: coringa
+formato: noticia
+monetizacao: recompensas
+tese: "O critério escolhe o vencedor: um ganhou o ano pela presença, o outro ganhou a maior noite"
+fato_fonte: "https://streamscharts.com/news/top-brazilian-streamers-2026"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-08_primeiraclasse.mp4
+    url: https://www.youtube.com/watch?v=4IAy_HwSi9c
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-08
+  - arquivo: fontes/coringa_2026-12-11_r34.mp4
+    url: https://www.youtube.com/watch?v=Sm35aBnjiTY
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-11
+
+trechos:
+  - inicio: 700
+    cartela: "HORAS OU *PICO*?"
+    narracao: "Coringa ou Paulinho o Loko: qual dos dois foi maior em dois mil e vinte e seis? São três contas, e cada uma muda a conversa."
+    imagens:
+      - {fonte: 0, em: 706.5, x: 0.47, vel: 0.7}
+      - {foto: fontes/fotos/twitch-4.jpg, x: 0.35, autor: "玄史生", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Twitch_booth,_Taipei_Game_Show_20170124b.jpg"}
+      - {fonte: 1, em: 688.6, x: 0.35, vel: 0.7}
+  - inicio: 700
+    cartela: "CORINGA *62 MI* PAULINHO 27 MI"
+    narracao: "Primeira conta: horas assistidas, o tempo de todo mundo somado. No levantamento do Streams Charts, Coringa é o terceiro do Brasil, com quase sessenta e dois milhões. Paulinho é o sétimo, com quase vinte e sete milhões. Só que hora assistida cobra um preço."
+    imagens:
+      - {foto: fontes/fotos/twitch-2.jpg, x: 0.5, autor: "玄史生", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Twitch_booth,_Taipei_Game_Show_20170124a.jpg", selo: "Horas assistidas em 2026"}
+      - {foto: fontes/fotos/mesa-gamer.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg", selo: "Horas assistidas em 2026"}
+      - {fonte: 1, em: 356, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg", selo: "Horas assistidas em 2026"}
+      - {fonte: 0, em: 96.5, x: 0.47, vel: 0.7}
+  - {inicio: 791.7, fim: 798.5}
+  - inicio: 700
+    cartela: "CORINGA 405 MIL PAULINHO *453 MIL*"
+    narracao: "Segunda conta: o pico, a maior plateia ao mesmo tempo. Aqui vira. Paulinho bateu quatrocentas e cinquenta e três mil pessoas. Coringa, quatrocentas e cinco mil. Com um detalhe: a live do Paulinho sorteava vinte PlayStation 5."
+    imagens:
+      - {foto: fontes/fotos/twitchcon.jpg, x: 0.4, autor: "Succubussy", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:TwitchCon_Block_Party.png", selo: "Maior público ao mesmo tempo"}
+      - {foto: fontes/fotos/twitch-3.jpg, x: 0.5, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2016_-_Twitch_sign_(24354667699).jpg", selo: "Maior público ao mesmo tempo"}
+      - {fonte: 1, em: 405.3, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/ps5-caixa.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg", selo: "Maior público ao mesmo tempo"}
+  - inicio: 700
+    cartela: "CORINGA 34 MIL PAULINHO 33 MIL"
+    narracao: "Agora, a nossa conta. Coringa ficou mil oitocentas e trinta e quatro horas ao vivo. Paulinho, oitocentas e nove, menos da metade. Divida o público pelo tempo, e a média fica perto de trinta e quatro mil pessoas contra trinta e três mil. Quase empate."
+    imagens:
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg", selo: "Média de público por hora ao vivo"}
+      - {fonte: 0, em: 711.5, x: 0.48, vel: 0.7}
+      - {foto: fontes/fotos/twitch-1.jpg, x: 0.45, autor: "dronepicr", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Twitch_Gamescom_(36042431203).jpg", selo: "Média de público por hora ao vivo"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.4, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg", selo: "Média de público por hora ao vivo"}
+      - {foto: fontes/fotos/twitch-4.jpg, x: 0.6, autor: "玄史生", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Twitch_booth,_Taipei_Game_Show_20170124b.jpg", selo: "Média de público por hora ao vivo"}
+  - inicio: 700
+    cartela: "*PRESENÇA* OU NOITE?"
+    narracao: "A nossa leitura: Coringa ganhou o ano pela presença. Paulinho ganhou a maior noite. E, com os dois no ar, a plateia é quase do mesmo tamanho. Para você, o que vale mais: horas, pico ou média?"
+    imagens:
+      - {foto: fontes/fotos/trofeu.jpg, x: 0.5, autor: "KeyzCar", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:1945_and_1946_NCAA_National_Championship_trophies.jpg"}
+      - {fonte: 0, em: 60.5, x: 0.47, vel: 0.7}
+      - {foto: fontes/fotos/twitch-5.jpg, x: 0.5, autor: "Tarcil Tarcil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:E3_2013_Twitch_(9031702394).jpg"}
+      - {fonte: 0, em: 752, x: 0.48, vel: 0.7}
+
+gancho: "CORINGA OU *PAULINHO*?"
+pergunta: "Horas, pico ou média?"
+capa: {em: 798, texto: "QUEM FOI MAIOR?"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.44}
+
+legenda_revisada: true
+descricao: "Horas assistidas dão Coringa. Pico dá Paulinho. Na média por hora ao vivo, quase empata. Números do Streams Charts, publicados em 23/12/2026; a média é conta nossa."
+hashtags: [coringa, paulinholoko, streamers, twitch]

@@ -1,0 +1,60 @@
+id: 2026-12-28-star-fox-no-cartucho
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 21, vaga 4: podcast de nicho"
+resumo: "O Controle² lembra Star Fox, e a gente conta o truque do chip dentro do cartucho"
+criador: patife
+formato: momento
+monetizacao: recompensas
+tese: "Aperto não garante boa ideia, mas obriga a procurar uma"
+fato_fonte: "https://en.wikipedia.org/wiki/Super_FX"
+
+fontes:
+  - arquivo: fontes/patife_2026-12-23_controle21_trechos2.mp4
+    url: https://www.youtube.com/watch?v=bFXIlC7iMBQ
+    canal: https://www.youtube.com/@gamerpatife
+    plataforma: YouTube
+    publicado_em: 2026-12-23
+
+trechos:
+  - inicio: 5
+    cartela: "*ESCONDIDO* NA FITA"
+    narracao: "A Nintendo queria nave em três dimensões num videogame que não dava conta. A saída foi trapacear, no bom sentido."
+    imagens:
+      - {foto: fontes/fotos/n64.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+  - {inicio: 93.05, fim: 100.6}
+  - inicio: 5
+    cartela: "UM CHIP *NO CARTUCHO*"
+    narracao: "O jogo é Star Fox, de mil novecentos e noventa e três, para o Super Nintendo. O console sozinho sofria para desenhar aquelas formas. Então colocaram um processador extra dentro do próprio cartucho, o Super FX. Você comprava o jogo e levava um pedaço de videogame junto."
+    imagens:
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {foto: fontes/fotos/escritorio-1.jpg, x: 0.5, autor: "Loominade", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg"}
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/mocap-1.jpg, x: 0.5, autor: "Raíssa Ruschel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg"}
+  - {inicio: 78.5, fim: 86.18}
+  - inicio: 5
+    cartela: "LIMITE *VIRA IDEIA*"
+    narracao: "A nossa leitura: a turma de hoje herdou o caminho pronto. Quem veio antes teve que descobrir que existia um caminho. Aperto não garante boa ideia, mas obriga a procurar uma. E é por isso que jogo simples de trinta anos atrás ainda impressiona quem entende do assunto e quem só está olhando. Pouco recurso, muita cabeça. Qual jogo antigo ainda deixa você de queixo caído?"
+    imagens:
+      - {foto: fontes/fotos/tgs.jpg, x: 0.5, autor: "RuinDig/Yuki Uchida", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2023-Day3-2023-09-23_408.jpg"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {foto: fontes/fotos/akihabara-1.jpg, x: 0.5, autor: "Dick Thomas Johnson from Tokyo, Japan", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Akihabara_(52646809589).jpg"}
+      - {foto: fontes/fotos/ps1.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
+      - {foto: fontes/fotos/discos-pilha.jpg, x: 0.5, autor: "oatsy40", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:A_pile_of_CDs_(36646534013).jpg"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/fotos/n64.jpg, x: 0.4, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"}
+
+gancho: "O TRUQUE *NO CARTUCHO*"
+pergunta: "Qual jogo antigo ainda deixa você de queixo caído?"
+capa: {em: 98, texto: "TRUQUE NO CARTUCHO"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.5}
+
+legenda_revisada: true
+descricao: "Para rodar Star Fox, a Nintendo colocou um processador dentro do cartucho. O limite que virou ideia."
+hashtags: [starfox, nintendo, retrogames, podcast]

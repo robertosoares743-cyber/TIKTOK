@@ -1,0 +1,67 @@
+id: 2026-12-28-zona-sul-ou-barra
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 9, vaga 6: bastidor, Casimiro"
+resumo: "Casimiro tenta convencer Chico Moedas a trocar a zona sul pela Barra"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "Um mede metro quadrado, o outro mede vontade, e os dois estão certos"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 5
+    cartela: "VISTA *CARA*"
+    narracao: "Quanto você pagaria a mais só para ver o mar da janela? O Casimiro acha que o Chico Moedas vai se arrepender."
+    imagens:
+      - {fonte: 0, em: 522, x: 0.822, vel: 0.7}
+      - {fonte: 0, em: 572, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 545, x: 0.646, vel: 0.7}
+  - {inicio: 558.15, fim: 566.9}
+  - inicio: 5
+    narracao: "O plano do Casimiro é prático: uma casa na Barra, com espaço, segurança e privacidade. Só que o Chico não quer o prático. Ele quer a zona sul, e já está procurando."
+    imagens:
+      - {fonte: 0, em: 566, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 580, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 552, x: 0.573, vel: 0.7}
+  - {inicio: 591.4, fim: 596.0}
+  - inicio: 5
+    cartela: "PAGAR *PELA VISTA*"
+    narracao: "A zona sul do Rio tem praia, bar na esquina e tudo a pé. É o cartão-postal inteiro no caminho da padaria. E tem o preço. Aí o Casimiro solta a melhor frase da conversa."
+    imagens:
+      - {fonte: 0, em: 598, x: 0.675, vel: 0.7}
+      - {fonte: 0, em: 585, x: 0.719, vel: 0.7}
+      - {fonte: 0, em: 590, x: 0.719, vel: 0.7}
+  - {inicio: 605.0, fim: 609.05}
+  - inicio: 5
+    cartela: "CONTA *OU SONHO?*"
+    narracao: "A nossa leitura: os dois estão certos, porque estão medindo coisas diferentes. Um conta metro quadrado. O outro conta vontade. Casa não é só planilha, mas a planilha chega todo mês, com vista ou sem vista. E amigo que avisa antes ganha o direito de dizer eu avisei. Você ficaria com a casa maior ou com o bairro dos sonhos?"
+    imagens:
+      - {fonte: 0, em: 560, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 592, x: 0.719, vel: 0.7}
+      - {fonte: 0, em: 575, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 602, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 538, x: 0.822, vel: 0.7}
+      - {fonte: 0, em: 66, x: 0.573, vel: 0.7}
+
+gancho: "VISTA *SEM VISTA*"
+pergunta: "Você ficaria com a casa maior ou com o bairro dos sonhos?"
+capa: {em: 566, texto: "PAGA PELA VISTA?"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.573}
+    - {em: 595.995, x: 0.573}
+    - {em: 596, x: 0.646}
+    - {em: 603.995, x: 0.646}
+    - {em: 604, x: 0.646}
+
+legenda_revisada: true
+descricao: "Você paga pela vista, que às vezes nem tem. Casimiro e Chico Moedas em uma discussão que todo mundo já teve na hora de se mudar."
+hashtags: [casimiro, chicomoedas, riodejaneiro, humor]

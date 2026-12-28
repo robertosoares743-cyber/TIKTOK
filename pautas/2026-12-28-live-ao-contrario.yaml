@@ -1,0 +1,65 @@
+id: 2026-12-28-live-ao-contrario
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 5, vaga 4: comunidade, Casimiro"
+resumo: "Casimiro abre a live pedindo para o público não pagar assinatura"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "Confiança vende mais do que insistência"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 5
+    narracao: "O Casimiro abriu a live falando em fechar a live. E mandou o público guardar o dinheiro."
+    imagens:
+      - {fonte: 0, em: 6, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 60, x: 0.5, vel: 0.7}
+  - {inicio: 0.0, fim: 5.62}
+  - inicio: 5
+    cartela: "NÃO É PRA *DAR SUB*"
+    narracao: "Para quem não conhece, sub é a assinatura paga do canal. É dali que sai parte da renda de quem faz live. A maioria pede várias vezes por dia. Ele faz o oposto, e com cara de bronca, como quem manda o filho guardar a mesada."
+    imagens:
+      - {foto: fontes/fotos/twitch-3.jpg, x: 0.5, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2016_-_Twitch_sign_(24354667699).jpg"}
+      - {fonte: 0, em: 25, x: 0.646, vel: 0.7}
+      - {foto: fontes/fotos/twitch-2.jpg, x: 0.5, autor: "玄史生", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Twitch_booth,_Taipei_Game_Show_20170124a.jpg"}
+      - {fonte: 0, em: 18, x: 0.719, vel: 0.7}
+  - {inicio: 12.45, fim: 16.35}
+  - inicio: 5
+    narracao: "Parece descuido, só que tem lógica. Quem vive pedindo ensina o público a desconfiar. Quem manda guardar o dinheiro passa outro recado: fica aí de graça, que eu gosto da companhia. E quem fica de graça volta amanhã."
+    imagens:
+      - {fonte: 0, em: 66, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 190, x: 0.792, vel: 0.7}
+      - {foto: fontes/fotos/twitch-5.jpg, x: 0.5, autor: "Tarcil Tarcil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:E3_2013_Twitch_(9031702394).jpg"}
+      - {fonte: 0, em: 2, x: 0.5, vel: 0.7}
+  - inicio: 5
+    cartela: "O PEDIDO *MAIS FORTE*"
+    narracao: "A nossa leitura: não dá para copiar isso no primeiro dia de canal. O Casimiro só pode dizer não precisa porque já tem muita gente querendo pagar. Mas a lição serve para qualquer tamanho: confiança vende mais do que insistência. Quem pede toda hora cansa. Quem entrega primeiro e brinca depois acaba recebendo sem pedir. Você já assinou um canal justamente porque ninguém pediu?"
+    imagens:
+      - {fonte: 0, em: 78, x: 0.792, vel: 0.7}
+      - {fonte: 0, em: 252, x: 0.719, vel: 0.7}
+      - {fonte: 0, em: 72, x: 0.792, vel: 0.7}
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {fonte: 0, em: 238, x: 0.792, vel: 0.7}
+      - {fonte: 0, em: 283, x: 0.792, vel: 0.7}
+      - {fonte: 0, em: 250, x: 0.719, vel: 0.7}
+      - {fonte: 0, em: 268, x: 0.412, vel: 0.7}
+      - {fonte: 0, em: 60, x: 0.5, vel: 0.7}
+
+gancho: "*NÃO* DÁ DINHEIRO"
+pergunta: "Você já assinou um canal justamente porque ninguém pediu?"
+capa: {em: 66, texto: "GUARDA O DINHEIRO"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.573}
+
+legenda_revisada: true
+descricao: "Não é pra dar sub, guarda o dinheiro. O Casimiro faz o contrário do que todo canal faz, e a gente explica por que funciona."
+hashtags: [casimiro, live, twitch, streamers]

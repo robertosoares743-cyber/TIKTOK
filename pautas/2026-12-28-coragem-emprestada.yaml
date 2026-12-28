@@ -1,0 +1,64 @@
+id: 2026-12-28-coragem-emprestada
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 18, vaga 2: momento, Coringa"
+resumo: "Coringa incentiva o amigo Allan no leilão e confessa: como não é meu, está tudo certo"
+criador: coringa
+formato: momento
+monetizacao: recompensas
+tese: "Coragem com o dinheiro dos outros é fácil"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-11_r34.mp4
+    url: https://www.youtube.com/watch?v=Sm35aBnjiTY
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-11
+
+trechos:
+  - inicio: 5
+    narracao: "Ninguém é tão corajoso quanto o amigo que não vai pagar a conta. Olha o Coringa ajudando o Allan a comprar um carro."
+    imagens:
+      - {fonte: 0, em: 420, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 430, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 412, x: 0.5, vel: 0.7}
+  - {inicio: 442.35, fim: 452.3}
+  - inicio: 5
+    cartela: "*INVESTIMENTO*, É?"
+    narracao: "Primeiro argumento: pensa no conteúdo, isso vai voltar. É a frase que mais esvazia carteira de criador. Aí veio a confissão."
+    imagens:
+      - {fonte: 0, em: 438, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 470, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 444, x: 0.573, vel: 0.7}
+  - {inicio: 456.7, fim: 463.1}
+  - inicio: 5
+    narracao: "Como não é meu, está tudo certo. Pelo menos foi sincero. E o Allan? Foi até o fim e saiu de lá com o carro. O susto veio junto. Repare que o amigo nunca pede para pensar até amanhã."
+    imagens:
+      - {fonte: 0, em: 470, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 480, x: 0.939, vel: 0.7}
+      - {fonte: 0, em: 448, x: 0.427, vel: 0.7}
+      - {fonte: 0, em: 540, x: 0.5, vel: 0.7}
+  - inicio: 5
+    cartela: "CORAGEM *EMPRESTADA*"
+    narracao: "A nossa leitura: torcida ajuda em quase tudo, menos na hora de gastar. Quem está do lado sente só a emoção. Quem compra leva a emoção e a parcela. E em leilão isso pesa mais, porque o preço sobe enquanto você ainda está respirando. Então, antes de ouvir o vai que é sua, pergunte se a pessoa racha a conta. Qual amigo seu sempre manda você comprar?"
+    imagens:
+      - {fonte: 0, em: 552, x: 0.354, vel: 0.7}
+      - {fonte: 0, em: 566, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 596, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 574, x: 0.032, vel: 0.7}
+      - {fonte: 0, em: 650, x: 0.602, vel: 0.7}
+      - {fonte: 0, em: 634, x: 0.354, vel: 0.7}
+      - {fonte: 0, em: 430, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 420, x: 0.573, vel: 0.7}
+
+gancho: "O DINHEIRO *NÃO ERA DELE*"
+pergunta: "Qual amigo seu sempre manda você comprar?"
+capa: {em: 406, texto: "COMPRA, É INVESTIMENTO"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.573}
+
+legenda_revisada: true
+descricao: "Como não é meu, está tudo certo. O Coringa sendo o amigo que todo mundo tem na hora de gastar."
+hashtags: [coringa, amizade, leilao, humor]

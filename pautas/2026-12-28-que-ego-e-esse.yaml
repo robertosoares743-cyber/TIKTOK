@@ -1,0 +1,73 @@
+id: 2026-12-28-que-ego-e-esse
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 6, vaga 3: frase, Casimiro"
+resumo: "Casimiro acusa Chico Moedas de ego e recebe uma resposta que desarma"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "Quem divide o que sabe não precisa se defender"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-26_chico.mp4
+    url: https://www.youtube.com/watch?v=mWErlkKIaCI
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-26
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 5
+    narracao: "Chamaram o Chico Moedas de metido ao vivo. A resposta dele merecia um quadro na parede."
+    imagens:
+      - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
+      - {fonte: 0, em: 316, x: 0.5, vel: 0.7}
+  - {inicio: 187.15, fim: 199.05}
+  - inicio: 5
+    cartela: "BEM *PÚBLICO*"
+    narracao: "Ele tinha acabado de dar uma aula de pintura no meio da live, com direito a citar o Matisse. O Casimiro apertou, e ele não se defendeu. Mudou o assunto de lugar: de olha como eu sei para olha o que eu divido."
+    imagens:
+      - {fonte: 0, em: 33, x: 0.471, vel: 0.7}
+      - {fonte: 0, em: 80, x: 0.675, vel: 0.7}
+      - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
+      - {fonte: 1, em: 176, x: 0.5, vel: 0.7}
+      - {fonte: 1, em: 206, x: 0.646, vel: 0.7}
+  - inicio: 5
+    cartela: "O TRUQUE *DA RESPOSTA*"
+    narracao: "Repare que nem o Casimiro conseguiu brigar. Isso foi legal da tua parte, ele admitiu. Quem chama você de metido espera que você negue. Quando você concorda e oferece ajuda, a briga acaba, e quem estava bravo termina elogiando."
+    imagens:
+      - {fonte: 0, em: 9, x: 0.5, vel: 0.7}
+      - {fonte: 1, em: 268, x: 0.412, vel: 0.7}
+      - {fonte: 0, em: 20, x: 0.646, vel: 0.7}
+      - {fonte: 1, em: 560, x: 0.5, vel: 0.7}
+  - inicio: 5
+    narracao: "A nossa leitura: saber muito não incomoda ninguém. O que incomoda é saber para diminuir o outro. Conhecimento dividido com bom humor vira conversa. Escondido, vira ego. O Chico entregou a dele rindo, e ainda saiu aplaudido. É a diferença entre o amigo que ensina e o amigo que corrige todo mundo na mesa do bar. Sobre qual assunto você dá aula sem ninguém pedir?"
+    imagens:
+      - {fonte: 1, em: 66, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 104, x: 0.675, vel: 0.7}
+      - {fonte: 1, em: 72, x: 0.792, vel: 0.7}
+      - {fonte: 0, em: 47, x: 0.675, vel: 0.7}
+      - {fonte: 0, em: 3, x: 0.646, vel: 0.7}
+      - {fonte: 1, em: 552, x: 0.573, vel: 0.7}
+      - {fonte: 1, em: 268, x: 0.412, vel: 0.7}
+
+gancho: "QUE *EGO* É ESSE?"
+pergunta: "Sobre qual assunto você dá aula sem ninguém pedir?"
+capa: {em: 9, texto: "QUE EGO É ESSE?"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  cheio: [0, 0.05, 1, 0.69]
+  foco:
+    - {em: 187, x: 0.733}
+    - {em: 188.225, x: 0.733}
+    - {em: 188.23, x: 0.319}
+    - {em: 196.525, x: 0.319}
+    - {em: 196.53, x: 0.733}
+
+legenda_revisada: true
+descricao: "Conhecimento deveria ser um bem público. O Chico Moedas ganhou a discussão com o Casimiro em uma frase."
+hashtags: [casimiro, chicomoedas, live, humor]

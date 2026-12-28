@@ -1,0 +1,63 @@
+id: 2026-12-28-banho-no-aviao
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 2, vaga 6: bastidor, Coringa"
+resumo: "Coringa mostra o avião com chuveiro, e a gente conta o limite que ele não conta"
+criador: coringa
+formato: momento
+monetizacao: recompensas
+tese: "No avião, o luxo não é o sabonete, é a água"
+fato_fonte: "https://onemileatatime.com/guides/emirates-a380-shower/"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-08_primeiraclasse.mp4
+    url: https://www.youtube.com/watch?v=4IAy_HwSi9c
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-08
+
+trechos:
+  - inicio: 5
+    cartela: "BANHO *NO CÉU*"
+    narracao: "Dá para tomar banho dentro de um avião em pleno voo. Só que a água tem hora para acabar."
+    imagens:
+      - {fonte: 0, em: 443, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 448, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 432, x: 0.5, vel: 0.7}
+  - {inicio: 321.15, fim: 330.4}
+  - inicio: 5
+    narracao: "Ele está no Airbus A380 da Emirates, aquele de dois andares. Bem na frente do andar de cima ficam dois banheiros com chuveiro, só para quem viaja de primeira classe."
+    imagens:
+      - {fonte: 0, em: 252, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 214, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 312, x: 0.573, vel: 0.7}
+  - {inicio: 421.3, fim: 429.2}
+  - inicio: 5
+    cartela: "*CINCO* MINUTOS"
+    narracao: "E a água? Cinco minutos por passageiro, uma vez por voo. Acabou, acabou. Faz sentido: água pesa, e cada litro que sobe junto gasta combustível até o destino. Por isso ninguém esquece o chuveiro ligado."
+    imagens:
+      - {fonte: 0, em: 441.5, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 305, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 352, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 147, x: 0.383, vel: 0.7}
+  - inicio: 5
+    cartela: "O LUXO É A *ÁGUA*"
+    narracao: "A nossa leitura: a gente repara no sabonete de marca, mas o luxo ali é a água. Molhar o cabelo com o mundo passando embaixo. Em casa ninguém conta o tempo do chuveiro. Lá em cima, cinco minutos valem uma passagem de primeira classe. Você daria conta de tomar banho em cinco minutos?"
+    imagens:
+      - {fonte: 0, em: 330, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 446, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 711.5, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 56, x: 0.427, vel: 0.7}
+      - {fonte: 0, em: 50, x: 0.471, vel: 0.7}
+
+gancho: "BANHO *NO AVIÃO*"
+pergunta: "Você daria conta de tomar banho em cinco minutos?"
+capa: {em: 443, texto: "5 MINUTOS DE ÁGUA"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.5}
+
+legenda_revisada: true
+descricao: "Coringa voou no A380 com chuveiro a bordo. O detalhe que quase ninguém conta: são cinco minutos de água por passageiro."
+hashtags: [coringa, aviao, viagem, primeiraclasse]

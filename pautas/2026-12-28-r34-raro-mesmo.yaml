@@ -1,0 +1,64 @@
+id: 2026-12-28-r34-raro-mesmo
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 13, vaga 1: notícia, Coringa"
+resumo: "Renato Garcia diz que o R34 do Coringa é dos mais raros do mundo, e a gente confere"
+criador: coringa
+formato: noticia
+monetizacao: recompensas
+tese: "Raro é, mas o elogio exagera: o número certo é o da versão"
+fato_fonte: "https://www.gtrusablog.com/2010/02/nissan-skyline-gt-r-r34-production.html"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-11_r34.mp4
+    url: https://www.youtube.com/watch?v=Sm35aBnjiTY
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-11
+
+trechos:
+  - inicio: 5
+    narracao: "Será que o carro do Coringa é mesmo um dos mais raros do mundo? A gente foi atrás do número."
+    imagens:
+      - {fonte: 0, em: 720, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 666, x: 0.5, vel: 0.7}
+  - {inicio: 710.5, fim: 720.6}
+  - inicio: 5
+    cartela: "*11.577* FEITOS"
+    narracao: "Quem falou isso foi o Renato Garcia, por chamada de vídeo. Vamos à conta. O Skyline GT-R R34 inteiro teve onze mil, quinhentos e setenta e sete carros, de mil novecentos e noventa e nove a dois mil e dois."
+    imagens:
+      - {fonte: 0, em: 604, x: 0.865, vel: 0.7}
+      - {fonte: 0, em: 714, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 582, x: 0.281, vel: 0.7}
+      - {fonte: 0, em: 656, x: 0.865, vel: 0.7}
+  - {inicio: 659.8, fim: 664.95}
+  - inicio: 5
+    cartela: "V-SPEC II: *1.855*"
+    narracao: "Só que o dele é a versão V-Spec dois. Aí a conta aperta: mil oitocentos e cinquenta e cinco, pelo levantamento do blog GTR USA. Dá mais ou menos um em cada seis da família toda."
+    imagens:
+      - {fonte: 0, em: 640, x: 0.354, vel: 0.7}
+      - {fonte: 0, em: 675, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 608, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 688.6, x: 0.281, vel: 0.7}
+  - inicio: 5
+    cartela: "RARO, *COM RESSALVA*"
+    narracao: "A nossa leitura: um dos mais raros do mundo é exagero de amigo feliz. Existe carro com menos de cem unidades. Mas achar um V-Spec dois inteiro, no meio de um pátio, no dia em que você foi comprar, isso sim é raro. E sonho de criança não olha tabela. Qual carro você compraria só porque viu num filme ou num jogo?"
+    imagens:
+      - {fonte: 0, em: 650, x: 0.602, vel: 0.7}
+      - {fonte: 0, em: 660, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 738, x: 0.427, vel: 0.7}
+      - {fonte: 0, em: 634, x: 0.354, vel: 0.7}
+      - {fonte: 0, em: 590, x: 0.865, vel: 0.7}
+      - {fonte: 0, em: 700.6, x: 0.281, vel: 0.7}
+
+gancho: "RARO *DE VERDADE?*"
+pergunta: "Qual carro você compraria só porque viu num filme ou num jogo?"
+capa: {em: 663, texto: "RARO DE VERDADE?"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.5}
+
+legenda_revisada: true
+descricao: "Um dos carros mais raros do mundo? Conferimos o número do Skyline R34 V-Spec II que o Coringa comprou no Japão. Produção: levantamento do GTR USA Blog."
+hashtags: [coringa, skyline, r34, carros]

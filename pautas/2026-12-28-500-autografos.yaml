@@ -1,0 +1,57 @@
+id: 2026-12-28-500-autografos
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 12, vaga 2: momento, Coringa"
+resumo: "Coringa pergunta ao Neymar o que acontece quando ele erra o autógrafo numa carta"
+criador: coringa
+formato: momento
+monetizacao: recompensas
+tese: "No autógrafo, a imperfeição é a prova de que foi feito à mão"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-08_primeiraclasse.mp4
+    url: https://www.youtube.com/watch?v=4IAy_HwSi9c
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-08
+
+trechos:
+  - inicio: 5
+    cartela: "*500* DE UMA VEZ"
+    narracao: "Todo mundo que coleciona carta já pensou nisso: será que o jogador assina mesmo uma por uma?"
+    imagens:
+      - {fonte: 0, em: 456, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 537, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 645, x: 0.573, vel: 0.7}
+  - {inicio: 476.2, fim: 492.0}
+  - inicio: 5
+    narracao: "Quem respondeu foi o Neymar, de pijama, no meio do voo. Quinhentas assinaturas de uma vez só. E aí o Coringa fez a pergunta que interessa: e quando a mão erra?"
+    imagens:
+      - {fonte: 0, em: 484, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 490, x: 0.427, vel: 0.7}
+      - {fonte: 0, em: 526, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 606, x: 0.5, vel: 0.7}
+  - {inicio: 496.9, fim: 506.95}
+  - inicio: 5
+    cartela: "O TORTO É A *PROVA*"
+    narracao: "A nossa leitura: a diferença entre uma assinatura e outra não é defeito, é prova. Máquina repete igual, da primeira à última. Mão cansada, não. Lá pela carta trezentos, a letra já pede descanso. Por isso, da próxima vez que o autógrafo vier meio torto, comemore: provavelmente tinha alguém de verdade segurando a caneta. De quem você guardaria um autógrafo torto?"
+    imagens:
+      - {fonte: 0, em: 630, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 660, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 456, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 603, x: 0.939, vel: 0.7}
+      - {fonte: 0, em: 676, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 410, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 352, x: 0.573, vel: 0.7}
+
+gancho: "ELE ASSINA *UMA POR UMA?*"
+pergunta: "De quem você guardaria um autógrafo torto?"
+capa: {em: 484, texto: "500 AUTÓGRAFOS"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.5}
+
+legenda_revisada: true
+descricao: "Quinhentos autógrafos de uma vez. O Coringa perguntou ao Neymar o que acontece quando ele erra, e a resposta diz muito sobre carta autografada."
+hashtags: [coringa, neymar, colecionador, cartas]

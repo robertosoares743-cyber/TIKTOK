@@ -1,0 +1,71 @@
+id: 2026-12-28-expulso-da-creche
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 18, vaga 3: frase, Casimiro"
+resumo: "Casimiro sugere o turno da noite para o cachorro expulso da creche"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "Expulsão não é cachorro ruim, é lugar errado"
+fato_fonte: "https://www.akc.org/content/dog-care/articles/doggy-daycare-decisions/"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-26_chico.mp4
+    url: https://www.youtube.com/watch?v=mWErlkKIaCI
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-26
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 5
+    narracao: "Tem cachorro que é expulso da creche. E o Casimiro já sabe para onde mandar o aluno problema."
+    imagens:
+      - {fonte: 1, em: 268, x: 0.412, vel: 0.7}
+      - {fonte: 0, em: 3, x: 0.646, vel: 0.7}
+      - {fonte: 1, em: 66, x: 0.573, vel: 0.7}
+  - {inicio: 381.86, fim: 389.0}
+  - inicio: 5
+    cartela: "ENTREVISTA *NA CRECHE*"
+    narracao: "Parece piada, só que a peneira existe. O American Kennel Club, dos Estados Unidos, orienta a creche a avaliar o comportamento e a personalidade do cachorro antes de aceitar. É a entrevista da escola, com a diferença de que o candidato pode morder a diretora."
+    imagens:
+      - {foto: fontes/fotos/sala-aula.jpg, x: 0.5, autor: "Educators .co.uk", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:School_Classroom_With_Equipment_-_Creative_Commons_Attribution_Only.jpg"}
+      - {fonte: 0, em: 110, x: 0.675, vel: 0.7}
+      - {foto: fontes/fotos/escritorio-1.jpg, x: 0.5, autor: "Loominade", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg"}
+      - {fonte: 1, em: 176, x: 0.5, vel: 0.7}
+      - {fonte: 1, em: 206, x: 0.646, vel: 0.7}
+  - inicio: 5
+    narracao: "E quem costuma ficar de fora? O que rosna, o que avança e o que não divide o brinquedo com ninguém. Se a regra do brinquedo valesse para gente, metade do jardim de infância estava na rua, e a outra metade estava em casa contando para a mãe."
+    imagens:
+      - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
+      - {fonte: 1, em: 552, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
+      - {fonte: 1, em: 20, x: 0.646, vel: 0.7}
+  - inicio: 5
+    cartela: "LUGAR *ERRADO*"
+    narracao: "A nossa leitura: ser expulso não quer dizer cachorro ruim, quer dizer lugar errado. Tem bicho que ama bagunça e volta para casa sorrindo, e tem bicho que prefere passear com uma pessoa só. Com gente é igualzinho: nem todo mundo rende na sala cheia. Às vezes, o turno da noite era mesmo a solução. O seu cachorro passaria na entrevista da creche?"
+    imagens:
+      - {fonte: 1, em: 592, x: 0.719, vel: 0.7}
+      - {fonte: 0, em: 9, x: 0.5, vel: 0.7}
+      - {fonte: 1, em: 560, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 33, x: 0.471, vel: 0.7}
+      - {fonte: 1, em: 572, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 316, x: 0.5, vel: 0.7}
+      - {fonte: 1, em: 272, x: 0.573, vel: 0.7}
+
+gancho: "EXPULSO *DA CRECHE*"
+pergunta: "O seu cachorro passaria na entrevista da creche?"
+capa: {em: 9, texto: "EXPULSO DA CRECHE"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  cheio: [0, 0.05, 1, 0.5]
+  foco:
+    - {em: 0, x: 0.713}
+
+legenda_revisada: true
+descricao: "Muda ele de escola, vai pro turno da noite. O Casimiro resolveu o problema do cachorro expulso da creche."
+hashtags: [casimiro, cachorro, pets, humor]

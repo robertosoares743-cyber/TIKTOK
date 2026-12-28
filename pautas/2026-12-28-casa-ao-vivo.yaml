@@ -1,0 +1,70 @@
+id: 2026-12-28-casa-ao-vivo
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 13, vaga 2: momento, Casimiro"
+resumo: "Chico Moedas procura casa ao vivo e assusta o Casimiro"
+criador: casimiro
+formato: momento
+monetizacao: recompensas
+tese: "Assunto comum com intimidade de verdade prende mais do que programa ensaiado"
+
+fontes:
+  - arquivo: fontes/casimiro_2026-09-26_chico.mp4
+    url: https://www.youtube.com/watch?v=mWErlkKIaCI
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-26
+  - arquivo: fontes/casimiro_2026-09-11_semtitulo.mp4
+    url: https://www.youtube.com/watch?v=AFgGPtl5uIE
+    canal: https://www.youtube.com/@CasimiroMiguel
+    plataforma: YouTube
+    publicado_em: 2026-09-11
+
+trechos:
+  - inicio: 5
+    cartela: "PROCURA-SE *CASA*"
+    narracao: "Procurar apartamento já é chato sozinho. O Chico Moedas resolveu fazer isso com a live inteira olhando."
+    imagens:
+      - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
+      - {fonte: 1, em: 530, x: 0.822, vel: 0.7}
+      - {fonte: 0, em: 9, x: 0.5, vel: 0.7}
+  - {inicio: 51.5, fim: 59.0}
+  - inicio: 5
+    cartela: "SEMPRE FOI *PÚBLICA*"
+    narracao: "Guarde essa frase: a nossa discussão sempre foi pública. É o segredo da dupla. A maioria dos programas ensaia para parecer conversa de amigo. Eles fazem o contrário: conversam de verdade e deixam a câmera ligada."
+    imagens:
+      - {fonte: 0, em: 47, x: 0.675, vel: 0.7}
+      - {fonte: 0, em: 33, x: 0.471, vel: 0.7}
+      - {fonte: 0, em: 65, x: 0.427, vel: 0.7}
+      - {fonte: 0, em: 20, x: 0.646, vel: 0.7}
+  - {inicio: 66.55, fim: 71.15}
+  - inicio: 5
+    narracao: "O que apareceu ali? Ninguém explicou, e nem precisa. O susto do Casimiro já era a piada pronta. Repare que ele nem segura o riso: avisa que levou um susto e segue a busca pelo apartamento como se fosse a coisa mais normal do mundo."
+    imagens:
+      - {fonte: 0, em: 104, x: 0.675, vel: 0.7}
+      - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
+      - {fonte: 0, em: 316, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 9, x: 0.5, vel: 0.7}
+  - inicio: 5
+    cartela: "SEM *ENSAIO*"
+    narracao: "A nossa leitura: ninguém está ali pelo apartamento. A graça é ver dois amigos discutindo como se a câmera não existisse. Assunto comum, intimidade de verdade. É por isso que uma conversa sobre aluguel prende mais do que muito programa caro. Com qual amigo você teria coragem de discutir ao vivo?"
+    imagens:
+      - {fonte: 0, em: 80, x: 0.675, vel: 0.7}
+      - {fonte: 0, em: 3, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 110, x: 0.675, vel: 0.7}
+      - {fonte: 1, em: 272, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 58, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
+      - {fonte: 0, em: 316, x: 0.5, vel: 0.7}
+
+gancho: "QUE *SUSTO*, CHICO"
+pergunta: "Com qual amigo você teria coragem de discutir ao vivo?"
+capa: {em: 9, texto: "DISCUSSÃO PÚBLICA"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.646}
+
+legenda_revisada: true
+descricao: "A discussão nossa sempre foi pública. Chico Moedas procurando casa na live do Casimiro, com susto no meio."
+hashtags: [casimiro, chicomoedas, live, humor]

@@ -1,0 +1,64 @@
+id: 2026-12-28-bangalo-brasileiros
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 9, vaga 2: momento, Podpah"
+resumo: "Paulo Vieira conta a confusão da esposa com a palavra bangalô num restaurante de praia"
+criador: podpah
+formato: momento
+monetizacao: recompensas
+tese: "A melhor piada é a de quem respondeu sério e entendeu errado"
+
+fontes:
+  - arquivo: fontes/podpah_2026-12-07_1116_trecho.mp4
+    url: https://www.youtube.com/watch?v=HT_GHvmJhf0
+    canal: https://www.youtube.com/@podpah
+    plataforma: YouTube
+    publicado_em: 2026-12-07
+
+trechos:
+  - inicio: 5
+    cartela: "PRAIA *CHIQUE*"
+    narracao: "Restaurante caro, mesa na beira da praia e um garçom educado. O Paulo Vieira só não esperava a resposta da própria esposa."
+    imagens:
+      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.5, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
+      - {fonte: 0, em: 140.2, x: 0.69, vel: 0.25}
+      - {fonte: 0, em: 28.35, x: 0.21, vel: 0.33}
+  - {inicio: 12.15, fim: 26.75}
+  - inicio: 5
+    cartela: "ENTENDEU *A PIADA?*"
+    narracao: "Para quem perdeu: o garçom queria saber se o pedido era para o bangalô, a casinha na areia. A Ilana entendeu que era uma nacionalidade. E corrigiu o rapaz com toda a educação do mundo."
+    imagens:
+      - {foto: fontes/fotos/keys-ponte-3.jpg, x: 0.5, autor: "Franz Stellbrink", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=53789807"}
+      - {fonte: 0, em: 95.5, x: 0.88, vel: 0.4}
+      - {fonte: 0, em: 83.3, x: 0.72, vel: 0.4}
+      - {foto: fontes/fotos/miami-porto-2.jpg, x: 0.5, autor: "rildeivygarcia", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=102340680"}
+  - inicio: 5
+    cartela: "ELA NEM *TENTOU*"
+    narracao: "Pense no tamanho da ironia. Ele escreve piada para viver. Ela só estava com fome, e ganhou a mesa com três palavras."
+    imagens:
+      - {fonte: 0, em: 142.0, x: 0.53, vel: 0.22}
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {fonte: 0, em: 98.6, x: 0.53, vel: 0.4}
+  - inicio: 5
+    cartela: "A MELHOR *NÃO SE ESCREVE*"
+    narracao: "A nossa leitura: humor de verdade não avisa que está chegando. Quando a pessoa tenta ser engraçada, a gente percebe o esforço. Quando responde sério e errado, ninguém segura o riso. Por isso as melhores histórias de casal começam com alguém que entendeu tudo torto. Qual confusão dessas virou lenda na sua família?"
+    imagens:
+      - {fonte: 0, em: 140.2, x: 0.69, vel: 0.22}
+      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.35, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
+      - {fonte: 0, em: 28.35, x: 0.82, vel: 0.33}
+      - {fonte: 0, em: 83.25, x: 0.7, vel: 0.38}
+      - {foto: fontes/fotos/keys-ponte-3.jpg, x: 0.35, autor: "Franz Stellbrink", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=53789807"}
+      - {fonte: 0, em: 98.75, x: 0.55, vel: 0.35}
+      - {foto: fontes/fotos/keys-ponte-2.jpg, x: 0.5, autor: "CedarBendDrive", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/?curid=29526685"}
+
+gancho: "BANGALÔ? *NÃO, BRASILEIROS*"
+pergunta: "Qual confusão dessas virou lenda na sua família?"
+capa: {em: 20, texto: "NÃO, BRASILEIROS"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.42}
+
+legenda_revisada: true
+descricao: "Bangalô? Não, brasileiros. A história que o Paulo Vieira contou no Podpah prova que a melhor piada não se escreve."
+hashtags: [podpah, paulovieira, humor, casal]

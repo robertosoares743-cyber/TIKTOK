@@ -1,0 +1,66 @@
+id: 2026-12-28-patio-do-leilao
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 14, vaga 6: bastidor, Coringa"
+resumo: "Coringa entra num pátio de leilão no Japão com 25 mil carros, e a gente explica como funciona"
+criador: coringa
+formato: momento
+monetizacao: recompensas
+tese: "No leilão gigante, a pressa é a arma do vendedor"
+fato_fonte: "https://jalopnik.com/inside-japans-biggest-used-car-auction-1841653551"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-11_r34.mp4
+    url: https://www.youtube.com/watch?v=Sm35aBnjiTY
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-11
+
+trechos:
+  - inicio: 5
+    cartela: "*25 MIL* CARROS"
+    narracao: "Tem lugar no Japão em que você anda entre milhares de carros, e todos estão à venda no mesmo dia."
+    imagens:
+      - {fonte: 0, em: 28, x: 0.471, vel: 0.7}
+      - {fonte: 0, em: 582, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 48, x: 0.354, vel: 0.7}
+  - {inicio: 27.75, fim: 42.05}
+  - inicio: 5
+    cartela: "*10 MIL* POR DIA"
+    narracao: "O Coringa não diz o nome do leilão, então fica a comparação. No de Noda, que o site Jalopnik chama de maior do Japão, passavam cerca de dez mil carros por dia. Se cada um levasse só um minuto, dava quase uma semana sem dormir."
+    imagens:
+      - {fonte: 0, em: 105, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 135, x: 0.354, vel: 0.7}
+      - {fonte: 0, em: 60, x: 0.281, vel: 0.7}
+      - {fonte: 0, em: 38, x: 0.164, vel: 0.7}
+      - {fonte: 0, em: 90, x: 0, vel: 0.7}
+  - inicio: 5
+    narracao: "Por isso ninguém grita lance. São centenas de mesas, cada uma com a sua tela. O comprador aperta um botão, e o preço sobe."
+    imagens:
+      - {fonte: 0, em: 122, x: 0.281, vel: 0.7}
+      - {fonte: 0, em: 4, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 240, x: 0.646, vel: 0.7}
+  - {inicio: 139.1, fim: 145.55}
+  - inicio: 5
+    cartela: "QUEM CHEGA *SEM NÚMERO* PERDE"
+    narracao: "A nossa leitura: num lugar desses, a pressa é a arma do vendedor. Tem carro demais e tempo de menos. Quem se dá bem escolhe em casa, chega com o número na cabeça e ignora o resto do pátio. Você conseguiria sair de lá sem comprar nada?"
+    imagens:
+      - {fonte: 0, em: 20, x: 0.529, vel: 0.7}
+      - {fonte: 0, em: 616, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 32, x: 0.251, vel: 0.7}
+      - {fonte: 0, em: 590, x: 0.865, vel: 0.7}
+      - {fonte: 0, em: 406, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 624, x: 0.5, vel: 0.7}
+
+gancho: "25 MIL CARROS *NUM PÁTIO*"
+pergunta: "Você conseguiria sair de lá sem comprar nada?"
+capa: {em: 20, texto: "25 MIL CARROS"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.251}
+    - {em: 100, x: 0.573}
+
+legenda_revisada: true
+descricao: "Um pátio com 25 mil carros à venda, contado pelo próprio Coringa. Comparamos com o leilão de Noda, que o Jalopnik chama de maior do Japão."
+hashtags: [coringa, japao, carros, leilao]

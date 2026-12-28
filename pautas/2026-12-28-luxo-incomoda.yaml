@@ -1,0 +1,56 @@
+id: 2026-12-28-luxo-incomoda
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 8, vaga 6: bastidor, Coringa"
+resumo: "Coringa estranha tanto mimo na primeira classe e admite que é a primeira vez"
+criador: coringa
+formato: momento
+monetizacao: recompensas
+tese: "Conforto também se aprende: a graça é ele não fingir costume"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-08_primeiraclasse.mp4
+    url: https://www.youtube.com/watch?v=4IAy_HwSi9c
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-08
+
+trechos:
+  - inicio: 5
+    narracao: "Perguntaram ao Coringa se ele estava passando mal. Era só o atendimento da primeira classe."
+    imagens:
+      - {fonte: 0, em: 147, x: 0.383, vel: 0.7}
+      - {fonte: 0, em: 155, x: 0.5, vel: 0.7}
+  - {inicio: 150.65, fim: 163.95}
+  - inicio: 5
+    cartela: "*MIMO* DEMAIS"
+    narracao: "Repare na desconfiança. Quem passou a vida em fila comum estranha quando alguém oferece ajuda antes de você pedir. E dentro do avião piorou."
+    imagens:
+      - {fonte: 0, em: 134, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 163, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 214, x: 0.5, vel: 0.7}
+  - {inicio: 345.4, fim: 360.95}
+  - inicio: 5
+    cartela: "PRIMEIRA VEZ *NA CARA*"
+    narracao: "A nossa leitura: conforto também se aprende. Dá para comprar a poltrona, a cama e o pijama. O que não vem no pacote é a cara de quem está acostumado. E é por isso que o vídeo funciona: ele não fingiu costume. Mostrou o susto, e todo mundo se viu ali. Onde foi que você se sentiu chique demais para o lugar?"
+    imagens:
+      - {fonte: 0, em: 366, x: 0.427, vel: 0.7}
+      - {fonte: 0, em: 224, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 281, x: 0.646, vel: 0.7}
+      - {fonte: 0, em: 252, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 376, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 360, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 50, x: 0.471, vel: 0.7}
+
+gancho: "LUXO DEMAIS *INCOMODA*"
+pergunta: "Onde foi que você se sentiu chique demais para o lugar?"
+capa: {em: 360, texto: "PRIMEIRA VEZ CHIQUE"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.5}
+    - {em: 345, x: 0.573}
+
+legenda_revisada: true
+descricao: "Perguntaram se ele queria um remedinho. Era só o atendimento da primeira classe. A cara de primeira vez do Coringa é a melhor parte."
+hashtags: [coringa, primeiraclasse, viagem, humor]

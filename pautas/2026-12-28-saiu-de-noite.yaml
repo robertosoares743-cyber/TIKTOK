@@ -1,0 +1,64 @@
+id: 2026-12-28-saiu-de-noite
+conta: "@cortesecreto.br"
+entrada: "Banco de 30 dias, dia 6, vaga 2: momento, Coringa"
+resumo: "Coringa sai de noite, chega de noite, e a gente mostra a conta do fuso"
+criador: coringa
+formato: momento
+monetizacao: recompensas
+tese: "Viagem longa cansa porque o corpo chega num horário que ainda não viveu"
+
+fontes:
+  - arquivo: fontes/coringa_2026-12-08_primeiraclasse.mp4
+    url: https://www.youtube.com/watch?v=4IAy_HwSi9c
+    canal: https://www.youtube.com/@LOUDCoringa
+    plataforma: YouTube
+    publicado_em: 2026-12-08
+
+trechos:
+  - inicio: 5
+    narracao: "Coringa embarcou de noite, passou umas quinze horas voando e pousou de noite outra vez. Para onde foi o dia que tinha no meio?"
+    imagens:
+      - {fonte: 0, em: 128, x: 1, vel: 0.7}
+      - {fonte: 0, em: 6, x: 0.471, vel: 0.7}
+      - {fonte: 0, em: 695, x: 0.5, vel: 0.7}
+  - {inicio: 731.55, fim: 739.35}
+  - inicio: 5
+    cartela: "15 H DE VOO *+7 H* DE FUSO"
+    narracao: "A conta fecha assim. São perto de quinze horas de São Paulo a Dubai. E Dubai está sete horas na frente do Brasil. Junte os dois, e o relógio anda quase um dia inteiro. O dia existiu, só que passou do lado de fora da janela, enquanto ele jantava e dormia na poltrona."
+    imagens:
+      - {fonte: 0, em: 704, x: 0.427, vel: 0.7}
+      - {fonte: 0, em: 312, x: 0.573, vel: 0.7}
+      - {fonte: 0, em: 768, x: 0.529, vel: 0.7}
+      - {fonte: 0, em: 688, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 711.5, x: 0.5, vel: 0.7}
+  - inicio: 5
+    cartela: "JAPÃO: *12 H* NA FRENTE"
+    narracao: "E ainda faltava o Japão, que fica doze horas na frente. Meio-dia aqui é meia-noite lá. Quem faz live de lá para o público daqui trabalha com o corpo trocado. E o resultado aparece na cara."
+    imagens:
+      - {foto: fontes/fotos/akihabara-1.jpg, x: 0.5, autor: "Dick Thomas Johnson from Tokyo, Japan", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Akihabara_(52646809589).jpg"}
+      - {foto: fontes/fotos/akihabara-2.jpg, x: 0.5, autor: "Dick Thomas Johnson from Tokyo, Japan", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Akihabara_(53152265880).jpg"}
+      - {fonte: 0, em: 20, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 711.5, x: 0.5, vel: 0.7}
+  - {inicio: 798.75, fim: 803.9}
+  - inicio: 5
+    narracao: "A nossa leitura: viagem longa não cansa só pela distância. Cansa porque o corpo pousa num horário que ele ainda não viveu. E o Coringa pousou direto no trabalho. Qual foi a maior bagunça de sono que uma viagem já fez com você?"
+    imagens:
+      - {fonte: 0, em: 784, x: 0.5, vel: 0.7}
+      - {fonte: 0, em: 772, x: 0.529, vel: 0.7}
+      - {fonte: 0, em: 752, x: 0.427, vel: 0.7}
+      - {foto: fontes/fotos/tgs.jpg, x: 0.5, autor: "RuinDig/Yuki Uchida", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2023-Day3-2023-09-23_408.jpg"}
+      - {fonte: 0, em: 806, x: 0.427, vel: 0.7}
+
+gancho: "CADÊ *O DIA?*"
+pergunta: "Qual foi a maior bagunça de sono que uma viagem já fez com você?"
+capa: {em: 735, texto: "O DIA SUMIU"}
+quadro:
+  layout: cheia
+  y_capa: 1330
+  foco:
+    - {em: 0, x: 0.427}
+    - {em: 790, x: 0.427}
+
+legenda_revisada: true
+descricao: "Saiu de noite, chegou de noite e ainda faltava o Japão. A conta do fuso explica onde foi parar o dia do Coringa."
+hashtags: [coringa, japao, viagem, fusohorario]
