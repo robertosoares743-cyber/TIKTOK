@@ -177,3 +177,13 @@ def test_decisao_do_dono_exige_quem_e_quando():
     assert tem(gates.politica("teste", c), "quem decidiu")
     assert gates.politica("teste", {**c, "ordem": {"por": "Matheus", "em": "2026-12-26"}}) == []
     assert tem(gates.politica("teste", {**c, "ordem": {"por": "Matheus", "em": "2026-12-26"}, "arroba": ""}), "crédito")
+
+
+def test_conta_da_pauta(gravar):
+    """O @ sai gravado no vídeo: cada pauta é de uma conta conhecida."""
+    assert gravar()["conta"] == "@cortesecreto.br" and gravar(conta="@eduu343")["conta"] == "@eduu343"
+    dela, nossa = gravar(conta="@eduu343"), gravar()
+    assert (dela["marca"], dela["_identidade"]["destaque"]) == ("Pausa na Fase", "2EE6C5") and dela["_identidade"]["fonte"] == "Anton"
+    assert (nossa["marca"], nossa["_identidade"]["destaque"]) == ("@cortesecreto.br", "D7FF3E")
+    with pytest.raises(ErroModulo, match="não existe"):
+        gravar(conta="@outra")

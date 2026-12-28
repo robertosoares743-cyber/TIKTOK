@@ -616,6 +616,12 @@ cuja janela fecha em 31/12/2026. O Mestre pode continuar registrando pautas.
 O Matheus vai conectar o TikTok e o YouTube da conta do segundo repositório; o
 que cada conta nova vai postar ainda depende de decisão dele.
 
+**Exceção liberada pelo Matheus em 27/12/2026** ("Pode publicar os seis quando
+ficarem prontos"): seis vídeos de GTA VI na `@eduu343`, conta do TikTok que passa
+a usar a marca "Pausa na Fase". Links em `GTA_VI_10_CONTEUDOS.md` (36 das 60
+vagas usadas, somando as duas contas). Para todo o resto, a pausa continua. Pauta
+pode trazer a conta de destino; sem isso, vale a `@cortesecreto.br`.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

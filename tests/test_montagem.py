@@ -87,7 +87,7 @@ def test_video_inteiro(curto, gravar):
     assert len(ficha["roteiro"]) == 3 and "@teste • Kick" in ficha["descricao"] and any("IA" in x for x in ficha["ao_postar"])
     assert video.with_name(video.stem + "_capa.jpg").exists()
     textos = (curto.trabalho(VID) / "textos.ass").read_text(encoding="utf-8")
-    assert "OLHA" in textos and "@cortesecreto.br" in textos
+    assert "OLHA" in textos and "@cortesecreto.br" in textos and ficha["conta"] == "@cortesecreto.br"
     with pytest.raises(ErroModulo):
         pipeline.aprovar(curto, VID, " ")
     destino, f = pipeline.aprovar(curto, VID, "Revisor de Teste")

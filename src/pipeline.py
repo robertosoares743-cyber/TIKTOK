@@ -62,6 +62,11 @@ class Projeto:
         for k in ("fontes", "contexto", "hashtags", "zooms"):
             p[k] = p.get(k) or []
         p["quadro"], p["sem_fala"], p["legenda_revisada"] = p.get("quadro") or {}, bool(p.get("sem_fala")), bool(p.get("legenda_revisada"))
+        p["conta"] = str(p.get("conta") or self.cfg["canal"]["conta"])
+        if p["conta"] not in self.cfg["canal"]["contas"]:
+            raise ErroModulo(f"conta '{p['conta']}' não existe; use {', '.join(self.cfg['canal']['contas'])}")
+        seu = self.cfg["canal"]["contas"][p["conta"]] or {}
+        p["marca"], p["_identidade"] = seu.get("marca") or p["conta"], {k: seu.get(k, v) for k, v in self.cfg["identidade"].items()}
         if p["formato"] not in self.moldes:
             raise ErroModulo(f"formato '{p['formato']}' não existe; use {', '.join(self.moldes)}")
         p["molde"] = self.moldes[p["formato"]]
@@ -219,10 +224,10 @@ def produzir(proj, vid):
     falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
     narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
     _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps) + gates.oficial(proj.cfg, p, ps))
-    editor.montar(proj.cfg, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
+    editor.montar({**proj.cfg, "identidade": p["_identidade"]}, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
     texto, som = descricao(p, criador), ff.medir_som(video)
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)
-    ficha = {"id": vid, "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
+    ficha = {"id": vid, "conta": p["conta"], "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
              "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma",
              "origem": [{"url": f["url"], "canal": f["canal"], "trechos": [f"{legenda.tempo_txt(t['ini'])}" + (f" a {legenda.tempo_txt(t['fim'])}" if t["fim"] else " (narração)")
                          for t in p["trechos"] if t["fonte"] == n]} for n, f in enumerate(p["fontes"])],

@@ -1,0 +1,66 @@
+id: 2026-12-27-gta-6-online-antigo-acaba
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 4 (pergunta polêmica com fato)"
+resumo: "O GTA Online de 2013 segue no ar e cresceu 6% no último ano fiscal; a Take-Two diz que deve manter o suporte, e nada foi dito sobre levar o progresso ao modo novo"
+conta: "@eduu343"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "O risco do modo antigo não é ser desligado, é esvaziar aos poucos"
+fato_fonte: "https://www.vice.com/en/article/take-two-ceo-opens-up-about-gta-onlines-future"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0969.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1119.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "E O ONLINE *ANTIGO*?"
+    narracao: "Garagem cheia, apartamento e milhões guardados. Tem gente que construiu tudo isso no GTA Online durante treze anos. Quando o GTA seis ganhar o próprio modo online, o que acontece com essa conta?"
+    imagens:
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps3.jpg, x: 0.5, autor: "Chlebek1f", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS3_slim_with_a_sixaxis_controller.jpg"}
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+  - inicio: 0.3
+    cartela: "ELE *NÃO* MORREU"
+    narracao: "Primeiro fato: o modo de dois mil e treze não foi desligado com a chegada do jogo novo. Pelo contrário, ele cresceu seis por cento no último ano fiscal da Take-Two. Para um modo com essa idade, é bastante coisa."
+    imagens:
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+  - inicio: 0.3
+    cartela: "O QUE A *EMPRESA* DISSE"
+    narracao: "Segundo fato: em fevereiro, o presidente da Take-Two, Strauss Zelnick, disse ter todos os motivos para acreditar que o suporte continua. E explicou a lógica: quando chega conteúdo bom, o público aparece. Traduzindo: dura enquanto tiver gente jogando."
+    imagens:
+      - {foto: fontes/fotos/zelnick.jpg, x: 0.5, autor: "Christopher Michel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitch-1.jpg, x: 0.5, autor: "dronepicr", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Twitch_Gamescom_(36042431203).jpg"}
+  - inicio: 0.3
+    cartela: "O *SILÊNCIO*"
+    narracao: "Terceiro ponto, e aqui mora a dúvida. A última grande atualização que encontramos é de julho. E não achamos nenhuma fala da Rockstar sobre levar dinheiro, carro ou personagem para o modo novo. Nem que sim, nem que não. Quem promete isso está chutando."
+    imagens:
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.5, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.5, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+  - inicio: 0.3
+    cartela: "ESVAZIAR *AOS POUCOS*"
+    narracao: "A nossa leitura: ninguém fecha uma loja que ainda vende. O risco não é acordar com o servidor desligado. É a novidade ir rareando até o público mudar de casa por conta própria. Se desse para escolher, você levaria o seu personagem ou começaria do zero?"
+    imagens:
+      - {foto: fontes/fotos/datacenter.jpg, x: 0.3, autor: "Kecko", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_11.jpg, x: 0.6, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/teclados-feira.jpg, x: 0.5, autor: "Syced", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Keyboards_at_Tokyo_Game_Show_2026.jpg"}
+
+gancho: "E O ONLINE *ANTIGO*?"
+pergunta: "Levaria seu personagem ou recomeçaria?"
+capa: {foto: fontes/fotos/servidor-1.jpg, x: 0.5, texto: "O ONLINE ANTIGO ACABA?"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O GTA Online de 2013 vai acabar? Ele segue no ar, cresceu 6% no último ano fiscal, e a Take-Two diz que espera continuar o suporte. Sobre levar o progresso, silêncio."
+hashtags: [gta6, gtavi, gtaonline, jogos]

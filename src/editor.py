@@ -222,7 +222,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
                     por(troca(k), troca(k + 1), "Contexto", 320, f"{{\\fs60}}{_limpo(i['selo'])}")
             continue
         por(p["t0"], p["t1"], "Credito", Y["credito"], _limpo(credito(criador, pauta["fontes"][p["fonte"]])), esq, 4, 3)
-    por(0, dur, "Marca", Y["marca"], cfg["canal"]["conta"], esq, 4, 3)
+    por(0, dur, "Marca", Y["marca"], pauta["marca"], esq, 4, 3)
     arq.write_text("\n".join(cab + linhas) + "\n", encoding="utf-8")
 
 

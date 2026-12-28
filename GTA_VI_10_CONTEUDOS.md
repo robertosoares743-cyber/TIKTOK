@@ -168,3 +168,18 @@ aqui quando o TikTok tiver números de pelo menos 24 horas.
 | 10 | notícia conduzida | album-numero-1 | noticia | 78 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724075540776307969 |
 | 10 | pergunta polêmica com fato | nota-do-publico | noticia | 71 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724002115068103937 |
 | 10 | lista com tese | um-mes | top | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723979058148691207 |
+
+### Publicados na `@eduu343` (6)
+
+Marca "Pausa na Fase" no vídeo. Liberados pelo Matheus em 27/12/2026 ("Pode
+publicar os seis quando ficarem prontos"). Nenhum destes temas saiu na
+`@cortesecreto.br`. Somando as duas contas, 36 das 60 vagas estão usadas.
+
+| Dia | Vaga | Pauta | Formato | Duração | Receita | Publicado | Link |
+|---|---|---|---|---|---|---|---|
+| 4 | pergunta polêmica com fato | online-antigo-acaba | noticia | 75 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724135928599448833 |
+| 5 | pergunta polêmica com fato | fim-do-disco | momento | 73 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724137830317821185 |
+| 6 | notícia conduzida | gta-5-ainda-ganha | top | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724132681444789522 |
+| 8 | momento contado | casa-da-foto | momento | 75 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724137291400187137 |
+| 10 | comunidade reage | so-11-terminaram | momento | 75 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724133445517020422 |
+| 10 | momento contado | proibido-no-iraque | noticia | 73 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@eduu343/video/7724136961920814337 |

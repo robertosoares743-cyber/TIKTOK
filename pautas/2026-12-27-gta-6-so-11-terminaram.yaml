@@ -1,0 +1,66 @@
+id: 2026-12-27-gta-6-so-11-terminaram
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 10 (comunidade reage)"
+resumo: "Um mês depois do lançamento, cerca de 11% dos jogadores acompanhados pelos sites de troféus terminaram a campanha do GTA VI"
+conta: "@eduu343"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Não terminar não é abandonar: o jogo é grande demais para um mês"
+fato_fonte: "https://dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0752.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1207.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "QUASE NINGUÉM *TERMINOU*"
+    narracao: "Quase nove em cada dez jogadores de GTA seis ainda não viram o final, um mês depois do lançamento. Não é opinião, é contagem de troféu. E o ponto em que a maioria para diz muito sobre como a gente joga."
+    imagens:
+      - {foto: fontes/fotos/trofeu.jpg, x: 0.5, autor: "KeyzCar", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:1945_and_1946_NCAA_National_Championship_trophies.jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_01.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "A QUEDA NO *TERCEIRO*"
+    narracao: "Os dados são do PSNProfiles, site que acompanha troféus do PlayStation. Perto de sessenta e seis por cento fecharam o primeiro capítulo. Cinquenta e sete, o segundo. Aí vem a queda: no terceiro, só vinte e oito por cento. No quarto, treze."
+    imagens:
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/fotos/trofeu.jpg, x: 0.5, inteira: true, autor: "KeyzCar", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:1945_and_1946_NCAA_National_Championship_trophies.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+  - inicio: 0.3
+    cartela: "NO FIM, *11%*"
+    narracao: "E a missão final? Cerca de onze por cento, até vinte e um de dezembro. No Xbox, outro site mostra quase a mesma coisa. Repare: quem se cadastra nesses sites costuma ser o jogador mais dedicado. No público geral, o número pode ser ainda menor."
+    imagens:
+      - {foto: fontes/fotos/xbox-1.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648118708).jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/xbox-2.jpg, x: 0.5, autor: "Ian Hughes", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Xbox_series_X_(50648958937).jpg"}
+      - {foto: fontes/fotos/pc-gamer-1.jpg, x: 0.5, autor: "Prolete", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Informatique_gaming_pc.jpg"}
+      - {foto: fontes/rockstar/Grassrivers_02.jpg, x: 0.55, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "*80 HORAS* DE HISTÓRIA"
+    narracao: "Uma explicação é o tamanho. O produtor Rob Nelson, da Rockstar, contou que levou perto de oitenta horas na história, contando objetivos opcionais. Com duas horas por dia, são quarenta dias. O jogo tinha trinta e dois quando essa conta foi publicada."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+  - inicio: 0.3
+    cartela: "GUARDE O *FINAL*"
+    narracao: "A nossa leitura: não terminar não é abandonar. Muita gente está passeando pelo mapa sem pressa. Só que fica o aviso: guarde o final para você, porque quase todo mundo em volta ainda não chegou lá. E você: terminou, parou ou nem começou?"
+    imagens:
+      - {foto: fontes/rockstar/Leonida_Keys_05.jpg, x: 0.2, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitch-5.jpg, x: 0.5, autor: "Tarcil Tarcil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:E3_2013_Twitch_(9031702394).jpg"}
+      - {foto: fontes/fotos/ps5-caixa.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg"}
+
+gancho: "QUASE NINGUÉM *TERMINOU*"
+pergunta: "Terminou, parou ou nem começou?"
+capa: {foto: fontes/fotos/trofeu.jpg, x: 0.5, texto: "SÓ 11% TERMINARAM"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Um mês depois do lançamento, cerca de 11% dos jogadores acompanhados pelos sites de troféus tinham terminado o GTA VI. Sem nada da história aqui."
+hashtags: [gta6, gtavi, jogos, playstation]

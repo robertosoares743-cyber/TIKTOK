@@ -1,0 +1,66 @@
+id: 2026-12-27-gta-6-fim-do-disco
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 5 (pergunta polêmica com fato)"
+resumo: "A Sony para de fabricar disco para jogos novos de PlayStation em janeiro de 2028; a caixa do GTA VI, sem disco, já mostrou como fica"
+conta: "@eduu343"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Sem disco, quem perde é quem emprestava, trocava e vendia usado"
+fato_fonte: "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0986.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1569.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "O DISCO *VAI ACABAR*"
+    narracao: "Janeiro de dois mil e vinte e oito. A partir daí, jogo novo de PlayStation não sai mais em disco. O anúncio é da própria Sony. E o GTA seis, vendido numa caixa sem disco, já mostrou como esse futuro fica na prateleira."
+    imagens:
+      - {foto: fontes/fotos/bluray-ps5.jpg, x: 0.5, inteira: true, autor: "Aomaf", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS5_Ultra_HD_Blu-ray_Disc.png"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps5-caixa.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg"}
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.3, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+  - inicio: 0.3
+    cartela: "OS SEUS *CONTINUAM*"
+    narracao: "Antes do susto: o que você já tem na estante continua valendo. A Sony diz que nada muda para jogo lançado em disco antes dessa data. A regra é só para os títulos novos, dali para a frente."
+    imagens:
+      - {foto: fontes/fotos/discos-pilha.jpg, x: 0.5, autor: "oatsy40", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:A_pile_of_CDs_(36646534013).jpg"}
+      - {foto: fontes/fotos/bluray-dois.jpg, x: 0.5, inteira: true, autor: "Legacy Mania", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Old_Blu-ray_and_Nomal_Blu-ray.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+  - inicio: 0.3
+    cartela: "*85%* É DOWNLOAD"
+    narracao: "A justificativa é o hábito do público. Segundo o TechCrunch, oitenta e cinco por cento dos jogos completos de PlayStation quatro e cinco já são vendidos por download. Na Take-Two, dona do GTA, o digital passa com folga dos noventa por cento."
+    imagens:
+      - {foto: fontes/fotos/disco-2.jpg, x: 0.5, autor: "Paolo Neo", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Cd_dvd_disk_close_up.jpg"}
+      - {foto: fontes/fotos/servidor-2.jpg, x: 0.5, autor: "Derrick Coetzee", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/zelnick.jpg, x: 0.5, autor: "Christopher Michel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Strauss_Zelnick,_2015_(16339090774).jpg"}
+  - inicio: 0.3
+    cartela: "O QUE *SOME* JUNTO"
+    narracao: "Só que o disco leva outras coisas embora. Emprestar para o amigo. Trocar na loja. Vender usado e abater no próximo. Num país onde o GTA seis custa quatrocentos e quarenta e nove reais e noventa, isso pesa no bolso."
+    imagens:
+      - {foto: fontes/fotos/gamestop-miami.jpg, x: 0.65, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_Bayside_Miami.jpg"}
+      - {foto: fontes/fotos/disco-1.jpg, x: 0.5, autor: "Paolo Neo", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:DVD_blue_ray_disk.jpg"}
+      - {foto: fontes/fotos/carteira.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Bank_cards_in_a_leather_wallet_beside_a_wristwatch_on_a_brown_surface.jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "E O *DESCONTO*?"
+    narracao: "A nossa leitura: o disco já tinha virado minoria, e a Sony só marcou a data. Mas quem perde o mercado de usados merecia algo em troca, e no GTA seis a versão sem disco custa o mesmo. Se o digital ficasse mais barato, você largaria o disco sem reclamar?"
+    imagens:
+      - {foto: fontes/fotos/caixa-cd.jpg, x: 0.5, autor: "DiscoA340", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Audio_CD_with_Copy_Protection_(Open_Jewel_Case_%E2%80%93_With_Compact_Disc).jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/gamestop-fachada.jpg, x: 0.5, autor: "Mike Mozart", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(14666287269).jpg"}
+      - {foto: fontes/fotos/bluray-ps5.jpg, x: 0.5, inteira: true, autor: "Aomaf", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS5_Ultra_HD_Blu-ray_Disc.png"}
+      - {foto: fontes/rockstar/Leonida_Keys_06.jpg, x: 0.6, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "O DISCO TEM *DATA PARA ACABAR*"
+pergunta: "Largaria o disco por preço menor?"
+capa: {foto: fontes/fotos/bluray-ps5.jpg, x: 0.5, texto: "O DISCO VAI ACABAR"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "Janeiro de 2028: a Sony para de fabricar disco para jogos novos de PlayStation. Os que você já tem continuam valendo. A caixa do GTA VI mostrou como fica."
+hashtags: [gta6, gtavi, midiafisica, playstation]

@@ -1,0 +1,65 @@
+id: 2026-12-27-gta-6-proibido-no-iraque
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 10 (momento contado)"
+resumo: "O Iraque proibiu a venda do GTA VI em 9 de dezembro, com multa de 30 milhões de dinares; no Brasil, a classificação é de 18 anos"
+conta: "@eduu343"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Proibir chama atenção; informar ajuda a decidir"
+fato_fonte: "https://www.thenationalnews.com/news/mena/2026/12/09/iraq-bans-gta-6-and-threatens-30-million-dinar-fines-for-sellers/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0951.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1136.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "PROIBIDO DE *VENDER*"
+    narracao: "Vender GTA seis pode dar multa de trinta milhões. Não aqui: no Iraque, e em dinares. A ordem saiu em nove de dezembro, vinte dias depois do lançamento, e vale para o país inteiro."
+    imagens:
+      - {foto: fontes/fotos/bagda-rio.jpg, x: 0.5, autor: "DoD photo by Navy Petty Officer 2nd Class Dominique A. Pineiro", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:160731-D-PB383-021_Tigris_River_flows_through_Baghdad,_July_2016.JPG"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/bagda-cidade.jpg, x: 0.5, autor: "Chairman of the Joint Chiefs of Staff", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:The_city_of_Baghdad_is_seen_from_the_air.jpg"}
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.7, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+  - inicio: 0.3
+    cartela: "QUEM *PROIBIU*"
+    narracao: "A decisão é da Comissão de Comunicações e Mídia, que regula o setor por lá. O motivo alegado: cenas de violência e de crime e conteúdo contra a moral pública. A comissão afirmou que bloquear não era a primeira opção, e sim a melhor depois de estudar alternativas."
+    imagens:
+      - {foto: fontes/fotos/bagda-cidade.jpg, x: 0.6, autor: "Chairman of the Joint Chiefs of Staff", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:The_city_of_Baghdad_is_seen_from_the_air.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {foto: fontes/fotos/bagda-rio.jpg, x: 0.7, autor: "DoD photo by Navy Petty Officer 2nd Class Dominique A. Pineiro", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:160731-D-PB383-021_Tigris_River_flows_through_Baghdad,_July_2016.JPG"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+  - inicio: 0.3
+    cartela: "*20 MIL DÓLARES*"
+    narracao: "Trinta milhões de dinares são quase vinte mil dólares, por infração. A multa mira quem vende ou distribui. Nas reportagens que lemos, não aparece punição para quem joga. Aos pais, o órgão pediu que desestimulem os filhos."
+    imagens:
+      - {foto: fontes/fotos/carteira.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Bank_cards_in_a_leather_wallet_beside_a_wristwatch_on_a_brown_surface.jpg"}
+      - {foto: fontes/fotos/bagda-rio.jpg, x: 0.3, autor: "DoD photo by Navy Petty Officer 2nd Class Dominique A. Pineiro", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:160731-D-PB383-021_Tigris_River_flows_through_Baghdad,_July_2016.JPG"}
+      - {foto: fontes/fotos/compra-2.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_looking_at_a_credit_card_while_working_on_her_laptop.jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_16.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "E NO *BRASIL*?"
+    narracao: "No Brasil, o caminho é a classificação indicativa. Em outubro, o Ministério da Justiça classificou o jogo para maiores de dezoito anos, a mesma faixa do GTA cinco. A venda é liberada, com o aviso da idade para quem compra."
+    imagens:
+      - {foto: fontes/fotos/gamestop-loja.jpg, x: 0.4, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(32858105194).jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps3.jpg, x: 0.5, autor: "Chlebek1f", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS3_slim_with_a_sixaxis_controller.jpg"}
+      - {foto: fontes/fotos/ps5-caixa.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg"}
+  - inicio: 0.3
+    cartela: "*AVISO* OU PROIBIÇÃO"
+    narracao: "A nossa leitura: proibir chama atenção, informar ajuda a decidir. GTA é jogo de adulto, e isso não é defeito, desde que o aviso seja lido em casa. Sendo sincero: os dezoito anos funcionam por aqui ou ninguém respeita?"
+    imagens:
+      - {foto: fontes/fotos/pc-gamer-2.jpg, x: 0.5, autor: "PantheraLeo1359531", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Gaming-PC_20240426_HOF2511-HDR_RAW-Export.png"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/dualsense.jpg, x: 0.5, inteira: true, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
+      - {foto: fontes/rockstar/Leonida_Keys_01.jpg, x: 0.45, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "PROIBIDO DE *VENDER*"
+pergunta: "Os 18 anos funcionam no Brasil?"
+capa: {foto: fontes/fotos/bagda-cidade.jpg, x: 0.5, texto: "PROIBIDO NUM PAÍS"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O Iraque proibiu a venda do GTA VI e fixou multa de 30 milhões de dinares por infração. No Brasil, o caminho é outro: classificação de 18 anos."
+hashtags: [gta6, gtavi, jogos, noticias]

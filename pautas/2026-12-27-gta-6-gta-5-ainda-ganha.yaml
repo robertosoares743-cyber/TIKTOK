@@ -1,0 +1,72 @@
+id: 2026-12-27-gta-6-gta-5-ainda-ganha
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 6 (notícia conduzida)"
+resumo: "Nas lojas físicas do Reino Unido e da França, a estreia do GTA V ainda é maior que a do GTA VI"
+conta: "@eduu343"
+criador: rockstar
+formato: top
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "O recorde da loja ficou em 2013 porque o público trocou a caixa pelo download"
+fato_fonte: "https://nielseniq.com/global/en/news-center/2026/gta-vi-sends-uk-games-retail-sales-soaring-99-to-142m-in-launch-week/"
+criterio: "três números do menor para o maior"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0495.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1111.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "O 5 AINDA *GANHA*"
+    narracao: "O recorde que o GTA seis não conseguiu bater pertence ao próprio irmão mais velho. Em venda de caixa, na França e no Reino Unido, a maior estreia ainda é a do GTA cinco. Três números explicam, do menor para o maior."
+    imagens:
+      - {foto: fontes/fotos/gta4-caixa.jpg, x: 0.7, autor: "Michel Ngilen", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Grand_Theft_Auto_IV_Special_Edition.jpg"}
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/londres-onibus.jpg, x: 0.5, autor: "It's No Game", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:London_buses,_New_Oxford_Street,_18_December_2021.jpg"}
+      - {foto: fontes/fotos/ps3.jpg, x: 0.5, autor: "Chlebek1f", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS3_slim_with_a_sixaxis_controller.jpg"}
+  - inicio: 0.3
+    cartela: "*32 MILHÕES* DE LIBRAS"
+    rotulo: "32 MILHÕES DE LIBRAS"
+    narracao: "Três: trinta e dois milhões de libras. Foi o que o GTA seis fez em caixa no Reino Unido, em três dias, segundo a NielsenIQ. Sozinho, levou setenta e quatro por cento do dinheiro dos jogos físicos da semana. Mesmo assim, é só a décima sétima maior estreia em caixa por lá. A primeira? GTA cinco."
+    imagens:
+      - {foto: fontes/fotos/londres-loja.jpg, x: 0.5, autor: "MallSecrets.co.uk", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Oxford_Street,_London._Shops_and_shopping.jpg"}
+      - {foto: fontes/fotos/registradora.jpg, x: 0.5, autor: "Dean Hochman", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_16.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/londres-rua.jpg, x: 0.4, autor: "DiscoA340", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Oxford_Street,_London_(August_2023)_18.jpg"}
+      - {foto: fontes/fotos/gamestop-interior.jpg, x: 0.7, autor: "Dan Keck", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:GameStop_interior_2019.jpg"}
+      - {foto: fontes/fotos/ps3-modelos.jpg, x: 0.5, inteira: true, autor: "Evan-Amos (original photos)", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS3_consoles_montage.jpg"}
+  - inicio: 0.3
+    cartela: "*142 MILHÕES* NA SEMANA"
+    rotulo: "142 MILHÕES NA SEMANA"
+    narracao: "Dois: cento e quarenta e dois milhões de libras. É tudo o que o varejo de jogos britânico faturou na semana do lançamento, quase o dobro da anterior. Uma caixa sem disco encheu a loja inteira."
+    imagens:
+      - {foto: fontes/fotos/londres-onibus.jpg, x: 0.7, autor: "It's No Game", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:London_buses,_New_Oxford_Street,_18_December_2021.jpg"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/compra-1.jpg, x: 0.5, autor: "Bogdan Hoyaux / European Commission", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg"}
+      - {foto: fontes/fotos/gamestop-loja.jpg, x: 0.4, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(32858105194).jpg"}
+  - inicio: 0.3
+    cartela: "*1 MILHÃO* DE CAIXAS"
+    rotulo: "1.046.000 CAIXAS"
+    narracao: "Um: um milhão e quarenta e seis mil. São as caixas vendidas na França em uma semana, segundo o jornalista Oscar Lemaire. É a segunda maior estreia da história das lojas francesas. A maior é do GTA cinco, com cento e vinte mil a mais."
+    imagens:
+      - {foto: fontes/fotos/paris-alto.jpg, x: 0.5, autor: "dronepicr", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Champs-%C3%89lys%C3%A9es_from_the_Roue_de_Paris,_11_July_2016_001.jpg"}
+      - {foto: fontes/fotos/ps5-caixa.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/paris-avenida.jpg, x: 0.5, autor: "Mbzt", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:CF1658_Paris_8e_Champs_Elysees_v1_rwk.jpg"}
+      - {foto: fontes/fotos/discos-pilha.jpg, x: 0.5, autor: "oatsy40", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:A_pile_of_CDs_(36646534013).jpg"}
+  - inicio: 0.3
+    cartela: "O RECORDE É DE *2013*"
+    narracao: "Por que o cinco resiste? A nossa leitura: em dois mil e treze, muito mais gente comprava caixa. Hoje, a maioria baixa o jogo. O seis não vendeu pouco, ele vendeu em outro lugar. O recorde da loja ficou preso no passado. A sua última compra foi em caixa ou por download?"
+    imagens:
+      - {foto: fontes/fotos/ps3.jpg, x: 0.5, autor: "Chlebek1f", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS3_slim_with_a_sixaxis_controller.jpg"}
+      - {foto: fontes/fotos/gamestop-fachada.jpg, x: 0.5, autor: "Mike Mozart", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:GameStop_(14666287269).jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "O 5 AINDA *GANHA* DO 6"
+pergunta: "Sua última compra foi em caixa?"
+capa: {foto: fontes/fotos/londres-loja.jpg, x: 0.5, texto: "PERDEU PARA O 5"}
+quadro: {layout: cheia}
+sem_fala: true
+legenda_revisada: true
+descricao: "O GTA VI bateu quase todos os recordes, menos um: nas lojas físicas do Reino Unido e da França, a maior estreia ainda é a do GTA V. Dados da NielsenIQ e do VGChartz."
+hashtags: [gta6, gtavi, gta5, jogos]

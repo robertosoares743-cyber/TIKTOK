@@ -1,5 +1,8 @@
 canal:
-  conta: "@cortesecreto.br"
+  conta: "@cortesecreto.br"       # vale quando a pauta não diz a conta
+  contas:                         # cada vídeo é de uma conta só; a marca sai gravada nele
+    "@cortesecreto.br": {}        # marca = o próprio @; cores do bloco identidade
+    "@eduu343": {marca: Pausa na Fase, destaque: "2EE6C5", escuro: "0B1F2A"}   # símbolo em marca/pausanafase; o @ ainda vai mudar
 
 video:                        # EDICAO.md, seção 1
   largura: 1080
@@ -11,7 +14,7 @@ video:                        # EDICAO.md, seção 1
 
 zona: {x0: 60, x1: 880, y0: 220, y1: 1560}   # fora dela, a interface do TikTok cobre
 
-identidade:                   # cores do símbolo do canal; mudou aqui, muda em todos os vídeos
+identidade:                   # cores do símbolo do canal; a conta pode ter as suas em canal.contas
   fonte: Anton
   destaque: "D7FF3E"
   escuro: "1C1040"
