@@ -124,7 +124,7 @@ def _antes(proj, p):
     """Travas de direito, texto e arquivo: rodam antes de ouvir, narrar ou montar qualquer coisa."""
     c = proj.criadores.get(p["criador"])
     erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.regras(p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
-             + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.imagem_real(p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"])))
+             + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.imagem_real(p) + gates.capa_real(p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"])))
     for f, arq in zip(p["fontes"], p["_arquivos"]):
         if not arq.is_file():
             erros.append(f"não achei o vídeo original {f.get('arquivo')}")

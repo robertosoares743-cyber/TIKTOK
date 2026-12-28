@@ -1,0 +1,72 @@
+id: 2026-12-28-gta-6-eles-revidam
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 9 (comunidade reage)"
+resumo: "Vídeos de jogadores mostram personagens de rua de GTA VI que enfrentam o jogador em vez de fugir"
+conta: "@cortesecreto.br"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "No GTA antigo a rua era cenário; agora ela responde"
+fato_fonte: "https://shiftdelete.net/en/gta-6-npcs-fight-back-viral-clips"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0495.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1086.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "O GATO NO *BANCO DE TRÁS*"
+    narracao: "Um gato no banco de trás estragou a fuga de um jogador de GTA seis. Ele levou o carro errado, e o bicho pulou no Jason no meio do caminho."
+    imagens:
+      - {fonte: 0, em: 0.6, x: 0.38, vel: 0.7}
+      - {foto: fontes/rockstar/Jason_and_Lucia_11.jpg, x: 0.8, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/havana-carro.jpg, x: 0.5, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/?curid=146514074"}
+  - inicio: 0.3
+    cartela: "ELA *NÃO LARGA*"
+    narracao: "Esse é só um dos vídeos que se espalharam depois do lançamento. Em outro, a motorista não aceita perder o carro: segura a buzina, bate a cabeça no volante e ainda tenta puxar o Jason para fora."
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {foto: fontes/fotos/estrada-florida.jpg, x: 0.5, autor: "Michael Rivera", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Florida_I95nb_Exit_348_1_mile_dashcam.jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.46, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/havana-carro.jpg, x: 0.3, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/?curid=146514074"}
+  - inicio: 0.3
+    cartela: "ELES NÃO *CAEM*"
+    narracao: "Tem também o motorista que leva uma sequência de socos da Lucia e continua de pé, brigando. Teve fã comparando esse povo com o Exterminador do Futuro, porque parece que ninguém cai."
+    imagens:
+      - {foto: fontes/rockstar/Lucia_Caminos_10.jpg, x: 0.62, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/pax.jpg, x: 0.5, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_09.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "É *DE PROPÓSITO*"
+    narracao: "E não é por acaso. Rob Nelson, da Rockstar North, contou ao site IGN que cada pessoa da rua tem o próprio temperamento. Uns correm, outros enfrentam, e alguns preferem aumentar a briga."
+    imagens:
+      - {foto: fontes/fotos/mocap-1.jpg, x: 0.5, autor: "Raíssa Ruschel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg"}
+      - {foto: fontes/fotos/londres-rua.jpg, x: 0.5, autor: "DiscoA340", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Oxford_Street,_London_(August_2023)_18.jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mocap-3.jpg, x: 0.5, autor: "Mbrickn", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:2010_Motion_Capture_Suit.jpg"}
+  - inicio: 0.3
+    cartela: "CORAGEM OU *DEFEITO*?"
+    narracao: "Nem tudo é elogio. Num dos vídeos, o personagem parece surgir do nada atrás do jogador. Aí fica a dúvida: é coragem ou é defeito? São gravações de jogadores, e não deu para conferir uma por uma."
+    imagens:
+      - {foto: fontes/fotos/mesa-gamer.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"}
+      - {fonte: 1, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+  - inicio: 0.3
+    cartela: "A RUA *RESPONDE*"
+    narracao: "A nossa leitura: no GTA antigo, a rua era cenário. Agora ela responde, e isso muda o jeito de jogar, porque você pensa duas vezes antes de escolher o carro. Que personagem de rua já fez você sair correndo?"
+    imagens:
+      - {fonte: 0, em: 4.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/estrada-florida.jpg, x: 0.4, autor: "Michael Rivera", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Florida_I95nb_Exit_348_1_mile_dashcam.jpg"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/neon-colony-2.jpg, x: 0.5, autor: "Discoizzy", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=9360038"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_11.jpg, x: 0.8, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "NÃO MEXA COM *ELES*"
+pergunta: "Quem já fez você correr?"
+capa: {foto: fontes/rockstar/ol0495_carro.jpg, x: 0.38, texto: "ELES REVIDAM"}
+quadro: {layout: cheia, y_capa: 1320}
+sem_fala: true
+legenda_revisada: true
+descricao: "Gato no banco de trás, motorista que não larga o volante e gente que não foge. Os vídeos de jogadores que mostram como a rua de GTA VI responde."
+hashtags: [gta6, gtavi, humor, jogos]

@@ -1,0 +1,66 @@
+id: 2026-12-28-gta-6-cade-o-tommy
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 7 (pergunta polêmica com fato)"
+resumo: "Tommy Vercetti não foi confirmado em GTA VI: a Rockstar trata os jogos como mundos separados, e ele aparece só em referências"
+conta: "@cortesecreto.br"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Lenda que volta sem a voz vira imitação; a homenagem foi a escolha certa"
+fato_fonte: "https://ggrecon.com/articles/grand-theft-auto-multiverse"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0752.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "CADÊ O *TOMMY*?"
+    narracao: "Voltamos para Vice City, e faltou o dono da cidade. Cadê o Tommy Vercetti no GTA seis? A resposta passa por uma regra que a própria Rockstar já explicou faz tempo."
+    imagens:
+      - {foto: fontes/rockstar/Lucia_Caminos_03.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps2-caixa.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_(frente)_Original_box_(front)_(18857576203).jpg"}
+  - inicio: 0.3
+    cartela: "MUNDOS *SEPARADOS*"
+    narracao: "Respondendo a perguntas de fãs, o estúdio contou que os jogos vivem em mundos separados. Marcas e vozes de rádio podem passar de um para o outro. Personagem de corpo inteiro, não. O Tommy é de um mundo, o GTA seis é de outro."
+    imagens:
+      - {foto: fontes/fotos/escritorio-1.jpg, x: 0.8, autor: "Loominade", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg"}
+      - {foto: fontes/fotos/radio-estudio.jpg, x: 0.5, autor: "Archives of the Finnish Broadcasting Company Yle", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:The_smaller_radio_studio_at_Aleksanterinkatu_46_(29495079345).jpg"}
+      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.4, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.42, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "AS *PISTAS*"
+    narracao: "Mesmo assim, ele deixou rastro. A edição mais cara traz um par de revólveres que, segundo a Rockstar, vem da mansão Vercetti. E o pacote Vintage Vice City tem uma estampa de palmeiras que lembra a camisa dele."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.5, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/artdeco-3.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_1428_Collins_Avenue.jpg"}
+  - inicio: 0.3
+    cartela: "A *VOZ* DELE"
+    narracao: "E tem um lado mais triste. A voz do Tommy era de Ray Liotta, o ator de Os Bons Companheiros. Ele morreu em maio de dois mil e vinte e dois, aos sessenta e sete anos. Trazer o personagem de volta seria trazer com outra voz."
+    imagens:
+      - {foto: fontes/fotos/mic-antigo.jpg, x: 0.5, autor: "Josephenus P. Riley", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:EMI_RM-1B_microphone_(1930s),_Abbey_Road_Studios.jpg"}
+      - {foto: fontes/fotos/cinema-1.jpg, x: 0.5, autor: "Elijah Flores baesik", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Movie_theater_seats_(Unsplash).jpg"}
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {foto: fontes/fotos/cinema-2.jpg, x: 0.5, autor: "Eden, Janine and Jim", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Empty_Movie_Theater_Seats_(54279616742).jpg"}
+      - {foto: fontes/fotos/mesa-som.jpg, x: 0.5, autor: "Josephenus P. Riley", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:TG12345_Mk.II_desk_(1970s)_and_Microphones,_Abbey_Road_Studios.jpg"}
+  - inicio: 0.3
+    cartela: "HOMENAGEM OU *FALTA*?"
+    narracao: "Citar a mansão não prova que ele existe nesse mundo novo. A nossa leitura: a Rockstar preferiu a homenagem, e fez bem, porque lenda que volta sem a voz vira imitação. Para você, o Tommy deveria aparecer, nem que fosse por um minuto?"
+    imagens:
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/neon-colony-1.jpg, x: 0.5, autor: "Daderot", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=6419435"}
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.2, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "CADÊ O *TOMMY VERCETTI*?"
+pergunta: "O Tommy deveria voltar?"
+capa: {foto: fontes/rockstar/Lucia_Caminos_03.jpg, x: 0.35, texto: "CADÊ O TOMMY?"}
+quadro: {layout: cheia, y_capa: 1320}
+sem_fala: true
+legenda_revisada: true
+descricao: "GTA VI voltou para Vice City sem confirmar Tommy Vercetti. A regra dos mundos separados, as referências que ficaram e a voz de Ray Liotta. Sem contar a história do jogo."
+hashtags: [gta6, gtavi, vicecity, tommyvercetti]

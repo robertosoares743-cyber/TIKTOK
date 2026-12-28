@@ -1,0 +1,66 @@
+id: 2026-12-28-gta-6-neve-em-vice-city
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 4 (comunidade reage)"
+resumo: "Vídeos de neve em GTA VI circulam desde 5 de dezembro, mas vêm de jogo modificado; a Rockstar não anunciou neve"
+conta: "@cortesecreto.br"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Arquivo guardado é ideia, não é promessa"
+fato_fonte: "https://sixshore.com/news/gta6-snow-christmas-event/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol0986.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1111.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "NEVE EM *VICE CITY*?"
+    narracao: "Vice City coberta de neve no Natal? Os vídeos se espalharam em dezembro e parecem de verdade. Mas, se você ligar o GTA seis agora, não vai achar um floco."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.2, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/miami-noite-1.jpg, x: 0.5, autor: "Gabriel Kaplan", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=82647385"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "DE ONDE *VEIO*"
+    narracao: "Eles começaram a circular no dia cinco de dezembro, na conta de um fã chamado Nima. Segundo sites que acompanham o jogo, a cena veio de um console desbloqueado, com um efeito que estava guardado nos arquivos."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mesa-gamer.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"}
+      - {foto: fontes/fotos/ps5.jpg, x: 0.4, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
+      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
+  - inicio: 0.3
+    cartela: "NEVE *PELA METADE*"
+    narracao: "E o efeito parece inacabado. Nos relatos, tem árvore que continua verde e floco que aparece como ponto escuro. Nada disso liga sozinho: nem em missão, nem no clima normal."
+    imagens:
+      - {foto: fontes/fotos/termometro.jpg, x: 0.5, autor: "Jurii", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Mercury-thermometer.jpg"}
+      - {foto: fontes/rockstar/Leonida_Keys_06.jpg, x: 0.6, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/rockstar/Leonida_Keys_05.jpg, x: 0.2, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {fonte: 0, em: 0.8, x: 0.5, vel: 0.7}
+  - inicio: 0.3
+    cartela: "A NEVE *OFICIAL*"
+    narracao: "Neve oficial existe, só que no vizinho. No GTA Online, o de Los Santos, ela cai de dezessete de dezembro a seis de janeiro, com um carro de presente para quem entrar. Para o GTA seis, até o dia vinte e três, a Rockstar não tinha anunciado nada."
+    imagens:
+      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {foto: fontes/fotos/havana-carro.jpg, x: 0.5, autor: "Phillip Pessar", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/?curid=146514074"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps5-caixa.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Playstation_5_base_edition_with_controller_(original).jpg"}
+  - inicio: 0.3
+    cartela: "E EM *MIAMI*?"
+    narracao: "E faz sentido nevar ali? A cidade é inspirada em Miami, que só tem registro de uns flocos no ar uma única vez, em janeiro de mil novecentos e setenta e sete. A nossa leitura: arquivo guardado é ideia, não é promessa. Você quer neve no GTA seis ou Vice City combina mesmo é com sol?"
+    imagens:
+      - {foto: fontes/fotos/artdeco-2.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Lily_Leon_Hotel.jpg"}
+      - {foto: fontes/fotos/miami-porto-1.jpg, x: 0.5, autor: "Don Ramey Logan", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=36810125"}
+      - {foto: fontes/fotos/termometro.jpg, x: 0.4, autor: "Jurii", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Mercury-thermometer.jpg"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {fonte: 1, em: 5.2, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.3, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
+
+gancho: "ESSA NEVE É *DE VERDADE*?"
+pergunta: "Neve ou sol em Vice City?"
+capa: {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.2, texto: "NEVE EM VICE CITY?"}
+quadro: {layout: cheia, y_capa: 1320}
+sem_fala: true
+legenda_revisada: true
+descricao: "Os vídeos de Vice City com neve saíram de jogo modificado. Até 23 de dezembro, a Rockstar não tinha anunciado nada. Neve oficial, só no GTA Online."
+hashtags: [gta6, gtavi, gtaonline, natal]

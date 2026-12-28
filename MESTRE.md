@@ -462,7 +462,7 @@ Commit: `a0bd35c` (pautas, travas e auditoria) e o commit de registro seguinte, 
 
 - **Origem:** ordem do Matheus em 27/12/2026.
 - **Prioridade:** máxima, antes do banco de 30 dias
-- **Status:** executar (em andamento: 30 de 60 publicados em 27/12/2026)
+- **Status:** executar (em andamento: 30 de 60 publicados em 27/12/2026; 56 de 60 em 28/12/2026, somando as duas contas)
 
 Criado `GTA_VI_10_CONTEUDOS.md` com 60 vídeos de GTA VI (6/dia por 10 dias, 61-120s com condução própria), roteiro/ângulo de cada peça e
 evidência real exigida. Fila inserida na frente do `BANCO_30_DIAS.md` sem
@@ -632,13 +632,24 @@ passam nas travas e nas duas verificações do TikTok. Vagas e links em
 somente quando eu pedir". O Claude Code só volta a criar lote ou postar com pedido
 novo dele, mesmo havendo item `executar` aqui.
 
+**Correção do Matheus no mesmo dia:** a ordem acima vale para a sessão da
+`@eduu343` ("Cancelei na outra sessão pois é vinculada a outra conta, aqui
+continue"). Cada sessão posta em uma conta só: a da `@cortesecreto.br` não toca na
+`@eduu343`, e o contrário também vale.
+
+**Terceira exceção, de 28/12/2026** ("Verifique se muse enviou algo novo e crie 10
+videos e poste"): dez vídeos novos da fila de GTA VI na `@cortesecreto.br`. Links em
+`GTA_VI_10_CONTEUDOS.md`. **Feito em 28/12/2026:** os dez estão no ar, 56 das 60
+vagas usadas. A exceção acabou; fora dela, a pausa continua. Vagas que restam:
+comunidade dos dias 3, 6 e 7 e notícia do dia 5.
+
 
 ### 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica
 
 - **Origem:** ordem do Matheus em 28/12/2026, após ver capas genéricas sem
   sentido nos vídeos.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito na `@cortesecreto.br` em 28/12/2026 (commit "Regra de capa aplicada e dez vídeos de GTA VI na @cortesecreto.br"); falta a `@eduu343`, que é de outra sessão
 
 Criado `THUMBNAIL.md` na raiz, referenciado no `CLAUDE.md`: capa mostra o
 assunto real (GTA VI com imagem de GTA VI, IA com tela real, streamer com rosto
@@ -652,9 +663,35 @@ primeiro frame como capa nos vídeos curtos, direitos e gates do projeto.
 3. Incluir a conferência da thumbnail no checklist de publicação.
 
 **Critérios de aceite:**
-- [ ] Regra aplicada nas peças novas e na fila
-- [ ] Auditoria das capas publicadas relatada aqui
-- [ ] Status desta entrada atualizado aqui, com commit
+- [x] Regra aplicada nas peças novas e na fila
+- [x] Auditoria das capas publicadas relatada aqui
+- [x] Status desta entrada atualizado aqui, com commit
+
+**Retorno do Claude Code (28/12/2026):**
+
+- **Trava:** `gates.capa_real` reprova o vídeo com material oficial de jogo cuja capa
+  não seja imagem do próprio jogo, ou que não abra com ela no primeiro quadro. O texto
+  da capa agora sai em até duas linhas grandes, para ler em miniatura.
+- **Peças novas:** os dez vídeos de 28/12 da `@cortesecreto.br` já saíram com capa e
+  primeiro quadro do GTA VI, vistos em tamanho pequeno. Item da capa incluído no roteiro
+  fixo de `AUDITORIA_PEDIDOS.md`.
+- **Auditoria:** 64 capas aprovadas foram vistas. As de streamer e podcast mostram o rosto
+  real. Genéricas (console, disco, prédio, dinheiro ou foto sem ligação), 32:
+  - `@cortesecreto.br`, 18: acao-caiu, album-numero-1, caixa-mito-ou-verdade,
+    caixa-sem-disco, custou-1-bilhao, dia-do-preco, feito-em-18-meses, ia-tres-fatos,
+    milhoes-assistindo, misterios-que-duram, nota-do-publico, passa-o-gta-5, pc-em-2027,
+    quanto-pagaram, reclamaram-e-compraram, tamanho-do-golpe, vendeu-console,
+    vice-city-vendeu.
+  - `@eduu343`, 14: fim-do-disco, gta-5-ainda-ganha, online-antigo-acaba,
+    proibido-no-iraque, so-11-terminaram, espera-do-online, faltou-ao-trabalho,
+    maior-que-o-cinema, dobro-do-mapa, preco-de-2013, ps5-no-japao, quanto-pesa,
+    sem-dublagem, vazamento-falso.
+- **Troca no ar:** as 18 da `@cortesecreto.br` foram trocadas em 28/12/2026 por imagem do GTA VI e conferidas na lista do TikTok Studio, todas públicas.
+- **Limite do TikTok:** a capa só muda nos 7 dias depois da publicação e uma vez por dia
+  por vídeo; o vídeo volta para análise por um tempo.
+- **Falta:** as 14 da `@eduu343`. As capas novas estão prontas em
+  `saida/capas-novas/eduu343/` neste computador; quem troca é a sessão daquela conta,
+  até 02/01/2027.
 
 ---
 

@@ -298,14 +298,28 @@ def montar(cfg, pauta, criador, arquivos, ps, falas, vozes, pasta, saida):
     return dur
 
 
+def letreiro(texto):
+    """Texto da capa em linhas curtas e no maior corpo que cabe: precisa ser lido na miniatura (THUMBNAIL.md)."""
+    w = texto.split()
+    linhas = min((c for n in range(1, len(w) + 1) for c in _quebras(w, n) if n <= 2), key=lambda c: (max(map(len, c)), len(c)))
+    return r"\N".join(linhas), max(150, min(300, int(2900 / max(map(len, linhas)))))
+
+
+def _quebras(w, n):
+    if n == 1:
+        return [[" ".join(w)]]
+    return [[" ".join(w[:i])] + r for i in range(1, len(w) - n + 2) for r in _quebras(w[i:], n - 1)]
+
+
 def capa(cfg, pauta, ps, video, pasta):
     """Quadro do pico com até 4 palavras."""
     ident, t = cfg["identidade"], levar(ps, pauta["capa"]["em"]) or 0
+    texto, corpo = letreiro(_limpo(pauta["capa"]["texto"]).upper())
     (pasta / "capa.ass").write_text("\n".join([
         "[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 0", "", "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-        f"Style: Capa,{ident['fonte']},150,{_cor(ident['destaque'])},{_cor(ident['escuro'])},{_cor(ident['escuro'])},1,12,3,5,80,80,0,1", "",
-        "[Events]", "Format: Layer, Start, End, Style, Text", f"Dialogue: 0,0:00:00.00,0:00:10.00,Capa,{{\\pos(540,{int(pauta['quadro'].get('y_capa') or (PAINEL + 215 if layout(pauta) == 'painel' else 1000))})}}{_limpo(pauta['capa']['texto']).upper()}"]) + "\n", encoding="utf-8")
+        f"Style: Capa,{ident['fonte']},{corpo},{_cor(ident['destaque'])},{_cor(ident['escuro'])},{_cor(ident['escuro'])},1,12,3,5,80,80,0,1", "",
+        "[Events]", "Format: Layer, Start, End, Style, Text", f"Dialogue: 0,0:00:00.00,0:00:10.00,Capa,{{\\pos(540,{int(pauta['quadro'].get('y_capa') or (PAINEL + 215 if layout(pauta) == 'painel' else 1000))})}}{texto}"]) + "\n", encoding="utf-8")
     if foto := pauta["capa"].get("_arquivo"):
         ff.ffmpeg(["-i", foto, "-vf", f"scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920:x='(iw-1080)*{pauta['capa']['x']}':y=(ih-1920)/2,setsar=1,ass=capa.ass:fontsdir=letras",
                    "-frames:v", "1", "-update", "1", "-q:v", "2", video.with_name(video.stem + "_capa.jpg")], cwd=pasta)

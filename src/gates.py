@@ -1,5 +1,6 @@
 """Travas obrigatórias. Cada função devolve a lista de motivos de reprovação."""
 import re
+from pathlib import Path
 from datetime import date
 from urllib.parse import urlparse
 
@@ -140,6 +141,19 @@ def imagem_real(p):
                 continue
             elif not re.match(r"(CC0|CC BY \d|Domínio público)", str(i["licenca"])):
                 erros.append(f"trecho {n}: a licença da foto {i['foto']} não libera este uso: {i['licenca']}")
+    return erros
+
+
+def capa_real(p):
+    """Capa e primeiro quadro mostram o assunto: em vídeo de jogo, o próprio jogo, nunca foto genérica (THUMBNAIL.md, ordem de 28/12/2026)."""
+    if not p.get("oficial"):
+        return []
+    erros, capa = [], p["capa"].get("_arquivo")
+    if capa and capa.parent not in {Path(a).parent for a in p["_arquivos"]}:
+        erros.append("capa genérica: use imagem oficial do próprio jogo")
+    um = next((t["imagens"][0] for t in p["trechos"] if t["imagens"]), None)
+    if um and um.get("foto") and um["licenca"] != OFICIAL:
+        erros.append("o primeiro quadro precisa mostrar o próprio jogo, não foto genérica")
     return erros
 
 

@@ -113,6 +113,26 @@ def test_material_oficial_de_jogo(proj, gravar):
     p = gravar(trechos=[nossa(deles)], monetizacao="nenhuma")
     assert tem(gates.imagem_real(p), "não libera") and tem(gates.pagamento(proj.cfg, p, proj.criadores["teste"]), "só para material oficial")
 
+
+def test_capa_mostra_o_proprio_jogo(proj, gravar):
+    """THUMBNAIL.md: vídeo de jogo com capa ou primeiro quadro genérico não passa."""
+    proj.criadores["teste"]["tipo"] = "oficial"
+    for pasta in ("fotos", "jogo"):
+        (proj.raiz / "fontes" / pasta).mkdir(exist_ok=True)
+        (proj.raiz / f"fontes/{pasta}/a.jpg").write_bytes(b"x")
+    livre = {"foto": "fontes/fotos/a.jpg", "url": "https://commons.wikimedia.org/wiki/File:X.jpg", "autor": "Fulana", "licenca": "CC BY 2.0"}
+    jogo = {**livre, "foto": "fontes/jogo/a.jpg", "url": "https://www.rockstargames.com/VI/media", "licenca": "material oficial"}
+    def p(capa, *i):
+        x = gravar(trechos=[{"inicio": 0, "narracao": "Ele esperou.", "cartela": "OI", "imagens": list(i)}], monetizacao="nenhuma", capa={"foto": capa["foto"], "texto": "OI"})
+        return {**x, "_arquivos": [proj.raiz / "fontes/jogo/clipe.mp4"]}
+    assert gates.capa_real(p(jogo, jogo, livre)) == []
+    assert gates.capa_real(p(jogo, {"em": 1}, livre)) == []
+    assert tem(gates.capa_real(p(livre, jogo)), "capa genérica")
+    assert tem(gates.capa_real(p(jogo, livre, jogo)), "primeiro quadro")
+    proj.criadores["teste"]["tipo"] = "podcast"  # podcast segue a própria capa, tirada da cena
+    assert gates.capa_real(p(livre, livre)) == []
+
+
 def _ps(*partes):
     ps, t = [], 0.0
     for voz, dur in partes:

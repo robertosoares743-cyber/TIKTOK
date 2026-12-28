@@ -130,7 +130,7 @@ material de GTA em peça que se pretende monetizar.
 
 ## Registro de execução
 
-Vagas já publicadas na `@cortesecreto.br`: 30 de 60. Todas com `criador: rockstar`,
+Vagas já publicadas na `@cortesecreto.br`: 40 de 60 (56 de 60 somando a `@eduu343`). Todas com `criador: rockstar`,
 `monetizacao: nenhuma` na pauta e `sem_receita: true` na ficha, material só da
 página oficial (até metade do vídeo, sem o som do jogo) e fotos reais de
 licença livre. Cada fato tem a fonte em `fato_fonte` na pauta. Métricas entram
@@ -168,6 +168,16 @@ aqui quando o TikTok tiver números de pelo menos 24 horas.
 | 10 | notícia conduzida | album-numero-1 | noticia | 78 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724075540776307969 |
 | 10 | pergunta polêmica com fato | nota-do-publico | noticia | 71 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724002115068103937 |
 | 10 | lista com tese | um-mes | top | 79 s | `sem_receita` | 27/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7723979058148691207 |
+| 1 | momento contado | adiado-duas-vezes | momento | 77 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724346095391788294 |
+| 2 | comunidade reage | em-doze-vezes | noticia | 70 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724348211242011911 |
+| 2 | notícia conduzida | todo-jogo-a-80 | noticia | 70 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724343325515517185 |
+| 3 | notícia conduzida | derrubados-no-natal | noticia | 80 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724345199270300980 |
+| 3 | top com tese | fila-do-computador | top | 74 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724345050192203060 |
+| 4 | comunidade reage | neve-em-vice-city | noticia | 69 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724344186857671988 |
+| 5 | momento contado | loja-que-recusou | momento | 72 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724342970618514689 |
+| 7 | pergunta polêmica com fato | cade-o-tommy | noticia | 68 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724345548026809606 |
+| 8 | pergunta polêmica com fato | garagem-da-simulacao | momento | 72 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724346784989990145 |
+| 9 | comunidade reage | eles-revidam | noticia | 72 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724347153493019910 |
 
 ### Publicados na `@eduu343` (16)
 
