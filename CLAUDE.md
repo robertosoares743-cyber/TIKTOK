@@ -148,3 +148,10 @@ valendo como alcance e crescimento de conta; a monetização é carregada pelo
 resto do banco (podcast, streamers e jogos com liberação comercial).
 Marcar cada vídeo de GTA VI como `sem_receita` no registro e nunca misturar
 material de GTA em peça que se pretende monetizar.
+
+## Thumbnail e foto do vídeo (obrigatório)
+
+Leia e siga o `THUMBNAIL.md`: a capa mostra o assunto real do vídeo,
+reconhecível em 1 segundo em miniatura — GTA VI com imagem de GTA VI, IA com a
+tela real, streamer com o rosto real. Foto genérica ou sem relação com o tema
+está proibida; nenhum vídeo publica sem passar no teste de miniatura.
