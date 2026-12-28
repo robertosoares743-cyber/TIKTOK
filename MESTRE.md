@@ -462,7 +462,7 @@ Commit: `a0bd35c` (pautas, travas e auditoria) e o commit de registro seguinte, 
 
 - **Origem:** ordem do Matheus em 27/12/2026.
 - **Prioridade:** máxima, antes do banco de 30 dias
-- **Status:** executar (em andamento: 30 de 60 publicados em 27/12/2026; 56 de 60 em 28/12/2026, somando as duas contas)
+- **Status:** feito em 28/12/2026: 60 de 60 publicados, somando as duas contas (44 na `@cortesecreto.br` e 16 na `@eduu343`), todos `sem_receita`; commit "Fila de GTA VI completa: quatro últimos vídeos na @cortesecreto.br"
 
 Criado `GTA_VI_10_CONTEUDOS.md` com 60 vídeos de GTA VI (6/dia por 10 dias, 61-120s com condução própria), roteiro/ângulo de cada peça e
 evidência real exigida. Fila inserida na frente do `BANCO_30_DIAS.md` sem
@@ -642,6 +642,11 @@ videos e poste"): dez vídeos novos da fila de GTA VI na `@cortesecreto.br`. Lin
 `GTA_VI_10_CONTEUDOS.md`. **Feito em 28/12/2026:** os dez estão no ar, 56 das 60
 vagas usadas. A exceção acabou; fora dela, a pausa continua. Vagas que restam:
 comunidade dos dias 3, 6 e 7 e notícia do dia 5.
+
+**Quarta exceção, de 28/12/2026** ("crie os 4 videos que faltam e poste"): as quatro
+vagas acima, na `@cortesecreto.br`. **Feito em 28/12/2026:** `caixa-sem-codigo`,
+`pc-sem-pressa`, `ate-o-zuckerberg` e `hotel-do-tommy`. A fila de 60 está completa, a
+exceção acabou e a pausa continua. O próximo lote depende de pedido do Matheus.
 
 
 ### 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica

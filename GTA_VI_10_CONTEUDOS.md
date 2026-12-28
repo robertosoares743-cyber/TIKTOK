@@ -130,7 +130,7 @@ material de GTA em peça que se pretende monetizar.
 
 ## Registro de execução
 
-Vagas já publicadas na `@cortesecreto.br`: 40 de 60 (56 de 60 somando a `@eduu343`). Todas com `criador: rockstar`,
+Vagas já publicadas na `@cortesecreto.br`: 44 de 60 (fila completa: 60 de 60 somando a `@eduu343`). Todas com `criador: rockstar`,
 `monetizacao: nenhuma` na pauta e `sem_receita: true` na ficha, material só da
 página oficial (até metade do vídeo, sem o som do jogo) e fotos reais de
 licença livre. Cada fato tem a fonte em `fato_fonte` na pauta. Métricas entram
@@ -178,6 +178,10 @@ aqui quando o TikTok tiver números de pelo menos 24 horas.
 | 7 | pergunta polêmica com fato | cade-o-tommy | noticia | 68 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724345548026809606 |
 | 8 | pergunta polêmica com fato | garagem-da-simulacao | momento | 72 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724346784989990145 |
 | 9 | comunidade reage | eles-revidam | noticia | 72 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724347153493019910 |
+| 3 | comunidade reage | pc-sem-pressa | momento | 72 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724364684631018758 |
+| 5 | notícia conduzida | caixa-sem-codigo | noticia | 73 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724363370949856564 |
+| 6 | comunidade reage | ate-o-zuckerberg | noticia | 78 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724363389316730164 |
+| 7 | comunidade reage | hotel-do-tommy | momento | 73 s | `sem_receita` | 28/12/2026 | https://www.tiktok.com/@cortesecreto.br/video/7724363441330441478 |
 
 ### Publicados na `@eduu343` (16)
 

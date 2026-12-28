@@ -1,0 +1,72 @@
+id: 2026-12-28-gta-6-hotel-do-tommy
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 7 (comunidade reage)"
+resumo: "Jogadores acharam em GTA VI lembranças do Vice City de 2002: o hotel Ocean View, a banda Love Fist, o tema de abertura e a rádio Flash FM"
+conta: "@cortesecreto.br"
+criador: rockstar
+formato: momento
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Referência boa não interrompe o jogo, ela espera você passar"
+fato_fonte: "https://allthings.how/gta-6-easter-eggs-past-games/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1136.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1119.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "O HOTEL *VOLTOU*"
+    narracao: "Tomar um drinque no terraço de um hotel rende um troféu no GTA seis. Parece bobagem, mas quem jogou Vice City em dois mil e dois entende na hora."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/neon-colony-1.jpg, x: 0.5, autor: "Daderot", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=6419435"}
+      - {foto: fontes/fotos/ps2-caixa.jpg, x: 0.5, autor: "Deni Williams", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_(frente)_Original_box_(front)_(18857576203).jpg"}
+  - inicio: 0.3
+    cartela: "A *PRIMEIRA* MISSÃO"
+    narracao: "O troféu tem o mesmo nome da primeira missão do jogo antigo, aquela em que o Tommy Vercetti vai parar no hotel Ocean View. Era ali que ele guardava o progresso. Vinte e quatro anos depois, o hotel está de volta."
+    imagens:
+      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, inteira: true, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
+      - {foto: fontes/rockstar/Vice_City_22.jpg, x: 0.75, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/neon-boulevard.jpg, x: 0.5, autor: "Radomianin", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=109486171"}
+      - {foto: fontes/fotos/artdeco-3.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_1428_Collins_Avenue.jpg"}
+      - {foto: fontes/rockstar/Lucia_Caminos_03.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "A *BANDA* TAMBÉM"
+    narracao: "E os jogadores acharam mais. Num galpão do aeroporto estão uma van coberta de retratos e um jato pintado com chamas. Os dois são da Love Fist, a banda de rock escocesa do Vice City. Dá para sair dirigindo a van."
+    imagens:
+      - {foto: fontes/fotos/toca-discos-1.jpg, x: 0.5, autor: "R. Henrik Nilsson", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Late_1970s_AKAI_AP_100_semi_automatic_belt_drive_turntable_with_auto_return_Akai_Electric_Japan.jpg"}
+      - {foto: fontes/rockstar/Vice_City_01.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {foto: fontes/fotos/jukebox.jpg, x: 0.5, autor: "Davide Cavalli", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/wiki/File:Jukebox_(201551937).jpeg"}
+  - inicio: 0.3
+    cartela: "O TEMA NO *TECLADO*"
+    narracao: "Numa casa da cidade, um teclado de estúdio toca músicas de demonstração. Uma delas é o tema de abertura de dois mil e dois. E a rádio Flash FM, que já tocava no jogo antigo, também voltou."
+    imagens:
+      - {foto: fontes/fotos/mesa-som.jpg, x: 0.5, autor: "Josephenus P. Riley", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:TG12345_Mk.II_desk_(1970s)_and_Microphones,_Abbey_Road_Studios.jpg"}
+      - {foto: fontes/rockstar/ol1222_festa.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/radio-estudio.jpg, x: 0.5, autor: "Archives of the Finnish Broadcasting Company Yle", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:The_smaller_radio_studio_at_Aleksanterinkatu_46_(29495079345).jpg"}
+      - {foto: fontes/fotos/mic-antigo.jpg, x: 0.5, autor: "Josephenus P. Riley", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:EMI_RM-1B_microphone_(1930s),_Abbey_Road_Studios.jpg"}
+  - inicio: 0.3
+    cartela: "ELE *EXISTE*"
+    narracao: "O hotel nasceu de um lugar real. Segundo a enciclopédia dos fãs, a principal inspiração foi o Clevelander, na Ocean Drive, a avenida de neon de Miami Beach."
+    imagens:
+      - {foto: fontes/fotos/neon-carlyle.jpg, x: 0.5, autor: "Radomianin", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=175919926"}
+      - {foto: fontes/fotos/artdeco-2.jpg, x: 0.5, autor: "P. Hughes", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Lily_Leon_Hotel.jpg"}
+      - {foto: fontes/fotos/neon-colony-2.jpg, x: 0.5, autor: "Discoizzy", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=9360038"}
+  - inicio: 0.3
+    cartela: "ELA *ESPERA* VOCÊ"
+    narracao: "A nossa leitura: referência boa não interrompe o jogo, ela espera você passar. Quem nunca jogou o antigo vê só um bar bonito. Quem jogou volta para dois mil e dois. Qual lembrança do Vice City você procuraria primeiro?"
+    imagens:
+      - {fonte: 0, em: 5.3, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.5, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
+      - {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "O HOTEL DO *TOMMY* VOLTOU"
+pergunta: "Qual lembrança você procuraria?"
+capa: {foto: fontes/rockstar/Vice_City_26.jpg, x: 0.5, texto: "O HOTEL VOLTOU"}
+quadro: {layout: cheia, y_capa: 1320}
+sem_fala: true
+legenda_revisada: true
+descricao: "O hotel do Tommy, a banda Love Fist, o tema de abertura e a rádio Flash FM: o que os jogadores acharam do Vice City de 2002 dentro de GTA VI. Sem contar a história."
+hashtags: [gta6, gtavi, vicecity, nostalgia]

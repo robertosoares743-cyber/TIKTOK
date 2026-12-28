@@ -1,0 +1,73 @@
+id: 2026-12-28-gta-6-ate-o-zuckerberg
+entrada: "MESTRE.md, 27/12/2026: fila prioritária de GTA VI, dia 6 (comunidade reage)"
+resumo: "Depois dos 3,79 bilhões de dólares do primeiro dia, Zuckerberg fez piada com GTA VI, Musk riu e fãs deram a nota deles em enquete"
+conta: "@cortesecreto.br"
+criador: rockstar
+formato: noticia
+monetizacao: nenhuma   # GTA VI é só alcance: sem receita (decisão do Matheus, 27/12/2026)
+tese: "Recorde de venda impressiona por um dia; virar assunto fora dos jogos é outra coisa"
+fato_fonte: "https://fortune.com/2026/11/25/gta6-gtavi-video-games-take-two-interactive-investors-mark-zuckerberg-elon-musk-meta-priscilla-chan/"
+
+fontes:   # trechos do vídeo oficial, sem o som
+  - {arquivo: fontes/rockstar/ol1569.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+  - {arquivo: fontes/rockstar/ol1222.mp4, url: "https://www.rockstargames.com/VI/media", canal: "https://www.rockstargames.com/VI/media", plataforma: material oficial}
+
+trechos:
+  - inicio: 0.3
+    cartela: "ATÉ *ELE*"
+    narracao: "O GTA seis vendeu três bilhões e setecentos e noventa milhões de dólares em um dia. No dia seguinte, até o Mark Zuckerberg entrou na brincadeira."
+    imagens:
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.3, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/nasdaq.jpg, x: 0.5, autor: "ajay_suresh", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg"}
+      - {foto: fontes/rockstar/Vice_City_24.jpg, x: 0.46, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+  - inicio: 0.3
+    cartela: "A *MONTAGEM*"
+    narracao: "Segundo a revista Fortune, o dono da Meta publicou na rede X uma montagem com uma missão do jogo: fazer as compras da casa. Embaixo, um aviso: a Priscilla vai gostar. Priscilla é a esposa dele. E ele perguntou qual versão do jogo tinha comprado."
+    imagens:
+      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_16.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mercado.jpg, x: 0.5, autor: "Mateus S. Figueiredo", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Air_conditioning_in_chocolate_aisle_during_heat_wave.jpg"}
+      - {foto: fontes/fotos/compra-2.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_looking_at_a_credit_card_while_working_on_her_laptop.jpg"}
+      - {foto: fontes/fotos/escritorio-2.jpg, x: 0.5, autor: "Daniel von Appen daniel_von_appen", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Minimalist_office_(Unsplash).jpg"}
+  - inicio: 0.3
+    cartela: "O *RISO* DO MUSK"
+    narracao: "A graça vem do próprio jogo, em que Jason e Lucia são um casal e pequenos gestos contam. Quem respondeu com uma risada foi o Elon Musk. O mesmo que já contou ter largado um GTA porque não gostava de cometer crime."
+    imagens:
+      - {fonte: 0, em: 2.6, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/mercado.jpg, x: 0.3, autor: "Mateus S. Figueiredo", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Air_conditioning_in_chocolate_aisle_during_heat_wave.jpg"}
+      - {foto: fontes/rockstar/Jason_and_Lucia_03.jpg, x: 0.4, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/mesa-gamer.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg"}
+  - inicio: 0.3
+    cartela: "O QUE O NÚMERO *CONTA*"
+    narracao: "Agora, o número. Ele é uma estimativa da própria empresa e soma o que o público gastou nas lojas. Não é o que entrou no caixa. Ainda assim, é mais de quatro vezes o primeiro dia do GTA cinco."
+    imagens:
+      - {foto: fontes/fotos/registradora.jpg, x: 0.5, autor: "Dean Hochman", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg"}
+      - {foto: fontes/fotos/bolsa-rua.jpg, x: 0.5, autor: "Luca Nebuloni", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:New_York_(7134995765).jpg"}
+      - {foto: fontes/fotos/compra-1.jpg, x: 0.5, autor: "Bogdan Hoyaux / European Commission", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg"}
+      - {foto: fontes/rockstar/Vice_City_15.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/ps3.jpg, x: 0.5, autor: "Chlebek1f", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:PS3_slim_with_a_sixaxis_controller.jpg"}
+  - inicio: 0.3
+    cartela: "E QUEM *JOGOU*?"
+    narracao: "E quem jogou? No fórum ResetEra, uma enquete feita um mês depois teve novecentos e setenta e cinco votos. Dois em cada três disseram que o jogo passou da expectativa. É voto de fã, não retrato do público inteiro."
+    imagens:
+      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {fonte: 1, em: 1.0, x: 0.5, vel: 0.7}
+      - {foto: fontes/fotos/pax.jpg, x: 0.5, autor: "Daniel Benavides", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+  - inicio: 0.3
+    cartela: "FORA DA *BOLHA*"
+    narracao: "A nossa leitura: recorde de venda impressiona por um dia. Virar piada entre bilionários mostra que o jogo saiu da bolha. Quem foi a pessoa mais improvável que já falou de GTA com você?"
+    imagens:
+      - {foto: fontes/fotos/bolsa-rua.jpg, x: 0.4, autor: "Luca Nebuloni", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:New_York_(7134995765).jpg"}
+      - {foto: fontes/rockstar/Vice_City_10.jpg, x: 0.35, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+      - {foto: fontes/fotos/twitch-5.jpg, x: 0.5, autor: "Tarcil Tarcil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:E3_2013_Twitch_(9031702394).jpg"}
+      - {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.3, autor: Rockstar Games, licenca: material oficial, url: "https://www.rockstargames.com/VI/media"}
+
+gancho: "ATÉ O *ZUCKERBERG*"
+pergunta: "Quem falou de GTA com você?"
+capa: {foto: fontes/rockstar/Vice_City_27.jpg, x: 0.3, texto: "ATÉ O ZUCKERBERG"}
+quadro: {layout: cheia, y_capa: 1320}
+sem_fala: true
+legenda_revisada: true
+descricao: "GTA VI fez 3,79 bilhões de dólares em um dia. No dia seguinte, Zuckerberg entrou na piada e Musk riu. E quem jogou, o que achou?"
+hashtags: [gta6, gtavi, zuckerberg, jogos]
