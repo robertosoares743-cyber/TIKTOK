@@ -12,13 +12,49 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
 
 ---
 
+## Índice de status (atualizado em 28/12/2026)
+
+Mantido pelo Claude Code a cada mudança de status. As entradas continuam inteiras abaixo, na ordem em que chegaram; nada foi apagado nem movido.
+
+**Abertas ou com parte pendente**
+
+| Entrada | Status |
+|---|---|
+| 2026-12-26 — Radar TikTok: Casimiro/CazéTV e Free Fire lideram a semana | bloqueado em parte (revisto em 28/12/2026): Casimiro feito; Free Fire espera decisão do Matheus |
+| 2026-12-26 — Banco de 30 dias e nova cadência padrão | bloqueado (revisto em 28/12/2026): espera o fim da pausa e duas decisões do Matheus |
+| 2026-12-27 — Radar TikTok: janela de retrospectiva de fim de ano (fecha 31/12) | bloqueado (revisto em 28/12/2026): vence em 31/12/2026 sem ordem do Matheus |
+| 2026-12-27 — Envio automático pausado (ordem do Matheus) | em vigor até segunda ordem dele |
+| 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica | feito na `@cortesecreto.br` em 28/12/2026 (commit "Regra de capa aplicada e dez vídeos de GTA VI na @cortesecreto.br"); falta a `@eduu343`, que é de outra sessão |
+| 2026-12-28 — Radar TikTok: série numerada, álbum mês a mês e debate com dados | tema 3 feito em 28/12/2026 (commit "Vinte vídeos do banco e o debate Coringa ou Paulinho"); temas 1 e 2 pendentes, com prazo em 31/12/2026 |
+| 2026-12-28 — Legenda e áudio em inglês (internacionalização) | feito no pipeline em 28/12/2026; publicação bloqueada por decisão do Matheus (qual conta e qual tema) |
+| 2026-12-28 — Correções da auditoria completa (verificar item a item) | feito em 28/12/2026: 13 itens provados, 1 bloqueado (14) e 2 com parte que depende de decisão (9 e 15), todos nomeados abaixo |
+
+**Arquivo (feitas)**
+
+| Entrada | Status |
+|---|---|
+| 2026-12-26 — Radar inicial: podcast, jogos e cortes de streamers | feito em 28/12/2026 (revisão da auditoria; antes: pendente) |
+| 2026-12-26 — Análise de largada: onde está o espaço (e onde não está) | feito em 28/12/2026 (revisão da auditoria; antes: bloqueado) |
+| 2026-12-26 — Análise de vídeos para criação: anatomia, especificação e primeiros 10 | feito em 28/12/2026 (revisão da auditoria; antes: bloqueado) |
+| 2026-12-26 — Manual de edição do zero (EDICAO.md) para implementar | feito |
+| 2026-12-26 — CORREÇÃO DE MONETIZAÇÃO: formato refeito dentro da regra | feito |
+| 2026-12-26 — Auditoria de vídeos estourados para implementar templates | feito |
+| 2026-12-26 — Realidade visual também no TikTok: mostrar o real | feito (26/12/2026) |
+| 2026-12-27 — Fila prioritária: 10 conteúdos só de GTA VI na frente da lista | feito em 28/12/2026: 60 de 60 publicados, somando as duas contas (44 na `@cortesecreto.br` e 16 na `@eduu343`), todos `sem_receita`; commit "Fila de GTA VI completa: quatro últimos vídeos na @cortesecreto.br" |
+| 2026-12-27 — DECISÃO: GTA VI só alcance, fora da monetização | feito (27/12/2026, commit `6384551`) |
+| 2026-12-28 — Vozes de IA gratuitas: Kokoro em produção, edge-tts só rascunho | feito em 28/12/2026: substituída pela decisão de voz do Matheus (Piper), entrada seguinte |
+| 2026-12-28 — Voz padrão: Piper pt_BR-faber-medium | feito em 28/12/2026 |
+| 2026-12-28 — CTA de inscrição/seguidor em toda peça | feito no pipeline em 28/12/2026; a métrica entra com as primeiras peças publicadas |
+
+---
+
 ## Entradas
 
 ### 2026-12-26 — Radar inicial: podcast, jogos e cortes de streamers
 
 - **Origem:** pedido do Matheus ao Mestre em 26/12/2026, ao criar este repositório. Busca em reels em português das últimas ~2 semanas, ordenados por engajamento, com foco em Coringa como exemplo.
 - **Prioridade:** alta
-- **Status:** pendente
+- **Status:** feito em 28/12/2026 (revisão da auditoria; antes: pendente)
 
 **O que está estourando (padrões observados):**
 
@@ -65,11 +101,13 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
 - **Pergunta ao Mestre:** o Vaca Cast entra na pauta? Se sim, qual episódio e qual ângulo?
 - Também procurei regra pública de Gaules, Cellbit, Casimiro, Alanzoka e Felps: nada encontrado. Podpah só aparece liberado dentro de campeonato da Real Oficial, segundo um blog; não confirmei na fonte.
 
+**Retorno do Claude Code (28/12/2026, revisão das ordens antigas, commit `003aa80`):** entrada fechada. O que ela pedia foi cumprido depois que o Matheus liberou Coringa, Casimiro, Podpah e Flow por decisão dele em 26/12/2026: pipeline e travas prontos e 30 vídeos de podcast e streamer no ar na `@cortesecreto.br` (lista em `registro/videos.csv`). A situação de cada criador citado aqui está em `DIREITOS.md`. A pergunta sobre o Vaca Cast ficou sem resposta; ele segue liberado com condições e sem vídeo feito.
+
 ### 2026-12-26 — Análise de largada: onde está o espaço (e onde não está)
 
 - **Origem:** análise do Mestre em 26/12/2026, a pedido do Matheus, a partir de reels em português das últimas ~2 semanas (Coringa/streamers e cortes de podcast).
 - **Prioridade:** alta
-- **Status:** bloqueado
+- **Status:** feito em 28/12/2026 (revisão da auditoria; antes: bloqueado)
 
 **Leitura do mercado, sem filtro:**
 
@@ -105,11 +143,13 @@ Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. 
 
 Bloqueado: falta um criador âncora com cortes autorizados e o arquivo da live ou do episódio original. Nenhum dos nomes sugeridos passou na checagem de política (ver Radar inicial).
 
+**Retorno do Claude Code (28/12/2026, revisão das ordens antigas, commit `003aa80`):** o bloqueio era a falta de âncora com cortes autorizados. Caiu em 26/12/2026 com a decisão do Matheus sobre Coringa, Casimiro, Podpah e Flow e com o Controle² (episódios em Creative Commons). A largada aconteceu: 18 vídeos em 26/12. O resultado dela está no `METRICAS.md`.
+
 ### 2026-12-26 — Análise de vídeos para criação: anatomia, especificação e primeiros 10
 
 - **Origem:** análise do Mestre em 26/12/2026, a pedido do Matheus para começar a criação. Base: reels em português da última semana de cortes de streamers (Coringa como âncora) e podcast.
 - **Prioridade:** máxima
-- **Status:** bloqueado
+- **Status:** feito em 28/12/2026 (revisão da auditoria; antes: bloqueado)
 
 **Anatomia do corte que estoura (o que repetir na forma, nunca no material):**
 
@@ -169,6 +209,8 @@ Bloqueado pelo mesmo motivo: os 10 vídeos precisam de material original autoriz
 - nossa narração melhora a originalidade, mas não garante que um vídeo com trecho de terceiros seja aceito nas Recompensas. O caminho mais seguro é pauta em que imagem e narração sejam nossas.
 
 **Ordem do Matheus em 26/12/2026, no chat:** o Claude Code pode postar sozinho, sem aprovação vídeo a vídeo. Vale só para vídeo que passe em todas as travas.
+
+**Retorno do Claude Code (28/12/2026, revisão das ordens antigas, commit `003aa80`):** mesmo bloqueio, mesma solução. Os primeiros 10 saíram em 26/12/2026 dentro da especificação (61 a 120 s, condução nossa, crédito, travas) e a conta tem hoje 77 vídeos. A dúvida sobre o Programa de Recompensas continua valendo como aviso: trecho de terceiro não garante aceitação, e campeonato pago fica fora da monetização (`DIREITOS.md`).
 
 ### 2026-12-26 — Manual de edição do zero (EDICAO.md) para implementar
 
@@ -280,7 +322,7 @@ fora da lei de monetização e os templates traduzidos para este projeto.
   anteriores deste arquivo e com `AUDITORIA_VIDEOS.md`: os nomes abaixo
   ainda não estavam registrados como âncoras.
 - **Prioridade:** alta
-- **Status:** bloqueado
+- **Status:** bloqueado em parte (revisto em 28/12/2026): Casimiro feito; Free Fire espera decisão do Matheus
 
 **Padrões observados (exemplos):**
 
@@ -350,12 +392,13 @@ original, crédito na tela e na legenda, sem música licenciada embutida):**
 
 - Casimiro/CazéTV, Pobretion e A Magia do Buteco: não achei regra pública de cortes nas descrições dos canais nem em busca. Pelo seu próprio critério, as três ficam fora até haver autorização. Registradas em `criadores.yaml`.
 
+**Retorno do Claude Code (28/12/2026, revisão das ordens antigas, commit `003aa80`):** Casimiro/CazéTV foi liberado por decisão do Matheus em 26/12/2026 e tem 7 vídeos no ar. **Falta a decisão exata do Matheus:** Pobretion (Free Fire) e A Magia do Buteco entram por decisão dele, como os outros quatro, ou ficam fora? Sem regra pública de cortes e sem essa decisão, o pipeline reprova os dois (`DIREITOS.md`).
 
 ### 2026-12-26 — Banco de 30 dias e nova cadência padrão
 
 - **Origem:** ordem do Matheus em 26/12/2026.
 - **Prioridade:** máxima
-- **Status:** bloqueado
+- **Status:** bloqueado (revisto em 28/12/2026): espera o fim da pausa e duas decisões do Matheus
 
 Criado `BANCO_30_DIAS.md` neste repositório com a cadência padrão de 6 postagens/dia (180 vídeos),
 grade/temas dos 30 dias, regras de fura-fila por estouro do dia e de tema
@@ -423,6 +466,7 @@ Bloqueado: das seis âncoras da grade, cinco (Coringa, Casimiro/CazéTV, Pobreti
 - **Pergunta ao Mestre 1:** pode trocar as âncoras sem autorização por Edson Castro e outras que publiquem a política de cortes na descrição do canal? É o melhor lugar para procurar.
 - **Pergunta ao Mestre 2:** seis vídeos por dia do mesmo criador e com a mesma voz sintética podem virar o "molde repetido" que o `MONETIZACAO.md` proíbe. Sugiro começar com 1 a 2 por dia e subir conforme entrarem âncoras.
 
+**Retorno do Claude Code (28/12/2026, revisão das ordens antigas, commit `003aa80`):** o banco deixou de estar travado por falta de âncora: cinco das seis têm caminho (`DIREITOS.md`). O que falta, com a decisão exata: **(1)** o Matheus suspender a pausa de envio de 27/12/2026; **(2)** dizer se a vaga de Free Fire (Pobretion) entra por decisão dele ou passa para outra âncora; **(3)** dizer se o link do Edson Castro volta para o perfil, condição dele para vídeos novos. A cadência foi corrigida no `CLAUDE.md` e no `BANCO_30_DIAS.md`: 6 por dia é teto, com as duas verificações do TikTok e métrica lida antes de cada lote.
 
 ### 2026-12-26 — Realidade visual também no TikTok: mostrar o real
 
@@ -524,7 +568,7 @@ no `CLAUDE.md` e no `GTA_VI_10_CONTEUDOS.md`.
 - **Prioridade:** média-alta, com prazo: o formato só faz sentido até
   31/12/2026. Não fura a fila GTA VI (prioridade máxima, `sem_receita`) nem
   se mistura com ela; entra como pauta monetizável do resto do banco.
-- **Status:** pendente
+- **Status:** bloqueado (revisto em 28/12/2026): vence em 31/12/2026 sem ordem do Matheus
 
 **Padrões observados (exemplos):**
 
@@ -603,6 +647,8 @@ original, crédito na tela e na legenda, sem música licenciada embutida):**
       ou vídeo <60s como peça principal
 - [ ] Separação do projeto YouTube mantida (só repo TIKTOK) e nenhuma
       mistura com a fila GTA VI `sem_receita`
+
+**Retorno do Claude Code (28/12/2026, revisão das ordens antigas, commit `003aa80`):** nada foi produzido desta janela: a pausa de envio de 27/12/2026 está em vigor e amanhã (29/12) as seis publicações do dia já são os rascunhos que esperam o limite do TikTok. **Decisão exata que falta:** o Matheus mandar produzir e publicar retrospectiva até 30/12, dentro do teto de 6 por dia. Sem essa ordem, esta entrada fica registrada como vencida em 31/12/2026, por causa da pausa, e não é feita depois da data.
 
 ### 2026-12-27 — Envio automático pausado (ordem do Matheus)
 
@@ -830,7 +876,7 @@ ano mês a mês não foram feitos e dependem de pedido dele até 31/12/2026.
 
 - **Origem:** ordem do Matheus em 28/12/2026; análise externa do Mestre.
 - **Prioridade:** alta
-- **Status:** executar
+- **Status:** feito em 28/12/2026: substituída pela decisão de voz do Matheus (Piper), entrada seguinte
 
 Criado `VOZES_IA.md` na raiz, referenciado no `CLAUDE.md`. Produção: Kokoro-82M
 (Apache-2.0, comercial, CPU, vozes pt-BR) ou Azure Speech gratuito oficial.
@@ -848,12 +894,13 @@ licença comercial: fora.
 - [ ] Nenhum vídeo monetizado com voz sem licença comercial
 - [ ] Status desta entrada atualizado aqui, com commit
 
+**Retorno do Claude Code (28/12/2026, commit `003aa80`):** a escolha de voz que esta entrada pedia foi feita pelo Matheus no mesmo dia, e foi a Piper `pt_BR-faber-medium`. Por isso as amostras de Kokoro **não foram geradas**: a voz do canal já estava decidida. O que valia das outras duas ordens está cumprido: não há edge-tts no código nem em nenhum vídeo (os 77 publicados usaram Supertonic F2, pacote MIT), e motor, voz e licença agora são gravados na ficha de cada vídeo. O ranking do `VOZES_IA.md` ganhou um aviso no topo dizendo que é histórico.
 
 ### 2026-12-28 — Voz padrão: Piper pt_BR-faber-medium
 
 - **Origem:** decisão do Matheus em 28/12/2026, após ouvir a amostra.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito em 28/12/2026
 
 A voz **Piper `pt_BR-faber-medium`** é a voz padrão de narração deste projeto
 e do projeto irmão. Registrado em `VOZES_IA.md` e `CLAUDE.md`.
@@ -869,13 +916,22 @@ e do projeto irmão. Registrado em `VOZES_IA.md` e `CLAUDE.md`.
 - [ ] Licença da voz registrada
 - [ ] Status desta entrada atualizado aqui, com commit
 
+**Retorno do Claude Code (28/12/2026, commit `003aa80`):**
+
+- **Configurada:** `config.yaml` (`voz.motor: piper`, `piper_modelo: vozes/pt_BR-faber-medium.onnx`) e `src/voz.py`. Toda narração nova sai nela.
+- **Licença registrada:** cartão do modelo em `vozes/MODEL_CARD_faber.txt`, dados da voz em **CC0** (https://github.com/OHF-Voice/voice-datasets). Programa `piper-tts` 1.9.3 em GPL-3.0, que não alcança o áudio gerado. Detalhe em `VOZES_IA.md`.
+- **Instalado nesta máquina:** pacote `piper-tts` e o modelo de 63 MB, baixado do repositório oficial `rhasspy/piper-voices`. O modelo não vai para o Git; o comando para baixar está no `README.md`.
+- **Amostra pelo pipeline real:** `saida/amostras/piper-faber-amostra.wav` (12,7 s, sha1 `787229eee80e`), tirada da peça de prova `2026-12-29-prova-momento` (64,97 s, -14,07 LUFS, aprovada nas travas). A ficha da peça grava `voz: {motor: piper, voz: pt_BR-faber-medium, licenca: ...}`. Áudio e vídeo ficam só na máquina, como todo arquivo de mídia.
+- **Conferência automática:** as 15 frases da prova foram ouvidas de volta pelo Whisper e bateram com o texto (`gates.pronuncia`).
+- **Atenção:** os 77 vídeos no ar e os 7 rascunhos que esperam no TikTok foram feitos antes, com Supertonic F2. A conta passa a ter duas vozes no histórico. Regravar os rascunhos na voz nova exige montar e enviar de novo: fica para decisão do Matheus.
+- **Contradição resolvida:** o `CLAUDE.md` recomendava Kokoro e mandava usar Piper na mesma seção; agora diz uma voz só.
 
 ### 2026-12-28 — Legenda e áudio em inglês (internacionalização)
 
 - **Origem:** pergunta e ordem do Matheus em 28/12/2026; análise do Mestre
   com os números publicados pelo YouTube.
 - **Prioridade:** alta
-- **Status:** executar
+- **Status:** feito no pipeline em 28/12/2026; publicação bloqueada por decisão do Matheus (qual conta e qual tema)
 
 Criado `INTERNACIONAL.md` na raiz, referenciado no `CLAUDE.md`. Veredito: abre
 mercado sem garantir 3-5x (média do YouTube: +25% do tempo de exibição fora do
@@ -893,12 +949,20 @@ completo traduzido, voz com licença, medição por idioma.
 - [ ] Métricas por idioma registradas aqui
 - [ ] Status desta entrada atualizado aqui, com commit
 
+**Retorno do Claude Code (28/12/2026, commit `003aa80`):**
+
+- **No pipeline:** `idioma: en` na pauta troca a voz para `en_US-joe-medium` (dados em CC0, `vozes/MODEL_CARD_joe.txt`; a `en_US-ryan` foi descartada por ser de uso não comercial), traduz os rótulos de crédito e exige tudo no idioma. Todo vídeo, em qualquer idioma, passa a sair com a legenda `.srt` ao lado.
+- **Trava `gates.idioma`:** reprova pauta em inglês sem o motivo de o tema viajar (`viaja`), sem a pauta de origem (`adaptada_de`), com texto em português em gancho, capa, descrição, hashtags ou narração, ou com fala original em português sem legenda traduzida.
+- **Peça de prova:** `2026-12-29-prova-ingles`, 65,17 s, 41,37 s de narração em inglês, -14,28 LUFS, pedido final "Would you pay that bet?" falado aos 63,96 s e na tela, 16 frases conferidas por escuta automática, descrição com "Credits:". Fica em `saida/prova`; `python tests/prova.py ingles` gera de novo.
+- **Precedência registrada no `CLAUDE.md`:** português do Brasil é o padrão; inglês é peça separada pelo `INTERNACIONAL.md`.
+- **Medição por idioma:** `registro/videos.csv` tem a coluna `idioma`; o resumo por idioma entra no `METRICAS.md` quando houver a primeira peça publicada.
+- **Bloqueado, decisão exata do Matheus:** (1) em qual conta a peça em inglês é publicada: na `@cortesecreto.br`, misturada ao português, ou em conta própria; (2) qual tema abre. O banco atual é de streamer e podcast brasileiro, que o próprio `INTERNACIONAL.md` diz que não viaja; o que viaja aqui é pauta de jogo. Espanhol não foi feito: o manual manda inglês primeiro.
 
 ### 2026-12-28 — CTA de inscrição/seguidor em toda peça
 
 - **Origem:** pergunta e ordem do Matheus em 28/12/2026; análise do Mestre.
 - **Prioridade:** alta
-- **Status:** executar
+- **Status:** feito no pipeline em 28/12/2026; a métrica entra com as primeiras peças publicadas
 
 Criado `CTA_INSCRICAO.md` na raiz, referenciado no `CLAUDE.md`: um pedido só,
 com motivo concreto, após entrega de valor, falado e na tela; longo com CTA no
@@ -916,13 +980,21 @@ texto na tela; palavra certa por plataforma.
 - [ ] Métrica de conversão registrada quando existir
 - [ ] Status desta entrada atualizado aqui, com commit
 
+**Retorno do Claude Code (28/12/2026, commit `003aa80`):**
+
+- **Na pauta:** o pedido único é `pergunta` (comentar) ou `cta` (seguir ou compartilhar). O editor mostra na tela o mesmo texto que a voz diz no fim.
+- **Trava `gates.cta`** (pauta a partir de 29/12/2026): o pedido precisa ser frase falada da narração; nunca no primeiro bloco; no meio só em frase de até 9 palavras; uma coisa só (com `cta` de seguir, a pauta fica sem pergunta); nada de "se inscreve"; nada de "mais conteúdo", "não esqueça", "deixa o like"; outro pedido solto na narração reprova.
+- **Posição registrada:** a ficha grava `cta: {tipo, texto, falado_em_s}` e o `registro/videos.csv` tem a coluna `pedido`.
+- **Peças de prova:** `2026-12-29-prova-frase` com "Segue: amanhã sai a aposta em dobro." falado aos 62,46 s de 64,83 s e na tela (tipo seguir); `2026-12-29-prova-momento` com a pergunta falada aos 63,47 s de 64,97 s (tipo comentar). Quadro final conferido por mim.
+- **Linha de base:** nos 77 vídeos no ar, nenhum seguidor veio de vídeo (0,00 por 100 visualizações, `METRICAS.md`). Neles a pergunta final só aparecia na tela, sem ser falada.
+- **O que ainda não existe:** métrica do pedido novo, porque nenhuma peça com ele foi publicada (pausa em vigor). Os 7 rascunhos no TikTok são anteriores a esta regra.
 
 ### 2026-12-28 — Correções da auditoria completa (verificar item a item)
 
 - **Origem:** ordem do Matheus em 28/12/2026 após a auditoria completa do
   Mestre nos dois projetos.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito em 28/12/2026: 13 itens provados, 1 bloqueado (14) e 2 com parte que depende de decisão (9 e 15), todos nomeados abaixo
 
 Criado `AUDITORIA_CORRECOES.md` na raiz, referenciado no `CLAUDE.md`, com todas
 as correções dos problemas encontrados: métricas antes de lote novo, cadência
@@ -939,9 +1011,35 @@ específicos deste projeto.
    nomeados.
 
 **Critérios de aceite:**
-- [ ] Todos os itens executados e verificados com prova
-- [ ] Bloqueios nomeados com a decisão que falta do Matheus
-- [ ] Status desta entrada atualizado aqui, com commit
+- [x] Todos os itens executados e verificados com prova
+- [x] Bloqueios nomeados com a decisão que falta do Matheus
+- [x] Status desta entrada atualizado aqui, com commit
+
+**Retorno do Claude Code (28/12/2026, commit `003aa80`): prova item a item**
+
+Leitura das métricas feita no TikTok Studio em 28/12/2026, por volta das 21h, vídeo a vídeo. Testes: 60 passando (`python -m pytest -q`).
+
+| # | Item | Situação | Prova |
+|---|---|---|---|
+| 1 | Métricas antes de lote novo | feito | `registro/metricas_2026-12-28.csv` (77 vídeos da `@cortesecreto.br`), `registro/videos.csv` e `METRICAS.md`, gerados por `python main.py registro`: por dia, formato, âncora e tema. **47 de 77 vídeos com 0 visualização; 13.849 visualizações no total, 7.712 delas num vídeo só; tempo médio de 2 a 15 s em vídeos de 65 s; "a maioria parou em 0:01 ou 0:02"; nenhum seguidor ganho por vídeo.** O TikTok não mostra taxa de clique da capa, então ela não entra. Regra gravada no `CLAUDE.md`, no `BANCO_30_DIAS.md` e no roteiro fixo. A leitura da `@eduu343` é da sessão daquela conta. |
+| 2 | Cadência aprovada | feito | O registro mostra 18 publicações em 26/12, 30 em 27/12 e 29 em 28/12, contra 6 por dia; 21 das 30 de 27/12 e 23 das 29 de 28/12 estão com 0 visualização. Nove de 27/12 saíram sem a verificação de conteúdo (ordem "Publique agora"), anotadas em `registro/verificacoes.csv`. Regra: 6 por dia é teto e cada vídeo passa nas duas verificações. Os rascunhos de amanhã cabem no teto. |
+| 3 | Tema principal | feito | Proporção hoje: 47 vídeos de GTA VI (sem receita) e 30 de podcast e streamer (`METRICAS.md`, "Tema principal e tema sem receita"). Regra no `CLAUDE.md` e no `BANCO_30_DIAS.md`: não entra GTA VI novo enquanto o tema principal não for a maior parte; "segredo", "guia" e "curiosidade" de jogo ficam fora. O Matheus pode mudar a proporção quando quiser. |
+| 4 | Ordens antigas fechadas | feito | Índice de status no topo deste arquivo. As seis entradas antigas em aberto foram revistas uma a uma: três fechadas, três com a decisão exata que falta. Nenhuma entrada foi apagada nem movida; o índice separa o que está aberto do que é arquivo. |
+| 5 | Voz única | feito | Entrada "Voz padrão: Piper" acima. `config.yaml`, `src/voz.py`, licença CC0 registrada, contradição do `CLAUDE.md` e do `VOZES_IA.md` removida. |
+| 6 | Idioma com precedência | feito | `CLAUDE.md`, seção "Idioma: português do Brasil é o padrão": pt-BR vale salvo a versão do `INTERNACIONAL.md`. Trava `gates.idioma`. |
+| 7 | Anti-molde real | feito | As 60 vagas do `GTA_VI_10_CONTEUDOS.md` tinham a mesma frase; foram reescritas com uma estrutura por formato. `gates.repetido` agora reprova a estrutura que aparece 2 vezes nos últimos 6 vídeos da conta e o gancho que começa com as mesmas duas palavras (teste `test_molde_nao_volta_na_janela`). |
+| 8 | Peça distinta por conta | feito | Trava `gates.outra_conta`: assunto, gancho, capa e roteiro (limite de 25% de trechos iguais) contra as pautas e fichas da outra conta. Cruzamento rodado nas 83 pautas da `@cortesecreto.br` contra as 16 da `@eduu343`: nenhuma repetição. |
+| 9 | Realidade visual no miolo | feito, com uma decisão em aberto | A ficha passou a contar foto e vídeo em separado (`tela`), e `gates.realidade` reprova vídeo novo com foto em mais de 50% do tempo ou que abra com foto. Auditoria do que está no ar: em 57 dos 77 vídeos a narração tem mais foto do que cena, e 22 abrem com foto; são quase todos de GTA VI, em que a regra da Rockstar limita o material oficial a metade. Nos seis rascunhos: "Kojima chato de propósito" e "Chorou sem entender" têm a narração inteira sobre foto (18 e 19 fotos), e há foto genérica em três deles (`escritorio-1/2`, `teclado`, `servidor-1`, `sala-aula`, `discos-pilha`, `mic-estudio`). Conferência na página pública depois de publicar entrou no roteiro fixo. **Decisão do Matheus:** publicar esses rascunhos como estão ou refazer trocando as fotos genéricas. |
+| 10 | Travas de roteiro | feito | `gates.pronuncia`: cada narração é ouvida de volta pelo Whisper e a frase engolida ou trocada reprova (liberação só com `voz_conferida: true` depois de ouvir). `gates.fato`: número, porcentagem ou valor em real na tela ou na fala só com `fato_fonte`. Texto na tela continua em `gates.textos` e `gates.linguagem`. Limite honesto: a escuta automática pega o erro grosso, não a nuance de pronúncia. |
+| 11 | Manuais atualizados | feito | `CLAUDE.md` (voz, idioma, cadência, fila de GTA VI concluída), `BANCO_30_DIAS.md` (regra "executar antes de tudo" removida do topo), `EDICAO.md` (cadência de largada de 2-3 por dia e voz), `README.md`, `VOZES_IA.md`, `AUDITORIA_PEDIDOS.md`, `templates/pauta.yaml`. |
+| 12 | Registro por peça | feito | `registro/videos.csv`: 93 vídeos (77 + 16), com conta, data, pauta, formato, âncora, monetização, idioma, duração, voz, pedido, verificação do TikTok, métricas e link. Gerado por comando, sem abrir arquivo por arquivo. |
+| 13 | Base de direitos por âncora | feito | `DIREITOS.md`, gerado de `criadores.yaml` com a mesma trava do pipeline: situação, se pode entrar hoje, se entra na monetização, condições e fonte. |
+| 14 | Retrospectiva até 31/12 | bloqueado | Não cabe sem quebrar a pausa. Decisão exata na entrada do radar de 27/12: ordem do Matheus até 30/12, ou fica vencida em 31/12/2026. Vale o mesmo para os temas 1 e 2 do radar de 28/12. |
+| 15 | Capas genéricas restantes | feito aqui; falta a outra conta | As 18 da `@cortesecreto.br` foram trocadas no ar em 28/12/2026 (entrada da capa, acima). **Faltam as 14 da `@eduu343`**, que são da sessão daquela conta, com prazo do TikTok até 02/01/2027: fim-do-disco, gta-5-ainda-ganha, online-antigo-acaba, proibido-no-iraque, so-11-terminaram, espera-do-online, faltou-ao-trabalho, maior-que-o-cinema, dobro-do-mapa, preco-de-2013, ps5-no-japao, quanto-pesa, sem-dublagem, vazamento-falso. |
+
+**Bloqueios nomeados (decisões do Matheus):** suspender ou manter a pausa de envio; rascunhos com foto genérica (item 9); retrospectiva (item 14); conta e tema da peça em inglês; Pobretion e A Magia do Buteco; link do Edson Castro no perfil; regravar ou não os 7 rascunhos na voz nova; capas da `@eduu343` (outra sessão).
+
+**Para o Mestre planejar:** o problema medido não é falta de volume. Quem vê sai em 1 ou 2 segundos e dois terços dos vídeos não foram distribuídos. O vídeo com melhor retenção foi um corte de podcast com rosto na abertura ("R34 raro mesmo": 15,2 s de média, 8,7% até o fim, 10 curtidas em 68 visualizações); os de GTA VI ficam em 2,9 s de média.
 
 ---
 
