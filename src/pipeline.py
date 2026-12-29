@@ -64,7 +64,8 @@ class Projeto:
         p["quadro"], p["sem_fala"], p["legenda_revisada"] = p.get("quadro") or {}, bool(p.get("sem_fala")), bool(p.get("legenda_revisada"))
         p["idioma"], p["voz_conferida"] = str(p.get("idioma") or "pt-BR"), bool(p.get("voz_conferida"))
         p["fecho"] = p["cta"].strip() or p["pergunta"].strip()  # o pedido único do vídeo: falado e na tela no fim
-        p["nova"] = vid[:10] >= str(self.cfg["auditoria_desde"])  # travas da auditoria de 28/12/2026 valem para pauta nova
+        p["regravada"] = str(p.get("regravada") or "")  # pauta antiga remontada depois da auditoria: diz a data e passa pelas mesmas travas
+        p["nova"] = vid[:10] >= str(self.cfg["auditoria_desde"]) or bool(p["regravada"])  # travas da auditoria de 28/12/2026 valem para pauta nova
         p["conta"] = str(p.get("conta") or self.cfg["canal"]["conta"])
         if p["conta"] not in self.cfg["canal"]["contas"]:
             raise ErroModulo(f"conta '{p['conta']}' não existe; use {', '.join(self.cfg['canal']['contas'])}")
@@ -274,7 +275,7 @@ def produzir(proj, vid, ouvir=None):
     pedido = next((round(next(x["t0"] for x in ps if x["trecho"] == n) + f["ini"], 2) for n, v in vozes.items() for f in v["frases"] if f["texto"] == p["fecho"]), None)
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)
     ficha = {"id": vid, "conta": p["conta"], "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
-             "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma", "idioma": p["idioma"],
+             "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma", "idioma": p["idioma"], "regravada": p["regravada"],
              "voz": {"motor": cv.get("motor") or "supertonic", "voz": Path(str(cv.get("piper_modelo") or "")).stem if cv.get("motor") == "piper" else f"{cv['local_modelo']} {cv['local_voz']}", "licenca": cv.get("licenca") or "",
                      "frases_ouvidas": ouvidas, "conferida_a_mao": p["voz_conferida"]} if vozes else {},
              "cta": {"tipo": gates.tipo_cta(p), "texto": p["fecho"], "falado_em_s": pedido}, "tela": gates.tela(p, ps),

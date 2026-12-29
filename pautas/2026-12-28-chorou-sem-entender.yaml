@@ -1,5 +1,6 @@
 id: 2026-12-28-chorou-sem-entender
 conta: "@cortesecreto.br"
+regravada: "2026-12-29"
 entrada: "Banco de 30 dias, dia 18, vaga 1: podcast de nicho"
 resumo: "Um convidado do Controle² conta que chorou com Metal Gear Solid 3 sem falar inglês direito"
 criador: patife
@@ -19,38 +20,33 @@ trechos:
     cartela: "CHOROU *SEM LEGENDA*"
     narracao: "O primeiro jogo que fez ele chorar estava em inglês. E ele mal entendia inglês."
     imagens:
-      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
+      - {em: 6.3, zoom: 1.7, y: 0.87, x: 0.71}
       - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
   - {inicio: 11.06, fim: 21.9}
   - inicio: 5
-    cartela: "A HISTÓRIA *PASSOU*"
-    narracao: "Pense nisso. Metal Gear Solid 3 é cheio de conversa longa, espionagem e reviravolta. Sem o idioma, você perde metade. Mesmo assim, a cena final chegou inteira."
-    imagens:
-      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
-      - {foto: fontes/fotos/kojima-2013.jpg, x: 0.55, autor: "Official GDC", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Game_Developers_Conference_2013.jpg"}
-      - {foto: fontes/fotos/ps2-fino.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-70001-Console-BR.jpg"}
-      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
-  - inicio: 5
     cartela: "SEM *TRADUÇÃO*"
-    narracao: "Quem jogou antes dos jogos em português conhece bem. A gente aprendia a missão pelo desenho, decorava a ordem das respostas e inventava o resto. Muita gente aprendeu inglês com o controle na mão e o dicionário do lado. E errou de missão mil vezes antes de acertar."
+    narracao: "Pense nisso. Metal Gear Solid 3 é cheio de conversa longa, espionagem e reviravolta. Sem o idioma, você perde metade. Mesmo assim, a cena final chegou inteira. Quem jogou antes dos jogos em português conhece bem. A gente aprendia a missão pelo desenho, decorava a ordem das respostas e inventava o resto. Muita gente aprendeu inglês com o controle na mão e o dicionário do lado. E errou de missão um monte de vezes antes de acertar."
     imagens:
+      - {em: 71.3, zoom: 1.7, y: 0.87, x: 0.24}
+      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
+      - {em: 74.6, zoom: 1.7, y: 0.87, x: 0.71}
+      - {foto: fontes/fotos/kojima-2013.jpg, x: 0.55, autor: "Official GDC", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Game_Developers_Conference_2013.jpg"}
+      - {em: 77.9}
       - {foto: fontes/fotos/ps2-deitado.jpg, x: 0.5, autor: "Deni Williams from São Paulo, Brasil / Brazil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_(19452491266).jpg"}
-      - {foto: fontes/fotos/sala-aula.jpg, x: 0.5, autor: "Educators .co.uk", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:School_Classroom_With_Equipment_-_Creative_Commons_Attribution_Only.jpg"}
+      - {em: 80.3, zoom: 1.7, y: 0.87, x: 0.24}
       - {foto: fontes/fotos/ps1.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
-      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
-      - {foto: fontes/fotos/n64.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"}
   - inicio: 5
     cartela: "O QUE FICA *É A CENA*"
     narracao: "A nossa leitura: emoção não precisa de tradução perfeita. A música, a pausa e o silêncio contam metade da história. Legenda ajuda, e todo jogo deveria ter. Mas a lembrança que fica é a da cena, não a da frase. Pergunte para quem jogou naquela época. É por isso que tanta gente revê o final e chora de novo, já sabendo o que vem. Qual jogo marcou você antes mesmo de entender a história?"
     imagens:
-      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
-      - {foto: fontes/fotos/kojima-2018.jpg, x: 0.5, autor: "KniBaron from Bangkok, Thailand", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
-      - {foto: fontes/fotos/ps2-novo.jpg, x: 0.5, autor: "Perchybits", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Sony_PlayStation_2.png"}
-      - {foto: fontes/fotos/pc-gamer-1.jpg, x: 0.5, autor: "Prolete", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Informatique_gaming_pc.jpg"}
-      - {foto: fontes/fotos/jogando-13.jpg, x: 0.4, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
+      - {em: 103.0, vel: 0.6, zoom: 1.7, y: 0.87, x: 0.71}
+      - {foto: fontes/fotos/ps2-fino.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-70001-Console-BR.jpg"}
+      - {em: 175.3, vel: 0.5, zoom: 1.7, y: 0.87, x: 0.24}
       - {foto: fontes/fotos/ps123.jpg, x: 0.5, autor: "Hlynz", licenca: "CC BY 2.5", url: "https://commons.wikimedia.org/wiki/File:PlayStation_1,_2_and_3.jpg"}
-      - {foto: fontes/fotos/jogando-03.jpg, x: 0.4, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
-      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.4, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {em: 72.5, zoom: 1.7, y: 0.87, x: 0.71}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {em: 76.0, zoom: 1.7, y: 0.87, x: 0.24}
+      - {em: 79.2, zoom: 1.7, y: 0.87, x: 0.71}
 
 gancho: "ELE CHOROU *SEM ENTENDER*"
 pergunta: "Qual jogo marcou você antes mesmo de entender a história?"

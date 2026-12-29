@@ -1,7 +1,7 @@
 # AUDITORIA_VIDEOS.md — Auditoria de vídeos estourados (TikTok)
 
 > Feita pelo Mestre em 2026-12-26 a pedido do Matheus: auditar vídeos reais em
-> alta de podcast, jogos e streamers — formato, edição, imagem, texto, áudio —
+> alta de podcast, jogos e streamers (os temas da época; desde 29/12/2026 o leque é o do `TEMAS_AMPLOS.md` e a forma auditada vale para qualquer tema) — formato, edição, imagem, texto, áudio —
 > e ensinar o Claude Code a partir deles.
 > **Regra de uso:** copiar a FORMA, nunca o material. E a forma só entra
 > adaptada ao `MONETIZACAO.md`: corte cru estoura e mesmo assim não monetiza.

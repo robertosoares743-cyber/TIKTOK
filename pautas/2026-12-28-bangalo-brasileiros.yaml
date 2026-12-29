@@ -1,5 +1,6 @@
 id: 2026-12-28-bangalo-brasileiros
 conta: "@cortesecreto.br"
+regravada: "2026-12-29"
 entrada: "Banco de 30 dias, dia 9, vaga 2: momento, Podpah"
 resumo: "Paulo Vieira conta a confusão da esposa com a palavra bangalô num restaurante de praia"
 criador: podpah
@@ -19,13 +20,13 @@ trechos:
     cartela: "PRAIA *CHIQUE*"
     narracao: "Restaurante caro, mesa na beira da praia e um garçom educado. O Paulo Vieira só não esperava a resposta da própria esposa."
     imagens:
-      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.5, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
       - {fonte: 0, em: 140.2, x: 0.69, vel: 0.25}
+      - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.5, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
       - {fonte: 0, em: 28.35, x: 0.21, vel: 0.33}
   - {inicio: 12.15, fim: 26.75}
   - inicio: 5
     cartela: "ENTENDEU *A PIADA?*"
-    narracao: "Para quem perdeu: o garçom queria saber se o pedido era para o bangalô, a casinha na areia. A Ilana entendeu que era uma nacionalidade. E corrigiu o rapaz com toda a educação do mundo."
+    narracao: "Para quem perdeu: o garçom queria saber se o pedido era para o bangalô, a casinha na areia. A Ilana entendeu que era uma nacionalidade. E corrigiu o rapaz com toda a educação do mundo. O garçom, coitado, só queria anotar o pedido."
     imagens:
       - {foto: fontes/fotos/keys-ponte-3.jpg, x: 0.5, autor: "Franz Stellbrink", licenca: "CC BY 3.0", url: "https://commons.wikimedia.org/?curid=53789807"}
       - {fonte: 0, em: 95.5, x: 0.88, vel: 0.4}
@@ -33,14 +34,14 @@ trechos:
       - {foto: fontes/fotos/miami-porto-2.jpg, x: 0.5, autor: "rildeivygarcia", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=102340680"}
   - inicio: 5
     cartela: "ELA NEM *TENTOU*"
-    narracao: "Pense no tamanho da ironia. Ele escreve piada para viver. Ela só estava com fome, e ganhou a mesa com três palavras."
+    narracao: "Pense no tamanho da ironia. Ele escreve piada para viver. Ela só estava com fome, e ganhou a mesa com três palavras. Nenhum roteirista consegue ensaiar essa cara de quem tem certeza."
     imagens:
       - {fonte: 0, em: 142.0, x: 0.53, vel: 0.22}
-      - {foto: fontes/fotos/mic-estudio.jpg, x: 0.5, autor: "Shixart1985", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg"}
+      - {fonte: 0, em: 95.6, x: 0.88, vel: 0.3}
       - {fonte: 0, em: 98.6, x: 0.53, vel: 0.4}
   - inicio: 5
     cartela: "A MELHOR *NÃO SE ESCREVE*"
-    narracao: "A nossa leitura: humor de verdade não avisa que está chegando. Quando a pessoa tenta ser engraçada, a gente percebe o esforço. Quando responde sério e errado, ninguém segura o riso. Por isso as melhores histórias de casal começam com alguém que entendeu tudo torto. Qual confusão dessas virou lenda na sua família?"
+    narracao: "A nossa leitura: humor de verdade não avisa que está chegando. Quando a pessoa tenta ser engraçada, a gente percebe o esforço. Quando responde sério e errado, ninguém segura o riso. E quem errou ainda fica sem entender por que a mesa inteira está rindo. Por isso as melhores histórias de casal começam com alguém que entendeu tudo torto. Qual confusão dessas virou lenda na sua família?"
     imagens:
       - {fonte: 0, em: 140.2, x: 0.69, vel: 0.22}
       - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.35, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}

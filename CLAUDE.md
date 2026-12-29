@@ -1,6 +1,6 @@
 # CLAUDE.md — Projeto TikTok (cortes e temas virais)
 
-Sistema de conteúdo vertical curto para TikTok em pt-BR, alimentado pelo **Mestre** (agente pessoal do Matheus) com temas de **podcast, jogos e cortes estourados de streamers** (ex.: Coringa). Este repositório é separado do projeto YouTube e o conteúdo dos dois **não se mistura** (ver separação abaixo).
+Sistema de conteúdo vertical curto para TikTok em pt-BR, alimentado pelo **Mestre** (agente pessoal do Matheus) com **qualquer tema de público grande** (leque do `TEMAS_AMPLOS.md`, decisão do Matheus em 29/12/2026): figuras públicas com fato, futebol, streamers e podcast, jogos, IA, negócios, famosos, Brasil, ciência e debate com dados. Este repositório é separado do projeto YouTube: o tema pode ser o mesmo, a **peça nunca** (ver separação abaixo).
 
 ## Ponte com o Mestre — LEIA EM TODA SESSÃO
 
@@ -64,11 +64,11 @@ Limites que valem sempre:
 | | Este projeto (TIKTOK) | Projeto YOUTUBE (Império em Jogo) |
 |---|---|---|
 | Plataforma | TikTok, vertical curto | YouTube, vídeo longo + Shorts |
-| Tema | Podcast, jogos, cortes de streamers, cultura de live | Tecnologia, IA, jogos e negócios |
+| Tema | Leque amplo do `TEMAS_AMPLOS.md` (sem nicho desde 29/12/2026) | O mesmo leque, em peça própria |
 | Formato | Corte editado, reação, compilação comentada, tema do momento | Documentário/análise com roteiro e visual próprios |
 | Fonte de pauta | Radar de cortes/podcasts/streamers do Mestre neste repo | Radar Instagram do Mestre no repo YOUTUBE |
 
-Regra: pauta de corte de streamer/podcast **não** entra no canal do YouTube, e pauta de documentário de IA/negócios **não** entra aqui. Se uma ideia parecer servir aos dois, ela fica no projeto onde nasceu; o outro só recebe se o Mestre registrar lá separadamente.
+Regra (revista em 29/12/2026, `TEMAS_AMPLOS.md`): o tema não separa mais os projetos; o que separa é a peça. Um assunto pode sair nos dois, cada um com roteiro, título, capa e material próprios, nunca o mesmo vídeo. A regra antiga, que proibia pauta de corte no YouTube e pauta de IA e negócios aqui, caiu.
 
 ## Trava de direitos e monetização (não negociável)
 
@@ -133,7 +133,7 @@ Regras da auditoria de 28/12/2026:
 
 - **Métrica antes de lote novo:** ler as métricas no TikTok Studio, salvar em `registro/metricas_AAAA-MM-DD.csv`, rodar `python main.py registro` e ler o `METRICAS.md` antes de produzir ou publicar lote.
 - **6 por dia é teto**, e cada vídeo passa nas duas verificações do TikTok. Sem a verificação de conteúdo, o vídeo espera o dia seguinte; publicar sem ela só com ordem expressa do Matheus, anotada em `registro/verificacoes.csv`.
-- **Tema principal:** podcast, streamer e cultura de live. GTA VI é alcance e não cresce enquanto for a maior parte da conta. "Segredo", "guia" e "curiosidade" de jogo ficam fora.
+- **Tema:** sem nicho desde 29/12/2026 (`TEMAS_AMPLOS.md`). Caíram a regra de tema principal e o congelamento de GTA VI. GTA VI continua sem receita (`monetizacao: nenhuma`). Curiosidade só entra verificável, com fonte.
 - **Peça distinta por conta:** nenhum roteiro, título ou capa se repete entre `@cortesecreto.br` e `@eduu343` (`gates.outra_conta`).
 - **Um registro por vídeo:** `registro/videos.csv` (conta, duração, formato, voz, pedido final, verificação, métricas e link). Direitos por âncora: `DIREITOS.md`.
 
@@ -204,7 +204,7 @@ no começo, nunca genérico. Medir inscritos/100 views e retenção no ponto do 
 
 Leia e execute o `AUDITORIA_CORRECOES.md` item a item, verificando cada
 correção com prova registrada no `MESTRE.md`. Métricas antes de lote novo,
-cadência aprovada, tema principal, voz única, peça distinta por conta.
+cadência aprovada, voz única, peça distinta por conta. O item de tema principal foi substituído pelo `TEMAS_AMPLOS.md` em 29/12/2026.
 
 ## Temas amplos, sem regra de nicho (decisão do Matheus, 2026-12-29)
 

@@ -1,5 +1,6 @@
 id: 2026-12-28-azul-petroleo
 conta: "@cortesecreto.br"
+regravada: "2026-12-29"
 entrada: "Banco de 30 dias, dia 19, vaga 2: momento, Casimiro"
 resumo: "Casimiro e Chico Moedas brigam pelo nome de uma cor"
 criador: casimiro
@@ -31,7 +32,7 @@ trechos:
   - inicio: 5
     narracao: "Antes de escolher um lado, a regra. Azul-petróleo é escuro, puxado para o verde. Ciano é claro e aceso, o mesmo C dos cartuchos de impressora. Aí veio a revelação: era armadilha."
     imagens:
-      - {foto: fontes/fotos/teclado.jpg, x: 0.5, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
+      - {em: 110}
       - {fonte: 0, em: 80, x: 0.675, vel: 0.7}
       - {fonte: 1, em: 25, x: 0.646, vel: 0.7}
       - {fonte: 0, em: 33, x: 0.471, vel: 0.7}

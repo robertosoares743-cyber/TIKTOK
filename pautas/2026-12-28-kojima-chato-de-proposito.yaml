@@ -1,5 +1,6 @@
 id: 2026-12-28-kojima-chato-de-proposito
 conta: "@cortesecreto.br"
+regravada: "2026-12-29"
 entrada: "Banco de 30 dias, dia 10, vaga 3: frase, podcast de nicho"
 resumo: "O Controle² usa Hideo Kojima para explicar por que quase ninguém arrisca nos jogos"
 criador: patife
@@ -20,37 +21,40 @@ trechos:
     cartela: "CHATO *DE PROPÓSITO*"
     narracao: "Tente vender esta ideia ao seu chefe: um jogo caríssimo, inédito e chato de propósito."
     imagens:
+      - {em: 131.2, zoom: 1.7, y: 0.87, x: 0.71}
       - {foto: fontes/fotos/kojima-2018.jpg, x: 0.5, autor: "KniBaron from Bangkok, Thailand", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
-      - {foto: fontes/fotos/escritorio-2.jpg, x: 0.5, autor: "Daniel von Appen daniel_von_appen", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Minimalist_office_(Unsplash).jpg"}
-      - {foto: fontes/fotos/jogando-13.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_13.jpg"}
   - {inicio: 237.8, fim: 258.98}
   - inicio: 5
-    cartela: "ELE *SAIU* DA EMPRESA"
-    narracao: "No Controle, a conversa era sobre quem ainda arrisca nos jogos. O exemplo é o Hideo Kojima. Ele deixou a Konami em dois mil e quinze, abriu o próprio estúdio e, quatro anos depois, lançou Death Stranding com apoio da Playstation."
+    cartela: "QUEM *ARRISCA?*"
+    narracao: "No Controle, a conversa era sobre quem ainda arrisca nos jogos. O exemplo é o Hideo Kojima."
     imagens:
+      - {em: 134.6, zoom: 1.7, y: 0.87, x: 0.24}
       - {foto: fontes/fotos/kojima-2013.jpg, x: 0.55, autor: "Official GDC", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Game_Developers_Conference_2013.jpg"}
+  - inicio: 5
+    cartela: "ELE *SAIU* DA EMPRESA"
+    narracao: "Ele deixou a Konami em dois mil e quinze, abriu o próprio estúdio e, quatro anos depois, lançou Death Stranding com apoio da Playstation."
+    imagens:
+      - {em: 50.1, vel: 0.5, zoom: 1.7, y: 0.87, x: 0.71}
       - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
-      - {foto: fontes/fotos/tgs.jpg, x: 0.5, autor: "RuinDig/Yuki Uchida", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:Tokyo-Game-Show-2023-Day3-2023-09-23_408.jpg"}
-      - {foto: fontes/fotos/escritorio-1.jpg, x: 0.5, autor: "Loominade", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg"}
-      - {foto: fontes/fotos/discos-pilha.jpg, x: 0.5, autor: "oatsy40", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:A_pile_of_CDs_(36646534013).jpg"}
+      - {em: 138.0}
   - inicio: 5
     cartela: "UM JOGO *DE ENTREGAS*"
-    narracao: "O jogo é sobre levar encomenda a pé. Você tropeça, cansa e olha a paisagem. Teve quem dormisse e teve quem chorasse."
+    narracao: "O jogo é sobre levar encomenda a pé. Você tropeça, cansa e olha a paisagem. É lento do começo ao fim, e a proposta é essa mesma. Teve quem dormisse e teve quem chorasse."
     imagens:
-      - {foto: fontes/fotos/jogando-05.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_05.jpg"}
+      - {em: 141.2, zoom: 1.7, y: 0.87, x: 0.24}
       - {foto: fontes/fotos/dualsense.jpg, x: 0.5, autor: "Sonson2", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=141429744"}
-      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {em: 159.1, vel: 0.5, zoom: 1.7, y: 0.87, x: 0.71}
   - inicio: 5
     cartela: "ALGUÉM DISSE *SIM*"
-    narracao: "A nossa leitura: ideia estranha não morre por ser ruim. Morre na reunião, quando ninguém quer assinar embaixo. O Kojima teve nome para bater na porta ao lado. A maioria não tem. Por isso tanto jogo novo parece o do ano passado. Você prefere um jogo estranho e novo ou um conhecido bem feito?"
+    narracao: "A nossa leitura: ideia estranha não morre por ser ruim. Morre na reunião, quando ninguém quer assinar embaixo. O Kojima teve nome para bater na porta ao lado. A maioria não tem, e risco grande pede alguém disposto a bancar o prejuízo. Por isso tanto jogo novo parece o do ano passado. Você prefere um jogo estranho e novo ou um conhecido bem feito?"
     imagens:
+      - {em: 175.2, vel: 0.5, zoom: 1.7, y: 0.87, x: 0.24}
       - {foto: fontes/fotos/kojima-2018.jpg, x: 0.4, autor: "KniBaron from Bangkok, Thailand", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
-      - {foto: fontes/fotos/mocap-1.jpg, x: 0.5, autor: "Raíssa Ruschel", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Body_Motion_Capture.jpg"}
-      - {foto: fontes/fotos/jogando-03.jpg, x: 0.5, autor: "waketechcc", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:Wake_Tech_esports_team_plays_video_games_in_computer_lab_03.jpg"}
-      - {foto: fontes/fotos/servidor-1.jpg, x: 0.5, autor: "Tony Webster", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg"}
-      - {foto: fontes/fotos/ps5.jpg, x: 0.5, autor: "Howardcorn33", licenca: "CC0", url: "https://commons.wikimedia.org/?curid=182702655"}
-      - {foto: fontes/fotos/teclado.jpg, x: 0.4, autor: "Jorge Franganillo", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg"}
-      - {foto: fontes/fotos/kojima-2013.jpg, x: 0.5, autor: "Official GDC", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Game_Developers_Conference_2013.jpg"}
+      - {em: 134.0, zoom: 1.7, y: 0.87, x: 0.71}
+      - {foto: fontes/fotos/ps4.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PS4-Console-wDS4.jpg"}
+      - {em: 137.4, zoom: 1.7, y: 0.87, x: 0.24}
+      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
+      - {em: 140.6, zoom: 1.7, y: 0.87, x: 0.71}
 
 gancho: "JOGO *CHATO* DE PROPÓSITO"
 pergunta: "Você prefere um jogo estranho e novo ou um conhecido bem feito?"

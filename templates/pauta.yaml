@@ -54,6 +54,7 @@ descricao: ""                           # o crédito entra sozinho
 hashtags: []                            # de 3 a 5
 fato_fonte: ""                          # link que confirma o fato; obrigatório em noticia, quando há número na tela ou na fala e quando o texto cita crime ou acusação
 voz_conferida: false                    # true só depois de ouvir a narração, quando a conferência automática acusa palavra trocada que está certa
+# regravada: "AAAA-MM-DD"               # pauta antiga remontada depois de 28/12/2026: passa pelas travas novas (voz, pedido final, foto, molde)
 # idioma: en                            # só em tema que viaja (INTERNACIONAL.md); pede viaja, adaptada_de e todos os textos no idioma
 # viaja: ""                             # por que o tema interessa fora do Brasil
 # adaptada_de: ""                       # id da pauta em português que deu origem, ou "inédita"

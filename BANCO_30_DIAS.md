@@ -4,7 +4,7 @@
 - **Envio pausado** por ordem do Matheus de 27/12/2026. Vídeo novo só com ordem dele.
 - **Métrica antes de lote novo:** `python main.py registro` e leitura do `METRICAS.md` antes de produzir. A leitura de 28/12/2026 mostra 47 de 77 vídeos sem visualização e nenhum seguidor ganho por vídeo.
 - **Teto de 6 por dia**, cada um com as duas verificações do TikTok ("Nenhum problema encontrado"). Sem a verificação de conteúdo o vídeo espera, salvo ordem expressa do Matheus, que fica registrada em `registro/verificacoes.csv`.
-- **Tema principal:** podcast, streamer e cultura de live. GTA VI é alcance, sem receita, e hoje é 47 dos 77 vídeos da conta; não entra GTA VI novo enquanto o tema principal não for a maior parte. "Segredo", "guia" e "curiosidade" de jogo ficam fora da pauta.
+- **Tema (revisto em 29/12/2026):** sem nicho, pelo `TEMAS_AMPLOS.md`. A grade abaixo, de podcast e streamer, passa a ser uma das fontes de pauta, não a única; a fila ampla proposta está no `MESTRE.md` (entrada de 29/12/2026). Caíram a regra de tema principal e o congelamento de GTA VI, que continua sem receita.
 - **Direitos por âncora:** `DIREITOS.md`. Free Fire (Pobretion) segue sem autorização; a vaga dele na grade passa para âncora liberada até o Matheus decidir.
 
 ---

@@ -1,18 +1,18 @@
 # MESTRE.md — Ponte do Mestre com o Claude Code (TikTok)
 
-Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. Ele alimenta este repositório com temas de **podcast, jogos e cortes estourados de streamers**, para o Claude Code enxergar automaticamente na próxima sessão, sem o Matheus copiar e colar nada.
+Este arquivo é mantido pelo **Mestre** (agente pessoal do Matheus) via GitHub. Ele alimenta este repositório com temas de público grande (até 28/12/2026, só podcast, jogos e cortes de streamers; desde 29/12/2026, o leque do `TEMAS_AMPLOS.md`), para o Claude Code enxergar automaticamente na próxima sessão, sem o Matheus copiar e colar nada.
 
 **Como funciona**
 
 - O `CLAUDE.md` na raiz manda o Claude Code ler este arquivo no início de toda sessão (depois de `git pull`) e resumir os itens `novo`/`pendente`/`executar` para o Matheus.
 - Cada entrada tem data, origem, prioridade, status e critérios de aceite. Status: `novo`, `pendente`, `executar`, `feito`, `bloqueado`, `descartado` (só o Matheus descarta).
 - Ao concluir, o Claude Code marca `feito` com data, resumo e commit/PR. Ao travar, `bloqueado` dizendo o que falta. **Nunca apagar entradas.**
-- **Separação:** este repo é só TikTok (podcast/jogos/cortes de streamers). O canal do YouTube (tecnologia/IA/jogos/negócios) vive no repositório YOUTUBE, com radar próprio. Não misturar pautas entre os dois.
+- **Separação:** este repo é só TikTok; o canal do YouTube vive no repositório YOUTUBE, com radar próprio. Desde 29/12/2026 o tema pode ser o mesmo nos dois (`TEMAS_AMPLOS.md`); a peça, nunca.
 - **Direitos:** corte é conteúdo de terceiros. Nada de repostar corte cru de outro perfil; matéria-prima é a live/episódio original, com edição e valor próprios, crédito na tela e na legenda, respeitando a política de cortes de cada criador. Detalhes no `CLAUDE.md`.
 
 ---
 
-## Índice de status (atualizado em 28/12/2026)
+## Índice de status (atualizado em 29/12/2026)
 
 Mantido pelo Claude Code a cada mudança de status. As entradas continuam inteiras abaixo, na ordem em que chegaram; nada foi apagado nem movido.
 
@@ -28,6 +28,8 @@ Mantido pelo Claude Code a cada mudança de status. As entradas continuam inteir
 | 2026-12-28 — Radar TikTok: série numerada, álbum mês a mês e debate com dados | tema 3 feito em 28/12/2026 (commit "Vinte vídeos do banco e o debate Coringa ou Paulinho"); temas 1 e 2 pendentes, com prazo em 31/12/2026 |
 | 2026-12-28 — Legenda e áudio em inglês (internacionalização) | feito no pipeline em 28/12/2026; publicação bloqueada por decisão do Matheus (qual conta e qual tema) |
 | 2026-12-28 — Correções da auditoria completa (verificar item a item) | feito em 28/12/2026: 13 itens provados, 1 bloqueado (14) e 2 com parte que depende de decisão (9 e 15), todos nomeados abaixo |
+| 2026-12-29 — Sem regra de nicho: leque amplo de temas | feito em 29/12/2026: manuais corrigidos e fila ampla de 12 pautas proposta; a fila espera a aprovação do Matheus |
+| 2026-12-29 — Recriar descrições, bio e logo sem nicho fechado | bloqueado em parte (29/12/2026): manuais feitos; bio e foto do perfil esperam o ok do Matheus |
 
 **Arquivo (feitas)**
 
@@ -706,6 +708,23 @@ a verificação. Há um sétimo rascunho: a versão corrigida de `que-ego-e-esse
 lugar da publicada ("Pode trocar", 28/12/2026). Vagas e links em `BANCO_30_DIAS.md`, "Itens feitos". A exceção vale só
 para estes 21; fora deles, a pausa continua.
 
+**Retorno do Claude Code (29/12/2026): os 7 rascunhos regravados** (ordem do Matheus: "Regrave com as ultimas atualizações do muse no repositório"). As sete pautas ganharam `regravada: "2026-12-29"`, que as faz passar pelas travas da auditoria, e foram montadas de novo na voz Piper `pt_BR-faber-medium`:
+
+| Vídeo | Duração | LUFS | Voz | Pedido | Foto no vídeo | Molde | Travas |
+|---|---|---|---|---|---|---|---|
+| `bangalo-brasileiros` | 63,92 s | -14,14 | faber, 16 frases ouvidas | pergunta falada em 61,67 s | 27% | CoCCC | passou |
+| `azul-petroleo` | 61,90 s | -14,06 | faber, 16 frases ouvidas | pergunta falada em 59,44 s | 0% | CoNoCN | passou |
+| `kojima-chato-de-proposito` | 65,57 s | -14,25 | faber, 14 frases ouvidas | pergunta falada em 62,66 s | 28% | CoCCCC | passou |
+| `expulso-da-creche` | 64,33 s | -14,09 | faber, 15 frases ouvidas | pergunta falada em 61,86 s | 0% | NoCNC | passou |
+| `pedra-de-ataque` | 64,60 s | -14,10 | faber, 16 frases ouvidas | pergunta falada em 61,51 s | 9% | NoCCN | passou |
+| `chorou-sem-entender` | 61,67 s | -14,05 | faber, 17 frases ouvidas | pergunta falada em 58,96 s | 37% | CoCC | passou |
+| `que-ego-e-esse` | 62,70 s | -14,10 | faber, 17 frases ouvidas | pergunta falada em 60,05 s | 0% | NoCCN | passou |
+
+- **O que mudou além da voz:** "Kojima" e "Chorou sem entender" narravam só sobre foto (18 e 19 imagens) e agora abrem e seguem com cenas do próprio episódio do Controle², aproximadas nas pessoas (campo novo `y` na cena); fotos genéricas saíram (escritório, servidor, teclado, pilha de discos, sala de aula, microfone, letreiro da Twitch). "Bangalô" abria com foto e passou a abrir com a cena do Podpah. A voz nova fala mais rápido, então cinco narrações ganharam uma ou duas frases de leitura nossa para ficar acima de 61 s. Em "Chorou", "mil vezes" virou "um monte de vezes" (número sem fonte).
+- **Erro meu, corrigido antes de aprovar:** duas cenas que pus em "Expulso da creche" mostravam outra pessoa na tela do Casimiro (vídeo de terceiro). Troquei e regravei.
+- **Não ouvi os vídeos:** a conferência da voz é a do pipeline (cada frase transcrita de volta e comparada) e a minha é dos quadros, de segundo em segundo. Falta a escuta do Matheus.
+- **Nada foi enviado ao TikTok:** os 7 rascunhos que estão lá são as versões antigas, na voz Supertonic. Trocar cada um pelo arquivo novo é envio, e a pausa continua valendo: espera a ordem do Matheus. Arquivos em `saida/aprovados`.
+
 
 ### 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica
 
@@ -1047,7 +1066,7 @@ Leitura das métricas feita no TikTok Studio em 28/12/2026, por volta das 21h, v
 - **Origem:** decisão do Matheus em 29/12/2026. GTA VI foi teste/treinamento
   do agente; agora vale tudo com público grande, nos dois projetos.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito em 29/12/2026 (manuais corrigidos e fila proposta; a fila espera a aprovação do Matheus)
 
 Criado `TEMAS_AMPLOS.md` na raiz, referenciado no `CLAUDE.md` com prevalência
 sobre limites de nicho anteriores. Leque: figuras públicas com fato (ex. Pablo
@@ -1067,13 +1086,40 @@ proibição de boato/difamação continuam valendo.
 - [ ] Fila ampla proposta com fonte por pauta
 - [ ] Status desta entrada atualizado aqui, com commit
 
+**Retorno do Claude Code (29/12/2026):**
+
+1. **Travas de nicho:** no código não havia nenhuma (`src/` e `config.yaml` não filtram tema; as travas são de direito, monetização, fato, formato e conta). As regras de nicho estavam nos manuais e foram reescritas no corpo: `CLAUDE.md` (abertura, tabela e regra da "Separação dos projetos", linha "Tema principal" da auditoria de 28/12 e a seção das correções), `BANCO_30_DIAS.md` (linha "Tema principal"), `AUDITORIA_PEDIDOS.md` (ordem das correções) e `AUDITORIA_VIDEOS.md` (cabeçalho). Caiu também a regra que eu tinha posto em 28/12, de não entrar GTA VI novo enquanto fosse a maior parte da conta. Continuam: GTA VI sem receita, lei de monetização, direitos, número com fonte, boato fora.
+2. **Fila ampla proposta (para o Matheus aprovar; nenhuma pauta foi produzida).** [P] = número lido na fonte primária; [S] = lido em imprensa que cita a primária, e a pauta só é gravada depois de conferir na primária.
+
+| # | Tema | Título de trabalho | Fato central | Fonte | Situação |
+|---|---|---|---|---|---|
+| 1 | Futebol | Dois artilheiros, 21 gols cada | Pedro (Flamengo) e Viveros (Athletico-PR) dividiram a artilharia do Brasileirão 2026; CBF, 03/12/2026 | https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/pedro-e-viveros-dividem-artilharia-do-brasileirao-2026 | [P] |
+| 2 | Streamers | 23 milhões ao mesmo tempo | Pico de mais de 23 milhões de espectadores simultâneos na CazéTV em Espanha x França (14/07/2026); blog do YouTube | https://blog.youtube/intl/pt-br/news-and-events/como-o-brasil-fez-historia-no-youtube-durante-a-copa-do-mundo-da-fifa-2026/ | [P]; só fotos e números, sem transmissão |
+| 3 | Famosos | US$ 977 milhões em três dias | Abertura de "Avengers: Doomsday": US$ 365 mi nos EUA e US$ 977,2 mi no mundo; Disney, 20/12/2026 | https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/ | [P]; sem trailer nem cena |
+| 4 | Ciência | O primeiro mês acima de 2 °C | Novembro de 2026: 2,05 °C acima de 1850-1900; Copernicus, 12/2026 | https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels | [P] |
+| 5 | Jogos (negócio) | US$ 3,79 bilhões em um dia | Estimativa da própria Take-Two para o primeiro dia de GTA VI; comunicado de 20/11/2026 | https://investingnews.com/grand-theft-auto-vi-shatters-entertainment-box-office-records-with-3-79-billion-in-day-one-retail-sales/ | [P] em cópia do comunicado; `monetizacao: nenhuma` |
+| 6 | Brasil | O estado que parou de crescer | Estimativas do IBGE de 2026: Roraima +3,01%, Rio Grande do Sul 0,00% | https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/crescimento-populacional-caiu-para-037-em-2026-estima-ibge | [S] |
+| 7 | Podcast | O podcast mais ouvido de 2026 | Top 10 do Spotify Brasil: Flow em 7º e Podpah em 10º | https://rollingstone.com.br/entretenimento/os-10-podcasts-mais-ouvidos-no-spotify-brasil-em-2026/ | [S] |
+| 8 | Negócios | Selic fecha 2026 em 13,75% | Copom de 8 e 9/12/2026; IPCA de 4,82% em 12 meses | https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf | [S]; sem recomendação de investimento |
+| 9 | Dinheiro | 1 em 50 milhões | Mega da Virada 2026: chance de 1 em 50.063.860 na aposta simples | https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-sorteia-maior-premio-da-historia-em-uma-semana-veja-como-apostar/ | [S]; vence em 31/12; aposta pode ter restrição no TikTok |
+| 10 | IA | 1,2 bilhão por semana | Usuários semanais declarados pela OpenAI em relatório de 12/2026 | https://cdn.openai.com/pdf/c233b87f-8936-438a-b7c9-62cabb0e02f5/openai-public-benefit-corporation-impact-report.pdf | [S] |
+| 11 | Figura pública | Mbappé: dez gols numa Copa | Artilheiro da Copa de 2026 com 10 gols, marca que não aparecia desde 1970 | https://www.opovo.com.br/esportes/2026/07/20/mbappe-confirma-artilharia-da-copa-do-mundo-e-repete-marca-de-56-anos.html | [S]; falta a página da FIFA |
+| 12 | Debate com dados | O mínimo ganhou da inflação? | Salário mínimo de R$ 1.743 em 2027 contra R$ 1.621 em 2026 | https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/ | [S]; falta o INPC de 12 meses |
+
+   Descartadas por falta de fonte primária ou números divergentes: maior artilheiro da história das Copas, eleição de 2026, artista mais ouvido do Spotify, recuperações judiciais de 2026. Nenhuma foto foi escolhida nem teve licença conferida ainda. A pesquisa foi feita por um agente auxiliar; os números [S] não foram conferidos por mim.
+3. **Peça própria por projeto:** a fila acima é só do TikTok; `gates.outra_conta` segue comparando com a `@eduu343`.
+
+- [x] Travas de nicho removidas e registradas (não havia no código; manuais corrigidos)
+- [x] Fila ampla proposta com fonte por pauta (espera a aprovação do Matheus)
+- [x] Status desta entrada atualizado aqui (commit "Rascunhos regravados na voz Piper e fim das regras de nicho")
+
 
 ### 2026-12-29 — Recriar descrições, bio e logo sem nicho fechado
 
 - **Origem:** ordem do Matheus em 29/12/2026, na sequência da retirada das
   regras de nicho (`TEMAS_AMPLOS.md`).
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** bloqueado em parte (29/12/2026): manuais feitos; bio, descrição e foto do perfil esperam o ok do Matheus no chat
 
 **Ordem para o Claude Code:** corrigir tudo que ainda apresenta o canal/conta
 como de nicho fechado no TikTok (conta principal e @eduu343):
@@ -1099,6 +1145,14 @@ como de nicho fechado no TikTok (conta principal e @eduu343):
 - [ ] Descrição, bio, logo/banner recriados e aplicados, com antes/depois
 - [ ] Descrições padrão, hashtags, playlists e manuais sem nicho fechado
 - [ ] Status desta entrada atualizado aqui, com commit e prova
+
+**Retorno do Claude Code (29/12/2026): feito nos manuais; bloqueado no perfil.**
+
+- **Item 5 (manuais e config), feito:** ver a entrada "Sem regra de nicho" acima. O `config.yaml` não tinha texto de nicho.
+- **Item 4 (descrições padrão e hashtags fixas):** o pipeline não tem descrição padrão nem hashtag fixa; cada pauta leva as suas. Playlists e destaques no TikTok ainda não foram olhados.
+- **Itens 1 a 3 (descrição, bio, logo e capa do perfil), bloqueados:** mudar perfil é da lista que sempre pede o ok do Matheus no chat (`AUDITORIA_PEDIDOS.md`). Antes: bio "Cortes de podcasts e lives, com contexto e opinião." (26/12/2026). Proposta para a `@cortesecreto.br`: **"O assunto do dia com fato, número e prova na tela."** Alternativa: "O que o Brasil discute, com a prova na tela." A foto do perfil atual não foi conferida; só troco se ela mostrar nicho fechado, e mostro o antes e o depois.
+- **Item 6 (`@eduu343`):** é da outra sessão; esta só mexe na `@cortesecreto.br`.
+- **O que falta, exato:** o Matheus dizer no chat qual bio aplicar e se a foto do perfil muda.
 
 ---
 

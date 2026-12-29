@@ -1,5 +1,6 @@
 id: 2026-12-28-expulso-da-creche
 conta: "@cortesecreto.br"
+regravada: "2026-12-29"
 entrada: "Banco de 30 dias, dia 18, vaga 3: frase, Casimiro"
 resumo: "Casimiro sugere o turno da noite para o cachorro expulso da creche"
 criador: casimiro
@@ -32,9 +33,9 @@ trechos:
     cartela: "ENTREVISTA *NA CRECHE*"
     narracao: "Parece piada, só que a peneira existe. O American Kennel Club, dos Estados Unidos, orienta a creche a avaliar o comportamento e a personalidade do cachorro antes de aceitar. É a entrevista da escola, com a diferença de que o candidato pode morder a diretora."
     imagens:
-      - {foto: fontes/fotos/sala-aula.jpg, x: 0.5, autor: "Educators .co.uk", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:School_Classroom_With_Equipment_-_Creative_Commons_Attribution_Only.jpg"}
+      - {em: 72}
       - {fonte: 0, em: 110, x: 0.675, vel: 0.7}
-      - {foto: fontes/fotos/escritorio-1.jpg, x: 0.5, autor: "Loominade", licenca: "CC0", url: "https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg"}
+      - {em: 47}
       - {fonte: 1, em: 176, x: 0.5, vel: 0.7}
       - {fonte: 1, em: 206, x: 0.646, vel: 0.7}
   - inicio: 5
@@ -46,7 +47,7 @@ trechos:
       - {fonte: 1, em: 20, x: 0.646, vel: 0.7}
   - inicio: 5
     cartela: "LUGAR *ERRADO*"
-    narracao: "A nossa leitura: ser expulso não quer dizer cachorro ruim, quer dizer lugar errado. Tem bicho que ama bagunça e volta para casa sorrindo, e tem bicho que prefere passear com uma pessoa só. Com gente é igualzinho: nem todo mundo rende na sala cheia. Às vezes, o turno da noite era mesmo a solução. O seu cachorro passaria na entrevista da creche?"
+    narracao: "A nossa leitura: ser expulso não quer dizer cachorro ruim, quer dizer lugar errado. Tem bicho que ama bagunça e volta para casa sorrindo, e tem bicho que prefere passear com uma pessoa só. Com gente é igualzinho: nem todo mundo rende na sala cheia. Trocar de turma não é castigo, é ajuste. E o dono sofre mais com a notícia do que o cachorro, que só queria o brinquedo de volta. Às vezes, o turno da noite era mesmo a solução. O seu cachorro passaria na entrevista da creche?"
     imagens:
       - {fonte: 1, em: 592, x: 0.719, vel: 0.7}
       - {fonte: 0, em: 9, x: 0.5, vel: 0.7}

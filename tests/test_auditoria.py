@@ -20,6 +20,11 @@ def test_pauta_antiga_fica_fora_das_travas_novas(proj, gravar):
     assert not p["nova"] and gates.cta(proj.cfg, p) == [] and gates.fato(p) == []
 
 
+def test_pauta_regravada_passa_pelas_travas_novas(proj, gravar):
+    p = gravar(regravada="2026-12-29", trechos=[*FIM, {"inicio": 10, "narracao": "Para mim ele já sabia de tudo.", "cartela": "ELE JÁ SABIA"}])
+    assert p["nova"] and tem(gates.cta(proj.cfg, p), "precisa ser falado")
+
+
 def test_pedido_final_falado_e_unico(proj, gravar):
     assert gates.cta(proj.cfg, nova(gravar)) == []
     assert tem(gates.cta(proj.cfg, nova(gravar, fim="Para mim ele já sabia de tudo.")), "precisa ser falado")

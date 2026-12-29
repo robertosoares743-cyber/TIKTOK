@@ -1,5 +1,6 @@
 id: 2026-12-28-que-ego-e-esse
 conta: "@cortesecreto.br"
+regravada: "2026-12-29"
 entrada: "Banco de 30 dias, dia 6, vaga 3: frase, Casimiro"
 resumo: "Casimiro acusa Chico Moedas de ego e recebe uma resposta que desarma"
 criador: casimiro
@@ -37,7 +38,7 @@ trechos:
       - {fonte: 1, em: 206, x: 0.646, vel: 0.7}
   - inicio: 5
     cartela: "O TRUQUE *DA RESPOSTA*"
-    narracao: "Repare que nem o Casimiro conseguiu brigar. Isso foi legal da tua parte, ele admitiu. Quem chama você de metido espera que você negue. Quando você concorda e oferece ajuda, a briga acaba, e quem estava bravo termina elogiando."
+    narracao: "Repare que nem o Casimiro conseguiu brigar. Isso foi legal da tua parte, ele admitiu. Quem chama você de metido espera que você negue. Quando você concorda e oferece ajuda, a briga acaba, e quem estava bravo termina elogiando. É difícil continuar irritado com quem acabou de ajudar você."
     imagens:
       - {fonte: 0, em: 9, x: 0.5, vel: 0.7}
       - {fonte: 1, em: 268, x: 0.412, vel: 0.7}

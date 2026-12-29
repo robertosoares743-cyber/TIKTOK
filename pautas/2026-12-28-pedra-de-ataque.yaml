@@ -1,5 +1,6 @@
 id: 2026-12-28-pedra-de-ataque
 conta: "@cortesecreto.br"
+regravada: "2026-12-29"
 entrada: "Banco de 30 dias, dia 11, vaga 6: bastidor, Casimiro"
 resumo: "Casimiro e Chico Moedas discutem se pedra de casa é de proteção ou de ataque, e a gente conta o teste com cristal falso"
 criador: casimiro
@@ -30,7 +31,7 @@ trechos:
   - {inicio: 225.25, fim: 235.1}
   - inicio: 5
     cartela: "PROTEÇÃO *OU ATAQUE?*"
-    narracao: "Para quem perdeu: a pedra protege, e também ataca, se você jogar em alguém. É a única teoria sobre cristal que ninguém consegue desmentir."
+    narracao: "Para quem perdeu: a pedra protege, e também ataca, se você jogar em alguém. É a única teoria sobre cristal que ninguém consegue desmentir. E, convenhamos, é o argumento mais honesto que uma pedra já recebeu."
     imagens:
       - {fonte: 1, em: 268, x: 0.412, vel: 0.7}
       - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
@@ -45,7 +46,7 @@ trechos:
       - {fonte: 1, em: 208, x: 0.646, vel: 0.7}
       - {fonte: 1, em: 252, x: 0.719, vel: 0.7}
   - inicio: 5
-    narracao: "A nossa leitura: a pedra não faz nada sozinha, mas quem acredita sente alguma coisa. Isso diz mais sobre a gente do que sobre ela, e não tem vergonha nenhuma nisso. Deixar uma bonita na estante não faz mal a ninguém. Só não troque o médico por ela. E, na dúvida, guarde longe da janela do vizinho. Você teria uma pedra dessas em casa ou acha tudo bobagem?"
+    narracao: "A nossa leitura: a pedra não faz nada sozinha, mas quem acredita sente alguma coisa. Isso diz mais sobre a gente do que sobre ela, e não tem vergonha nenhuma nisso. Deixar uma bonita na estante não faz mal a ninguém. Fé e enfeite cabem na mesma prateleira. Só não troque o médico por ela. E, na dúvida, guarde longe da janela do vizinho. Você teria uma pedra dessas em casa ou acha tudo bobagem?"
     imagens:
       - {fonte: 0, em: 20, x: 0.646, vel: 0.7}
       - {fonte: 1, em: 575, x: 0.573, vel: 0.7}

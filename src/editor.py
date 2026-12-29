@@ -98,7 +98,7 @@ def narracoes(pauta, ps, arquivos, cfg, fps, pasta):
             else:  # cena em câmera lenta, sem o som
                 vel, alt = float(i.get("vel", .7)), round(1920 * i["zoom"] / 2) * 2
                 entrada = ["-ss", f"{i['em']:.3f}", "-t", f"{q / fps * vel + .3:.3f}", "-i", arquivos[i["fonte"]]]
-                filtro = (f"[0:v]setpts=(PTS-STARTPTS)/{vel},fps={fps},scale=-2:{alt}:flags=lanczos,crop=1080:1920:x='(iw-1080)*{float(i['x'])}':y=(ih-1920)/2,setsar=1,"
+                filtro = (f"[0:v]setpts=(PTS-STARTPTS)/{vel},fps={fps},scale=-2:{alt}:flags=lanczos,crop=1080:1920:x='(iw-1080)*{float(i['x'])}':y='(ih-1920)*{float(i.get('y', .5))}',setsar=1,"
                           f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={q},setpts=PTS-STARTPTS[f]")
             partes.append(f"real{p['trecho']}_{k}.mp4")
             ff.ffmpeg([*entrada, "-filter_complex", filtro + sombra, "-map", "[v]", "-frames:v", q, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-r", fps, partes[-1]], cwd=pasta)
