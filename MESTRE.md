@@ -26,7 +26,7 @@ Mantido pelo Claude Code a cada mudança de status. As entradas continuam inteir
 | 2026-12-27 — Envio automático pausado (ordem do Matheus) | em vigor até segunda ordem dele |
 | 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica | feito na `@cortesecreto.br` em 28/12/2026 (commit "Regra de capa aplicada e dez vídeos de GTA VI na @cortesecreto.br"); falta a `@eduu343`, que é de outra sessão |
 | 2026-12-28 — Radar TikTok: série numerada, álbum mês a mês e debate com dados | tema 3 feito em 28/12/2026 (commit "Vinte vídeos do banco e o debate Coringa ou Paulinho"); temas 1 e 2 pendentes, com prazo em 31/12/2026 |
-| 2026-12-28 — Legenda e áudio em inglês (internacionalização) | feito no pipeline em 28/12/2026; publicação bloqueada por decisão do Matheus (qual conta e qual tema) |
+| 2026-12-28 — Legenda e áudio em inglês (internacionalização) | feito no pipeline em 28/12/2026; publicação da peça em inglês bloqueada por decisão do Matheus (qual conta e qual tema). Desde 29/12/2026, por ordem dele, todo vídeo em português leva legenda pequena em inglês (`gates.legenda_en`) |
 | 2026-12-28 — Correções da auditoria completa (verificar item a item) | feito em 28/12/2026: 13 itens provados, 1 bloqueado (14) e 2 com parte que depende de decisão (9 e 15), todos nomeados abaixo |
 | 2026-12-29 — Sem regra de nicho: leque amplo de temas | feito em 29/12/2026: manuais corrigidos e fila ampla de 12 pautas proposta; a fila espera a aprovação do Matheus |
 | 2026-12-29 — Recriar descrições, bio e logo sem nicho fechado | bloqueado em parte (29/12/2026): manuais feitos; bio e foto do perfil esperam o ok do Matheus |
@@ -725,6 +725,7 @@ para estes 21; fora deles, a pausa continua.
 - **Não ouvi os vídeos:** a conferência da voz é a do pipeline (cada frase transcrita de volta e comparada) e a minha é dos quadros, de segundo em segundo. Falta a escuta do Matheus.
 - **Nada foi enviado ao TikTok:** os 7 rascunhos que estão lá são as versões antigas, na voz Supertonic. Trocar cada um pelo arquivo novo é envio, e a pausa continua valendo: espera a ordem do Matheus. Arquivos em `saida/aprovados`.
 - **Troca feita em 29/12/2026 (ordem do Matheus: "Pode trocar"):** os 7 arquivos regravados subiram como rascunho na `@cortesecreto.br` (conta conferida na tela antes do primeiro envio), cada um com a descrição da ficha, a capa própria e o rótulo "Conteúdo gerado por IA" ligado; depois os 7 rascunhos antigos, de 28/12, foram apagados um a um, com a data conferida em cada linha. A conta ficou com 77 publicações e 7 rascunhos, todos de 29/12 (durações 1:01 a 1:05). Enviei a cópia de até 10 MB de `saida/envio/`, como nos envios anteriores; os originais seguem em `saida/aprovados`. Nada foi publicado e nenhuma verificação do TikTok foi pedida: publicar continua esperando a ordem dele, com as duas verificações. O "Que ego é esse" antigo (vídeo 7724425916205534465) continua no ar até o novo passar nas verificações e ser publicado.
+- **Publicação e legenda em inglês, 29/12/2026 (ordens do Matheus: "Pode publicar", "Inclua uma legenda pequena que nao incomode o brasileiro, quero em todos os videos" e "Faça tudo o que precisa sem pedir permissão"):** métricas lidas antes (`registro/metricas_2026-12-29.csv`, 77 vídeos). "Que ego é esse" regravado foi publicado às 10:21, ainda sem a legenda em inglês, e o antigo com defeito de câmera (7724425916205534465, 6 visualizações) foi apagado; o TikTok guarda o apagado por 30 dias. A legenda pequena em inglês virou regra do pipeline: campo `en` em cada trecho, `gates.legenda_en`, `legenda_en_desde: 2026-12-29` no `config.yaml`, estilo de 42 px logo abaixo da legenda em português, teste novo (62 testes passando). Os seis rascunhos restantes foram regravados com ela, os quadros conferidos de 9 em 9 s, e cinco foram publicados depois de passar nas duas verificações do TikTok, com o rótulo de IA ligado: pedra-de-ataque (10:56), expulso-da-creche (10:58), azul-petroleo (11:01), bangalo-brasileiros (11:04) e kojima-chato-de-proposito (11:06). Com isso o dia chegou ao teto de 6. "Chorou sem entender" ficou em rascunho, já com a legenda em inglês, para o dia seguinte; os seis rascunhos antigos foram apagados um a um. Conta: 81 publicações e 1 rascunho. Links no `BANCO_30_DIAS.md`. Não ouvi os vídeos; a conferência da voz é a do pipeline. Ressalva do `INTERNACIONAL.md`: legenda em inglês sobre áudio em português ajuda, mas não abre sozinha o público de fora; medir por país antes de concluir.
 
 
 ### 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica
@@ -1166,8 +1167,9 @@ como de nicho fechado no TikTok (conta principal e @eduu343):
   temas abaixo não estão nela nem nos radares de 26 a 28/12.
 - **Prioridade:** alta para o tema 1 (assunto quente e com desinformação
   circulando; janela de dias), média para os temas 2 e 3. Isto é registro
-  de pauta, não ordem de postar: a pausa de envio automático e a fila
-  ampla aguardando aprovação do Matheus continuam valendo.
+  de pauta, não ordem de postar fora da cadência/teto do dia e das
+  aprovações vigentes; a fila ampla de 29/12 segue aguardando o
+  Matheus.
 - **Status:** pendente
 
 **Padrões observados (exemplos):**
@@ -1273,9 +1275,8 @@ capa com o assunto real conforme `THUMBNAIL.md`):**
 
 **Critérios de aceite:**
 
-- [ ] Nada postado por esta entrada enquanto a pausa de envio valer e a
-      fila ampla de 29/12 aguardar aprovação do Matheus; produção só com
-      liberação dele
+- [ ] Nada postado por esta entrada fora da cadência/teto do dia e das
+      aprovações vigentes; produção só com liberação do Matheus
 - [ ] Cada tema produzido só em 61-120s com condução nossa, trecho como
       evidência, crédito, capa com assunto real e gate de monetização
       aprovado
