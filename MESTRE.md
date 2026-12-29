@@ -724,6 +724,7 @@ para estes 21; fora deles, a pausa continua.
 - **Erro meu, corrigido antes de aprovar:** duas cenas que pus em "Expulso da creche" mostravam outra pessoa na tela do Casimiro (vídeo de terceiro). Troquei e regravei.
 - **Não ouvi os vídeos:** a conferência da voz é a do pipeline (cada frase transcrita de volta e comparada) e a minha é dos quadros, de segundo em segundo. Falta a escuta do Matheus.
 - **Nada foi enviado ao TikTok:** os 7 rascunhos que estão lá são as versões antigas, na voz Supertonic. Trocar cada um pelo arquivo novo é envio, e a pausa continua valendo: espera a ordem do Matheus. Arquivos em `saida/aprovados`.
+- **Troca feita em 29/12/2026 (ordem do Matheus: "Pode trocar"):** os 7 arquivos regravados subiram como rascunho na `@cortesecreto.br` (conta conferida na tela antes do primeiro envio), cada um com a descrição da ficha, a capa própria e o rótulo "Conteúdo gerado por IA" ligado; depois os 7 rascunhos antigos, de 28/12, foram apagados um a um, com a data conferida em cada linha. A conta ficou com 77 publicações e 7 rascunhos, todos de 29/12 (durações 1:01 a 1:05). Enviei a cópia de até 10 MB de `saida/envio/`, como nos envios anteriores; os originais seguem em `saida/aprovados`. Nada foi publicado e nenhuma verificação do TikTok foi pedida: publicar continua esperando a ordem dele, com as duas verificações. O "Que ego é esse" antigo (vídeo 7724425916205534465) continua no ar até o novo passar nas verificações e ser publicado.
 
 
 ### 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica
