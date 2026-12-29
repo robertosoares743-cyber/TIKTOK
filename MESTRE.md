@@ -1311,6 +1311,10 @@ de cada vez.
 2. Registrar a leitura de métricas de cada lote antes do lote seguinte.
 3. Item que depender de decisão do Matheus: `bloqueado` nomeando a decisão.
 
+**Retorno do Claude Code (29/12/2026):** auditoria pelo olhar do espectador em
+`AUDITORIA_ESPECTADOR.md`, com 12 problemas e a correção proposta. Nada foi aplicado: a mudança do
+molde e das travas espera o ok do Matheus.
+
 **Critérios de aceite:**
 - [ ] Plano aplicado com prova por item
 - [ ] Leitura de métricas registrada por lote
@@ -1336,7 +1340,9 @@ não por chute. Cota prioriza tema global monetizável com retenção provada;
 3. Medir tempo de exibição e retenção por idioma e relatar aqui.
 
 **Critérios de aceite:**
-- [ ] Sinal de idioma registrado com dado
+- [x] Sinal de idioma registrado com dado: em 29/12/2026, `@cortesecreto.br` tem 98,8% dos
+      espectadores no Brasil e menos de 1% em cada outro país (EUA, Colômbia, Nicarágua, Portugal).
+      Sem demanda estrangeira e sem vídeo com retenção provada, a dublagem espera
 - [ ] Dublagem aplicada nos vídeos prioritários, com prova
 - [ ] Métrica por idioma registrada aqui
 - [ ] Status desta entrada atualizado aqui, com commit
