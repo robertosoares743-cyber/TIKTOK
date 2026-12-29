@@ -56,3 +56,29 @@ idiomas vale mais que espalhar em dez.
   gastar tradução nele.
 - Medir retenção da versão em inglês separada da versão em português antes de
   escalar a frente internacional.
+
+## Escada de internacionalização (atualização 2026-12-29, aprovada pelo Matheus)
+
+Legenda em inglês sozinha não é a melhor opção: é o primeiro degrau, para
+testar demanda. A escada completa, nesta ordem:
+
+1. **Legenda revisada + título/descrição traduzidos** — custo quase zero,
+   mede quais idiomas respondem. Manter a legenda mesmo depois de dublar.
+2. **Áudio dublado** — é o que converte: o espectador ouve na língua dele.
+   YouTube: faixa de áudio no mesmo vídeo (longo e Shorts), views
+   consolidadas. TikTok: versão própria dublada, peça diferente, nunca o
+   mesmo vídeo repostado. Voz fixa por idioma, licenciada, registrada.
+3. **Canal/conta separada por idioma** — só com mercado provado nas métricas
+   e capacidade de publicar e responder comentários naquele idioma. Frente
+   nova é decisão do Matheus (ver `MELHORIA_SISTEMA.md`).
+
+**Idioma por dado, não por chute:** espanhol e inglês são os candidatos —
+inglês é o maior mercado, espanhol tem tradução próxima do português e menos
+concorrência. A ordem sai do Analytics: países que já assistem sem dublagem,
+idioma de legenda que o público liga e comentários em outro idioma. Um ou
+dois idiomas com profundidade, nunca cinco espalhados.
+
+**Prioridade de qualquer cota** (legenda, dublagem, subida): tema global
+monetizável com retenção provada primeiro; vídeo `sem_receita` por último.
+Localizar, não só traduzir: título nativo, texto na tela no idioma, número/
+moeda/unidade adaptados, gancho refeito para aquele público.
