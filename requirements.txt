@@ -2,5 +2,6 @@ faster-whisper>=1.1
 numpy>=2.0
 pytest>=8.0
 pyyaml>=6.0
-supertonic>=1.3.1,<2
+piper-tts>=1.9,<2          # voz padrão (VOZES_IA.md); o modelo fica em vozes/
+supertonic>=1.3.1,<2       # voz dos vídeos até 28/12/2026; só para remontar pauta antiga
 yt-dlp==2026.12.12

@@ -117,7 +117,7 @@ def conducao(cfg, p):
             erros.append("falta o trecho original que prova o que contamos")
     if not p["tese"].strip():
         erros.append("falta a tese: a nossa leitura do momento em uma frase")
-    if not p["pergunta"].strip().endswith("?"):
+    if not p["cta"] and not p["pergunta"].strip().endswith("?"):
         erros.append("falta a pergunta que fecha o vídeo")
     return erros
 
@@ -223,6 +223,12 @@ def repetido(cfg, p, anteriores):
     erros, meu = [], _janelas(" ".join(t["narracao"] or t["comentario"] for t in p["trechos"]))
     if anteriores and anteriores[0].get("assinatura") == assinatura(p):
         erros.append(f"mesma estrutura do último vídeo aprovado ({anteriores[0]['id']}): varie a ordem ou as cartelas")
+    if p.get("nova"):  # auditoria de 28/12/2026: o molde também não volta na mesma conta dentro da janela, nem o começo do gancho
+        meus = [f for f in anteriores if f.get("conta", p["conta"]) == p["conta"]][:cfg["monetizacao"]["molde_janela"]]
+        if sum(f.get("assinatura") == assinatura(p) for f in meus) >= cfg["monetizacao"]["molde_max"]:
+            erros.append(f"molde repetido: esta estrutura já saiu {cfg['monetizacao']['molde_max']} vezes nos últimos {len(meus)} vídeos da conta")
+        g2 = lambda t: " ".join(re.findall(r"\w+", str(t).lower())[:2])
+        erros += [f"gancho começa igual ao de {f['id']}" for f in meus if g2(p["gancho"]) and g2(f.get("gancho")) == g2(p["gancho"])]
     abre = " ".join(re.findall(r"\w+", (p["trechos"][0]["narracao"] or p["trechos"][0]["comentario"]).lower())[:4])
     for f in anteriores:
         dele = " ".join(f.get("roteiro") or [])
@@ -332,4 +338,151 @@ def tecnico(cfg, medida, fps, som, esperado, texto, creditos, marcacoes, com_som
         if som["input_tp"] > a["pico_max_db"] + .1:
             erros.append(f"pico de som em {som['input_tp']:.1f} dB, acima de {a['pico_max_db']}")
     erros += [f"descrição sem {c}" for c in (*creditos, *marcacoes) if c.lower() not in texto.lower()]
+    return erros
+
+
+PEDIDOS = {"seguir": r"\b(segue|siga|seguir|follow)\b", "comentar": r"\b(coment\w+|responde aí|me conta|me diz|comment)\b",
+           "compartilhar": r"\b(compartilh\w+|manda (?:esse|este|pra|para)|envia (?:esse|este|pra|para)|marca (?:aquele|aquela|quem|um|uma)|share)\b"}
+VAZIO = r"mais conte[uú]do|mais v[ií]deos|n[ãa]o esque[çc]a|deixa (?:o|seu) like|curt[ae]\b.*coment|ativa o sininho|more content"
+
+
+def _frases(t):
+    return [f.strip() for f in re.split(r"(?<=[.!?…])\s+", re.sub(r"\s+", " ", str(t)).strip()) if f.strip()]
+
+
+def tipo_cta(p):
+    """O pedido do vídeo: seguir, comentar ou compartilhar. Sem cta, a pergunta final é o pedido de comentário."""
+    if not p["cta"]:
+        return "comentar"
+    return next((n for n, rx in PEDIDOS.items() if re.search(rx, p["cta"], re.I)), "")
+
+
+def cta(cfg, p):
+    """Um pedido só, com motivo, depois de entregar valor, falado e na tela (CTA_INSCRICAO.md, 28/12/2026)."""
+    if not p.get("nova") or p["conducao"] == "texto":
+        return []
+    erros, m, fecho = [], cfg["cta"], p["fecho"].strip()
+    ditas = [(n, f) for n, t in enumerate(p["trechos"]) if t["narracao"] for f in _frases(t["narracao"])]
+    onde = [n for n, f in ditas if f == fecho]
+    if not onde:
+        erros.append("o pedido final precisa ser falado: ponha o texto de cta (ou a pergunta) como frase da narração, igual ao que vai na tela")
+    elif onde[0] == ditas[0][0]:
+        erros.append("o pedido nunca vem na abertura: primeiro a entrega, depois o pedido")
+    elif ditas[-1][1] != fecho and len(fecho.split()) > m["meio_palavras"]:
+        erros.append(f"pedido no meio do vídeo só em frase curta, de até {m['meio_palavras']} palavras, colada numa entrega")
+    if re.search(r"inscrev", " ".join(f for _, f in ditas) + " " + fecho, re.I):
+        erros.append("no TikTok o pedido é 'segue', nunca 'se inscreve'")
+    if p["cta"]:
+        tipos = [n for n, rx in PEDIDOS.items() if re.search(rx, p["cta"], re.I)]
+        if len(tipos) != 1:
+            erros.append("o cta pede uma coisa só: seguir, comentar ou compartilhar")
+        elif tipos[0] != "comentar" and p["pergunta"].strip():
+            erros.append("um pedido por vídeo: com cta de seguir ou compartilhar, a pauta fica sem pergunta")
+        if not m["palavras"][0] <= len(p["cta"].split()) <= m["palavras"][1]:
+            erros.append(f"o cta tem de {m['palavras'][0]} a {m['palavras'][1]} palavras: o pedido e o motivo concreto")
+        if re.search(VAZIO, p["cta"], re.I):
+            erros.append("cta genérico: diga o que a pessoa ganha (o próximo vídeo, a parte 2), não 'mais conteúdo'")
+    outros = [f for _, f in ditas if f != fecho and any(re.search(rx, f, re.I) for n, rx in PEDIDOS.items() if n != "comentar") or re.search(VAZIO, f, re.I) and f != fecho]
+    if outros:
+        erros.append(f"mais de um pedido no vídeo: tire '{outros[0][:50]}'")
+    return erros
+
+
+NUMERO = r"\d{2,}|\d+[.,]\d+|\d\s?%|R\$|US\$|\b(?:mil|milh[ãõ]\w+|bilh[ãõ]\w+)\b"
+
+
+def fato(p):
+    """Número dito ou escrito na tela precisa de fonte (auditoria de 28/12/2026)."""
+    if not p.get("nova") or _host(p["fato_fonte"]):
+        return []
+    achado = next(((onde, m[0]) for onde, t in textos(p) if (m := re.search(NUMERO, t, re.I))), None)
+    return [f"{achado[0]}: '{achado[1]}' é dado e pede o link em fato_fonte; sem fonte, não entra na tela nem na fala"] if achado else []
+
+
+PORTUGUES = r"[ãõç]|\b(você|não|também|está|são|isso|aqui|porque|muito|quem|jogo)\b"
+
+
+def idioma(cfg, p):
+    """pt-BR é o padrão. Outro idioma é peça própria, só em tema que viaja, com tudo traduzido (INTERNACIONAL.md)."""
+    if p["idioma"] == "pt-BR":
+        return []
+    erros = []
+    if p["idioma"] not in (cfg["voz"].get("idiomas") or {}):
+        return [f"idioma '{p['idioma']}' sem voz licenciada em config.yaml (voz.idiomas)"]
+    if len(p["viaja"].split()) < 4:
+        erros.append("pauta em outro idioma pede o campo viaja: por que o tema interessa fora do Brasil")
+    if not p["adaptada_de"]:
+        erros.append("pauta em outro idioma pede adaptada_de: a pauta em português que deu origem, ou 'inédita'")
+    erros += [f"{onde}: texto em português numa pauta em {p['idioma']}" for onde, t in [*textos(p), ("hashtags", " ".join(map(str, p["hashtags"]))), ("cta", p["cta"])] if re.search(PORTUGUES, t, re.I)]
+    if not p["sem_fala"] and not p["legenda"] and any(not t["narracao"] and not t["comentario"] for t in p["trechos"]):
+        erros.append("fala original em português pede legenda traduzida e revisada: aponte o arquivo em legenda, ou marque sem_fala")
+    return erros
+
+
+def outra_conta(cfg, p, outras):
+    """A mesma peça nunca sai em duas contas: confere título, capa, assunto e roteiro com o que é da outra (auditoria de 28/12/2026).
+
+    outras: [{id, conta, gancho, capa, roteiro}] de pautas e fichas das outras contas."""
+    limpo = lambda t: " ".join(re.findall(r"\w+", str(t or "").lower()))
+    meu, erros = _janelas(" ".join(t["narracao"] or t["comentario"] for t in p["trechos"])), []
+    for o in outras:
+        if o["conta"] == p["conta"] or o["id"] == p["id"]:
+            continue
+        if o["id"][11:] == p["id"][11:]:
+            erros.append(f"mesmo assunto de {o['id']}, que é da {o['conta']}")
+        if limpo(o.get("gancho")) and limpo(o.get("gancho")) == limpo(p["gancho"].replace("*", "")):
+            erros.append(f"gancho igual ao de {o['id']}, da {o['conta']}")
+        if limpo(o.get("capa")) and limpo(o.get("capa")) == limpo(p["capa"]["texto"]):
+            erros.append(f"capa igual à de {o['id']}, da {o['conta']}")
+        if meu and len(meu & _janelas(" ".join(o.get("roteiro") or []))) / len(meu) > cfg["monetizacao"]["parecido_contas"]:
+            erros.append(f"roteiro parecido com o de {o['id']}, da {o['conta']}: cada conta leva peça própria")
+    return erros
+
+
+def tela(p, ps):
+    """Quanto do vídeo mostra o original, cena do original sob a nossa voz e foto. Conta foto e vídeo em separado."""
+    t = {"original_s": 0.0, "cena_s": 0.0, "foto_s": 0.0}
+    for x in ps:
+        d, imgs = x["t1"] - x["t0"], p["trechos"][x["trecho"]]["imagens"]
+        if not x["voz"] or not imgs:
+            t["original_s"] += d
+            continue
+        fotos = sum(bool(i.get("foto")) and i.get("licenca") != OFICIAL for i in imgs) / len(imgs)
+        t["foto_s"] += d * fotos
+        t["cena_s"] += d * (1 - fotos)
+    return {k: round(v, 2) for k, v in t.items()}
+
+
+def realidade(cfg, p, ps):
+    """Narração sobre foto não é o momento real: a foto é apoio, nunca a maior parte, e o vídeo abre no real (REALIDADE_VISUAL.md)."""
+    if not p.get("nova"):
+        return []
+    t, total, erros = tela(p, ps), ps[-1]["t1"], []
+    if t["foto_s"] > total * cfg["monetizacao"]["foto_max"] + .05:
+        erros.append(f"foto em {t['foto_s'] / total:.0%} do vídeo; o máximo é {cfg['monetizacao']['foto_max']:.0%}: troque por cena do episódio ou da live")
+    um = next((t["imagens"][0] for t in p["trechos"] if t["imagens"]), None)
+    if um and um.get("foto") and um.get("licenca") != OFICIAL and p["trechos"][0]["narracao"]:
+        erros.append("o vídeo abre com foto: os 2 primeiros segundos mostram o momento real, a cena do original")
+    return erros
+
+
+def _palavras(t, lingua):
+    import unicodedata
+    from .core.fala import por_extenso
+    t = por_extenso(str(t)) if lingua.startswith("pt") else str(t)
+    return re.findall(r"[a-z0-9]+", unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode())
+
+
+def pronuncia(ditas, minimo, lingua="pt"):
+    """ditas: [(texto da pauta, o que se ouviu na gravação)]. Frase engolida ou trocada pela voz reprova antes de montar (auditoria de 28/12/2026).
+
+    Conta quantas palavras do texto foram ouvidas, aceitando a pequena diferença de quem transcreve ("repare"/"reparem").
+    Pega o erro grosso; a nuance de pronúncia continua na escuta do vídeo pronto."""
+    from difflib import SequenceMatcher
+    erros = []
+    for texto, ouvido in ditas:
+        a, b = _palavras(texto, lingua), _palavras(ouvido, lingua)
+        igual = lambda x: any(x == y or SequenceMatcher(None, x, y).ratio() >= .75 for y in b)
+        if len(a) >= 4 and sum(map(igual, a)) / len(a) < minimo:
+            erros.append(f"a voz não disse o que está escrito: \"{texto[:70]}\" soou como \"{str(ouvido)[:70]}\"; reescreva a frase ou, depois de ouvir, marque voz_conferida: true")
     return erros

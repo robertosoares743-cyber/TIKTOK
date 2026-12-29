@@ -1,6 +1,11 @@
-## FILA PRIORITÁRIA GTA VI — executar antes de tudo (2026-12-27)
+## Situação em 28/12/2026 (leia antes da grade)
 
-Os próximos 10 dias são só GTA VI: 60 vídeos de GTA VI (6/dia por 10 dias, 61-120s com condução própria). Roteiros e peças em `GTA_VI_10_CONTEUDOS.md`. A lista abaixo continua depois, sem apagar nem reordenar o restante.
+- **A fila prioritária de GTA VI terminou** (60 de 60, registro em `GTA_VI_10_CONTEUDOS.md`). A regra "executar antes de tudo" não vale mais: a pauta volta a ser este banco e os radares do `MESTRE.md`.
+- **Envio pausado** por ordem do Matheus de 27/12/2026. Vídeo novo só com ordem dele.
+- **Métrica antes de lote novo:** `python main.py registro` e leitura do `METRICAS.md` antes de produzir. A leitura de 28/12/2026 mostra 47 de 77 vídeos sem visualização e nenhum seguidor ganho por vídeo.
+- **Teto de 6 por dia**, cada um com as duas verificações do TikTok ("Nenhum problema encontrado"). Sem a verificação de conteúdo o vídeo espera, salvo ordem expressa do Matheus, que fica registrada em `registro/verificacoes.csv`.
+- **Tema principal:** podcast, streamer e cultura de live. GTA VI é alcance, sem receita, e hoje é 47 dos 77 vídeos da conta; não entra GTA VI novo enquanto o tema principal não for a maior parte. "Segredo", "guia" e "curiosidade" de jogo ficam fora da pauta.
+- **Direitos por âncora:** `DIREITOS.md`. Free Fire (Pobretion) segue sem autorização; a vaga dele na grade passa para âncora liberada até o Matheus decidir.
 
 ---
 

@@ -111,9 +111,11 @@ comentário nossos, trecho de terceiro só como evidência, gate aprovado) e o
 matriz de áudio, montagem, pipeline e checklist), corrigido pela prevalência
 do `MONETIZACAO.md`. Instrução anterior em conflito com isso está revogada.
 
-## Idioma: tudo em português do Brasil
+## Idioma: português do Brasil é o padrão
 
-O público é brasileiro (ordem do Matheus em 26/12/2026). Narração, legenda, gancho, cartela, capa, descrição, hashtags, bio e respostas saem **sempre em português do Brasil**. Só ficam em outra língua os nomes próprios, como título de jogo, estúdio e evento. Havendo palavra em português, use a em português: análise em vez de "review", jogos em vez de "games". Fala original em outra língua só entra com legenda em português.
+O público é brasileiro (ordem do Matheus em 26/12/2026). Narração, legenda, gancho, cartela, capa, descrição, hashtags, bio e respostas saem **em português do Brasil**. Só ficam em outra língua os nomes próprios, como título de jogo, estúdio e evento. Havendo palavra em português, use a em português: análise em vez de "review", jogos em vez de "games". Fala original em outra língua só entra com legenda em português.
+
+**Precedência (auditoria de 28/12/2026):** português do Brasil vale para toda peça, salvo a versão em outro idioma feita pelo `INTERNACIONAL.md`. Essa versão é uma peça separada (`idioma: en` na pauta), só em tema que viaja, com voz licenciada, todos os textos traduzidos e legenda revisada; a trava é `gates.idioma`. Corte de streamer brasileiro não ganha versão em inglês. Em qual conta a peça em inglês é publicada é decisão do Matheus e ainda está em aberto.
 
 ## Imagem real em todo vídeo
 
@@ -125,7 +127,15 @@ Todo vídeo, de qualquer formato, mostra **imagem real do começo ao fim** (orde
 
 ## Banco de 30 dias e cadência padrão
 
-Cadência padrão deste projeto: **6 postagens/dia (180 vídeos)**. O banco de pautas dos próximos 30 dias está em `BANCO_30_DIAS.md`, com regras de fura-fila por tema quente e de tema compartilhado com o outro projeto (mesmo assunto, peça diferente, nunca o mesmo material). Siga o banco, marque itens feitos e registre métricas conforme o arquivo.
+Cadência padrão deste projeto: **até 6 postagens/dia (180 vídeos)**. O banco de pautas dos próximos 30 dias está em `BANCO_30_DIAS.md`, com regras de fura-fila por tema quente e de tema compartilhado com o outro projeto (mesmo assunto, peça diferente, nunca o mesmo material). Siga o banco, marque itens feitos e registre métricas conforme o arquivo.
+
+Regras da auditoria de 28/12/2026:
+
+- **Métrica antes de lote novo:** ler as métricas no TikTok Studio, salvar em `registro/metricas_AAAA-MM-DD.csv`, rodar `python main.py registro` e ler o `METRICAS.md` antes de produzir ou publicar lote.
+- **6 por dia é teto**, e cada vídeo passa nas duas verificações do TikTok. Sem a verificação de conteúdo, o vídeo espera o dia seguinte; publicar sem ela só com ordem expressa do Matheus, anotada em `registro/verificacoes.csv`.
+- **Tema principal:** podcast, streamer e cultura de live. GTA VI é alcance e não cresce enquanto for a maior parte da conta. "Segredo", "guia" e "curiosidade" de jogo ficam fora.
+- **Peça distinta por conta:** nenhum roteiro, título ou capa se repete entre `@cortesecreto.br` e `@eduu343` (`gates.outra_conta`).
+- **Um registro por vídeo:** `registro/videos.csv` (conta, duração, formato, voz, pedido final, verificação, métricas e link). Direitos por âncora: `DIREITOS.md`.
 
 ## Realidade visual: mostrar o real (obrigatório)
 
@@ -134,17 +144,17 @@ do podcast e do jogo na tela nos primeiros 2 segundos, com nossa condução
 sobre a evidência. Nunca ilustração genérica, foto parada com manchete,
 simulação ou corte cru. Em conflito, o `MONETIZACAO.md` prevalece.
 
-## Fila prioritária GTA VI
+## Fila prioritária GTA VI (concluída em 28/12/2026)
 
-Antes do banco de 30 dias, execute a fila de 10 conteúdos só de GTA VI em `GTA_VI_10_CONTEUDOS.md` (60 vídeos de GTA VI (6/dia por 10 dias, 61-120s com condução própria)), dentro do `MONETIZACAO.md` e do `REALIDADE_VISUAL.md`.
+A fila de 60 vídeos de GTA VI do `GTA_VI_10_CONTEUDOS.md` terminou: 60 de 60 publicados. Ela não vem mais na frente de nada; a pauta volta ao `BANCO_30_DIAS.md` e aos radares do `MESTRE.md`.
 
 ## GTA VI é só alcance, fora da monetização (decisão do Matheus, 2026-12-27)
 
 Mesma regra já registrada no YouTube: conteúdo de GTA VI neste projeto é pauta
 de **alcance**, não de receita. A Rockstar/Take-Two só tolera uso não comercial
 do material, então vídeo de GTA VI **não entra no Creator Rewards** nem é
-contado como peça monetizável do banco. A fila de 60 vídeos de GTA VI continua
-valendo como alcance e crescimento de conta; a monetização é carregada pelo
+contado como peça monetizável do banco. A fila de 60 vídeos de GTA VI (concluída em 28/12/2026) valeu
+como alcance e crescimento de conta; a monetização é carregada pelo
 resto do banco (podcast, streamers e jogos com liberação comercial).
 Marcar cada vídeo de GTA VI como `sem_receita` no registro e nunca misturar
 material de GTA em peça que se pretende monetizar.
@@ -158,14 +168,20 @@ está proibida; nenhum vídeo publica sem passar no teste de miniatura.
 
 ## Voz de narração (obrigatório)
 
-Leia e siga o `VOZES_IA.md`: produção com Kokoro-82M (Apache-2.0, vozes
-pt-BR pm_alex/pm_santa/pf_dora) ou Azure Speech gratuito oficial; edge-tts só
-rascunho, nunca em vídeo monetizado; uma voz fixa por canal; registrar motor,
-voz e licença no pacote do vídeo.
+**Uma voz só: Piper `pt_BR-faber-medium`**, decidida pelo Matheus em 2026-12-28
+para os dois projetos. Toda narração nova usa esta voz; troca só com decisão
+nova dele registrada no `MESTRE.md`.
 
-Voz padrão de narração decidida pelo Matheus em 2026-12-28: **Piper
-`pt_BR-faber-medium`** nos dois projetos. Toda narração nova usa esta voz;
-troca só com decisão nova dele registrada no `MESTRE.md`.
+- Está em `config.yaml` (`voz.motor: piper`). O modelo fica em `vozes/`, fora
+  do Git: `python -m piper_tts.download_voices pt_BR-faber-medium --data-dir vozes`.
+- Licença registrada em `VOZES_IA.md` e em `vozes/MODEL_CARD_faber.txt`: dados
+  da voz em CC0. A ficha de cada vídeo grava motor, voz e licença.
+- O `VOZES_IA.md` guarda a análise das outras vozes (Kokoro, Azure) só como
+  histórico: nenhuma delas é usada. edge-tts nunca entra em vídeo.
+- Os vídeos publicados até 28/12/2026 saíram com a voz anterior (Supertonic
+  F2); ela fica no código só para remontar pauta antiga.
+- O pipeline ouve cada narração de volta e reprova a frase engolida ou trocada
+  (`gates.pronuncia`).
 
 ## Internacionalização (obrigatório)
 
@@ -175,6 +191,10 @@ voz com licença comercial e medição por idioma. Sem promessa de multiplicador
 o dado do YouTube é +25% do tempo de exibição fora do idioma principal, em média.
 
 ## CTA de inscrição/seguidor (obrigatório)
+
+Na pauta, o pedido é `pergunta` (comentar) ou `cta` (seguir ou compartilhar),
+dito como última frase da narração e mostrado na tela; a trava é `gates.cta`
+e a ficha grava o tipo e o segundo em que ele é falado.
 
 Leia e siga o `CTA_INSCRICAO.md`: um pedido só por vídeo, com motivo concreto
 ligado ao próximo conteúdo, depois de entregar valor, falado e na tela; nunca

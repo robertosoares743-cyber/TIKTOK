@@ -1,4 +1,4 @@
-"""Corte Secreto: python main.py nova | momentos | transcrever | conferir | produzir | aprovar | status"""
+"""Corte Secreto: python main.py nova | momentos | transcrever | conferir | produzir | aprovar | status | registro"""
 import argparse
 import sys
 from pathlib import Path
@@ -17,6 +17,7 @@ def main(argv=None):
         if nome == "aprovar":
             p.add_argument("--por", default="", help="nome de quem viu o vídeo e confirma os itens")
     sub.add_parser("status", help="situação de cada criador e pauta")
+    sub.add_parser("registro", help="atualiza registro/videos.csv e METRICAS.md: um registro por vídeo publicado")
     a = ap.parse_args(argv)
 
     from src import momentos, pipeline
@@ -58,6 +59,10 @@ def main(argv=None):
                 print(f"\nSe tudo confere: python main.py aprovar {a.id} --por SEU_NOME")
                 return 1
             print(f"Aprovado: saida/aprovados/{pipeline.aprovar(proj, a.id, a.por)[0].name}")
+        elif a.cmd == "registro":
+            from src import registro
+            linhas = registro.montar(proj.raiz)
+            print(f"{len(linhas)} vídeos em registro/videos.csv; resumo em METRICAS.md")
         else:
             for n, c in proj.criadores.items():
                 camp = c.get("campeonato")

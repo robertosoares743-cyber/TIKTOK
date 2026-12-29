@@ -3,6 +3,8 @@
 2026-12-28. Critério: grátis de verdade, pt-BR bom, baixar e usar na automação
 sem mensalidade — e licença que não ameace a monetização.
 
+> **O que vale hoje:** a voz dos dois projetos é a Piper `pt_BR-faber-medium`, por decisão do Matheus em 2026-12-28 (seção final). O ranking abaixo é a análise que veio antes da decisão e fica como histórico: a recomendação de Kokoro não está em uso.
+
 ## Ranking
 
 1. **Kokoro-82M (recomendado para produção)** — Apache-2.0 (código e pesos),
@@ -46,3 +48,12 @@ decidida pelo Matheus após ouvir a amostra gerada pelo Mestre. Toda narração
 nova usa esta voz, com variação de ritmo e pausa por roteiro. Troca de voz só
 com decisão nova do Matheus registrada no `MESTRE.md`. Antes do primeiro uso
 comercial em escala, registrar no pacote a licença do dataset da voz faber.
+
+### Registro da licença e da implantação (Claude Code, 2026-12-28)
+
+- **Voz:** `pt_BR-faber-medium`, baixada do repositório oficial `rhasspy/piper-voices` (63 MB). O cartão do modelo, guardado em `vozes/MODEL_CARD_faber.txt`, aponta os dados em https://github.com/OHF-Voice/voice-datasets com **licença CC0**: uso comercial e edição liberados, sem exigência de crédito.
+- **Programa:** `piper-tts` 1.9.3, GPL-3.0. A GPL vale para o programa, não para o áudio que ele gera; o programa não é redistribuído por nós.
+- **Onde está ligado:** `config.yaml` (`voz.motor: piper`), `src/voz.py`. Cada vídeo grava na ficha `voz: {motor, voz, licenca}`.
+- **Inglês (INTERNACIONAL.md):** `en_US-joe-medium`, mesma origem, dados em CC0 (`vozes/MODEL_CARD_joe.txt`). A `en_US-ryan` foi descartada por ser CC BY-NC-SA (uso não comercial).
+- **Antes disso:** os 77 vídeos publicados até 28/12/2026 usaram Supertonic F2 (pacote MIT). Não houve edge-tts em nenhum vídeo nem no código.
+- **Rótulo de IA:** continua ligado em toda publicação com narração sintética.

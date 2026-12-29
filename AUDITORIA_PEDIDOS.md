@@ -39,6 +39,10 @@ Como usar:
 | Criadores | "Quero outro criador"; "Ta liberado, pode criar dois do coringa, 2 do casimiro, 1 do podpah e um do flow"; "É decisão minha" | Coringa, Casimiro, Podpah e Flow entram por decisão dele, sem autorização escrita deles. Qualquer outro nome sem política pública: perguntar antes. | `criadores.yaml` (`decisao_do_dono`) |
 | Downloads | "Pode baixar" (quatro vezes, uma para cada lote) | Cada lote novo de download pede o ok dele, com nome, origem e tamanho. O ok de um lote não vale para o seguinte. | esta auditoria |
 | Downloads liberados | "tudo o que for liberado sem perder monetização voce pode baixar automatico" (27/12/2026) | Material de licença livre (domínio público, CC0, CC BY) e de criador com autorização pública de cortes desce sem perguntar, e eu aviso depois com nome, origem, tamanho e licença. A linha de cima segue valendo para o resto: Rockstar, criador em `decisao_do_dono` ou não verificado, campeonato e licença duvidosa. | `CLAUDE.md` |
+| Voz única | Ordem que o Muse registrou em 28/12/2026: voz padrão Piper `pt_BR-faber-medium` nos dois projetos. Substitui "a mesma voz do repositório youtube" (Supertonic F2) | Toda narração nova sai na Piper faber; licença CC0 registrada; a ficha grava motor, voz e licença. | `config.yaml`, `src/voz.py`, `VOZES_IA.md` |
+| Pedido final | Ordem do Muse em 28/12/2026 (`CTA_INSCRICAO.md`): um pedido só por vídeo, com motivo, depois da entrega | `pergunta` (comentar) ou `cta` (seguir/compartilhar), falado como última frase e na tela. Nunca na abertura, nunca "se inscreve", nunca "mais conteúdo". | `gates.cta` |
+| Inglês | Ordem do Muse em 28/12/2026 (`INTERNACIONAL.md`) | Peça separada com `idioma: en`, só em tema que viaja, voz licenciada, textos traduzidos e `.srt`. Português continua o padrão. Conta que publica: decisão do Matheus. | `gates.idioma` |
+| Correções da auditoria | "faça toda a auditoria aqui dentro com o que o muse passou, correções e inclusões sozinho, merge automatico" (28/12/2026) | Métrica antes de lote; teto de 6 por dia com as duas verificações; tema principal; peça distinta por conta; registro por vídeo; número só com fonte. | `AUDITORIA_CORRECOES.md`, `registro/`, `gates` |
 | Esta auditoria | "Faça uma auditoria completa nos erros e pedidos que fiz, suba tudo no github e aqui de forma que voce utilize isso como base para todo pedido" | Este arquivo, citado no `CLAUDE.md` e na memória. | `CLAUDE.md`, memória |
 
 ## 2. Erros da sessão e a regra que evita cada um
@@ -127,6 +131,8 @@ Como usar:
 - [ ] `git fetch origin`; se houver novidade, `git pull` e `git push roberto origin/main:main`.
 - [ ] Ler `MESTRE.md` (itens `novo`, `pendente`, `executar`) e esta auditoria.
 - [ ] Conferir o pedido contra as ordens vigentes. Dúvida sobre direito de uso: perguntar.
+- [ ] Métricas lidas antes de lote novo: `registro/metricas_AAAA-MM-DD.csv`, `python main.py registro`, `METRICAS.md`.
+- [ ] Âncora conferida no `DIREITOS.md`; tema dentro do posicionamento (podcast, streamer, cultura de live).
 
 **Antes de montar**
 
@@ -134,6 +140,8 @@ Como usar:
 - [ ] Cada frase da narração conferida no original; fato externo com fonte na pauta.
 - [ ] Trechos sem palavrão, sem vídeo de terceiro, sem transmissão esportiva.
 - [ ] Legenda revisada; `conferir` passou.
+- [ ] Pedido final único (`pergunta` ou `cta`) como última frase da narração; número na tela ou na fala só com `fato_fonte`.
+- [ ] Gancho, capa e roteiro diferentes dos da outra conta; molde diferente dos últimos vídeos.
 
 **Antes de aprovar**
 
@@ -146,6 +154,7 @@ Como usar:
 
 - [ ] Pausa de envio suspensa pelo Matheus.
 - [ ] O @ na tela é o da conta do pedido (`@cortesecreto.br` ou `@eduu343`), lido em `tiktok.com/profile` naquela hora. O perfil do Chrome sozinho não prova a conta.
+- [ ] No máximo 6 publicações no dia.
 - [ ] Envios do dia contados: perto de 24, a verificação de conteúdo do TikTok para até o dia seguinte.
 - [ ] Arquivo de envio completo (duração e tamanho conferidos).
 - [ ] Descrição lida de volta no campo; capa enviada; rótulo de IA ligado; "Remix" desmarcado se aparecer.
@@ -154,6 +163,8 @@ Como usar:
 **Depois**
 
 - [ ] Link conferido como "Todos"; abas fechadas.
+- [ ] Página pública do vídeo aberta: capa, primeiro quadro e descrição conferidos fora do Studio.
+- [ ] Verificação anotada em `registro/verificacoes.csv` quando não foi a padrão; `python main.py registro`.
 - [ ] `MESTRE.md` e `BANCO_30_DIAS.md` atualizados, sem apagar nada.
 - [ ] Testes rodados; commit; `git push origin <ramo>` e `git push roberto <ramo>`.
 
@@ -190,3 +201,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 28/12/2026 | Terceiro pedido do dia, na `@cortesecreto.br`: dez vídeos de GTA VI publicados (56 das 60 vagas) e a regra de capa do Muse aplicada, com trava nova, auditoria das 64 capas e troca das genéricas desta conta. Relatório em `MESTRE.md`. |
 | 28/12/2026 | Quarto pedido do dia, na `@cortesecreto.br`: as quatro vagas que faltavam de GTA VI publicadas, fila completa em 60 de 60. |
 | 28/12/2026 | Quinto pedido do dia, na `@cortesecreto.br`: "Coringa ou Paulinho" publicado e vinte vídeos do banco prontos, 14 no ar e 6 em rascunho pelo limite diário de verificações. Todos os publicados passaram nas duas verificações do TikTok, com o rótulo de IA ligado. O Matheus autorizou baixar seis episódios ("Pode baixar os seis"); saíram dois: Casimiro com Chico Moedas (26/09/2026, 308 MB; eu tinha anunciado 156 MB) e Podpah Rango Brabo 151 (22/12/2026, 487 MB), ambos por decisão do dono, sem licença livre. Os outros quatro (um do Coringa e três de Flow e Casimiro) pararam na verificação de robô do YouTube e não insisti. |
+| 28/12/2026 | Correções da auditoria completa do Muse. Voz trocada para Piper `pt_BR-faber-medium`; pedido final único com trava; peça em inglês com trava e voz própria; travas novas de molde, de peça repetida entre contas, de foto no corpo do vídeo, de número sem fonte e de frase trocada pela voz; registro por vídeo (`registro/videos.csv`, `METRICAS.md`, `DIREITOS.md`). Erro registrado: nove vídeos de 27/12 saíram sem a verificação de conteúdo e o dia teve 30 publicações, cinco vezes a cadência; a regra agora é teto de 6 por dia e métrica lida antes de cada lote. |

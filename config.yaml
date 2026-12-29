@@ -27,6 +27,8 @@ texto:                        # EDICAO.md, seção 2
   legenda_palavras: 4
   legenda_letras: 24
   capa_palavras: 4
+  srt_palavras: 8             # legenda fechada (.srt) que sai ao lado do vídeo
+  srt_letras: 42
 
 montagem:                     # EDICAO.md, seção 4
   silencio_s: 0.4             # silêncio maior que isto sai
@@ -41,7 +43,17 @@ audio:                        # EDICAO.md, seção 3
   lufs_tolerancia: 1
   pico_max_db: -1
 
-voz:                          # a mesma do projeto YOUTUBE
+auditoria_desde: "2026-12-29"   # pauta com data a partir daqui passa pelas travas da auditoria de 28/12/2026 (AUDITORIA_CORRECOES.md)
+
+voz:                          # VOZES_IA.md: voz padrão decidida pelo Matheus em 28/12/2026
+  motor: piper                # piper | supertonic (a voz dos vídeos até 28/12/2026; fica só para remontar pauta antiga)
+  piper_modelo: vozes/pt_BR-faber-medium.onnx   # baixar: python -m piper_tts.download_voices pt_BR-faber-medium --data-dir vozes
+  piper_velocidade: 1.0
+  licenca: "Piper pt_BR-faber-medium: dados da voz em CC0 (vozes/MODEL_CARD_faber.txt); programa Piper em GPL-3.0, que não alcança o áudio gerado"
+  conferir: true              # ouve cada narração de volta e reprova a palavra trocada; voz_conferida: true na pauta libera depois de ouvir
+  entendido_min: 0.7          # parte das palavras de cada frase que o Whisper precisa ouvir igual ao texto
+  idiomas:                    # INTERNACIONAL.md: peça própria, só em tema que viaja; pt-BR é o padrão
+    en: {piper_modelo: vozes/en_US-joe-medium.onnx, licenca: "Piper en_US-joe-medium: dados da voz em CC0 (vozes/MODEL_CARD_joe.txt)"}
   local_modelo: supertonic-3
   local_voz: F2
   local_passos: 12
@@ -71,6 +83,14 @@ monetizacao:
   comentario_palavras: 18
   oficial_max: 0.5            # parte do vídeo com imagem oficial de empresa, como a da Rockstar
   parecido_max: 0.5           # quanto o roteiro pode repetir o de um vídeo já aprovado
+  parecido_contas: 0.25       # entre contas diferentes o limite é mais curto: cada conta leva peça própria
+  molde_janela: 6             # anti-molde: nos últimos 6 vídeos da conta...
+  molde_max: 2                # ...a mesma estrutura aparece no máximo 2 vezes
+  foto_max: 0.5               # parte do vídeo em foto; acima disso é narração sobre foto, não o momento real
+
+cta:                          # CTA_INSCRICAO.md: um pedido só, com motivo, falado e na tela, nunca na abertura
+  palavras: [4, 14]
+  meio_palavras: 9            # pedido no meio do vídeo só em frase curta
 
 direitos:
   fontes_barradas: [tiktok.com, instagram.com, kwai.com, facebook.com]   # é onde vivem as contas de cortes
@@ -78,7 +98,7 @@ direitos:
     - "A fonte é a live ou o episódio original, não conta de cortes"
     - "Gancho claro, rosto grande e nenhum texto sobre o rosto"
     - "Legenda revisada, com nomes e gírias certos"
-    - "Tudo em português do Brasil; em outra língua, só nome próprio"
+    - "Tudo no idioma da pauta (português do Brasil, salvo versão do INTERNACIONAL.md); em outra língua, só nome próprio"
     - "Imagem real do começo ao fim; nenhuma tela só com arte criada"
     - "Sem música licenciada audível nem trecho de TV, filme ou jogo como base"
     - "Sem telefone, endereço ou outro dado pessoal, e sem humilhação de pessoa comum"

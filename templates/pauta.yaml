@@ -36,7 +36,8 @@ trechos:
 gancho: "ELE NÃO PAGOU *O PIX*??"        # a situação, não o desfecho; até 7 palavras; *cor do canal*
 contexto: []                            # - {em: "00:10:12", texto: "Era a terceira aposta da noite"}
 zooms: []                               # - {em: "00:10:20", dura: 1.5, escala: 1.2}   escala de 1.1 a 1.3
-pergunta: ""                            # obrigatória: fecha o vídeo e pede comentário: "Você pagaria esse pix?"
+pergunta: ""                            # o pedido de comentário: "Você pagaria esse pix?". Precisa ser a última frase da última narracao
+cta: ""                                 # no lugar da pergunta, quando o pedido é seguir ou compartilhar: "Segue: amanhã sai a parte 2." Um pedido só por vídeo (CTA_INSCRICAO.md)
 capa: {em: "00:10:20", texto: "CADÊ O PIX?"}
 
 quadro:
@@ -51,7 +52,11 @@ legenda_revisada: false                 # vira true depois de conferir nomes e g
 sem_fala: false                         # true dispensa a legenda
 descricao: ""                           # o crédito entra sozinho
 hashtags: []                            # de 3 a 5
-fato_fonte: ""                          # link que confirma o fato; obrigatório em noticia e quando o texto cita crime ou acusação
+fato_fonte: ""                          # link que confirma o fato; obrigatório em noticia, quando há número na tela ou na fala e quando o texto cita crime ou acusação
+voz_conferida: false                    # true só depois de ouvir a narração, quando a conferência automática acusa palavra trocada que está certa
+# idioma: en                            # só em tema que viaja (INTERNACIONAL.md); pede viaja, adaptada_de e todos os textos no idioma
+# viaja: ""                             # por que o tema interessa fora do Brasil
+# adaptada_de: ""                       # id da pauta em português que deu origem, ou "inédita"
 frase: ""                               # só em frase: a fala-âncora, fixa no topo
 criterio: ""                            # só em top: o critério do ranking
 consentimento: ""                       # só em comunidade: como o fã autorizou aparecer

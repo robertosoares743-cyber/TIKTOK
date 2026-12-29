@@ -57,11 +57,14 @@ class Projeto:
         p, seg = _yaml(self.raiz / "pautas" / f"{vid}.yaml") or {}, legenda.tempo
         if p.get("id") != vid:
             raise ErroModulo(f"o id dentro de pautas/{vid}.yaml precisa ser {vid}")
-        for k in ("entrada", "resumo", "tese", "criador", "formato", "monetizacao", "gancho", "pergunta", "descricao", "fato_fonte", "legenda", "frase", "criterio", "consentimento"):
+        for k in ("entrada", "resumo", "tese", "criador", "formato", "monetizacao", "gancho", "pergunta", "descricao", "fato_fonte", "legenda", "frase", "criterio", "consentimento", "cta", "viaja", "adaptada_de"):
             p[k] = str(p.get(k) or "")
         for k in ("fontes", "contexto", "hashtags", "zooms"):
             p[k] = p.get(k) or []
         p["quadro"], p["sem_fala"], p["legenda_revisada"] = p.get("quadro") or {}, bool(p.get("sem_fala")), bool(p.get("legenda_revisada"))
+        p["idioma"], p["voz_conferida"] = str(p.get("idioma") or "pt-BR"), bool(p.get("voz_conferida"))
+        p["fecho"] = p["cta"].strip() or p["pergunta"].strip()  # o pedido único do vídeo: falado e na tela no fim
+        p["nova"] = vid[:10] >= str(self.cfg["auditoria_desde"])  # travas da auditoria de 28/12/2026 valem para pauta nova
         p["conta"] = str(p.get("conta") or self.cfg["canal"]["conta"])
         if p["conta"] not in self.cfg["canal"]["contas"]:
             raise ErroModulo(f"conta '{p['conta']}' não existe; use {', '.join(self.cfg['canal']['contas'])}")
@@ -120,11 +123,29 @@ def _aprovados(proj, menos):
     return sorted((f for f in fichas if f["id"] != menos), key=lambda f: f["aprovado_em"], reverse=True)
 
 
+def _outras(proj, p):
+    """Pautas e fichas das outras contas, para a mesma peça nunca sair em duas."""
+    vistas = {}
+    for f in _aprovados(proj, p["id"]):
+        vistas[f["id"]] = {"id": f["id"], "conta": f.get("conta") or proj.cfg["canal"]["conta"], "gancho": f.get("gancho"), "capa": "", "roteiro": f.get("roteiro")}
+    for arq in (proj.raiz / "pautas").glob("*.yaml"):
+        try:
+            o = yaml.safe_load(arq.read_text(encoding="utf-8")) or {}
+        except yaml.YAMLError:
+            continue
+        if not isinstance(o, dict) or not o.get("id"):
+            continue
+        vistas[o["id"]] = {"id": str(o["id"]), "conta": str(o.get("conta") or proj.cfg["canal"]["conta"]), "gancho": str(o.get("gancho") or "").replace("*", ""), "capa": str((o.get("capa") or {}).get("texto") or ""),
+                           "roteiro": [str(t.get("narracao") or t.get("comentario") or "") for t in o.get("trechos") or [] if isinstance(t, dict)]}
+    return list(vistas.values())
+
+
 def _antes(proj, p):
     """Travas de direito, texto e arquivo: rodam antes de ouvir, narrar ou montar qualquer coisa."""
     c = proj.criadores.get(p["criador"])
     erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.regras(p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
-             + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.imagem_real(p) + gates.capa_real(p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"])))
+             + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.imagem_real(p) + gates.capa_real(p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"]))
+             + gates.idioma(proj.cfg, p) + gates.cta(proj.cfg, p) + gates.fato(p) + gates.outra_conta(proj.cfg, p, _outras(proj, p)))
     for f, arq in zip(p["fontes"], p["_arquivos"]):
         if not arq.is_file():
             erros.append(f"não achei o vídeo original {f.get('arquivo')}")
@@ -167,7 +188,7 @@ def _creditos(p, criador):
 def _fotos(p):
     """Uma linha com autor e licença de cada foto usada."""
     usadas = list(dict.fromkeys(f"{i['autor']} ({i['licenca']})" for t in p["trechos"] for i in t["imagens"] if i.get("foto") and i["licenca"] != gates.OFICIAL))
-    return ["Fotos (Wikimedia Commons, recortadas): " + ", ".join(usadas)] if usadas else []
+    return [editor.rotulo(p["idioma"], "fotos") + ": " + ", ".join(usadas)] if usadas else []
 
 
 def _marcacoes(p, criador):
@@ -186,7 +207,7 @@ def descricao(p, criador):
     tags = [("#" + re.sub(r"\W", "", str(h))) for h in p["hashtags"]]
     marcas = _marcacoes(p, criador)
     tags = list(dict.fromkeys([m for m in marcas] + [t for t in tags if t.lower() not in {m.lower() for m in marcas}]))
-    partes = [p["descricao"].strip(), "" if p["pergunta"] in p["descricao"] else p["pergunta"], *(c if c.startswith("Fotos (") else f"Créditos: {c}" for c in _creditos(p, criador)), *_links(p, criador), " ".join(tags)]
+    partes = [p["descricao"].strip(), "" if p["pergunta"] in p["descricao"] else p["pergunta"], *(c if c.startswith(editor.rotulo(p["idioma"], "fotos")) else f"{editor.rotulo(p['idioma'], 'creditos')}: {c}" for c in _creditos(p, criador)), *_links(p, criador), " ".join(tags)]
     return "\n".join(x for x in partes if x) + "\n"
 
 
@@ -202,11 +223,31 @@ def ao_postar(p, vozes):
     return passos
 
 
-def produzir(proj, vid):
+def _ouvir_voz(proj, p, vozes, pasta, cv, ouvir=None):
+    """Ouve cada narração de volta e compara com o texto: pega a palavra que a voz trocou antes de montar."""
+    if not cv.get("conferir") or p["voz_conferida"] or not vozes:
+        return [], None
+    lingua, ditas = str(cv.get("lingua") or "pt")[:2], []
+    for v in vozes.values():
+        ws = (ouvir or ouvido.ouvir)(proj.cfg, [(pasta / v["arquivo"], 0, v["duracao"] + .3)], pasta, lingua)
+        for n, f in enumerate(v["frases"]):
+            fim = v["frases"][n + 1]["ini"] if n + 1 < len(v["frases"]) else f["fim"] + 1
+            ditas.append((f["texto"], " ".join(w["p"] for w in ws if f["ini"] - .12 <= (w["ini"] + w["fim"]) / 2 < fim - .12)))
+    return gates.pronuncia(ditas, cv["entendido_min"], lingua), len(ditas)
+
+
+def _srt(falas, cfg, arq):
+    """Legenda fechada do vídeo pronto, para revisar e para subir junto (INTERNACIONAL.md)."""
+    h = lambda s: f"{int(s) // 3600:02d}:{int(s) // 60 % 60:02d}:{int(s) % 60:02d},{round(s % 1 * 1000) % 1000:03d}"
+    grupos = legenda.agrupar(falas, cfg["texto"]["srt_palavras"], cfg["texto"]["srt_letras"])
+    arq.write_text("".join(f"{n}\n{h(g[0]['ini'])} --> {h(g[-1]['fim'])}\n{' '.join(w['p'] for w in g)}\n\n" for n, g in enumerate(grupos, 1)), encoding="utf-8")
+
+
+def produzir(proj, vid, ouvir=None):
     """O vídeo sempre nasce em revisão."""
     p, pasta = proj.pauta(vid), proj.trabalho(vid)
     video = proj.arquivo(p)
-    for velho in (video, video.with_suffix(".json"), *(video.with_name(video.stem + s) for s in ("_capa.jpg", "_quadros.jpg"))):
+    for velho in (video, video.with_suffix(".json"), video.with_suffix(".srt"), *(video.with_name(video.stem + s) for s in ("_capa.jpg", "_quadros.jpg"))):
         velho.unlink(missing_ok=True)
     _reprovar(_antes(proj, p))
     criador = proj.criadores[p["criador"]]
@@ -217,18 +258,26 @@ def produzir(proj, vid):
     palavras = {t["fonte"]: lidas for t in p["trechos"] if not t["narracao"]}
     if not p["sem_fala"] and lidas and not p["legenda_revisada"]:
         _reprovar(["legenda não revisada: confira nomes e gírias e marque legenda_revisada: true"])
-    vozes = {n: narrador.narrar(proj.cfg["voz"], t["narracao"], pasta, f"narracao{n}.wav") for n, t in enumerate(p["trechos"]) if t["narracao"]}
+    cv = narrador.do_idioma(proj.cfg["voz"], p["idioma"])
+    vozes = {n: narrador.narrar(cv, t["narracao"], pasta, f"narracao{n}.wav") for n, t in enumerate(p["trechos"]) if t["narracao"]}
+    trocas, ouvidas = _ouvir_voz(proj, p, vozes, pasta, cv, ouvir)
+    _reprovar(trocas)
     v = proj.cfg["video"]
     p["fps"] = v["fps_max"] if ff.fps(p["_arquivos"][p["trechos"][0]["fonte"]]) > 45 else v["fps_min"]
     ps = montagem.pedacos(proj.cfg, p, p["_arquivos"], palavras, vozes, p["fps"])
     falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
     narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
-    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps) + gates.oficial(proj.cfg, p, ps))
+    _reprovar(gates.legenda(p, ps, falas) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps) + gates.oficial(proj.cfg, p, ps) + gates.realidade(proj.cfg, p, ps))
     editor.montar({**proj.cfg, "identidade": p["_identidade"]}, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
+    _srt(falas, proj.cfg, video.with_suffix(".srt"))
     texto, som = descricao(p, criador), ff.medir_som(video)
+    pedido = next((round(next(x["t0"] for x in ps if x["trecho"] == n) + f["ini"], 2) for n, v in vozes.items() for f in v["frases"] if f["texto"] == p["fecho"]), None)
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)
     ficha = {"id": vid, "conta": p["conta"], "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
-             "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma",
+             "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma", "idioma": p["idioma"],
+             "voz": {"motor": cv.get("motor") or "supertonic", "voz": Path(str(cv.get("piper_modelo") or "")).stem if cv.get("motor") == "piper" else f"{cv['local_modelo']} {cv['local_voz']}", "licenca": cv.get("licenca") or "",
+                     "frases_ouvidas": ouvidas, "conferida_a_mao": p["voz_conferida"]} if vozes else {},
+             "cta": {"tipo": gates.tipo_cta(p), "texto": p["fecho"], "falado_em_s": pedido}, "tela": gates.tela(p, ps),
              "origem": [{"url": f["url"], "canal": f["canal"], "trechos": [f"{legenda.tempo_txt(t['ini'])}" + (f" a {legenda.tempo_txt(t['fim'])}" if t["fim"] else " (narração)")
                          for t in p["trechos"] if t["fonte"] == n]} for n, f in enumerate(p["fontes"])],
              "gancho": p["gancho"].replace("*", ""), "credito": _creditos(p, criador), "politica": {k: str(criador.get(k) or "") for k in ("politica", "politica_fonte", "verificada_em", "condicoes")},
@@ -263,6 +312,8 @@ def aprovar(proj, vid, quem, hoje=None):
     shutil.copy(video, destino)
     capa = video.with_name(video.stem + "_capa.jpg")
     shutil.copy(capa, destino.with_name(capa.name))
+    if video.with_suffix(".srt").exists():
+        shutil.copy(video.with_suffix(".srt"), destino.with_suffix(".srt"))
     destino.with_suffix(".json").write_text(json.dumps(ficha, ensure_ascii=False, indent=2), encoding="utf-8")
     return destino, ficha
 

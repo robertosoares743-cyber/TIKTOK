@@ -114,8 +114,9 @@ Narração nossa só entra quando adiciona contexto que a cena não tem.
   ruído de fundo sem deixar a voz robótica, nada de eco de sala estourado.
 - **Cortes de áudio:** nunca cortar no meio da palavra; usar micro-fades de
   5-10ms nas emendas para não estalar.
-- **Narração nossa:** voz natural, frase curta, sem imitar o criador. Se usar
-  voz sintética, que soe humana e seja declarada quando a plataforma exigir.
+- **Narração nossa:** voz natural, frase curta, sem imitar o criador. A voz
+  é uma só: Piper `pt_BR-faber-medium` (`VOZES_IA.md`), com o rótulo de IA
+  ligado na publicação.
   Nunca dublar por cima da fala do criador.
 - **SFX:** poucos e com função (marcar zoom, virada, contagem). Efeito em tudo
   vira ruído e denuncia edição amadora.
@@ -171,8 +172,10 @@ Narração nossa só entra quando adiciona contexto que a cena não tem.
   da publicação, volume baixo sob a fala.
 - **Horários:** testar janelas de almoço e noite (18h-22h) e registrar o dado;
   horário bom é o que o dado da conta mostrar, não receita de internet.
-- **Cadência de largada:** 2-3 vídeos/dia por 14 dias, formatos variados,
-  depois ajustar pela medição registrada no `MESTRE.md`.
+- **Cadência:** até 6 vídeos por dia (`BANCO_30_DIAS.md`), cada um com as
+  duas verificações do TikTok. O tamanho do lote seguinte sai da leitura do
+  `METRICAS.md`. A cadência de largada de 2-3 por dia foi substituída em
+  26/12/2026.
 
 ## 7. Checklist final (nenhum vídeo publica sem passar)
 

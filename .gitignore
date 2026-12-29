@@ -21,3 +21,6 @@ saida/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# voz Piper: o modelo é baixado, não versionado (o cartão de licença fica)
+vozes/*.onnx

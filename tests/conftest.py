@@ -43,7 +43,9 @@ def proj(tmp_path):
     shutil.copytree(RAIZ / "templates", tmp_path / "templates")
     shutil.copy(RAIZ / "config.yaml", tmp_path)
     (tmp_path / "criadores.yaml").write_text(yaml.safe_dump({"criadores": {"teste": CRIADOR}}), encoding="utf-8")
-    return Projeto(tmp_path)
+    p = Projeto(tmp_path)
+    p.cfg["voz"]["conferir"] = False  # a voz de teste é um tom: não há o que ouvir de volta
+    return p
 
 
 @pytest.fixture

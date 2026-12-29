@@ -32,8 +32,16 @@ def credito(criador, fonte):
     return f"{criador['arroba']} • {fonte['plataforma']}" + (f" • {aviso}" if aviso else "")
 
 
-def credito_foto(i):
-    return f"Imagem do jogo: {i['autor']} ({i['licenca']})" if i["licenca"] == OFICIAL else f"Foto: {i['autor']} ({i['licenca']})"
+ROTULOS = {"pt-BR": {"jogo": "Imagem do jogo", "foto": "Foto", "creditos": "Créditos", "fotos": "Fotos (Wikimedia Commons, recortadas)"},
+           "en": {"jogo": "Game footage", "foto": "Photo", "creditos": "Credits", "fotos": "Photos (Wikimedia Commons, cropped)"}}
+
+
+def rotulo(idioma, nome):
+    return ROTULOS.get(idioma, ROTULOS["pt-BR"])[nome]
+
+
+def credito_foto(i, idioma="pt-BR"):
+    return f"{rotulo(idioma, 'jogo' if i['licenca'] == OFICIAL else 'foto')}: {i['autor']} ({i['licenca']})"
 
 
 def layout(pauta):
@@ -176,7 +184,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
             b = min(b, fim_pergunta)
             por(a, b, "Contexto", PAINEL + 65, _limpo(rotulo).upper() if rotulo else "", camada=3)
             por(a, b, "Painel", PAINEL + 215, f"{{\\fad(150,0)}}{pintar(dito)}")
-        por(fim_pergunta, dur, "Painel", PAINEL + 215, f"{{\\fs76\\c{destaque}&\\fad(150,0)}}{_limpo(pauta['pergunta'])}")
+        por(fim_pergunta, dur, "Painel", PAINEL + 215, f"{{\\fs76\\c{destaque}&\\fad(150,0)}}{_limpo(pauta['fecho'])}")
     elif pauta["formato"] != "top":
         avisos += [(comeco[n], pauta["trechos"][n]["rotulo"]) for n in numerados]
     telas = []  # quando cada cartela fica na tela; os segundos do gancho não contam
@@ -195,8 +203,8 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
             por(max(a, livre), min(max(a, livre) + 2.5, b), "Contexto", y_contexto, _limpo(pauta["trechos"][n]["rotulo"]))
     if pauta["frase"]:  # fala-âncora fixa no topo, como nos podcasts que o público printa
         por(livre, dur, "Contexto", 320, f"{{\\fs60}}{_limpo(pauta['frase'])}")
-    if pauta["pergunta"] and not painel:
-        por(fim_pergunta, dur, "Contexto", Y["pergunta"], _limpo(pauta["pergunta"]))
+    if pauta["fecho"] and not painel:
+        por(fim_pergunta, dur, "Contexto", Y["pergunta"], _limpo(pauta["fecho"]))
 
     grupos = legenda.agrupar(falas, tx["legenda_palavras"], tx["legenda_letras"])
     for n, g in enumerate(grupos):
@@ -216,7 +224,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
             fps = pauta.get("fps") or 30  # a troca cai no mesmo quadro em que narracoes() troca a imagem; senão o selo erra por um instante
             troca = lambda k: p["t0"] if not k else p["t1"] if k == len(imgs) else p["t0"] + round(round((p["t1"] - p["t0"]) * fps) * k / len(imgs)) / fps - .01
             for k, i in enumerate(imgs):
-                dito = credito_foto(i) if i.get("foto") else credito(criador, pauta["fontes"][i["fonte"]])
+                dito = credito_foto(i, pauta.get('idioma', 'pt-BR')) if i.get("foto") else credito(criador, pauta["fontes"][i["fonte"]])
                 por(troca(k), troca(k + 1), "Credito", Y["credito"], _limpo(dito), esq, 4, 3)
                 if i.get("selo"):  # comparação: diz o que é jogo e o que é vida real
                     por(troca(k), troca(k + 1), "Contexto", 320, f"{{\\fs60}}{_limpo(i['selo'])}")

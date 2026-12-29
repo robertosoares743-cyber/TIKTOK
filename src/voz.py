@@ -1,13 +1,17 @@
-"""Narração frase a frase com a voz do projeto YOUTUBE (Supertonic), o que dá o tempo da legenda."""
+"""Narração frase a frase, o que dá o tempo da legenda. Voz padrão: Piper pt_BR-faber-medium (VOZES_IA.md, decisão de 28/12/2026)."""
 import functools
 import hashlib
 import re
 import wave
+from pathlib import Path
 
 import numpy as np
 
 from .core.erros import ErroModulo
 from .core.fala import por_extenso
+
+RAIZ = Path(__file__).resolve().parents[1]
+FORA_DA_CHAVE = ("pausa_s", "idiomas", "conferir", "entendido_min", "licenca")  # mudar isto não muda o som da frase
 
 
 def frases(texto):
@@ -33,14 +37,52 @@ def _modelo(nome, voz):
     return tts, tts.get_voice_style(voz)
 
 
+def do_idioma(cfg, idioma):
+    """A voz do idioma da pauta: voz.idiomas.<idioma> troca só o que muda (INTERNACIONAL.md)."""
+    if idioma == "pt-BR":
+        return cfg
+    if idioma not in (cfg.get("idiomas") or {}):
+        raise ErroModulo(f"não há voz configurada para o idioma {idioma}; veja voz.idiomas em config.yaml")
+    return {**cfg, "lingua": idioma, **cfg["idiomas"][idioma]}
+
+
+def dizer(cfg, texto):
+    """Número por extenso só em português: é onde a voz local tropeça."""
+    return por_extenso(texto) if str(cfg.get("lingua") or "pt").startswith("pt") else texto
+
+
+@functools.lru_cache(2)
+def _piper(modelo):
+    from piper_tts import PiperVoice
+    arq = Path(modelo) if Path(modelo).is_absolute() else RAIZ / modelo
+    if not arq.is_file():
+        raise ErroModulo(f"falta o arquivo da voz {modelo}; baixe com: python -m piper_tts.download_voices {arq.name.removesuffix('.onnx')} --data-dir {arq.parent.name}")
+    return PiperVoice.load(str(arq))
+
+
+def _falar_piper(cfg, itens):
+    from piper_tts import SynthesisConfig
+    voz = _piper(cfg["piper_modelo"])
+    jeito = SynthesisConfig(length_scale=1 / float(cfg.get("piper_velocidade") or 1))
+    for arq, texto in itens:
+        _gravar(arq, np.concatenate([c.audio_int16_array for c in voz.synthesize(dizer(cfg, texto), jeito)]), voz.config.sample_rate)
+
+
 def _falar(cfg, itens):
-    """Roda nesta máquina, sem chave nem custo. O modelo é baixado só na primeira vez."""
+    """Roda nesta máquina, sem chave nem custo."""
+    if cfg.get("motor") == "piper":
+        try:
+            return _falar_piper(cfg, itens)
+        except ErroModulo:
+            raise
+        except Exception as e:
+            raise ErroModulo(f"a voz Piper não carregou: {type(e).__name__}: {str(e)[:200]}") from e
     try:
         tts, estilo = _modelo(cfg["local_modelo"], cfg["local_voz"])
     except Exception as e:
         raise ErroModulo(f"a voz local não carregou: {type(e).__name__}: {str(e)[:200]}") from e
     for arq, texto in itens:
-        som, _ = tts.synthesize(por_extenso(texto), voice_style=estilo, lang="pt", total_steps=cfg["local_passos"], speed=cfg["local_velocidade"])
+        som, _ = tts.synthesize(dizer(cfg, texto), voice_style=estilo, lang="pt", total_steps=cfg["local_passos"], speed=cfg["local_velocidade"])
         som = np.asarray(som, dtype=np.float32).ravel()
         _gravar(arq, (np.clip(som, -1, 1) * 32000).astype(np.int16), tts.sample_rate)
 
@@ -50,7 +92,8 @@ def narrar(cfg, texto, pasta, nome_arq="narracao.wav", falar=None):
     fs, guarda = frases(texto), pasta / "voz"
     guarda.mkdir(exist_ok=True)
     # cada frase fica guardada pelo que ela diz: mudar uma linha só regrava essa linha
-    nome = lambda t: guarda / (hashlib.sha1("|".join(map(str, (cfg["local_modelo"], cfg["local_voz"], cfg["local_passos"], cfg["local_velocidade"], por_extenso(t)))).encode()).hexdigest()[:20] + ".wav")
+    chave = "|".join(f"{k}={cfg[k]}" for k in sorted(cfg) if k not in FORA_DA_CHAVE)
+    nome = lambda t: guarda / (hashlib.sha1(f"{chave}|{dizer(cfg, t)}".encode()).hexdigest()[:20] + ".wav")
     novas = [(nome(t), t) for t in dict.fromkeys(fs) if not nome(t).exists()]
     if novas:
         (falar or _falar)(cfg, novas)

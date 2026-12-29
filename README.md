@@ -11,7 +11,7 @@ python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 ```
 
-Na primeira vez, a voz (Supertonic) e o Whisper baixam os modelos, cerca de 2 GB. Tudo roda na máquina, sem chave nem custo.
+A voz é a Piper `pt_BR-faber-medium`: baixe uma vez com `python -m piper_tts.download_voices pt_BR-faber-medium --data-dir vozes` (63 MB; o arquivo não vai para o Git). Na primeira vez o Whisper baixa o modelo dele, cerca de 1,6 GB. Tudo roda na máquina, sem chave nem custo.
 
 ## Fazer um vídeo
 

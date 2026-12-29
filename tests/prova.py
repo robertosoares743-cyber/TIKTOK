@@ -47,40 +47,50 @@ PAUTAS = {
         N(0, "Uma aposta simples virou o assunto da live. Ele perdeu na frente de todo mundo e, em vez de pagar, tentou ganhar tempo.", "A *APOSTA*"), O(0, 11),
         N(11, "O chat percebeu na hora. A conversa saiu do jogo e virou uma cobrança pública, com cada mensagem pedindo o mesmo: paga logo.", "A *COBRANÇA*"), O(13, 24),
         N(24, "Aqui muda tudo. Ele poderia encerrar o assunto pagando a dívida. Só que apareceu uma proposta nova, bem maior que a primeira."), O(28, 41),
-        N(35, "O resultado é uma segunda aposta, agora valendo o dobro. Quem ganhou mesmo foi a live, que terminou com todo mundo esperando a próxima. Fica a lição para quem aposta ao vivo: o público esquece o placar, mas nunca esquece uma dívida. E ele ainda deve a primeira.", "O *DOBRO*")]),
-    "frase": dict(gancho="A FRASE QUE *ENTREGOU TUDO*", quadro={"foco": [{"em": 0, "x": 0.0}, {"em": 9, "x": 0.08}]}, capa="NÃO FALEI QUANDO", frase="Eu não falei quando", trechos=[
+        N(35, "O resultado é uma segunda aposta, agora valendo o dobro. Quem ganhou mesmo foi a live, que terminou com todo mundo esperando a próxima. Fica a lição para quem aposta ao vivo: o público esquece o placar, mas nunca esquece uma dívida. E ele ainda deve a primeira. Você pagaria essa aposta?", "O *DOBRO*")]),
+    "frase": dict(pergunta="", cta="Segue: amanhã sai a aposta em dobro.", gancho="A FRASE QUE *ENTREGOU TUDO*", quadro={"foco": [{"em": 0, "x": 0.0}, {"em": 9, "x": 0.08}]}, capa="NÃO FALEI QUANDO", frase="Eu não falei quando", trechos=[
         N(0, "Quatro palavras resumem toda desculpa que você já ouviu na vida. E ele disse exatamente essas quatro, sem perceber o tamanho do problema."), O(0, 11),
         N(11, "Olha o truque. Ele não nega a dívida, porque negar seria mentira. Ele discute a data, e a data nunca foi combinada.", "NÃO NEGA, *ADIA*"), O(13, 24),
         N(24, "A gente faz isso o tempo todo. Vou começar a dieta, vou responder aquela mensagem, vou devolver o livro. Só faltou dizer quando."), O(28, 41),
-        N(35, "Por isso a frase pega. Ela não é sobre aposta, é sobre qualquer promessa sem prazo. E promessa sem prazo é só uma vontade. Da próxima vez que alguém te disser que vai fazer, experimente perguntar o dia. A resposta conta mais que a promessa.", "SEM PRAZO, *SEM PROMESSA*")]),
+        N(35, "Por isso a frase pega. Ela não é sobre aposta, é sobre qualquer promessa sem prazo. E promessa sem prazo é só uma vontade. Da próxima vez que alguém te disser que vai fazer, experimente perguntar o dia. A resposta conta mais que a promessa. Segue: amanhã sai a aposta em dobro.", "SEM PRAZO, *SEM PROMESSA*")]),
     "momento": dict(gancho="ELE FUGIU *DA APOSTA*??", quadro={"cima": ROSTO, "baixo": JOGO}, capa="CADÊ A APOSTA?", trechos=[
         N(0, "Todo mundo já prometeu pagar uma aposta e sumiu na hora. A graça aqui não é ele ter perdido. É o tempo que ele leva para admitir.", "A *APOSTA*"), O(0, 12),
         N(12, "Repare na ordem. Primeiro ele discute a data. Depois ele briga com o chat. Só então a verdade começa a escapar."), O(13, 24),
         N(24, "Esse é o ponto da virada. Quando ele diz que perdeu feio, o chat para de cobrar e começa a rir junto com ele.", "A *VIRADA*"),
         N(27, "E justamente quando a história parecia resolvida, chega a mensagem que ninguém esperava."), O(28, 41),
-        N(35, "Para mim, ele já sabia que ia aceitar desde a primeira frase. Quem quer sair de uma aposta não fica discutindo prazo. Fecha o assunto e muda de jogo. Ele ficou, e ficar já era a resposta.", "ELE *JÁ SABIA*")]),
+        N(35, "Para mim, ele já sabia que ia aceitar desde a primeira frase. Quem quer sair de uma aposta não fica discutindo prazo. Fecha o assunto e muda de jogo. Ele ficou, e ficar já era a resposta. Você pagaria essa aposta?", "ELE *JÁ SABIA*")]),
     "top": dict(gancho="3 JEITOS DE *PERDER*", quadro={"layout": "fundo"}, capa="QUAL É O PIOR?", criterio="coragem de quem perdeu", trechos=[
         N(0, "Dá para perder de três jeitos na mesma aposta. O critério deste ranking é um só: a coragem de quem perdeu. Do menor para o maior.", "3 JEITOS *DE PERDER*"), O(0, 6, "Negar a data"),
         N(6, "Terceiro lugar para a desculpa do prazo. Todo mundo faz, não custa nada e não convence ninguém. Coragem quase zero."), O(7, 13, "Encarar o chat"),
         N(13, "Em segundo, encarar quem está rindo. Ainda é defesa, mas já é olho no olho. Exige mais do que parece quando a sala inteira está contra você."), O(13.5, 24, "Admitir que perdeu feio"),
         N(24, "E o primeiro lugar é de quem admite. Sem desculpa, sem culpado, com todo mundo gravando. É por isso que esse pedaço é o que fica."),
-        N(35, "Se a coragem é o critério, perder bem vale mais que ganhar mal. A próxima aposta já começa com respeito. E repare que ele nem precisou pagar para virar o jogo. Bastou parar de fugir. Da próxima vez que você perder em público, tente começar pelo primeiro lugar da lista.", "PERDER *BEM*")]),
+        N(35, "Se a coragem é o critério, perder bem vale mais que ganhar mal. A próxima aposta já começa com respeito. E repare que ele nem precisou pagar para virar o jogo. Bastou parar de fugir. Da próxima vez que você perder em público, tente começar pelo primeiro lugar da lista. Você pagaria essa aposta?", "PERDER *BEM*")]),
     "comunidade": dict(gancho="O CHAT *NÃO PERDOOU*", quadro={"cima": ROSTO, "baixo": JOGO, "y_gancho": 1010, "y_contexto": 1010}, capa="CHAT CONTRA ELE", consentimento="Personagem sintético: não há pessoa real", trechos=[
         N(0, "O personagem principal desta live não estava na câmera. Estava digitando. O chat decidiu que a aposta ia ser paga, e não largou mais o assunto."),
         O(0, 12), N(12, "Quem assiste costuma ser plateia. Aqui a plateia virou juiz, e o dono da live precisou se explicar para quem estava ali só para se divertir.", "A PLATEIA *VIROU JUIZ*"), O(13, 24),
         N(24, "Então uma pessoa só muda o rumo da noite. Uma mensagem, uma proposta, e o assunto que estava morrendo volta com o dobro da força.", "UMA *MENSAGEM*"), O(28, 41),
-        N(35, "É isso que uma live tem e um vídeo pronto não tem. Quem está do outro lado também escreve o final. E quase sempre escreve melhor, porque não tem nada a perder com a piada.")]),
+        N(35, "É isso que uma live tem e um vídeo pronto não tem. Quem está do outro lado também escreve o final. E quase sempre escreve melhor, porque não tem nada a perder com a piada. Você pagaria essa aposta?")]),
+    # INTERNACIONAL.md: peça própria em inglês, com voz licenciada, textos traduzidos e legenda .srt; o original sintético entra sem fala
+    "ingles": dict(formato="momento", idioma="en", viaja="A lost bet on a live stream is understood anywhere", adaptada_de="2026-12-29-prova-momento", sem_fala=True,
+                   resumo="A streamer loses a bet and takes his time to admit it", tese="Losing well is a choice", descricao="Proof video, made with synthetic footage.", hashtags=["proof", "test", "clip"],
+                   pergunta="Would you pay that bet?", gancho="HE RAN FROM *THE BET*??", quadro={"cima": ROSTO, "baixo": JOGO}, capa="WHERE IS THE BET?", contexto=[{"em": 14, "texto": "Chat never forgives"}], trechos=[
+        N(0, "Everybody has promised to pay a bet and then vanished. The fun here is not that he lost. It is how long he takes to admit it.", "THE *BET*"), O(0, 12),
+        N(12, "Watch the order. First he argues about the date. Then he fights with chat. Only then the truth starts to slip out. Notice how every excuse sounds a little weaker than the one before it."), O(13, 24),
+        N(24, "This is the turning point. When he says he lost badly, chat stops charging him and starts laughing with him.", "THE *TURN*"),
+        N(27, "And right when the story seemed settled, the message nobody expected shows up."), O(28, 41),
+        N(35, "To me, he knew he would accept from the very first line. Someone who wants out of a bet does not argue about deadlines. He closes the subject and changes the game as fast as he can. He stayed, and staying was the answer. Would you pay that bet?", "HE *KNEW IT*")]),
 }
 
 
 def pauta(formato):
     x = PAUTAS[formato]
-    return {"id": f"2026-12-26-prova-{formato}", "entrada": "Vídeo de prova", "resumo": f"Prova do modelo {formato}", "tese": "Perder bem é uma escolha", "criador": "prova",
-            "formato": formato, "monetizacao": "recompensas", "legenda_revisada": True, **{k: v for k, v in x.items() if k != "capa"},
+    base = {"id": f"2026-12-29-prova-{formato}", "entrada": "Vídeo de prova", "resumo": f"Prova do modelo {formato}", "tese": "Perder bem é uma escolha", "criador": "prova",
+            "formato": formato, "monetizacao": "recompensas", "legenda_revisada": True,
             "fontes": [{"arquivo": "fontes/original.mp4", "url": "https://example.com/original", "canal": "https://example.com/prova", "plataforma": "Prova"}],
             "contexto": [] if formato in ("top", "frase") else [{"em": 14, "texto": "O chat não perdoa"}], "zooms": [{"em": 9, "dura": 1.5, "escala": 1.2}],
             "legenda": "pautas/original.legenda.tsv",
-            "pergunta": "Você pagaria essa aposta?", "capa": {"em": 9, "texto": x["capa"]}, "descricao": "Vídeo de prova, com material sintético.", "hashtags": ["prova", "teste", "corte"]}
+            "pergunta": "Você pagaria essa aposta?", "descricao": "Vídeo de prova, com material sintético.", "hashtags": ["prova", "teste", "corte"]}
+    return {**base, **{k: v for k, v in x.items() if k != "capa"}, "capa": {"em": 9, "texto": x["capa"]}}  # a data nova faz a prova passar pelas travas da auditoria de 28/12/2026
 
 
 def preparar():
