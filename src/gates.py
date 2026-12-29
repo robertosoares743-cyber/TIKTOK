@@ -310,6 +310,15 @@ def edicao(cfg, p):
     return erros
 
 
+def legenda_en(cfg, p):
+    """Ordem do Matheus em 29/12/2026: todo vídeo em português leva uma legenda pequena em inglês, para quem é de fora."""
+    if not p.get("en_exigida"):
+        return []
+    erros = [f"trecho {n}: falta a legenda em inglês (campo en)" for n, t in enumerate(p["trechos"], 1)
+             if not t["en"] and (t["narracao"] or not p["sem_fala"])]
+    return erros + [f"trecho {n}: o campo en está em português; escreva em inglês" for n, t in enumerate(p["trechos"], 1) if t["en"] and re.search(PORTUGUES, t["en"], re.I)]
+
+
 def legenda(p, ps, falas):
     erros = []
     if not p["sem_fala"]:

@@ -117,6 +117,8 @@ O público é brasileiro (ordem do Matheus em 26/12/2026). Narração, legenda, 
 
 **Precedência (auditoria de 28/12/2026):** português do Brasil vale para toda peça, salvo a versão em outro idioma feita pelo `INTERNACIONAL.md`. Essa versão é uma peça separada (`idioma: en` na pauta), só em tema que viaja, com voz licenciada, todos os textos traduzidos e legenda revisada; a trava é `gates.idioma`. Corte de streamer brasileiro não ganha versão em inglês. Em qual conta a peça em inglês é publicada é decisão do Matheus e ainda está em aberto.
 
+**Legenda pequena em inglês em todo vídeo (ordem do Matheus em 29/12/2026):** para pegar público de fora sem incomodar o brasileiro, todo vídeo em português, de qualquer formato, leva uma segunda legenda em inglês, pequena e discreta, logo abaixo da legenda em português. Na pauta, cada trecho leva o campo `en` com a tradução daquele bloco (da nossa narração ou da fala original); a trava é `gates.legenda_en` e vale para pauta datada ou regravada a partir de `legenda_en_desde` no `config.yaml`. A legenda em português continua sendo a principal; narração, título, capa e descrição seguem em português.
+
 ## Imagem real em todo vídeo
 
 Todo vídeo, de qualquer formato, mostra **imagem real do começo ao fim** (ordem do Matheus em 26/12/2026): cena do episódio ou da live, ou foto real do assunto. Tela só com arte criada (fundo liso, cartela, desenho) não segura o público e não entra sozinha: título, legenda e cor da marca vão **por cima** da imagem real.

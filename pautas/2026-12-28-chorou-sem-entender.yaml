@@ -17,13 +17,15 @@ fontes:
 
 trechos:
   - inicio: 5
+    en: "The first game that made him cry was in English. And he barely understood English."
     cartela: "CHOROU *SEM LEGENDA*"
     narracao: "O primeiro jogo que fez ele chorar estava em inglês. E ele mal entendia inglês."
     imagens:
       - {em: 6.3, zoom: 1.7, y: 0.87, x: 0.71}
       - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
-  - {inicio: 11.06, fim: 21.9}
+  - {inicio: 11.06, fim: 21.9, en: "The moment I said, man, I love this medium, the first game that ever made me cry was Metal Gear Solid 3, and I didn't speak English well, I didn't get 100% of the story."}
   - inicio: 5
+    en: "Think about it. Metal Gear Solid 3 is full of long talks, espionage and twists. Without the language, you miss half. Even so, the final scene landed whole. Anyone who played before games came in Portuguese knows it well. We learned the mission from the pictures, memorized the order of the answers and made up the rest. Many learned English with a controller in hand and a dictionary beside them. And picked the wrong mission plenty of times before getting it right."
     cartela: "SEM *TRADUÇÃO*"
     narracao: "Pense nisso. Metal Gear Solid 3 é cheio de conversa longa, espionagem e reviravolta. Sem o idioma, você perde metade. Mesmo assim, a cena final chegou inteira. Quem jogou antes dos jogos em português conhece bem. A gente aprendia a missão pelo desenho, decorava a ordem das respostas e inventava o resto. Muita gente aprendeu inglês com o controle na mão e o dicionário do lado. E errou de missão um monte de vezes antes de acertar."
     imagens:
@@ -36,6 +38,7 @@ trechos:
       - {em: 80.3, zoom: 1.7, y: 0.87, x: 0.24}
       - {foto: fontes/fotos/ps1.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
   - inicio: 5
+    en: "Our take: emotion doesn't need a perfect translation. The music, the pause and the silence tell half the story. Subtitles help, and every game should have them. But what stays is the scene, not the line. Ask anyone who played back then. That's why so many rewatch the ending and cry again, already knowing what comes. Which game marked you before you even understood the story?"
     cartela: "O QUE FICA *É A CENA*"
     narracao: "A nossa leitura: emoção não precisa de tradução perfeita. A música, a pausa e o silêncio contam metade da história. Legenda ajuda, e todo jogo deveria ter. Mas a lembrança que fica é a da cena, não a da frase. Pergunte para quem jogou naquela época. É por isso que tanta gente revê o final e chora de novo, já sabendo o que vem. Qual jogo marcou você antes mesmo de entender a história?"
     imagens:

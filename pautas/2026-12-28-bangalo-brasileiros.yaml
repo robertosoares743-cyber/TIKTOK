@@ -17,14 +17,16 @@ fontes:
 
 trechos:
   - inicio: 5
+    en: "A fancy restaurant, a table by the beach, a polite waiter. Paulo Vieira just didn't expect his own wife's answer."
     cartela: "PRAIA *CHIQUE*"
     narracao: "Restaurante caro, mesa na beira da praia e um garçom educado. O Paulo Vieira só não esperava a resposta da própria esposa."
     imagens:
       - {fonte: 0, em: 140.2, x: 0.69, vel: 0.25}
       - {foto: fontes/fotos/miami-praia-hotel.jpg, x: 0.5, autor: "InvadingInvader", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/?curid=170063237"}
       - {fonte: 0, em: 28.35, x: 0.21, vel: 0.33}
-  - {inicio: 12.15, fim: 26.75}
+  - {inicio: 12.15, fim: 26.75, en: "I took her to a super fancy place with little huts on the beach. We ordered, and the waiter said: all set, 20 minutes. Bungalow? She said: no, Brazilians."}
   - inicio: 5
+    en: "In case you missed it: the waiter asked if the order was for the bungalow, the little hut on the sand. Ilana thought it was a nationality. And corrected him, very politely. The poor waiter just wanted to take the order."
     cartela: "ENTENDEU *A PIADA?*"
     narracao: "Para quem perdeu: o garçom queria saber se o pedido era para o bangalô, a casinha na areia. A Ilana entendeu que era uma nacionalidade. E corrigiu o rapaz com toda a educação do mundo. O garçom, coitado, só queria anotar o pedido."
     imagens:
@@ -33,6 +35,7 @@ trechos:
       - {fonte: 0, em: 83.3, x: 0.72, vel: 0.4}
       - {foto: fontes/fotos/miami-porto-2.jpg, x: 0.5, autor: "rildeivygarcia", licenca: "Domínio público", url: "https://commons.wikimedia.org/?curid=102340680"}
   - inicio: 5
+    en: "Think about the irony. He writes jokes for a living. She was just hungry, and won the table with three words. No writer can rehearse that look of total certainty."
     cartela: "ELA NEM *TENTOU*"
     narracao: "Pense no tamanho da ironia. Ele escreve piada para viver. Ela só estava com fome, e ganhou a mesa com três palavras. Nenhum roteirista consegue ensaiar essa cara de quem tem certeza."
     imagens:
@@ -40,6 +43,7 @@ trechos:
       - {fonte: 0, em: 95.6, x: 0.88, vel: 0.3}
       - {fonte: 0, em: 98.6, x: 0.53, vel: 0.4}
   - inicio: 5
+    en: "Our take: real humor doesn't announce itself. When someone tries to be funny, we notice the effort. When they answer seriously and wrong, nobody can hold the laugh. And the one who got it wrong still can't see why the whole table is laughing. That's why the best couple stories start with someone getting it all wrong. Which mix-up became a legend in your family?"
     cartela: "A MELHOR *NÃO SE ESCREVE*"
     narracao: "A nossa leitura: humor de verdade não avisa que está chegando. Quando a pessoa tenta ser engraçada, a gente percebe o esforço. Quando responde sério e errado, ninguém segura o riso. E quem errou ainda fica sem entender por que a mesa inteira está rindo. Por isso as melhores histórias de casal começam com alguém que entendeu tudo torto. Qual confusão dessas virou lenda na sua família?"
     imagens:

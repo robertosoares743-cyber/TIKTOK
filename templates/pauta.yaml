@@ -17,7 +17,8 @@ fontes:
 # Nossa narração conduz; o trecho original é a prova. Estrutura: gancho nosso, contexto, trecho, leitura nossa, trecho, fechamento.
 # Trecho narrado dura o tempo da fala. A imagem é sempre real: "cartela" é só o título por cima.
 trechos:
-  - {fonte: 0, inicio: "00:09:30", narracao: "Ele apostou o pix com o chat inteiro vendo.", cartela: "A APOSTA"}
+  # en: a tradução do bloco em inglês; vira a legenda pequena abaixo da legenda em português. Obrigatória em todo trecho.
+  - {fonte: 0, inicio: "00:09:30", narracao: "Ele apostou o pix com o chat inteiro vendo.", cartela: "A APOSTA", en: "He bet the money with the whole chat watching."}
   - {fonte: 0, inicio: "00:10:05", fim: "00:10:22", rotulo: ""}
   - {fonte: 0, inicio: "00:10:22", narracao: "Repare no que ele faz antes de responder."}
   - {fonte: 0, inicio: "00:10:30", fim: "00:10:45"}

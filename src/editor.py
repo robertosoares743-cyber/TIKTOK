@@ -129,6 +129,21 @@ def imagem(pauta, ps, cfg, fps):
     return f"[src]{recorte(q.get('cheio'))}{cobrir(1920, foco)}{perto(1920)}[q]"
 
 
+def fatias(texto, n):
+    """Parte a tradução em linhas curtas, de preferência no fim da frase."""
+    partes, atual = [], ""
+    for w in _limpo(texto).split():
+        if atual and len(atual) + 1 + len(w) > n:
+            partes.append(atual)
+            atual = w
+        else:
+            atual = f"{atual} {w}".strip()
+        if atual[-1] in ".?!" and len(atual) >= n * .45:
+            partes.append(atual)
+            atual = ""
+    return partes + ([atual] if atual else [])
+
+
 def alturas(pauta):
     """Onde ficam gancho e contexto. Na tela dividida eles fogem do rosto."""
     dividida = layout(pauta) == "dividida"
@@ -148,7 +163,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
            "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
            estilo("Gancho", 100, branco, 7), estilo("Legenda", tx["legenda_tamanho"], branco, 6), estilo("Contexto", 44, escuro, 12, 3, destaque),
-           estilo("Credito", 32, branco, 3), estilo("Marca", 28, "&H60FFFFFF", 2), estilo("Numero", 150, destaque, 8), estilo("Painel", 62, branco, 0), "",
+           estilo("Credito", 32, branco, 3), estilo("Marca", 28, "&H60FFFFFF", 2), estilo("Numero", 150, destaque, 8), estilo("Painel", 62, branco, 0), estilo("Ingles", tx.get("en_tamanho", 34), "&H20FFFFFF", 3), "",
            "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     linhas = []
 
@@ -212,6 +227,16 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
             fim = g[k + 1]["ini"] if k + 1 < len(g) else min(w["fim"] + .15, grupos[n + 1][0]["ini"] if n + 1 < len(grupos) else dur)
             por(w["ini"], fim, "Legenda", y_legenda, camada=1, texto=" ".join(
                 f"{{\\c{destaque}&}}{_limpo(x['p']).upper()}{{\\c{branco}&}}" if j == k else _limpo(x["p"]).upper() for j, x in enumerate(g)))
+    y_en = y_legenda - 76 if painel else y_legenda + 78  # pequena e discreta: não disputa com a legenda em português
+    for n, t in enumerate(pauta["trechos"]):
+        seus = [p for p in ps if p["trecho"] == n]
+        if t.get("en") and seus:
+            a, b, partes = seus[0]["t0"], seus[-1]["t1"], fatias(t["en"], tx.get("en_letras", 46))
+            total, c = sum(len(x) for x in partes), a
+            for x in partes:
+                d = (b - a) * len(x) / total
+                por(c, c + d, "Ingles", y_en, _limpo(x), camada=1)
+                c += d
     forma = lambda cor, x, y, larg, alt, extra: f"{{\\an7\\pos({x},{y})\\bord0\\shad0\\1c{cor}&{extra}\\p1}}m 0 0 l {larg} 0 {larg} {alt} 0 {alt}{{\\p0}}"
     for a, b, titulo in telas:  # cartela: a imagem escurece na cor da marca e uma linha avança com a narração
         linha = f"\\fscx0\\t(0,{round((b - a) * 1000)},\\fscx100)"

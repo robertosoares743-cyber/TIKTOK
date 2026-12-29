@@ -125,14 +125,14 @@ Lote de 28/12/2026 na `@cortesecreto.br`, com vagas adiantadas de vários dias d
 | dia 13, vaga 2 | casa-ao-vivo | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724423270090493190 |
 | dia 12, vaga 3 | adestrador | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724423423484497204 |
 | dia 9, vaga 6 | zona-sul-ou-barra | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724423459442347316 |
-| dia 6, vaga 3 | que-ego-e-esse | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724425916205534465 |
+| dia 6, vaga 3 | que-ego-e-esse | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724715501544377652 |
 | dia 5, vaga 4 | live-ao-contrario | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724426604713168180 |
 | dia 2, vaga 6 | banho-no-aviao | momento | Coringa | https://www.tiktok.com/@cortesecreto.br/video/7724429184797347124 |
-| dia 9, vaga 2 | bangalo-brasileiros | momento | Podpah | rascunho |
-| dia 19, vaga 2 | azul-petroleo | momento | Casimiro | rascunho |
-| dia 10, vaga 3 | kojima-chato-de-proposito | momento | Controle² | rascunho |
-| dia 18, vaga 3 | expulso-da-creche | momento | Casimiro | rascunho |
-| dia 11, vaga 6 | pedra-de-ataque | momento | Casimiro | rascunho |
+| dia 9, vaga 2 | bangalo-brasileiros | momento | Podpah | https://www.tiktok.com/@cortesecreto.br/video/7724726474334358785 |
+| dia 19, vaga 2 | azul-petroleo | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724725842273717556 |
+| dia 10, vaga 3 | kojima-chato-de-proposito | momento | Controle² | https://www.tiktok.com/@cortesecreto.br/video/7724727111256149266 |
+| dia 18, vaga 3 | expulso-da-creche | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724725165854035252 |
+| dia 11, vaga 6 | pedra-de-ataque | momento | Casimiro | https://www.tiktok.com/@cortesecreto.br/video/7724724518157028660 |
 | dia 18, vaga 1 | chorou-sem-entender | momento | Controle² | rascunho |
 
 ## Produção e medição

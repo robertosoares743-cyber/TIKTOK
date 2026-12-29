@@ -66,6 +66,9 @@ def montar(raiz):
             l.update(publicado=m["publicado"], visualizacoes=m["visualizacoes"], curtidas=m["curtidas"], comentarios=m["comentarios"], compartilhamentos=m["compartilhamentos"], salvos=m["salvos"],
                      tempo_medio_s=_num(m["tempo_medio"]), completo_pct=_num(m["completo"]), seguidores=m["seguidores"], parou_em=m["parou_em"], medido_em=medido)
         linhas[video] = l
+    for video, texto in verif.items():  # vale também para vídeo que saiu das tabelas (apagado no TikTok)
+        if video in linhas:
+            linhas[video]["verificacao"] = texto
     ordem = sorted(linhas.values(), key=lambda l: l["video"])
     with open(reg / "videos.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, CAMPOS, delimiter=";", extrasaction="ignore")

@@ -120,3 +120,16 @@ def test_registro_liga_video_e_pauta(tmp_path):
     (l,) = registro.montar(tmp_path)
     assert (l["id"], l["formato"], l["visualizacoes"], l["tempo_medio_s"], l["verificacao"]) == ("2026-12-28-minha-pauta", "momento", "200", 6.5, registro.PADRAO)
     assert "| momento | 1 | 0 | 200 |" in (tmp_path / "METRICAS.md").read_text(encoding="utf-8") and "0.50" in (tmp_path / "METRICAS.md").read_text(encoding="utf-8")
+
+
+def test_legenda_pequena_em_ingles_em_todo_video(proj, gravar):
+    """Ordem do Matheus em 29/12/2026: todo vídeo leva legenda pequena em inglês (campo en em cada trecho)."""
+    from src import editor
+    assert gates.legenda_en(proj.cfg, gravar()) == []  # pauta antiga fica de fora
+    p = nova(gravar)
+    assert p["en_exigida"] and len(gates.legenda_en(proj.cfg, p)) == len(p["trechos"])
+    com = lambda texto: gravar(id=NOVA, trechos=[{**t, "en": texto} for t in [*FIM, {"inicio": 10, "narracao": "Para mim ele já sabia de tudo. Você pagaria essa aposta?"}]])
+    assert gates.legenda_en(proj.cfg, com("He bet everything in front of the chat.")) == []
+    assert tem(gates.legenda_en(proj.cfg, com("Ele não sabia de nada.")), "em português")
+    partes = editor.fatias("He bet everything live. Look at his face right before the answer comes in, it says it all.", 46)
+    assert all(len(x) <= 46 for x in partes) and " ".join(partes).startswith("He bet everything live. Look")

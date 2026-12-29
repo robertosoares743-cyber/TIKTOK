@@ -1,6 +1,6 @@
 # DIREITOS.md — base de direitos por âncora
 
-Gerado por `python main.py registro` em 2026-12-28 a partir de `criadores.yaml`, com a mesma trava que o pipeline usa (`gates.politica`). Para mudar, edite `criadores.yaml` e gere de novo.
+Gerado por `python main.py registro` em 2026-12-29 a partir de `criadores.yaml`, com a mesma trava que o pipeline usa (`gates.politica`). Para mudar, edite `criadores.yaml` e gere de novo.
 "Decisão do dono" não é autorização do criador: é ordem do Matheus, com o risco da conta, e só ele põe um nome nesse estado.
 
 | Âncora | Situação | Pode entrar em vídeo hoje | Entra na monetização | Condições | Fonte da regra | Conferida em |

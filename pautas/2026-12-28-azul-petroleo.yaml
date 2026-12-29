@@ -22,22 +22,25 @@ fontes:
 
 trechos:
   - inicio: 5
+    en: "A green wall, two friends and a fight out of nowhere. One swore it was petrol blue. The other wouldn't let it go."
     cartela: "AZUL *PETRÓLEO?*"
     narracao: "Uma parede verde, dois amigos e uma briga que nasceu do nada. Um jurou que era azul-petróleo. O outro não deixou passar."
     imagens:
       - {fonte: 0, em: 3, x: 0.646, vel: 0.7}
       - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
       - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
-  - {inicio: 144.15, fim: 148.95}
+  - {inicio: 144.15, fim: 148.95, en: "You're kidding, right? No way you said that. Dude, google petrol blue. It IS petrol blue."}
   - inicio: 5
+    en: "Before picking a side, the rule. Petrol blue is dark, leaning to green. Cyan is light and bright, the same C from printer cartridges. Then came the twist: it was a trap."
     narracao: "Antes de escolher um lado, a regra. Azul-petróleo é escuro, puxado para o verde. Ciano é claro e aceso, o mesmo C dos cartuchos de impressora. Aí veio a revelação: era armadilha."
     imagens:
       - {em: 110}
       - {fonte: 0, em: 80, x: 0.675, vel: 0.7}
       - {fonte: 1, em: 25, x: 0.646, vel: 0.7}
       - {fonte: 0, em: 33, x: 0.471, vel: 0.7}
-  - {inicio: 150.8, fim: 157.8}
+  - {inicio: 150.8, fim: 157.8, en: "I only did that so you'd fall for it. That's not petrol blue, that's cyan. Cyan is my floor."}
   - inicio: 5
+    en: "Really? Being wrong on purpose is the oldest excuse in the world. But it works: when someone says the wrong answer with confidence, the other drops everything to correct it. That's how comments blow up online: nobody resists telling someone they're wrong."
     cartela: "ERRO *OU ARMADILHA?*"
     narracao: "Será? Errar de propósito é a desculpa mais velha do mundo. Só que funciona: quando alguém diz a resposta errada com confiança, o outro larga tudo para corrigir. É assim que comentário explode na internet: ninguém resiste a dizer que o outro está errado."
     imagens:
@@ -47,6 +50,7 @@ trechos:
       - {fonte: 1, em: 176, x: 0.5, vel: 0.7}
       - {fonte: 1, em: 252, x: 0.719, vel: 0.7}
   - inicio: 5
+    en: "Our take: nobody there cared about the wall color. They wanted to be right. And, to be fair, screen color changes from device to device, so both can sleep in peace. That's old friendship: fighting over a wall like it's a championship final, and laughing about it a week later. Which silly argument did you never accept losing?"
     narracao: "A nossa leitura: ninguém ali queria saber a cor da parede. Queriam ter razão. E, sendo justo, a cor da tela muda de aparelho para aparelho, então os dois podem dormir tranquilos. Amizade antiga é isso: brigar por uma parede como se fosse final de campeonato, e rir da briga na semana seguinte. Qual discussão boba você nunca aceitou perder?"
     imagens:
       - {fonte: 0, em: 20, x: 0.646, vel: 0.7}

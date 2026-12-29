@@ -23,13 +23,15 @@ fontes:
 
 trechos:
   - inicio: 5
+    en: "Does a protection crystal at home really work? Casimiro found a use nobody had thought of, live, with Chico Moedas."
     narracao: "Pedra de proteção na sala funciona mesmo? O Casimiro achou um uso em que ninguém tinha pensado, ao vivo, com o Chico Moedas."
     imagens:
       - {fonte: 0, em: 9, x: 0.5, vel: 0.7}
       - {fonte: 1, em: 545, x: 0.646, vel: 0.7}
       - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
-  - {inicio: 225.25, fim: 235.1}
+  - {inicio: 225.25, fim: 235.1, en: "Would you keep crystals at home? Sure, why not? Protection never hurts, right? But is a stone always protection? It can be attack too, if you throw it at someone."}
   - inicio: 5
+    en: "In case you missed it: the stone protects, and also attacks, if you throw it at someone. It's the only crystal theory nobody can disprove. And, let's be honest, the most honest argument a stone ever got."
     cartela: "PROTEÇÃO *OU ATAQUE?*"
     narracao: "Para quem perdeu: a pedra protege, e também ataca, se você jogar em alguém. É a única teoria sobre cristal que ninguém consegue desmentir. E, convenhamos, é o argumento mais honesto que uma pedra já recebeu."
     imagens:
@@ -37,6 +39,7 @@ trechos:
       - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
       - {fonte: 1, em: 272, x: 0.573, vel: 0.7}
   - inicio: 5
+    en: "Because the other part has been tested. In London, a researcher gave real crystals to some volunteers and glass fakes to others. Everyone meditated for five minutes holding the stone. Those with the fake felt the same: warmth and tingling, just the same."
     cartela: "A PEDRA *ERA FALSA*"
     narracao: "Porque a outra parte já testaram. Em Londres, um pesquisador entregou cristal verdadeiro para alguns voluntários e imitação de vidro para outros. Todo mundo meditou cinco minutos segurando a pedra. Quem estava com a falsa sentiu a mesma coisa: calor e formigamento, do mesmo jeito."
     imagens:
@@ -46,6 +49,7 @@ trechos:
       - {fonte: 1, em: 208, x: 0.646, vel: 0.7}
       - {fonte: 1, em: 252, x: 0.719, vel: 0.7}
   - inicio: 5
+    en: "Our take: the stone does nothing on its own, but believers feel something. That says more about us than about it, and there's no shame in that. A pretty one on the shelf hurts nobody. Faith and decoration fit on the same shelf. Just don't swap your doctor for it. And, when in doubt, keep it away from the neighbor's window. Would you keep one of these at home, or is it all nonsense?"
     narracao: "A nossa leitura: a pedra não faz nada sozinha, mas quem acredita sente alguma coisa. Isso diz mais sobre a gente do que sobre ela, e não tem vergonha nenhuma nisso. Deixar uma bonita na estante não faz mal a ninguém. Fé e enfeite cabem na mesma prateleira. Só não troque o médico por ela. E, na dúvida, guarde longe da janela do vizinho. Você teria uma pedra dessas em casa ou acha tudo bobagem?"
     imagens:
       - {fonte: 0, em: 20, x: 0.646, vel: 0.7}

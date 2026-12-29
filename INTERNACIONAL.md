@@ -47,6 +47,10 @@ idiomas vale mais que espalhar em dez.
 - Legenda em inglês na peça em português ajuda quem assiste sem som e o
   público que entende português, mas não abre o mercado de língua inglesa
   sozinha: quem não entende o áudio sai nos primeiros segundos.
+- **Ordem do Matheus em 29/12/2026:** mesmo assim, todo vídeo em português leva
+  a legenda pequena em inglês (campo `en` em cada trecho, `gates.legenda_en`),
+  inclusive o corte de streamer brasileiro. Ela não substitui a peça em inglês
+  dos temas que viajam; medir por país nas métricas antes de concluir que funciona.
 - Priorizar temas que viajam (jogo global, momento visual, dado comparável);
   corte de streamer brasileiro com gíria e contexto local não viaja — não
   gastar tradução nele.

@@ -23,13 +23,15 @@ fontes:
 
 trechos:
   - inicio: 5
+    en: "Some dogs get expelled from daycare. And Casimiro already knows where to send the problem student."
     narracao: "Tem cachorro que é expulso da creche. E o Casimiro já sabe para onde mandar o aluno problema."
     imagens:
       - {fonte: 1, em: 268, x: 0.412, vel: 0.7}
       - {fonte: 0, em: 3, x: 0.646, vel: 0.7}
       - {fonte: 1, em: 66, x: 0.573, vel: 0.7}
-  - {inicio: 381.86, fim: 389.0}
+  - {inicio: 381.86, fim: 389.0, en: "He's expelled from daycare because they can't keep him there, he's out of control. Change his school, put him on the night shift."}
   - inicio: 5
+    en: "Sounds like a joke, but the screening is real. The American Kennel Club, in the US, advises daycares to assess a dog's behavior and personality before accepting it. It's the school interview, except the candidate can bite the principal."
     cartela: "ENTREVISTA *NA CRECHE*"
     narracao: "Parece piada, só que a peneira existe. O American Kennel Club, dos Estados Unidos, orienta a creche a avaliar o comportamento e a personalidade do cachorro antes de aceitar. É a entrevista da escola, com a diferença de que o candidato pode morder a diretora."
     imagens:
@@ -39,6 +41,7 @@ trechos:
       - {fonte: 1, em: 176, x: 0.5, vel: 0.7}
       - {fonte: 1, em: 206, x: 0.646, vel: 0.7}
   - inicio: 5
+    en: "And who usually gets left out? The one that growls, the one that lunges and the one that won't share a toy. If the toy rule applied to people, half of kindergarten would be out on the street, and the other half at home telling mom."
     narracao: "E quem costuma ficar de fora? O que rosna, o que avança e o que não divide o brinquedo com ninguém. Se a regra do brinquedo valesse para gente, metade do jardim de infância estava na rua, e a outra metade estava em casa contando para a mãe."
     imagens:
       - {fonte: 0, em: 40, x: 0.471, vel: 0.7}
@@ -46,6 +49,7 @@ trechos:
       - {fonte: 0, em: 26, x: 0.675, vel: 0.7}
       - {fonte: 1, em: 20, x: 0.646, vel: 0.7}
   - inicio: 5
+    en: "Our take: being expelled doesn't mean bad dog, it means wrong place. Some love the mess and come home smiling, some prefer a walk with just one person. People are the same: not everyone thrives in a full room. Changing class isn't punishment, it's adjustment. And the owner suffers more than the dog, who just wanted the toy back. Sometimes the night shift really was the answer. Would your dog pass the daycare interview?"
     cartela: "LUGAR *ERRADO*"
     narracao: "A nossa leitura: ser expulso não quer dizer cachorro ruim, quer dizer lugar errado. Tem bicho que ama bagunça e volta para casa sorrindo, e tem bicho que prefere passear com uma pessoa só. Com gente é igualzinho: nem todo mundo rende na sala cheia. Trocar de turma não é castigo, é ajuste. E o dono sofre mais com a notícia do que o cachorro, que só queria o brinquedo de volta. Às vezes, o turno da noite era mesmo a solução. O seu cachorro passaria na entrevista da creche?"
     imagens:

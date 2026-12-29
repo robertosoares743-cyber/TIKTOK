@@ -27,6 +27,8 @@ texto:                        # EDICAO.md, seção 2
   legenda_palavras: 4
   legenda_letras: 24
   capa_palavras: 4
+  en_tamanho: 42              # legenda pequena em inglês, logo abaixo da legenda em português
+  en_letras: 48
   srt_palavras: 8             # legenda fechada (.srt) que sai ao lado do vídeo
   srt_letras: 42
 
@@ -44,6 +46,7 @@ audio:                        # EDICAO.md, seção 3
   pico_max_db: -1
 
 auditoria_desde: "2026-12-29"   # pauta com data a partir daqui passa pelas travas da auditoria de 28/12/2026 (AUDITORIA_CORRECOES.md)
+legenda_en_desde: "2026-12-29"  # ordem do Matheus em 29/12/2026: todo vídeo leva legenda pequena em inglês; vale para pauta datada ou regravada a partir daqui
 
 voz:                          # VOZES_IA.md: voz padrão decidida pelo Matheus em 28/12/2026
   motor: piper                # piper | supertonic (a voz dos vídeos até 28/12/2026; fica só para remontar pauta antiga)

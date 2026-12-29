@@ -77,6 +77,11 @@ Nada importante nestas áreas, porque a interface cobre:
   legível no celular (aprox. 54-64px em 1080 de largura), posicionada no centro
   inferior da área útil (acima da zona da descrição). Transcrever com Whisper
   ou equivalente e REVISAR nomes/gírias manualmente: legenda errada derruba retenção.
+- **Legenda pequena em inglês (ordem do Matheus em 29/12/2026):** todo vídeo em
+  português leva, logo abaixo da legenda principal, uma linha discreta em inglês
+  (branca, 42 px, sem destaque de cor), trocada frase a frase. O texto vem do
+  campo `en` de cada trecho da pauta; a trava é `gates.legenda_en`. Ela nunca
+  cobre o crédito nem sai da área útil, e a legenda em português segue a maior.
 - **Texto de contexto:** quando a cena precisa de explicação que a fala não dá,
   uma linha curta própria nossa. É valor editorial nosso, não copie o texto
   de outra conta.
