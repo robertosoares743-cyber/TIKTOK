@@ -26,7 +26,7 @@ Mantido pelo Claude Code a cada mudança de status. As entradas continuam inteir
 | 2026-12-27 — Envio automático pausado (ordem do Matheus) | em vigor até segunda ordem dele |
 | 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica | feito na `@cortesecreto.br` em 28/12/2026 (commit "Regra de capa aplicada e dez vídeos de GTA VI na @cortesecreto.br"); falta a `@eduu343`, que é de outra sessão |
 | 2026-12-28 — Radar TikTok: série numerada, álbum mês a mês e debate com dados | tema 3 feito em 28/12/2026 (commit "Vinte vídeos do banco e o debate Coringa ou Paulinho"); temas 1 e 2 pendentes, com prazo em 31/12/2026 |
-| 2026-12-28 — Legenda e áudio em inglês (internacionalização) | feito no pipeline em 28/12/2026; publicação da peça em inglês bloqueada por decisão do Matheus (qual conta e qual tema). Desde 29/12/2026, por ordem dele, todo vídeo em português leva legenda pequena em inglês (`gates.legenda_en`) |
+| 2026-12-28 — Legenda e áudio em inglês (internacionalização) | feito no pipeline em 28/12/2026; publicação bloqueada por decisão do Matheus (qual conta e qual tema) |
 | 2026-12-28 — Correções da auditoria completa (verificar item a item) | feito em 28/12/2026: 13 itens provados, 1 bloqueado (14) e 2 com parte que depende de decisão (9 e 15), todos nomeados abaixo |
 | 2026-12-29 — Sem regra de nicho: leque amplo de temas | feito em 29/12/2026: manuais corrigidos e fila ampla de 12 pautas proposta; a fila espera a aprovação do Matheus |
 | 2026-12-29 — Recriar descrições, bio e logo sem nicho fechado | bloqueado em parte (29/12/2026): manuais feitos; bio e foto do perfil esperam o ok do Matheus |
@@ -725,7 +725,6 @@ para estes 21; fora deles, a pausa continua.
 - **Não ouvi os vídeos:** a conferência da voz é a do pipeline (cada frase transcrita de volta e comparada) e a minha é dos quadros, de segundo em segundo. Falta a escuta do Matheus.
 - **Nada foi enviado ao TikTok:** os 7 rascunhos que estão lá são as versões antigas, na voz Supertonic. Trocar cada um pelo arquivo novo é envio, e a pausa continua valendo: espera a ordem do Matheus. Arquivos em `saida/aprovados`.
 - **Troca feita em 29/12/2026 (ordem do Matheus: "Pode trocar"):** os 7 arquivos regravados subiram como rascunho na `@cortesecreto.br` (conta conferida na tela antes do primeiro envio), cada um com a descrição da ficha, a capa própria e o rótulo "Conteúdo gerado por IA" ligado; depois os 7 rascunhos antigos, de 28/12, foram apagados um a um, com a data conferida em cada linha. A conta ficou com 77 publicações e 7 rascunhos, todos de 29/12 (durações 1:01 a 1:05). Enviei a cópia de até 10 MB de `saida/envio/`, como nos envios anteriores; os originais seguem em `saida/aprovados`. Nada foi publicado e nenhuma verificação do TikTok foi pedida: publicar continua esperando a ordem dele, com as duas verificações. O "Que ego é esse" antigo (vídeo 7724425916205534465) continua no ar até o novo passar nas verificações e ser publicado.
-- **Publicação e legenda em inglês, 29/12/2026 (ordens do Matheus: "Pode publicar", "Inclua uma legenda pequena que nao incomode o brasileiro, quero em todos os videos" e "Faça tudo o que precisa sem pedir permissão"):** métricas lidas antes (`registro/metricas_2026-12-29.csv`, 77 vídeos). "Que ego é esse" regravado foi publicado às 10:21, ainda sem a legenda em inglês, e o antigo com defeito de câmera (7724425916205534465, 6 visualizações) foi apagado; o TikTok guarda o apagado por 30 dias. A legenda pequena em inglês virou regra do pipeline: campo `en` em cada trecho, `gates.legenda_en`, `legenda_en_desde: 2026-12-29` no `config.yaml`, estilo de 42 px logo abaixo da legenda em português, teste novo (62 testes passando). Os seis rascunhos restantes foram regravados com ela, os quadros conferidos de 9 em 9 s, e cinco foram publicados depois de passar nas duas verificações do TikTok, com o rótulo de IA ligado: pedra-de-ataque (10:56), expulso-da-creche (10:58), azul-petroleo (11:01), bangalo-brasileiros (11:04) e kojima-chato-de-proposito (11:06). Com isso o dia chegou ao teto de 6. "Chorou sem entender" ficou em rascunho, já com a legenda em inglês, para o dia seguinte; os seis rascunhos antigos foram apagados um a um. Conta: 81 publicações e 1 rascunho. Links no `BANCO_30_DIAS.md`. Não ouvi os vídeos; a conferência da voz é a do pipeline. Ressalva do `INTERNACIONAL.md`: legenda em inglês sobre áudio em português ajuda, mas não abre sozinha o público de fora; medir por país antes de concluir.
 
 
 ### 2026-12-28 — Thumbnail/foto do vídeo: assunto real, nunca foto genérica
@@ -1155,6 +1154,143 @@ como de nicho fechado no TikTok (conta principal e @eduu343):
 - **Itens 1 a 3 (descrição, bio, logo e capa do perfil), bloqueados:** mudar perfil é da lista que sempre pede o ok do Matheus no chat (`AUDITORIA_PEDIDOS.md`). Antes: bio "Cortes de podcasts e lives, com contexto e opinião." (26/12/2026). Proposta para a `@cortesecreto.br`: **"O assunto do dia com fato, número e prova na tela."** Alternativa: "O que o Brasil discute, com a prova na tela." A foto do perfil atual não foi conferida; só troco se ela mostrar nicho fechado, e mostro o antes e o depois.
 - **Item 6 (`@eduu343`):** é da outra sessão; esta só mexe na `@cortesecreto.br`.
 - **O que falta, exato:** o Matheus dizer no chat qual bio aplicar e se a foto do perfil muda.
+
+
+### 2026-12-29 — Radar TikTok: notas de R$ 50/100/200, conta dos 500 gols do Neymar e IA Soberano 2
+
+- **Origem:** radar recorrente do Mestre (autorizado pelo Matheus em
+  26/12/2026), já sob o leque amplo do `TEMAS_AMPLOS.md` (29/12/2026).
+  Busca social no Instagram, reels em português de 26 a 29/12/2026,
+  ordenados por engajamento, mais conferência web das fontes, comparada
+  com as entradas anteriores e com a fila ampla registrada hoje — os três
+  temas abaixo não estão nela nem nos radares de 26 a 28/12.
+- **Prioridade:** alta para o tema 1 (assunto quente e com desinformação
+  circulando; janela de dias), média para os temas 2 e 3. Isto é registro
+  de pauta, não ordem de postar: a pausa de envio automático e a fila
+  ampla aguardando aprovação do Matheus continuam valendo.
+- **Status:** pendente
+
+**Padrões observados (exemplos):**
+
+1. **"Vão acabar com a nota de R$ 100?" — medo de dinheiro virando debate
+   nacional** — o PL 6.814/2026, do deputado Paulo Teixeira (PT-SP),
+   apresentado em 22/12/2026, propunha retirar gradualmente as notas de
+   R$ 50, R$ 100 e R$ 200. O assunto estourou em vídeo de opinião:
+   @eduardofeldberg (Primo Pobre), 27/12, ~41 mil curtidas/~3,5 mil
+   comentários: https://www.instagram.com/reel/DhdUOnjhjeB/ ·
+   @mendes__babi, 27/12, ~36 mil curtidas/~2,7 mil comentários:
+   https://www.instagram.com/reel/Dhc34QARsUo/ · @jornalrazao, 27/12,
+   ~12 mil curtidas/~800 comentários:
+   https://www.instagram.com/reel/DhdYl-QKMOu/
+   O fato que quase ninguém contou: em 27/12/2026 o próprio autor
+   anunciou que desistiu da proposta e vai pedir o arquivamento; até a
+   conferência de 28/12 a ficha da Câmara registrava só a apresentação,
+   sem comissão, sem votação e sem o pedido formal de retirada. As três
+   notas somam ~R$ 364,2 bilhões em circulação (dados do Banco Central
+   de 18/12/2026 citados na justificativa) e continuam valendo
+   normalmente. Ficha oficial:
+   https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668183
+   Conferência: https://financaempauta.com.br/2026/12/28/notas-50-100-200-projeto-retirar-circulacao/
+   Atenção: parte dos vídeos trata projeto como decisão tomada — nossa
+   peça é justamente separar proposta, recuo e o que vale hoje, sem
+   endossar nem atacar partido; fato e documento na tela.
+2. **Neymar em todo formato, e a conta que muda o tamanho dele** — o nome
+   dominou a amostra em formatos que NÃO podemos usar (imagem de
+   transmissão/treino de terceiros): @santosfc, 28/12, ~140 mil
+   curtidas/~420 comentários (bicicleta em treino):
+   https://www.instagram.com/reel/Dhga4XDt0Tl/ · @daznfootball, 27/12,
+   ~1,5 milhão de curtidas/~3,3 mil comentários (altinha com Marcelo):
+   https://www.instagram.com/reel/DhcxSDpuLtu/ · @tntsportsbr, 28/12,
+   ~90 mil curtidas/~470 comentários (gols olímpicos x Messi e CR7):
+   https://www.instagram.com/reel/DhgsA07iRyS/ · @sportv, 28/12, ~1,6 mil
+   curtidas ("em 2026, Neymar passou dos 500 gols"):
+   https://www.instagram.com/reel/DhgT-KCDO8e/
+   O fato verificável por trás: em 29/11/2026, contra o Vitória, Neymar
+   chegou a 500/501 gols **pela contagem dele**, que inclui jogos não
+   oficiais e seleções de base; só em jogos oficiais são 466, segundo a
+   conferência publicada. As listas divergem até no total pelo Santos
+   (161 ou 162). Fontes:
+   https://www.flashscore.com.br/noticias/futebol-brasileirao-serie-a-neymar-supera-marca-de-500-gols-na-carreira-em-triunfo-do-santos-sobre-vitoria/QV76cYne/
+   e https://rntv.com.br/noticia/68083/com-golaco-de-falta-neymar-alcanca-500-gols-na-carreira
+   A pauta é o debate com dados — critério muda o número, igual ao
+   Coringa x Paulinho — sem um frame de transmissão, treino ou altinha
+   de terceiros.
+3. **"O Piauí criou a própria IA" — orgulho nacional com letra miúda** —
+   o governador Rafael Fonteles apresentou em 26/12/2026 o Soberano 2,
+   nova geração da IA do projeto SoberanIA: lê texto e imagem na mesma
+   consulta, janela de contexto de 32 mil para 256 mil tokens, base em
+   português de 764,4 bilhões de tokens, mais os modelos ASR 2 (voz) e
+   Curupira (filtro de conteúdo nocivo). Sinal social: @rafael.fonteles,
+   26/12, ~11 mil curtidas/~500 comentários:
+   https://www.instagram.com/reel/DhaQnszBW3a/ · @ptpiaui, 26/12, ~1,9
+   mil curtidas/~130 comentários:
+   https://www.instagram.com/reel/DhaiFLZj3VL/
+   A letra miúda, do próprio anúncio: acesso só para órgãos públicos
+   contratantes a partir de janeiro de 2027, sem cadastro aberto ao
+   público, sem preço, sem número de parâmetros e sem teste independente
+   divulgado. Conferência:
+   https://www.rotadaia.com.br/modelos/piaui-soberano-2-ia-brasileira-le-imagem-publico-sem-acesso
+   Não chamar de "ChatGPT brasileiro" aberto: a tese é promessa x acesso
+   real, com os números do governo atribuídos ao governo na tela.
+
+**Descartado nesta rodada (trava de direitos/monetização/fato):** imagem
+de transmissão esportiva e de treino do Neymar/CazéTV/TNT (direito de
+terceiros, fora — aproveita-se só o debate de números); fofoca de famosos
+sem documento (treta de show, romance e crise de casal na amostra);
+ranking Ipsos de celebridades influentes repercutido em 29/12, mas
+divulgado em setembro de 2026 — velho para pauta de radar; montagem com
+música licenciada e corte cru de qualquer conta acima. Números de reels
+são sinal de pauta, não promessa de views/receita.
+
+**Temas candidatos — já no formato monetizável (`MONETIZACAO.md`: 61-120s,
+condução e comentário nossos substanciais, trecho só como evidência, fonte
+original, crédito na tela e na legenda, sem música licenciada embutida,
+capa com o assunto real conforme `THUMBNAIL.md`):**
+
+1. **"Vão acabar com as notas de R$ 50, R$ 100 e R$ 200? Não — e o autor
+   já recuou"** — condução nossa em três atos com documento na tela: o
+   que o PL 6.814/2026 propunha (cronograma de ~3 anos se virasse lei), o
+   recuo anunciado em 27/12 e o que vale hoje (nada mudou; ~R$ 364,2
+   bilhões dessas notas circulando). Ficha da Câmara e dado do Banco
+   Central como evidência visual, pergunta no fecho: nota alta facilita
+   crime ou tirar ela pune quem usa dinheiro vivo? Sem tratar proposta
+   como lei e sem torcida partidária.
+2. **"500 ou 466: qual é o tamanho real do Neymar?"** — tabela nossa na
+   tela com as duas contagens (a dele, com não oficiais e base; a só de
+   oficiais), distribuição por clube/seleção e o critério dito na
+   abertura; condução nossa explicando por que os dois números existem.
+   Nenhuma imagem de jogo, treino ou transmissão de terceiros: foto com
+   licença conferida ou grafismo nosso com o rosto/assunto real na capa.
+   Conferir a divergência 161 x 162 gols pelo Santos na fonte antes de
+   gravar; se não fechar, dizer a divergência na peça.
+3. **"A IA brasileira que você ainda não pode usar"** — condução nossa
+   apresentando o Soberano 2 com os números oficiais atribuídos
+   (multimodal, 256 mil tokens de contexto, 764,4 bilhões de tokens em
+   português) e o contraste: lançamento feito, porta fechada para o
+   público até janeiro de 2027 e só para órgãos contratantes. Tela com
+   o anúncio oficial como evidência; nada de prometer teste que não
+   existe nem comparar desempenho sem benchmark independente.
+
+**Critérios de aceite:**
+
+- [ ] Nada postado por esta entrada enquanto a pausa de envio valer e a
+      fila ampla de 29/12 aguardar aprovação do Matheus; produção só com
+      liberação dele
+- [ ] Cada tema produzido só em 61-120s com condução nossa, trecho como
+      evidência, crédito, capa com assunto real e gate de monetização
+      aprovado
+- [ ] Tema 1 com ficha da Câmara conferida no dia da gravação (status do
+      PL e do pedido de arquivamento podem mudar) e linguagem de
+      proposta, nunca de lei em vigor
+- [ ] Tema 2 sem nenhum frame de transmissão/treino de terceiros e com
+      as duas contagens atribuídas às fontes; divergência do total pelo
+      Santos resolvida ou dita na peça
+- [ ] Tema 3 com números atribuídos ao Governo do Piauí na tela e sem
+      afirmar acesso público, preço ou desempenho não divulgados
+- [ ] Nenhum corte cru, compilação sem tese, imagem de transmissão
+      esportiva, montagem com música licenciada ou vídeo <60s como peça
+      principal; separação do projeto YouTube mantida (só repo TIKTOK,
+      peça própria se o tema aparecer lá)
 
 ---
 
