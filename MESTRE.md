@@ -1041,6 +1041,32 @@ Leitura das métricas feita no TikTok Studio em 28/12/2026, por volta das 21h, v
 
 **Para o Mestre planejar:** o problema medido não é falta de volume. Quem vê sai em 1 ou 2 segundos e dois terços dos vídeos não foram distribuídos. O vídeo com melhor retenção foi um corte de podcast com rosto na abertura ("R34 raro mesmo": 15,2 s de média, 8,7% até o fim, 10 curtidas em 68 visualizações); os de GTA VI ficam em 2,9 s de média.
 
+
+### 2026-12-29 — Sem regra de nicho: leque amplo de temas
+
+- **Origem:** decisão do Matheus em 29/12/2026. GTA VI foi teste/treinamento
+  do agente; agora vale tudo com público grande, nos dois projetos.
+- **Prioridade:** máxima
+- **Status:** executar
+
+Criado `TEMAS_AMPLOS.md` na raiz, referenciado no `CLAUDE.md` com prevalência
+sobre limites de nicho anteriores. Leque: figuras públicas com fato (ex. Pablo
+Marçal, Neymar), futebol, streamers/podcast, jogos, IA, negócios, famosos,
+Brasil, ciência e debate com dados. Lei de monetização, direitos, fact-check e
+proibição de boato/difamação continuam valendo.
+
+**Ordem para o Claude Code:**
+1. Remover/neutralizar travas e filtros de nicho na pipeline e nos manuais,
+   registrando onde estavam.
+2. Montar a próxima fila pelo leque amplo, com fonte por pauta e peça própria
+   por projeto.
+3. Relatar aqui com commit e a fila proposta para o Matheus ver.
+
+**Critérios de aceite:**
+- [ ] Travas de nicho removidas e registradas
+- [ ] Fila ampla proposta com fonte por pauta
+- [ ] Status desta entrada atualizado aqui, com commit
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

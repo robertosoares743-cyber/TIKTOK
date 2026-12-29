@@ -205,3 +205,12 @@ no começo, nunca genérico. Medir inscritos/100 views e retenção no ponto do 
 Leia e execute o `AUDITORIA_CORRECOES.md` item a item, verificando cada
 correção com prova registrada no `MESTRE.md`. Métricas antes de lote novo,
 cadência aprovada, tema principal, voz única, peça distinta por conta.
+
+## Temas amplos, sem regra de nicho (decisão do Matheus, 2026-12-29)
+
+Leia e siga o `TEMAS_AMPLOS.md`: as regras de nicho caíram nos dois projetos;
+vale tudo que tenha público grande (figuras públicas com fato, futebol,
+streamers/podcast, jogos, IA, negócios, famosos, Brasil, ciência, debate com
+dados), com peça própria em cada projeto. Continuam valendo lei de
+monetização, direitos, fact-check e proibição de boato/difamação. Onde este
+arquivo ou outro manual limitar tema por nicho, esta decisão prevalece.
