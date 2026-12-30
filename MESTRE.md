@@ -1496,6 +1496,17 @@ comentário nosso fixado com o link, e a tela avisa que ele está no comentário
 mudo, só escrito, e a tela já abre dividida, sem capa. Modelo que ele mandou seguir: o Short de teste da sessão YouTube.
 Formato aprovado por ele em 30/12/2026, na versão 6 do teste, e obrigatório em todo vídeo de finanças com o produto. Regra completa no `CLAUDE.md`. Nada publicado.
 
+**Primeiro vídeo no formato (30/12/2026), espera a aprovação do Matheus:** tema 12 da fila ampla, "O salário mínimo ganhou da inflação, mas perdeu da comida",
+32,1 s, em `saida/prova/kit/salario-minimo-v1.mp4` (fora do Git). Nada publicado.
+
+- Números conferidos na fonte: R$ 1.743,00 a partir de 1º/01/2027 (Decreto 13.219, de 23/12/2026, lido no Diário Oficial); INPC de 4,89% em 12 meses até
+  novembro (série 188 do Banco Central, conta refeita mês a mês); cesta básica de São Paulo a R$ 1.018,49 em novembro de 2026, alta de 21,07% em 12 meses
+  (DIEESE/Conab, PDF de 09/12/2026).
+- Contas nossas: aumento de R$ 122 (7,53%), sendo R$ 79 de inflação e R$ 43 de ganho real; 1,8 cesta há um ano (R$ 1.518 por R$ 841,23) e 1,7 com o valor novo.
+- Fotos baixadas do Wikimedia Commons e usadas: "Carteiradetrabalho" (Marcello Casal Jr/ABr, CC BY 3.0 BR, 529 KB); "Feijão novo e escolhido sign over bagged
+  beans" (791 KB), "Pyramids of grapes and plums" (1,9 MB), "Tubs of spices and seasoning mixes" (1,7 MB) e "Egg vendor at a feira livre", só os ovos (1,7 MB),
+  todas de Wilfredo Rodríguez, CC0. Foto com rosto reconhecível ou criança ficou de fora, porque a tela tem propaganda.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
