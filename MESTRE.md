@@ -1545,7 +1545,9 @@ Em rascunho no TikTok, com música e conteúdo sem problema e o rótulo de IA li
 - **Produto:** só nos dois de finanças (notas-altas e selic-e-cartao), com "Sua marca" ligada e comentário com o link. **Falta fixar os dois comentários** no celular.
   **Correção no mesmo dia:** não há o que fixar. O TikTok escondeu o comentário com o link nos três vídeos com o produto (salário mínimo, notas-altas e
   selic-e-cartao); reescrito em notas-altas, apareceu e sumiu ao recarregar. Não veio aviso. A causa provável é o filtro de spam, sem prova. A lista de
-  comentários filtrados só abre no aplicativo. Texto novo, sem o endereço, espera o ok do Matheus.
+  comentários filtrados só abre no aplicativo. Com o ok do Matheus ("Pode comentar"), os três
+  receberam "A planilha deste vídeo está no link do meu perfil", e os três seguem lá depois de recarregar a página com a conta aberta. Sem conta, o TikTok não
+  mostra comentários, então a visão do público não foi conferida. Falta fixar os três no aplicativo: no computador o menu só tem "Excluir".
 - **Link clicável:** exige mil seguidores (a conta tem 2) ou Conta Corporativa verificada, que fica fora das Recompensas (Central de Ajuda do TikTok, 30/12/2026).
 - **Visualizações cerca de 4 horas depois:** dois-artilheiros 62, selic-e-cartao 53, ia-que-voce-nao-usa 57, 501-ou-466 59, notas-altas 63; salario-minimo-2027 seguia em 0.
 - **Fotos:** 71 baixadas com licença livre (CC0, domínio público e CC BY); título, autor, origem, tamanho e licença em `registro/fotos_2026-12-30.csv`. Quadros de Casimiro,

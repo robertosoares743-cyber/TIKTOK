@@ -292,11 +292,11 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
     Planilha, guia, checklist e vídeo, 1. Toque no nome da conta, 2. Abra o link do perfil, Ou copie do comentário fixado.
   - Referência: versão 6 do teste, em `saida/prova/kit/` (fora do Git), com a montagem em `saida/prova/kit/fonte/monta5.py`.
 - **Comentário automático e fixado** (ordem dele em 30/12/2026): em todo vídeo com a propaganda do produto financeiro, logo depois de
-  publicar eu mesmo escrevo o comentário e fixo, sem perguntar de novo. Texto: `A planilha deste vídeo: https://cakto-rho.vercel.app/`.
+  publicar eu mesmo escrevo o comentário e fixo, sem perguntar de novo. Texto (aprovado em 30/12/2026): `A planilha deste vídeo está no link do meu perfil`.
   Sem o comentário fixado, a publicação não está terminada. Pelo computador só aparece "Excluir" (conferido em 30/12/2026): escrevo o
   comentário e peço ao Matheus para fixar no aplicativo do celular.
-  **O TikTok esconde este comentário** (conferido em 30/12/2026): sumiu dos três vídeos e, reescrito num deles, sumiu ao recarregar a página.
-  Não reescrever com o endereço até o Matheus decidir o texto novo. Depois de comentar, recarregar a página e ver se ele ficou.
+  **Nunca pôr o endereço no comentário:** o TikTok esconde (conferido em 30/12/2026: sumiu dos três vídeos e, reescrito num deles, sumiu de novo).
+  Depois de comentar, ver o aviso "Comentário publicado", recarregar a página e conferir se ele ficou.
 - **Link clicável no perfil:** o TikTok só libera com mil seguidores ou Conta Corporativa verificada, pelo aplicativo. Conta corporativa não
   entra nas Recompensas (Central de Ajuda, lida em 30/12/2026). Trocar o tipo de conta é decisão do Matheus.
 - **Descrição com o link no perfil** (ordem dele em 30/12/2026): toda descrição de vídeo com o produto leva a linha
