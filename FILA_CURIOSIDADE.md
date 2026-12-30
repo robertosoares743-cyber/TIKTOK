@@ -15,7 +15,9 @@ Os títulos e as primeiras frases passaram na trava de abertura e de tema (`src/
 | 6 | O rinoceronte mais votado de São Paulo | Um rinoceronte teve 100 mil votos em São Paulo. | história | Cacareco, eleição de 1959, votos anulados | imprensa e Rhino Resource Center | 17 de rinoceronte, nenhuma dele achada | número exato de votos em jornal da época |
 | 7 | A cidade que Henry Ford perdeu na Amazônia | Henry Ford perdeu uma cidade inteira na Amazônia. | história | Fordlândia e Belterra, 1928 a 1945, vendidas ao governo | museu The Henry Ford | 6 | valor da venda (as fontes divergem) e página do museu |
 
-## Dependem do 3D (ok do Matheus para tela cheia desenhada)
+## Com 3D na abertura e na explicação (liberado pelo Matheus em 30/12/2026)
+
+O resto de cada vídeo é imagem real: falta achar as fotos livres destes quatro.
 
 | Nº | Título | Primeira frase | Motivo | O que é fato | Fonte | O que falta conferir |
 |---|---|---|---|---|---|---|

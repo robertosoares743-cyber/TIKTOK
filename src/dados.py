@@ -47,10 +47,10 @@ def conferir(p, liberado=False):
     """O que dá para reprovar antes de gastar voz e montagem."""
     e = []
     for k, f in p["fotos"].items():
-        if f.get("tresd"):  # cena desenhada por nós (src/tresd): sem licença de terceiro, mas só entra em vídeo final com o ok do Matheus
+        if f.get("tresd"):  # cena desenhada por nós (src/tresd): sem licença de terceiro; o Matheus liberou em 30/12/2026 na abertura e nas explicações
             if not (tresd3d.AQUI / f"{f['tresd']}.glsl").is_file(): e.append(f"3D {k}: a cena {f['tresd']} não existe")
             elif f.get("plano") not in tresd3d.planos(f["tresd"]): e.append(f"3D {k}: planos de {f['tresd']}: {', '.join(tresd3d.planos(f['tresd']))}")
-            if not p.get("prova") and not liberado: e.append(f"3D {k}: tela cheia desenhada espera o ok do Matheus (molde_novo.desenho_liberado)")
+            if not p.get("prova") and not liberado: e.append(f"3D {k}: o 3D em tela cheia está desligado (molde_novo.tresd_liberado)")
             continue
         if not (R / f["arq"]).is_file(): e.append(f"foto {k}: arquivo não existe")
         if not LICENCAS.match(f["licenca"]) or "SA" in f["licenca"] or "NC" in f["licenca"] or "ND" in f["licenca"]:
@@ -62,6 +62,7 @@ def conferir(p, liberado=False):
         for x in pt:
             if len(x.split()) > 18: e.append(f"fala {n}: frase com {len(x.split())} palavras")
         if re.search(r"\bingl[eê]s|tradu", f["pt"], re.I): e.append(f"fala {n}: o vídeo não fala de inglês")
+        if n > 2 and not f.get("explica") and any(p["fotos"].get(x["f"], {}).get("tresd") for x in f["fotos"]): e.append(f"fala {n}: 3D só na abertura ou em explicação (marque explica: true); no resto, imagem real")
         e += [f"fala {n}: foto {x['f']} não está na lista" for x in f["fotos"] if x["f"] not in p["fotos"]]
     e += abertura(p) + desejo(p)
     if p.get("prova"): return e  # amostra de abertura: não publica, então não precisa de pergunta final nem descrição
@@ -104,6 +105,12 @@ def abertura(p):
     if not any(c["de"] == 0 and c["t"] == "gancho" and not c.get("em") for c in p["cenas"]): e.append("abertura: falta o texto na tela desde o primeiro quadro")
     if not p.get("virada"): e.append("abertura: falta marcar a virada (virada: 'fala:palavra')")
     return e
+
+
+def parte_3d(p, C, maximo):
+    """Imagem real no resto: o 3D não passa da parte combinada do vídeo. C: os planos, com começo e fim em segundos."""
+    tot = sum(c[2] - c[1] for c in C); d3 = sum(c[2] - c[1] for c in C if p["fotos"][c[0]].get("tresd"))
+    return [f"3D em {d3 / tot:.0%} do vídeo; o máximo é {maximo:.0%}, o resto é imagem real"] if d3 > tot * maximo and not p.get("prova") else []
 
 
 def abertura_tempo(p, T, C):
@@ -351,7 +358,7 @@ class Tela:
                           "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text", *self.L]) + "\n"
 
 
-def montar(p, S, saida):
+def montar(p, S, saida, tresd_max=.5):
     v = json.loads((S / "v.json").read_text(encoding="utf-8")); T = Tela(p, v); H = 900 if T.meia else 1920; F = T.F
     nq = lambda a, b: round(b * FPS) - round(a * FPS)
     # cada foto em movimento é um clipe guardado pelo que mostra; plano que passaria do tempo máximo muda de enquadramento
@@ -384,7 +391,7 @@ def montar(p, S, saida):
         ff.ffmpeg([str(z) for z in ["-loop", "1", "-framerate", FPS, "-i", arq, "-vf", vf + ",format=yuv420p", "-frames:v", n, "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", nome.with_suffix(".tmp.mp4")]], cwd=S)
         nome.with_suffix(".tmp.mp4").replace(nome)
         return nome
-    if e := abertura_tempo(p, T, C): raise ErroModulo("; ".join(e))  # antes de gastar a montagem
+    if e := abertura_tempo(p, T, C) + parte_3d(p, C, tresd_max): raise ErroModulo("; ".join(e))  # antes de gastar a montagem
     trava = Lock()  # a placa desenha um plano 3D por vez
 
     def feito(c):
@@ -422,10 +429,10 @@ def montar(p, S, saida):
 if __name__ == "__main__":
     from .pipeline import Projeto
     p = ler(sys.argv[1]); S = R / "saida/trabalho/dados" / p["id"]; S.mkdir(parents=True, exist_ok=True); cfg = Projeto().cfg
-    if e := conferir(p, cfg["molde_novo"].get("desenho_liberado")): print(p["id"], "REPROVADO", *e, sep="\n  "); sys.exit(1)
+    if e := conferir(p, cfg["molde_novo"].get("tresd_liberado")): print(p["id"], "REPROVADO", *e, sep="\n  "); sys.exit(1)
     if sys.argv[2] == "voz":
         v, ruins = gravar_voz(p, S, cfg); print(p["id"], round(v["duracao"] + 1.1, 1), "s", len(v["frases"]), "frases"); [print("   ", *r, sep=" | ") for r in ruins]
     else:
-        SAI = R / ("saida/prova" if p.get("prova") else "saida/revisao") / f"{p['id']}.mp4"; montar(p, S, SAI); mx = ff.comeco_mexe(SAI)
+        SAI = R / ("saida/prova" if p.get("prova") else "saida/revisao") / f"{p['id']}.mp4"; montar(p, S, SAI, cfg["molde_novo"]["tresd_max"]); mx = ff.comeco_mexe(SAI)
         if vale_abertura(p) and mx < cfg["molde_novo"]["comeco_min"]: print("  REPROVADO abertura: a imagem quase não se mexe no primeiro segundo")
         print("  movimento no 1º segundo:", round(mx, 2)); print(p["id"], ff.sondar(SAI), ff.medir_som(SAI), "parado >= 1 s:", ff.parados(SAI, 1.0))

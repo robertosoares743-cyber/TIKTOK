@@ -50,7 +50,9 @@ molde_novo:                   # AUDITORIA_ESPECTADOR.md e MILHOES.md, 29/12/2026
   plano_max_s: 3.5            # ESTUDO_MELHORIAS.md, C16: a fala original também muda de enquadramento; ninguém fica mais que isto no mesmo plano
   plano_perto: 1.08           # o plano mais fechado que se alterna com o aberto; com o avanço de 4% fica dentro de ampliacao_max
   fonte_repetida_max: 0.25    # MONETIZACAO.md: parte do vídeo com fala que a conta já publicou em outro
-  desenho_liberado: false     # tela cheia desenhada só é aprovada depois do ok do Matheus (contraria a ordem de 26/12, imagem real o tempo todo)
+  tresd_liberado: true        # Matheus, 30/12/2026 ("Libero o 3D"): 3D em tela cheia na abertura e nas explicações, imagem real no resto
+  tresd_max: 0.5              # parte do vídeo que o 3D pode ocupar, para a imagem real seguir em pelo menos metade
+  desenho_liberado: false     # o desenho chapado (cenas), diferente do 3D: tela cheia desenhada só é aprovada depois do ok do Matheus (contraria a ordem de 26/12, imagem real o tempo todo)
   cena_max: 2                 # NUNCA_ESTATICO.md: a mesma cena desenhada repetida arrasta
   cenas_parecidas: 0.7        # MONETIZACAO.md: sequência de cenas igual à de outro vídeo é molde
   formatos_casa: {debate com placar: "D7FF3E", fato ou boato: "FF5C74", quanto custa: "FFC93C", verdade ou exagero: "4DE3FF"}   # cada formato tem a sua cor (VISUAL.md)

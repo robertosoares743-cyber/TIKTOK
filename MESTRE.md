@@ -1752,7 +1752,8 @@ abertura antes de escalar lote.
 nenhum chega à meta de 70%. A trava vale a partir de 31/12: completa nos vídeos narrados (`src/dados.py`) e, nos cortes de criador, só o movimento do primeiro
 segundo. Motor 3D próprio em `src/tresd3d.py`, sem programa novo; do Blender, espero o ok do Matheus. Prova da abertura em
 `saida/prova/2026-12-31-abertura-furo-da-tampa.mp4`, não publicada. Retenção aos 3 s registrada em dez vídeos (`registro/retencao_3s.csv`); 0:30 não se aplica
-ao vídeo curto. **Falta:** o ok do Matheus para 3D em tela cheia (`molde_novo.desenho_liberado`).
+ao vídeo curto. **Liberado pelo Matheus em 30/12/2026:** 3D em tela cheia na abertura e nas
+explicações, imagem real no resto (`molde_novo.tresd_liberado`).
 
 
 ---

@@ -71,5 +71,7 @@ Eles, por sua vez, adotaram do nosso motor a sombra macia, o foco e o borrão de
 ## 4. Prova
 
 `saida/prova/2026-12-31-abertura-furo-da-tampa.mp4` (fora do Git), pauta em `pautas/provas/`. São 7,6 s, só a abertura: "Esse furo pode salvar uma vida. E não,
-não é para a tinta." Não foi publicada. Tela cheia desenhada continua bloqueada (`molde_novo.desenho_liberado: false`) até o ok do Matheus, porque muda a ordem
-de 26/12 de imagem real o tempo todo.
+não é para a tinta." Não foi publicada.
+
+**Liberado pelo Matheus em 30/12/2026 ("Libero o 3D"):** 3D em tela cheia na abertura e nas explicações, com imagem real no resto (pelo menos metade do vídeo).
+O desenho chapado em tela cheia continua bloqueado.

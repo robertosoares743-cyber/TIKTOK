@@ -37,7 +37,20 @@ def test_utilidade_publica_no_titulo_reprova(): assert tem(dados.conferir(pauta(
 def test_pauta_antiga_fica_fora(): assert dados.conferir(pauta("A tampa da caneta é azul.", id="2026-12-30-x", cenas=[], virada=None, motivo=None), liberado=True) == []
 
 
-def test_tela_cheia_em_3d_espera_o_ok(): assert tem(dados.conferir(pauta()), "espera o ok do Matheus") and dados.conferir(pauta(prova=True)) == []
+def test_3d_liberado_pelo_matheus(proj): assert proj.cfg["molde_novo"]["tresd_liberado"] and tem(dados.conferir(pauta()), "está desligado")
+
+
+def test_3d_so_na_abertura_ou_em_explicacao():
+    p = pauta(); meio = {"pt": "O ar passa por ele.", "en": "Air goes through.", "fotos": [{"f": "a"}]}; fala = p["falas"]
+    p["falas"] = fala[:2] + [{**meio}, {**meio}, {**fala[2], "explica": True}]
+    assert tem(dados.conferir(p, liberado=True), "fala 3: 3D só na abertura")
+    p["falas"][3]["explica"] = True
+    assert dados.conferir(p, liberado=True) == []
+
+
+def test_3d_nao_passa_da_metade():
+    p = pauta(fotos={"a": {"tresd": "caneta"}, "b": {"arq": "x.jpg"}})
+    assert dados.parte_3d(p, [("a", 0, 4), ("b", 4, 10)], .5) == [] and tem(dados.parte_3d(p, [("a", 0, 7), ("b", 7, 10)], .5), "70% do vídeo")
 
 
 def test_plano_que_nao_existe(): assert tresd3d.planos("caneta") == ["furo", "tampa", "corte"] and tem(dados.conferir(pauta(fotos={"a": {"tresd": "caneta", "plano": "lua"}}), liberado=True), "planos de caneta")
