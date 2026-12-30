@@ -279,7 +279,7 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
 - Tela dividida desde o primeiro quadro, sem capa nem abertura antes: metade vídeo, metade produto, as duas em movimento.
 - A metade do produto mostra o tempo todo que o link está no comentário fixado e no perfil. Sem a linha
   "publicidade • números de exemplo" (ele mandou tirar em 30/12/2026): o aviso de publicidade é o do próprio TikTok, sempre ligado.
-- **Modelo:** o Short de teste da sessão YouTube (`short_teste_v3`, ordem dele em 30/12/2026: "Quero igual o que a sessão youtube fez").
+- **Modelo, aprovado pelo Matheus em 30/12/2026 ("Aprovo o formato"):** o Short de teste da sessão YouTube (`short_teste_v3`, ordem dele em 30/12/2026: "Quero igual o que a sessão youtube fez").
   Vídeo em cima; faixa preta com a legenda; faixa roxa fixa com o nome do produto e onde está o link, **sem o preço**; título da etapa;
   planilha em movimento; no fim, o toque na conta, o link do perfil e o comentário fixado. Tudo com a marca `@cortesecreto.br`.
 - **Comentário automático e fixado** (ordem dele em 30/12/2026): em todo vídeo com a propaganda do produto financeiro, logo depois de
