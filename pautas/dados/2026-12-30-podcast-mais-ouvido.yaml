@@ -1,0 +1,256 @@
+id: 2026-12-30-podcast-mais-ouvido
+conta: '@cortesecreto.br'
+forma: cheia
+cor: verde
+monetizacao: recompensas
+formato_casa: a lista que surpreende
+entrada_mestre: fila ampla 29/12 (podcast)
+titulo: O podcast mais ouvido do Brasil não é o que você pensa
+descricao: 'O podcast mais ouvido do Brasil não é o que você pensa.
+
+  Nem Flow, nem Podpah: a lista de 2026 do Spotify e o que ela não conta. Créditos dos trechos: Flow e Podpah, no YouTube.
+
+  Fontes: Spotify: podcasts mais ouvidos de 2026 no Brasil (1º/1 a 15/10), via Rolling Stone Brasil, 10/12/2026.
+
+  Fotos: Archives of the Finnish Broadcasting Company Yle (domínio público); Flow, episódio 685 (trecho curto com crédito); Josephenus P. Riley (CC BY 2.0); Loominade (CC0); NASA (domínio público);
+  Podpah, episódio 1116 (trecho curto com crédito); Shixart1985 (CC BY 2.0).
+
+  #podcast #spotify #podpah'
+fontes:
+- 'Spotify: podcasts mais ouvidos de 2026 no Brasil (1º/1 a 15/10), via Rolling Stone Brasil, 10/12/2026'
+fotos:
+  flowq-80:
+    arq: fontes/fotos/dados/flowq-80.jpg
+    autor: Flow, episódio 685
+    licenca: trecho curto com crédito
+    url: https://www.youtube.com/@FlowPodcast
+    ordem: &id001
+      por: Matheus
+      em: '2026-12-26'
+    credito: 'Imagem: Flow, episódio 685'
+  podpah-80:
+    arq: fontes/fotos/dados/podpah-80.jpg
+    autor: Podpah, episódio 1116
+    licenca: trecho curto com crédito
+    url: https://www.youtube.com/@Podpah
+    ordem: *id001
+    credito: 'Imagem: Podpah, episódio 1116'
+  mic-estudio:
+    arq: fontes/fotos/mic-estudio.jpg
+    autor: Shixart1985
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg
+  radio-estudio:
+    arq: fontes/fotos/radio-estudio.jpg
+    autor: Archives of the Finnish Broadcasting Company Yle
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:The_smaller_radio_studio_at_Aleksanterinkatu_46_(29495079345).jpg
+  mic-antigo:
+    arq: fontes/fotos/mic-antigo.jpg
+    autor: Josephenus P. Riley
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:EMI_RM-1B_microphone_(1930s),_Abbey_Road_Studios.jpg
+  terra-2:
+    arq: fontes/fotos/dados/terra-2.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/GSFC_20171208_Archive_e002131
+  mesa-som:
+    arq: fontes/fotos/mesa-som.jpg
+    autor: Josephenus P. Riley
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:TG12345_Mk.II_desk_(1970s)_and_Microphones,_Abbey_Road_Studios.jpg
+  escritorio-1:
+    arq: fontes/fotos/escritorio-1.jpg
+    autor: Loominade
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg
+  podpah-120:
+    arq: fontes/fotos/dados/podpah-120.jpg
+    autor: Podpah, episódio 1116
+    licenca: trecho curto com crédito
+    url: https://www.youtube.com/@Podpah
+    ordem: *id001
+    credito: 'Imagem: Podpah, episódio 1116'
+  flowq-120:
+    arq: fontes/fotos/dados/flowq-120.jpg
+    autor: Flow, episódio 685
+    licenca: trecho curto com crédito
+    url: https://www.youtube.com/@FlowPodcast
+    ordem: *id001
+    credito: 'Imagem: Flow, episódio 685'
+falas:
+- pt: O podcast mais ouvido do Brasil não é o Flow nem o Podpah.
+  en: Brazil's most played podcast isn't Flow or Podpah.
+  fotos:
+  - flowq-80
+  - podpah-80
+- pt: Em 2026, no Spotify, o primeiro lugar foi do Jota Jota Podcast. Quem fez a conta foi o próprio Spotify.
+  en: In 2026, on Spotify, first place went to Jota Jota Podcast. Spotify itself did the count.
+  fotos:
+  - mic-estudio
+- pt: É o programa do Joel Jota, sobre carreira e desenvolvimento pessoal.
+  en: It's Joel Jota's show, about career and personal growth.
+  fotos:
+  - radio-estudio
+- pt: Em segundo, Não Inviabilize, com as histórias da Déia Freitas.
+  en: In second, Não Inviabilize, with Déia Freitas and her stories.
+  fotos:
+  - mic-antigo
+- pt: Ele foi o único brasileiro na lista mundial.
+  en: It was the only Brazilian show on the global list.
+  fotos:
+  - terra-2
+- pt: Em terceiro, Café com Deus Pai. Em quarto, Psicologia na Prática. Em quinto, Inteligência Limitada.
+  en: In third, Café com Deus Pai. In fourth, Psicologia na Prática. In fifth, Inteligência Ltda.
+  fotos:
+  - mesa-som
+- pt: Cadê o Flow? Em sétimo.
+  en: Where is Flow? Seventh.
+  fotos:
+  - flowq-80
+- pt: E o Podpah? Em décimo, fechando a lista.
+  en: And Podpah? Tenth, closing the list.
+  fotos:
+  - podpah-80
+- pt: Repare no padrão da lista.
+  en: Notice the pattern in the list.
+  fotos:
+  - f: mic-estudio
+    s: 1.3
+- pt: Metade da lista fala de fé, bem-estar ou desenvolvimento pessoal.
+  en: Half the list is about faith, well-being or personal growth.
+  fotos:
+  - mesa-som
+- pt: 'De notícia, só um: o Café da Manhã, da Folha.'
+  en: 'Only one is about news: Folha''s Café da Manhã.'
+  fotos:
+  - radio-estudio
+- pt: Tem um detalhe que muda a leitura.
+  en: One detail changes how you read this.
+  fotos:
+  - mic-antigo
+- pt: A lista é só do Spotify. O que se vê no YouTube não entra. E é lá que os cortes moram.
+  en: The list is Spotify only. What people watch on YouTube is left out. And that's where clips live.
+  fotos:
+  - escritorio-1
+- pt: E a conta vai de janeiro até 15 de outubro.
+  en: And it runs from January to October 15.
+  fotos:
+  - mesa-som
+- pt: Para mim, corte que estoura é uma coisa. Companhia de todo dia é outra.
+  en: To me, a viral clip is one thing. Everyday company is another.
+  fotos:
+  - podpah-120
+  - radio-estudio
+- pt: O Flow e o Podpah ganham o corte. O primeiro lugar ganha a rotina. São dois jogos diferentes.
+  en: Flow and Podpah win the clip. First place wins the routine. Two different games.
+  fotos:
+  - flowq-120
+  - podpah-80
+- pt: Qual podcast você escuta até o fim?
+  en: Which podcast do you listen to until the end?
+  fotos:
+  - mic-estudio
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - NÃO É O FLOW
+  - NEM O PODPAH
+- t: selo
+  de: 1
+  txt: 1º JOTA JOTA
+  cor: verde
+  em: 1:jota
+  rot:
+  - Jota Jota Podcast, de Joel Jota
+  fonte: Spotify, 2026
+- t: fonte
+  de: 2
+  tit: Carreira e desenvolvimento
+- t: lista
+  de: 3
+  ate: 5
+  tit: Os mais ouvidos no Brasil
+  itens:
+  - n: 1. Jota Jota Podcast
+    cor: verde
+  - n: 2. Não Inviabilize
+    em: 3:não
+    cor: laranja
+  - n: 3. Café com Deus Pai
+    em: 5:café
+    cor: azul
+  - n: 4. Psicologia na Prática
+    em: 5:psicologia
+    cor: roxo
+  - n: 5. Inteligência Ltda.
+    em: 5:inteligência
+    cor: vermelho
+  fonte: Spotify, via Rolling Stone Brasil
+- t: selo
+  de: 6
+  txt: 'FLOW: 7º'
+  cor: azul
+  em: 6:sétimo
+- t: selo
+  de: 7
+  txt: 'PODPAH: 10º'
+  cor: laranja
+  em: 7:décimo
+- t: faixa
+  de: 9
+  tit: As 10 posições
+  itens:
+  - n: fé, bem-estar, carreira
+    v: 5
+    txt: '5'
+    em: 9:metade
+    cor: verde
+  - n: o resto
+    v: 5
+    txt: '5'
+    cor: cinza
+  fonte: classificação nossa, sobre a lista do Spotify
+- t: fonte
+  de: 10
+  tit: 'Notícia: só um'
+  sub: Café da Manhã, da Folha
+- t: lista
+  de: 11
+  ate: 12
+  tit: O que a lista conta
+  itens:
+  - n: Spotify
+    txt: entra
+    em: 12:spotify
+    cor: verde
+  - n: YouTube
+    txt: não entra
+    em: 12:youtube
+    cor: vermelho
+- t: fonte
+  de: 13
+  tit: De janeiro a 15 de outubro
+  sub: de 2026
+- t: lista
+  de: 14
+  ate: 15
+  tit: Dois jogos diferentes
+  itens:
+  - n: 'O corte: Flow e Podpah'
+    em: 15:flow
+    cor: laranja
+  - n: 'A rotina: o primeiro lugar'
+    em: 15:primeiro
+    cor: verde
+- t: gancho
+  de: 16
+  l:
+  - QUAL VOCÊ
+  - OUVE ATÉ O FIM?
+dizer:
+  Podpah: Pódipá
+  Joel Jota: Joél Jóta
+  Déia: Déia

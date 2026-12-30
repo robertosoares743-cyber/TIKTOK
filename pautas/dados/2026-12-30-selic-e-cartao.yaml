@@ -1,0 +1,190 @@
+id: 2026-12-30-selic-e-cartao
+conta: '@cortesecreto.br'
+forma: meia
+monetizacao: nenhuma
+formato_casa: o assunto do dia com número
+entrada_mestre: fila ampla 29/12 (juros)
+titulo: Selic 13,75%, cartão 452%
+descricao: 'Selic 13,75%, cartão 452%.
+
+  O juro do país e o juro do rotativo, lado a lado, e o limite que a lei colocou na dívida do cartão. Conteúdo informativo, sem recomendação.
+
+  Planilha Organização Financeira 2027: link no perfil.
+
+  Fontes: Banco Central, Copom 283, de 9/12/2026: Selic em 13,75% ao ano; Banco Central, série 22022: rotativo do cartão, nov. de 2026, 452,44% ao ano; Banco Central, série 20741: cheque especial,
+  nov. de 2026, 138,80% ao ano; Lei 14.690/2023 e Resolução CMN 5.112.
+
+  Fotos: Alper Çuğun (CC BY 2.0); Banco Central do Brasil (CC BY 2.0); Bogdan Hoyaux / European Commission (CC BY 4.0); Dean Hochman (CC BY 2.0); Shixart1985 (CC BY 2.0); rawpixel (CC0).
+
+  #juros #cartaodecredito #financas'
+fontes:
+- 'Banco Central, Copom 283, de 9/12/2026: Selic em 13,75% ao ano'
+- 'Banco Central, série 22022: rotativo do cartão, nov. de 2026, 452,44% ao ano'
+- 'Banco Central, série 20741: cheque especial, nov. de 2026, 138,80% ao ano'
+- Lei 14.690/2023 e Resolução CMN 5.112
+fotos:
+  carteira:
+    arq: fontes/fotos/carteira.jpg
+    autor: Shixart1985
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Bank_cards_in_a_leather_wallet_beside_a_wristwatch_on_a_brown_surface.jpg
+  compra-1:
+    arq: fontes/fotos/compra-1.jpg
+    autor: Bogdan Hoyaux / European Commission
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg
+  bc:
+    arq: fontes/fotos/dados/bc.jpg
+    autor: Banco Central do Brasil
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia_(cropped).jpg
+  card-1:
+    arq: fontes/fotos/dados/card-1.jpg
+    autor: Alper Çuğun
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Adyen_card_payment_terminal_(9607998259).jpg
+  reais-2:
+    arq: fontes/fotos/dados/reais-2.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6034987/photo-image-public-domain-notes-brazil
+  registradora:
+    arq: fontes/fotos/registradora.jpg
+    autor: Dean Hochman
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Cash_register_(24061690099).jpg
+  reais-3:
+    arq: fontes/fotos/dados/reais-3.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6041177/photo-image-public-domain-note-brazil
+  compra-2:
+    arq: fontes/fotos/compra-2.jpg
+    autor: Shixart1985
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_looking_at_a_credit_card_while_working_on_her_laptop.jpg
+falas:
+- pt: O juro do país está em 13,75%. O do cartão, em 452%.
+  en: Brazil's base rate is 13.75%. On credit cards, it's 452%.
+  fotos:
+  - f: carteira
+    escuro: false
+  - f: compra-1
+    escuro: true
+- pt: Os dois são por ano.
+  en: Both are per year.
+  fotos:
+  - f: compra-1
+    s: 1.3
+- pt: O primeiro é a Selic, que o Banco Central manteve em dezembro.
+  en: The first is the Selic, held by the Central Bank in December.
+  fotos:
+  - bc
+- pt: O segundo é o rotativo. É o juro de quem não paga a fatura inteira.
+  en: The second is revolving credit. It hits those who don't pay the full bill.
+  fotos:
+  - card-1
+- pt: 'O cheque especial também assusta: 138%.'
+  en: 'Overdrafts are scary too: 138%.'
+  fotos:
+  - reais-2
+- pt: Só que o cartão tem um freio na lei.
+  en: But credit cards have a legal brake.
+  fotos:
+  - compra-1
+- pt: Desde 2024, os juros não podem passar do valor da dívida.
+  en: Since 2024, interest can't exceed the original debt.
+  fotos:
+  - registradora
+- pt: Ou seja, mil reais viram, no máximo, 2 mil.
+  en: So 1,000 reais can become 2,000 at most.
+  fotos:
+  - reais-3
+- pt: Você já caiu no rotativo sem perceber?
+  en: Have you ever slipped into revolving debt without noticing?
+  fotos:
+  - compra-2
+  - carteira
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - JURO DE 452%
+  - OU DE 13,75%?
+  ate_em: 0:cartão
+- t: barras
+  de: 0
+  ate: 1
+  em: 0:cartão
+  tit: Juro por ano
+  itens:
+  - n: Selic
+    v: 13.75
+    txt: 13,75%
+    cor: azul
+  - n: Rotativo do cartão
+    v: 452.44
+    txt: 452%
+    em: 0:452%
+    cor: vermelho
+  fonte: Banco Central, dez. e nov. de 2026
+- t: numero
+  de: 2
+  v: 13.75
+  casas: 2
+  fmt: '{}%'
+  em: 2:selic
+  cor: azul
+  rot:
+  - Selic, o juro básico do país
+  fonte: Banco Central, Copom de 9/12/2026
+- t: numero
+  de: 3
+  v: 452.44
+  casas: 2
+  fmt: '{}%'
+  em: 3:rotativo
+  cor: vermelho
+  rot:
+  - ao ano, no rotativo do cartão
+  fonte: Banco Central, média de nov. de 2026
+- t: numero
+  de: 4
+  v: 138.8
+  casas: 1
+  fmt: '{}%'
+  em: 4:138%
+  cor: laranja
+  rot:
+  - ao ano, no cheque especial
+  fonte: Banco Central, média de nov. de 2026
+- t: selo
+  de: 5
+  txt: TEM UM FREIO
+  cor: verde
+  em: 5:freio
+- t: fonte
+  de: 6
+  tit: 'Juros: no máximo a dívida'
+  sub: vale desde 3 de janeiro de 2024
+  fonte: Lei 14.690/2023 e Resolução CMN 5.112
+- t: barras
+  de: 7
+  tit: Dívida de R$ 1.000
+  itens:
+  - n: Dívida
+    v: 1000
+    txt: R$ 1.000
+    em: 7:mil
+    cor: azul
+  - n: O máximo a pagar
+    v: 2000
+    txt: R$ 2.000
+    em: '7:2'
+    cor: vermelho
+  fonte: Lei 14.690/2023
+- t: gancho
+  de: 8
+  l:
+  - JÁ CAIU NO
+  - ROTATIVO?

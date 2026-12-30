@@ -37,11 +37,13 @@ Mantido pelo Claude Code a cada mudança de status. As entradas continuam inteir
 | 2026-12-29 — Estudo aprofundado de melhorias (ESTUDO_MELHORIAS.md) | parcial (29/12/2026): falta música com direito, silêncio planejado e reembalagem; espera o julgamento do Matheus |
 | 2026-12-29 — Nunca estático (NUNCA_ESTATICO.md) | parcial (29/12/2026): provado no vídeo; cenas para os outros temas do mapa ainda não existem; teste de estilo bloqueado pelo Matheus |
 | 2026-12-29 — Faltas e correções (FALTAS_E_CORRECOES.md) | parcial (29/12/2026): espera o julgamento do Matheus; os furos abertos estão em `AUDITORIA_CRIACAO.md`, parte 4 |
+| 2026-12-30 — Dez vídeos na ordem do radar | parcial (30/12/2026): cinco publicados e cinco em rascunho para 31/12 |
 
 **Arquivo (feitas)**
 
 | Entrada | Status |
 |---|---|
+| 2026-12-29 — Radar TikTok: notas de R$ 50/100/200, conta dos 500 gols do Neymar e IA Soberano 2 | feito em 30/12/2026: os três temas publicados |
 | 2026-12-26 — Radar inicial: podcast, jogos e cortes de streamers | feito em 28/12/2026 (revisão da auditoria; antes: pendente) |
 | 2026-12-26 — Análise de largada: onde está o espaço (e onde não está) | feito em 28/12/2026 (revisão da auditoria; antes: bloqueado) |
 | 2026-12-26 — Análise de vídeos para criação: anatomia, especificação e primeiros 10 | feito em 28/12/2026 (revisão da auditoria; antes: bloqueado) |
@@ -1180,7 +1182,8 @@ como de nicho fechado no TikTok (conta principal e @eduu343):
   de pauta, não ordem de postar fora da cadência/teto do dia e das
   aprovações vigentes; a fila ampla de 29/12 segue aguardando o
   Matheus.
-- **Status:** pendente
+- **Status:** feito em 30/12/2026 (ordem do Matheus: "Crie 10 videos e poste, respeite a ordem de novidades que o muse passa todo dia"); os três temas publicados, links na entrada
+  "Dez vídeos na ordem do radar", no fim do arquivo. Exceção: o tema 1 é de finanças e saiu no formato com o produto, com 27,7 s e fora da monetização
 
 **Padrões observados (exemplos):**
 
@@ -1517,6 +1520,33 @@ Formato aprovado por ele em 30/12/2026, na versão 6 do teste, e obrigatório em
 | Vídeo | Link |
 |---|---|
 | salario-minimo-2027 | https://www.tiktok.com/@cortesecreto.br/video/7725076569752079668 |
+
+---
+
+### 2026-12-30 — Dez vídeos na ordem do radar
+
+- **Origem:** ordem do Matheus em 30/12/2026: "Crie 10 videos e poste, respeite a ordem de novidades que o muse passa todo dia".
+- **Status:** parcial em 30/12/2026: dez montados e verificados pelo TikTok; cinco publicados (com o do salário mínimo, seis no dia, o teto) e cinco em rascunho para 31/12
+- **Ordem usada:** primeiro os três temas do radar de 29/12 (notas, Neymar, IA do Piauí); depois a fila ampla de 29/12, com a Selic antes por ser de finanças.
+
+| Vídeo | Link |
+|---|---|
+| notas-altas | https://www.tiktok.com/@cortesecreto.br/video/7725097870910770453 |
+| 501-ou-466 | https://www.tiktok.com/@cortesecreto.br/video/7725101290342092052 |
+| ia-que-voce-nao-usa | https://www.tiktok.com/@cortesecreto.br/video/7725101775040105729 |
+| selic-e-cartao | https://www.tiktok.com/@cortesecreto.br/video/7725101878010334485 |
+| dois-artilheiros | https://www.tiktok.com/@cortesecreto.br/video/7725102505960688917 |
+
+Em rascunho no TikTok, com música e conteúdo sem problema e o rótulo de IA ligado, nesta ordem: 23-milhoes-ao-vivo, recorde-e-queda, primeiro-mes-de-2-graus,
+54-pessoas, podcast-mais-ouvido. Não foram programados: o TikTok pede uma permissão para guardar vídeo agendado, e ela depende do Matheus.
+
+- **Como foram feitos:** `src/dados.py`, gerador novo para pauta de dado ou documento, sem fala de criador; pautas em `pautas/dados/`. Isso fecha o primeiro furo de
+  `AUDITORIA_CRIACAO.md`, parte 4. Voz Piper, legenda pequena em inglês, uma pergunta no fim, fonte na tela e na descrição.
+- **Produto:** só nos dois de finanças (notas-altas e selic-e-cartao), com "Sua marca" ligada e comentário com o link. **Falta fixar os dois comentários** no celular.
+- **Fotos:** 71 baixadas com licença livre (CC0, domínio público e CC BY); título, autor, origem, tamanho e licença em `registro/fotos_2026-12-30.csv`. Quadros de Casimiro,
+  Podpah e Flow saíram de originais que já estavam no computador, por decisão do Matheus de 26/12/2026.
+- **Métricas lidas antes:** `registro/metricas_2026-12-30.csv`, 84 vídeos e cerca de 20.280 visualizações, 17.408 delas em vídeos de 26/12. Dos 6 vídeos de 29/12, 5 estavam
+  com zero. O TikTok quase não está distribuindo os vídeos recentes; a causa não foi provada.
 
 ---
 

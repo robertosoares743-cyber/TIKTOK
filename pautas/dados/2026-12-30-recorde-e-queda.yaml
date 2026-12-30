@@ -1,0 +1,247 @@
+id: 2026-12-30-recorde-e-queda
+conta: '@cortesecreto.br'
+forma: cheia
+monetizacao: recompensas
+formato_casa: recorde contra a semana seguinte
+entrada_mestre: fila ampla 29/12 (bilheteria)
+titulo: O recorde que perdeu 75% do público em uma semana
+descricao: 'O recorde que perdeu 75% do público em uma semana.
+
+  Vingadores: Doutor Destino fez a maior estreia do cinema no Brasil e, na semana seguinte, esvaziou. O que cada número mede. Fotos de fãs e de salas de cinema, sem cena do filme.
+
+  Fontes: Disney: estreia mundial e US$ 1 bilhão em seis dias; Omelete, com dados da Rentrak: estreia no Brasil; Rolling Stone Brasil: segunda semana, valores estimados.
+
+  Fotos: Christopher Brown (CC BY 2.0); Eden, Janine and Jim (CC BY 2.0); Elijah Flores baesik (CC0); Pat Loika (CC BY 2.0); cmckendry (CC BY 2.0).
+
+  #vingadores #marvel #cinema'
+fontes:
+- 'Disney: estreia mundial e US$ 1 bilhão em seis dias'
+- 'Omelete, com dados da Rentrak: estreia no Brasil'
+- 'Rolling Stone Brasil: segunda semana, valores estimados'
+fotos:
+  ving-4:
+    arq: fontes/fotos/dados/ving-4.jpg
+    autor: cmckendry
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Avengers_Cosplay_at_the_2019_New_York_Comic_Con.jpg
+  ving-1:
+    arq: fontes/fotos/dados/ving-1.jpg
+    autor: Pat Loika
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:SDCC_2012_-_Avengers_(7567268030).jpg
+  cinema-1:
+    arq: fontes/fotos/cinema-1.jpg
+    autor: Elijah Flores baesik
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Movie_theater_seats_(Unsplash).jpg
+  ving-3:
+    arq: fontes/fotos/dados/ving-3.jpg
+    autor: Pat Loika
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:SDCC_2012_-_Avengers_(7573674386).jpg
+  ving-2:
+    arq: fontes/fotos/dados/ving-2.jpg
+    autor: Pat Loika
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:SDCC_2012_-_Avengers_(7567212320).jpg
+  ving-6:
+    arq: fontes/fotos/dados/ving-6.jpg
+    autor: Christopher Brown
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Comic_Con_2013_-_Avengers_cosplayers_assemble!_(9335955748).jpg
+  cinema-2:
+    arq: fontes/fotos/cinema-2.jpg
+    autor: Eden, Janine and Jim
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Empty_Movie_Theater_Seats_(54279616742).jpg
+falas:
+- pt: O filme que quebrou o recorde perdeu 75% do público em uma semana.
+  en: The film that broke the record lost 75% of its audience in a week.
+  fotos:
+  - ving-4
+- pt: 'É Vingadores: Doutor Destino, no Brasil.'
+  en: 'It''s Avengers: Doomsday, in Brazil.'
+  fotos:
+  - ving-1
+- pt: No primeiro dia, 1,58 milhão de pessoas foram ao cinema.
+  en: On day one, 1.58 million people went to the movies.
+  fotos:
+  - cinema-1
+- pt: Foi a maior estreia da história do cinema no país.
+  en: It was the biggest opening day in the country's history.
+  fotos:
+  - ving-4
+- pt: No mundo, o fim de semana rendeu 977 milhões de dólares, segundo a Disney.
+  en: Worldwide, the weekend made 977 million dollars, says Disney.
+  fotos:
+  - ving-3
+- pt: 'Só perde para outro Vingadores: Ultimato.'
+  en: 'Second only to another Avengers: Endgame.'
+  fotos:
+  - f: ving-2
+    cx: 0.3
+- pt: Em seis dias, passou de 1 bilhão de dólares. Foi o sexto filme de 2026 a chegar lá.
+  en: In six days, it passed 1 billion dollars. The sixth film of 2026 to get there.
+  fotos:
+  - ving-6
+- pt: Aí veio a segunda semana, e a sala esvaziou.
+  en: Then came week two, and the room emptied out.
+  fotos:
+  - cinema-2
+- pt: No Brasil, a queda estimada foi de 75%. Nos Estados Unidos, 68%.
+  en: In Brazil, the estimated drop was 75%. In the United States, 68%.
+  fotos:
+  - cinema-1
+- pt: Cair é normal. Os fãs correm para ver primeiro.
+  en: A drop is normal. Fans rush to see it first.
+  fotos:
+  - ving-4
+- pt: Mas uma queda desse tamanho mostra outra coisa.
+  en: But a drop this big shows something else.
+  fotos:
+  - f: cinema-2
+    s: 1.4
+- pt: Recorde de estreia mede a vontade de ver.
+  en: An opening record measures the desire to see it.
+  fotos:
+  - ving-1
+- pt: A segunda semana mede o que o público contou para os amigos.
+  en: Week two measures what the audience told their friends.
+  fotos:
+  - ving-3
+- pt: Mesmo assim, já são 242 milhões de reais só no Brasil.
+  en: Even so, it already made 242 million reais in Brazil alone.
+  fotos:
+  - cinema-2
+- pt: E a estimativa no mundo passa de 1 bilhão e meio de dólares.
+  en: And the world estimate is above 1.5 billion dollars.
+  fotos:
+  - ving-2
+- pt: Para mim, a Marvel ainda enche a sala. Difícil é encher duas vezes.
+  en: To me, Marvel still fills the room. Filling it twice is the hard part.
+  fotos:
+  - cinema-1
+  - ving-6
+- pt: Você foi na estreia ou esperou a opinião dos outros?
+  en: Did you go on opening day, or wait for other people's opinion?
+  fotos:
+  - ving-4
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - RECORDE...
+  - E QUEDA DE 75%
+- t: fonte
+  de: 1
+  tit: 'Vingadores: Doutor Destino'
+  sub: nos cinemas do Brasil
+- t: numero
+  de: 2
+  v: 1.58
+  casas: 2
+  em: 2:1,58
+  fmt: '{} mi'
+  cor: vermelho
+  rot:
+  - de pessoas no primeiro dia
+  fonte: Omelete, com dados da Rentrak
+- t: selo
+  de: 3
+  txt: MAIOR ESTREIA
+  cor: vermelho
+  em: 3:maior
+  rot:
+  - da história do cinema no Brasil
+- t: numero
+  de: 4
+  v: 977
+  em: 4:977
+  fmt: US$ {} mi
+  cor: azul
+  rot:
+  - no fim de semana de estreia, no mundo
+  fonte: Disney
+- t: lista
+  de: 5
+  tit: Maiores estreias do mundo
+  itens:
+  - n: '1. Vingadores: Ultimato'
+    em: 5:ultimato
+    cor: laranja
+  - n: '2. Vingadores: Doutor Destino'
+    cor: vermelho
+  fonte: Disney
+- t: numero
+  de: 6
+  v: 1
+  em: '6:1'
+  fmt: US$ {} bi
+  dura: 0.3
+  cor: azul
+  rot:
+  - em seis dias
+  fonte: Disney
+- t: selo
+  de: 7
+  txt: SEMANA 2
+  cor: azul
+- t: barras
+  de: 8
+  tit: Queda de público
+  sub: segunda semana contra a primeira
+  itens:
+  - n: Brasil
+    v: 75
+    txt: -75%
+    em: 8:75%
+    cor: vermelho
+  - n: Estados Unidos
+    v: 68
+    txt: -68%
+    em: 8:68%
+    cor: azul
+  fonte: Rolling Stone Brasil, estimativas
+- t: fonte
+  de: 9
+  tit: Cair é normal
+  sub: os fãs vão primeiro
+- t: lista
+  de: 11
+  ate: 12
+  tit: O que cada número mede
+  itens:
+  - n: 'Estreia: a vontade de ver'
+    em: 11:recorde
+    cor: azul
+  - n: 'Semana 2: o boca a boca'
+    em: 12:segunda
+    cor: vermelho
+- t: numero
+  de: 13
+  v: 242
+  em: 13:242
+  fmt: R$ {} mi
+  cor: verde
+  rot:
+  - só no Brasil
+  fonte: Rolling Stone Brasil, estimativa
+- t: numero
+  de: 14
+  v: 1.5
+  casas: 1
+  em: '14:1'
+  fmt: +US$ {} bi
+  cor: verde
+  rot:
+  - no mundo, por estimativa
+  fonte: Rolling Stone Brasil
+- t: fonte
+  de: 15
+  tit: Encher uma vez é fácil
+  sub: difícil é encher duas
+- t: gancho
+  de: 16
+  l:
+  - ESTREIA OU
+  - ESPEROU?

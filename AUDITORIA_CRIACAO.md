@@ -96,7 +96,7 @@ Duas leituras dos arquivos do Muse, uma minha e uma independente, comparadas com
 
 **Abertos, do mais grave ao menos grave:**
 
-1. **O leque amplo ainda não dá para produzir.** As travas exigem fala de criador cadastrado. Selic, notas de R$ 100, clima ou gols do Neymar param nelas. Falta um tipo de pauta que abra num documento ou dado real. Eu tinha escrito no `MESTRE.md` que não havia trava de nicho no código; estava errado.
+1. **O leque amplo ainda não dá para produzir.** (Resolvido em 30/12/2026: `src/dados.py` monta pauta de dado ou documento em `pautas/dados/`, com conferência própria. O texto a seguir é de antes.) As travas exigem fala de criador cadastrado. Selic, notas de R$ 100, clima ou gols do Neymar param nelas. Falta um tipo de pauta que abra num documento ou dado real. Eu tinha escrito no `MESTRE.md` que não havia trava de nicho no código; estava errado.
 2. **As cenas nasceram para este vídeo.** `assistir`, `porta` e `balanca` desenham o campo de Metal Gear. Faltam placar, gráfico, dinheiro, mapa e linha do tempo como cena.
 3. **O vídeo de prova não tem demanda provada:** procurei e não achei vídeo do tema com número acima da média. É aposta, não outlier.
 4. Um link em `fato_fonte` libera todos os números da pauta; o certo é uma fonte por fato.

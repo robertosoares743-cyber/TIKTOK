@@ -1,0 +1,271 @@
+id: 2026-12-30-23-milhoes-ao-vivo
+conta: '@cortesecreto.br'
+forma: cheia
+cor: verde
+monetizacao: recompensas
+formato_casa: o tamanho real do número
+entrada_mestre: fila ampla 29/12 (CazéTV)
+titulo: 23 milhões de aparelhos na mesma live
+descricao: '23 milhões de aparelhos na mesma live.
+
+  Espanha x França, na CazéTV, virou o recorde mundial de uma live no YouTube. O tamanho real desse número. As fotos de torcida são da Copa de 2014.
+
+  Fontes: YouTube, blog oficial: recordes da CazéTV na Copa de 2026; IBGE, estimativas da população de 2026.
+
+  Fotos: Ben Tavener (CC BY 2.0); Casimiro, YouTube (trecho curto com crédito).
+
+  #cazetv #copadomundo #casimiro'
+fontes:
+- 'YouTube, blog oficial: recordes da CazéTV na Copa de 2026'
+- IBGE, estimativas da população de 2026
+fotos:
+  tor-1:
+    arq: fontes/fotos/dados/tor-1.jpg
+    autor: Ben Tavener
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Brazil_fans_watch_World_Cup_quarterfinal_(14576286485).jpg
+  casimiro-a:
+    arq: fontes/fotos/dados/casimiro-a.jpg
+    autor: Casimiro, YouTube
+    licenca: trecho curto com crédito
+    url: https://www.youtube.com/@CortesdoCasimitoOFICIAL
+    ordem: &id001
+      por: Matheus
+      em: '2026-12-26'
+    credito: 'Imagem: Casimiro, YouTube'
+  tor-3:
+    arq: fontes/fotos/dados/tor-3.jpg
+    autor: Ben Tavener
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Brazil_fans_watch_World_Cup_quarterfinal_(14389677439).jpg
+  tor-4:
+    arq: fontes/fotos/dados/tor-4.jpg
+    autor: Ben Tavener
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Brazil_fans_watch_World_Cup_quarterfinal_(14596391573).jpg
+  casimiro-b:
+    arq: fontes/fotos/dados/casimiro-b.jpg
+    autor: Casimiro, YouTube
+    licenca: trecho curto com crédito
+    url: https://www.youtube.com/@CortesdoCasimitoOFICIAL
+    ordem: *id001
+    credito: 'Imagem: Casimiro, YouTube'
+  tor-5:
+    arq: fontes/fotos/dados/tor-5.jpg
+    autor: Ben Tavener
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Brazil_fans_watch_World_Cup_quarterfinal_(14389616690).jpg
+  tor-6:
+    arq: fontes/fotos/dados/tor-6.jpg
+    autor: Ben Tavener
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Brazil_fans_watch_World_Cup_quarterfinal_(14572929121).jpg
+  tor-7:
+    arq: fontes/fotos/dados/tor-7.jpg
+    autor: Ben Tavener
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Brazil_fans_watch_World_Cup_quarterfinal_(14389621600).jpg
+  tor-2:
+    arq: fontes/fotos/dados/tor-2.jpg
+    autor: Ben Tavener
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Brazil_fans_watch_World_Cup_quarterfinal_(14389860197).jpg
+falas:
+- pt: Mais de 23 milhões de aparelhos ligados na mesma live.
+  en: More than 23 million screens on the same live stream.
+  fotos:
+  - tor-1
+- pt: Foi na CazéTV, no dia 14 de julho, em Espanha e França, pela Copa.
+  en: It was CazéTV, on July 14, Spain against France, at the World Cup.
+  fotos:
+  - casimiro-a
+- pt: Segundo o YouTube, é o recorde mundial de uma transmissão ao vivo por lá. Nenhum show, nem lançamento de foguete, passou disso.
+  en: YouTube says it is the platform's world record for a live stream. No concert or rocket launch beat it.
+  fotos:
+  - tor-3
+- pt: É cerca de uma tela para cada nove brasileiros. E nem era jogo do Brasil.
+  en: That's about one screen for every nine Brazilians. And Brazil wasn't even playing.
+  fotos:
+  - tor-4
+- pt: O recorde anterior também era da casa.
+  en: The previous record was theirs too.
+  fotos:
+  - casimiro-b
+- pt: 'Brasil e Japão, no dia 29 de junho: mais de 20 milhões.'
+  en: 'Brazil against Japan, on June 29: over 20 million.'
+  fotos:
+  - tor-5
+- pt: Durou só 15 dias. A própria CazéTV derrubou.
+  en: It lasted only 15 days. CazéTV itself broke it.
+  fotos:
+  - f: tor-6
+    s: 1.2
+- pt: 'Para comparar: Minas Gerais inteira tem 21 milhões e meio de pessoas.'
+  en: 'For comparison: the whole state of Minas Gerais has 21.5 million people.'
+  fotos:
+  - tor-7
+  - tor-1
+- pt: E o público de verdade foi maior.
+  en: And the real audience was bigger.
+  fotos:
+  - tor-2
+- pt: A conta é por aparelho. Cinco amigos na mesma TV valem um.
+  en: The count is per device. Five friends at one TV count as one.
+  fotos:
+  - f: tor-2
+    s: 1.4
+- pt: E foi na televisão mesmo que o povo viu, não no celular.
+  en: And people actually watched on television, not on phones.
+  fotos:
+  - f: tor-4
+    s: 1.3
+- pt: Mais de 70% do tempo assistido veio de televisão ligada à internet.
+  en: Over 70% of watch time came from connected TVs.
+  fotos:
+  - tor-6
+- pt: Os 104 jogos da Copa passaram no canal, de graça.
+  en: All 104 World Cup games were on the channel, for free.
+  fotos:
+  - tor-5
+- pt: Até a queda do Brasil, 120 milhões de pessoas já tinham passado por lá.
+  en: By the time Brazil went out, 120 million people had tuned in.
+  fotos:
+  - tor-7
+- pt: Tudo isso em um canal que nasceu de um streamer, o Casimiro.
+  en: All of that on a channel born from a streamer, Casimiro.
+  fotos:
+  - casimiro-a
+- pt: Para mim, 2026 foi o ano em que a live virou televisão.
+  en: To me, 2026 was the year live streaming became television.
+  fotos:
+  - casimiro-b
+- pt: 'Onde você viu a Copa: na TV aberta ou na live?'
+  en: 'Where did you watch the World Cup: broadcast TV or live stream?'
+  fotos:
+  - tor-1
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - 23 MILHÕES
+  - NA MESMA LIVE
+- t: fonte
+  de: 1
+  tit: CazéTV, 14 de julho de 2026
+  sub: Espanha x França, Copa do Mundo
+  fonte: YouTube, blog oficial
+- t: selo
+  de: 2
+  txt: RECORDE MUNDIAL
+  cor: verde
+  em: 2:recorde
+  rot:
+  - de uma live no YouTube
+  y: 1060
+- t: numero
+  de: 3
+  v: 9
+  em: 3:nove
+  fmt: 1 em cada {}
+  cor: verde
+  rot:
+  - uma tela para cada 9 brasileiros
+  fonte: 'conta nossa: 214,2 mi (IBGE) ÷ 23 mi'
+- t: fonte
+  de: 4
+  tit: O recorde anterior
+- t: barras
+  de: 5
+  ate: 6
+  tit: Aparelhos ao mesmo tempo
+  sub: em milhões, no pico
+  itens:
+  - n: Brasil x Japão
+    n2: 29 de junho
+    v: 20
+    txt: '+20'
+    cor: cinza
+  - n: Espanha x França
+    n2: 14 de julho
+    v: 23
+    txt: '+23'
+    em: 6:durou
+    cor: verde
+  fonte: YouTube, blog oficial
+- t: lista
+  de: 7
+  tit: Para comparar
+  itens:
+  - n: A live
+    v: 23
+    txt: +23 milhões
+    cor: verde
+  - n: Minas Gerais
+    v: 21.46
+    txt: 21,5 milhões
+    em: 7:minas
+    cor: azul
+  fonte: YouTube e IBGE, 2026
+- t: fonte
+  de: 8
+  tit: E o público foi maior
+- t: lista
+  de: 9
+  tit: Como o YouTube conta
+  itens:
+  - n: 5 amigos na mesma TV
+    em: 9:cinco
+    txt: '1'
+    cor: laranja
+  - n: 1 pessoa no celular
+    txt: '1'
+    em: 9:um
+    cor: azul
+  fonte: conta por aparelho
+- t: fonte
+  de: 10
+  tit: Na TV, não no celular
+- t: faixa
+  de: 11
+  tit: Onde a Copa foi vista
+  sub: tempo assistido na CazéTV
+  itens:
+  - n: TV
+    v: 70
+    txt: +70%
+    em: 11:70%
+    cor: verde
+  - n: outros
+    v: 30
+    txt: ''
+    cor: cinza
+  fonte: YouTube, 11/6 a 5/7 de 2026
+- t: numero
+  de: 12
+  v: 104
+  em: 12:104
+  cor: verde
+  rot:
+  - jogos, de graça
+- t: numero
+  de: 13
+  v: 120
+  em: 13:120
+  fmt: '{} mi'
+  cor: azul
+  rot:
+  - de pessoas até a queda do Brasil
+  fonte: YouTube, blog oficial
+- t: fonte
+  de: 14
+  tit: Nasceu de um streamer
+- t: fonte
+  de: 15
+  tit: '2026: a live virou televisão'
+- t: gancho
+  de: 16
+  l:
+  - TV ABERTA
+  - OU LIVE?
+dizer:
+  CazéTV: Cazé Tevê

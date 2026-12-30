@@ -1,0 +1,255 @@
+id: 2026-12-30-primeiro-mes-de-2-graus
+conta: '@cortesecreto.br'
+forma: cheia
+cor: laranja
+monetizacao: recompensas
+formato_casa: o número e o que ele não quer dizer
+entrada_mestre: fila ampla 29/12 (ciência)
+titulo: O primeiro mês acima de 2 graus
+descricao: 'O primeiro mês acima de 2 graus.
+
+  Novembro de 2026 ficou 2,05 °C mais quente que a era antes das fábricas. O que esse número diz e o que ele não diz. Imagens da NASA.
+
+  Fontes: Copernicus (C3S), boletim de novembro de 2026, publicado em dezembro de 2026.
+
+  Fotos: Jurii (CC BY 3.0); NASA (domínio público).
+
+  #clima #ciencia #elnino'
+fontes:
+- Copernicus (C3S), boletim de novembro de 2026, publicado em dezembro de 2026
+fotos:
+  terra-1:
+    arq: fontes/fotos/dados/terra-1.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/GSFC_20171208_Archive_e001386
+  terra-2:
+    arq: fontes/fotos/dados/terra-2.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/GSFC_20171208_Archive_e002131
+  satelite:
+    arq: fontes/fotos/dados/satelite.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/PIA18158
+  termometro:
+    arq: fontes/fotos/termometro.jpg
+    autor: Jurii
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Mercury-thermometer.jpg
+  terra-3:
+    arq: fontes/fotos/dados/terra-3.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/iss064e002872
+  pacifico:
+    arq: fontes/fotos/dados/pacifico.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/sts064-83-099
+  nino-1:
+    arq: fontes/fotos/dados/nino-1.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/PIA25776
+  fogo:
+    arq: fontes/fotos/dados/fogo.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/iss071e462173
+  brasil-1:
+    arq: fontes/fotos/dados/brasil-1.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/iss064e014990
+  terra-4:
+    arq: fontes/fotos/dados/terra-4.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/iss067e221404
+  brasil-2:
+    arq: fontes/fotos/dados/brasil-2.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/iss064e016212
+falas:
+- pt: Novembro passou de um limite que nenhum mês tinha passado.
+  en: November crossed a line no month had ever crossed.
+  fotos:
+  - terra-1
+- pt: A Terra ficou 2,05 graus mais quente que antes das fábricas.
+  en: Earth was 2.05 degrees warmer than before the factories.
+  fotos:
+  - f: terra-2
+    s: 1.3
+- pt: Quem mediu foi o Copernicus, o serviço europeu do clima, com satélites, navios e estações.
+  en: It was measured by Copernicus, Europe's climate service, with satellites, ships and stations.
+  fotos:
+  - satelite
+- pt: A comparação é com a segunda metade do século 19.
+  en: The comparison is with the second half of the 19th century.
+  fotos:
+  - terra-2
+- pt: Dois graus parecem pouco. Na média do planeta inteiro, é calor demais.
+  en: Two degrees sounds small. As an average for the whole planet, it's a lot of heat.
+  fotos:
+  - termometro
+- pt: Em 15 dias do mês, a marca de 2 graus foi alcançada.
+  en: On 15 days of the month, the 2-degree mark was reached.
+  fotos:
+  - terra-3
+- pt: Doze deles foram seguidos, no fim do mês.
+  en: Twelve of them were in a row, at the end of the month.
+  fotos:
+  - f: terra-1
+    s: 1.5
+- pt: 'O mar também bateu recorde: 20,92 graus, na média de novembro.'
+  en: 'The sea set a record too: 20.92 degrees, November average.'
+  fotos:
+  - pacifico
+- pt: Parte da culpa é do El Niño, o aquecimento do Pacífico.
+  en: Part of the blame goes to El Niño, the warming of the Pacific.
+  fotos:
+  - pacifico
+  - f: terra-3
+    cx: 0.6
+- pt: Ele veio com 3,3 graus acima do normal. É a maior marca já registrada ali.
+  en: It came 3.3 degrees above normal. The highest ever recorded there.
+  fotos:
+  - nino-1
+- pt: Só que o El Niño joga calor em um planeta que já estava quente.
+  en: But El Niño adds heat to a planet that was already hot.
+  fotos:
+  - fogo
+- pt: Então o Acordo de Paris já era? Não.
+  en: So is the Paris Agreement over? No.
+  fotos:
+  - terra-2
+- pt: O limite dele olha para muitos anos, não para um mês.
+  en: Its limit looks at many years, not one month.
+  fotos:
+  - f: terra-1
+    s: 1.3
+- pt: Mas 2026 já é o segundo ano mais quente da história das medições.
+  en: But 2026 is already the second warmest year on record.
+  fotos:
+  - brasil-1
+- pt: E deve terminar pelo menos tão quente quanto 2024, o recordista.
+  en: And it should end at least as warm as 2024, the record holder.
+  fotos:
+  - f: satelite
+    s: 1.2
+- pt: Para mim, um mês assim não é sentença. É aviso.
+  en: To me, a month like this is not a verdict. It's a warning.
+  fotos:
+  - terra-4
+  - terra-1
+- pt: Na sua cidade, novembro também foi diferente?
+  en: Was November different in your city too?
+  fotos:
+  - brasil-2
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - O PRIMEIRO MÊS
+  - ACIMA DE 2 °C
+- t: numero
+  de: 1
+  v: 2.05
+  casas: 2
+  em: 1:2,05
+  fmt: +{} °C
+  cor: laranja
+  rot:
+  - acima da era antes das fábricas
+  fonte: Copernicus, nov. de 2026
+- t: fonte
+  de: 2
+  tit: Copernicus
+  sub: o serviço europeu do clima
+- t: fonte
+  de: 3
+  tit: Comparado com 1850 a 1900
+- t: fonte
+  de: 4
+  tit: Média do planeta inteiro
+- t: faixa
+  de: 5
+  ate: 6
+  tit: Os 30 dias de novembro
+  itens:
+  - n: 2 °C ou mais
+    v: 15
+    txt: 15 dias
+    em: '5:15'
+    cor: laranja
+  - n: abaixo de 2 °C
+    v: 15
+    txt: 15 dias
+    cor: cinza
+  sub: 12 deles seguidos, de 19 a 30
+  fonte: Copernicus
+- t: numero
+  de: 7
+  v: 20.92
+  casas: 2
+  em: 7:20,92
+  fmt: '{} °C'
+  cor: azul
+  rot:
+  - no mar, média de novembro
+  fonte: 'Copernicus: recorde para o mês'
+- t: fonte
+  de: 8
+  tit: El Niño
+  sub: o aquecimento do Pacífico
+- t: numero
+  de: 9
+  v: 3.3
+  casas: 1
+  em: 9:3,3
+  fmt: +{} °C
+  cor: vermelho
+  rot:
+  - no Pacífico equatorial
+  fonte: Copernicus, região Niño 3.4
+- t: fonte
+  de: 10
+  tit: Calor em cima de calor
+- t: selo
+  de: 11
+  txt: NÃO
+  cor: verde
+  em: 11:não
+  rot:
+  - o Acordo de Paris continua valendo
+- t: fonte
+  de: 12
+  tit: O limite olha muitos anos
+  sub: não um mês
+- t: lista
+  de: 13
+  ate: 14
+  tit: Anos mais quentes
+  itens:
+  - n: 1º  2024, o recordista
+    em: 14:2024
+    cor: vermelho
+  - n: 2º  2026, até agora
+    em: 13:2026
+    cor: laranja
+  fonte: Copernicus, até novembro de 2026
+- t: selo
+  de: 15
+  txt: É AVISO
+  cor: laranja
+  em: 15:aviso
+- t: gancho
+  de: 16
+  l:
+  - E NA SUA
+  - CIDADE?
+dizer:
+  El Niño: El Ninho

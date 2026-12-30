@@ -1,0 +1,180 @@
+id: 2026-12-30-notas-altas
+conta: '@cortesecreto.br'
+forma: meia
+monetizacao: nenhuma
+formato_casa: o assunto do dia com número
+entrada_mestre: radar 29/12, tema 1 (notas altas)
+titulo: Sua nota de 100 não vai acabar
+descricao: 'Sua nota de 100 não vai acabar.
+
+  A proposta de tirar de circulação as notas de 50, 100 e 200 reais durou cinco dias: o próprio autor desistiu. Todas continuam valendo.
+
+  Planilha Organização Financeira 2027: link no perfil.
+
+  Fontes: Câmara dos Deputados, PL 6.814/2026 (apresentado em 22/12/2026); SBT News, 27/12/2026: autor anuncia a desistência; Banco Central, dinheiro em circulação em 18/12/2026, citado no projeto.
+
+  Fotos: Banco Central do Brasil (CC BY 2.0); markhillary (CC BY 2.0); rawpixel (CC0).
+
+  #dinheiro #brasil #financas'
+fontes:
+- Câmara dos Deputados, PL 6.814/2026 (apresentado em 22/12/2026)
+- 'SBT News, 27/12/2026: autor anuncia a desistência'
+- Banco Central, dinheiro em circulação em 18/12/2026, citado no projeto
+fotos:
+  reais-100:
+    arq: fontes/fotos/dados/reais-100.jpg
+    autor: markhillary
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/56087830@N00/5471385929
+  reais-2:
+    arq: fontes/fotos/dados/reais-2.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6034987/photo-image-public-domain-notes-brazil
+  reais-5:
+    arq: fontes/fotos/dados/reais-5.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6071293/free-public-domain-cc0-photo
+  reais-7:
+    arq: fontes/fotos/dados/reais-7.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6071292/free-public-domain-cc0-photo
+  reais-3:
+    arq: fontes/fotos/dados/reais-3.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6041177/photo-image-public-domain-note-brazil
+  bc:
+    arq: fontes/fotos/dados/bc.jpg
+    autor: Banco Central do Brasil
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia_(cropped).jpg
+  reais-6:
+    arq: fontes/fotos/dados/reais-6.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/5948448/free-public-domain-cc0-photo
+  reais-4:
+    arq: fontes/fotos/dados/reais-4.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/5948224/free-public-domain-cc0-photo
+  reais-8:
+    arq: fontes/fotos/dados/reais-8.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6071294/free-public-domain-cc0-photo
+  reais-1:
+    arq: fontes/fotos/dados/reais-1.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6041167/photo-image-public-domain-note-brazil
+falas:
+- pt: Sua nota de 100 não vai acabar.
+  en: Your 100-real bill isn't going away.
+  fotos:
+  - reais-100
+- pt: A proposta era tirar de circulação as de 50, 100 e 200 reais.
+  en: The proposal was to retire the 50, 100 and 200 bills.
+  fotos:
+  - reais-2
+- pt: Ela chegou à Câmara no dia 22 de dezembro.
+  en: It reached the Chamber on December 22.
+  fotos:
+  - reais-5
+- pt: Cinco dias depois, o próprio autor anunciou que desistiu.
+  en: Five days later, its own author said he was dropping it.
+  fotos:
+  - reais-7
+- pt: E nunca foi lei. Não passou por comissão nem por votação.
+  en: It was never law. No committee, no vote.
+  fotos:
+  - reais-3
+- pt: Hoje, as três notas somam 364 bilhões de reais.
+  en: Today, those three bills add up to 364 billion reais.
+  fotos:
+  - bc
+- pt: É 93% de todo o dinheiro em papel do país.
+  en: That is 93% of all paper money in the country.
+  fotos:
+  - reais-6
+- pt: E todas continuam valendo.
+  en: And all of them are still valid.
+  fotos:
+  - reais-4
+- pt: Acabar com nota alta atrapalha o crime ou quem usa dinheiro vivo?
+  en: Does ending big bills hurt crime, or people who use cash?
+  fotos:
+  - reais-8
+  - reais-1
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - SUA NOTA DE 100
+  - NÃO VAI ACABAR
+- t: lista
+  de: 1
+  tit: 'A proposta: tirar de circulação'
+  itens:
+  - n: Nota de 50 reais
+    em: '1:50'
+    cor: laranja
+  - n: Nota de 100 reais
+    em: 1:100
+    cor: azul
+  - n: Nota de 200 reais
+    em: 1:200
+    cor: cinza
+  fonte: Projeto de lei 6.814/2026
+- t: fonte
+  de: 2
+  tit: Chegou à Câmara em 22/12
+  sub: projeto do deputado Paulo Teixeira (PT-SP)
+  fonte: Câmara dos Deputados, PL 6.814/2026
+- t: selo
+  de: 3
+  txt: DESISTIU
+  cor: vermelho
+  em: 3:desistiu
+  rot:
+  - anúncio do próprio autor, em 27/12
+  fonte: SBT News, 27/12/2026
+- t: selo
+  de: 4
+  txt: NUNCA FOI LEI
+  cor: azul
+- t: numero
+  de: 5
+  v: 364
+  em: 5:364
+  fmt: R$ {} bi
+  cor: azul
+  rot:
+  - em notas de 50, 100 e 200
+  fonte: Banco Central, 18/12/2026
+- t: faixa
+  de: 6
+  tit: Todo o dinheiro em papel
+  itens:
+  - n: 50, 100 e 200
+    v: 93
+    txt: 93%
+    em: 6:93%
+    cor: azul
+  - n: as outras
+    v: 7
+    txt: 7%
+    cor: cinza
+  fonte: Banco Central, 18/12/2026
+- t: selo
+  de: 7
+  txt: CONTINUAM VALENDO
+  cor: verde
+- t: gancho
+  de: 8
+  l:
+  - CRIME OU
+  - DINHEIRO VIVO?

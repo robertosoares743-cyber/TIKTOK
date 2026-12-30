@@ -1,0 +1,292 @@
+id: 2026-12-30-501-ou-466
+conta: '@cortesecreto.br'
+forma: cheia
+monetizacao: recompensas
+formato_casa: duas réguas
+entrada_mestre: radar 29/12, tema 2 (gols do Neymar)
+titulo: 'Neymar: 501 ou 466 gols?'
+descricao: 'Neymar: 501 ou 466 gols?
+
+  As duas contas estão certas. O que muda é a régua: tudo o que ele marcou ou só jogo oficial.
+
+  Fontes: Novabrasil: gols de Neymar por equipe; RN TV: gol 500 em 29/11/2026 e a conta só de jogos oficiais (466); Fifa: 77 gols de Pelé pela seleção em jogos oficiais.
+
+  Fotos: BrazilianDude70 (CC BY 4.0); BrazilianDude70 (CC0); Danilo Borges/Portal da Copa (CC BY 3.0 br); Hugo Pérez Marsol (CC BY 2.0); JoãoDaCunhaNeto (CC0); Ronnie Macdonald (CC BY 2.0); Supporterhéninois
+  (CC0); bahianoticias (CC BY 2.0).
+
+  #neymar #santos #futebol'
+fontes:
+- 'Novabrasil: gols de Neymar por equipe'
+- 'RN TV: gol 500 em 29/11/2026 e a conta só de jogos oficiais (466)'
+- 'Fifa: 77 gols de Pelé pela seleção em jogos oficiais'
+fotos:
+  ney-6:
+    arq: fontes/fotos/dados/ney-6.jpg
+    autor: JoãoDaCunhaNeto
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Doutor_Jorge_Ismael_de_Biasi_2025_Novorizontino_x_Santos_10_(Neymar).jpg
+  ney-7:
+    arq: fontes/fotos/dados/ney-7.jpg
+    autor: Ronnie Macdonald
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Santos,_Neymar_and_Ramires_celebrate_Neymars_goal.jpg
+  ney-5:
+    arq: fontes/fotos/dados/ney-5.jpg
+    autor: BrazilianDude70
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Santos_x_Remo_-_02-04-2026_07.jpg
+  ney-3:
+    arq: fontes/fotos/dados/ney-3.jpg
+    autor: BrazilianDude70
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Santos_x_Fortaleza_-_02-11-2025_24.jpg
+  ney-4:
+    arq: fontes/fotos/dados/ney-4.jpg
+    autor: BrazilianDude70
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Santos_x_Fortaleza_-_02-11-2025_25.jpg
+  ney-2:
+    arq: fontes/fotos/dados/ney-2.jpg
+    autor: BrazilianDude70
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Santos_x_Fortaleza_-_02-11-2025_23.jpg
+  ney-12:
+    arq: fontes/fotos/dados/ney-12.jpg
+    autor: Supporterhéninois
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Maillot_ext%C3%A9rieur_PSG_2017-2018_Neymar_JR.jpg
+  ney-11:
+    arq: fontes/fotos/dados/ney-11.jpg
+    autor: Hugo Pérez Marsol
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Bar%C3%A7a_6_-_PSG_1;_Dimecres_8_de_mar%C3%A7_de_2017_-_33340360535.jpg
+  ney-8:
+    arq: fontes/fotos/dados/ney-8.jpg
+    autor: Ronnie Macdonald
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Neymar_dance.jpg
+  ney-9:
+    arq: fontes/fotos/dados/ney-9.jpg
+    autor: Danilo Borges/Portal da Copa
+    licenca: CC BY 3.0 br
+    url: https://commons.wikimedia.org/wiki/File:Brazil_vs._Chile_in_Mineir%C3%A3o_36.jpg
+  ney-13:
+    arq: fontes/fotos/dados/ney-13.jpg
+    autor: bahianoticias
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Amigos_de_Neymar_vs._Sele%C3%A7%C3%A3o_Baiana_08.jpg
+  ney-14:
+    arq: fontes/fotos/dados/ney-14.jpg
+    autor: bahianoticias
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Amigos_de_Neymar_vs._Sele%C3%A7%C3%A3o_Baiana_03.jpg
+  ney-15:
+    arq: fontes/fotos/dados/ney-15.jpg
+    autor: Ronnie Macdonald
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Neymar_and_Andre_Santos.jpg
+falas:
+- pt: O Neymar tem 501 gols. Ou tem 466.
+  en: Neymar has 501 goals. Or he has 466.
+  fotos:
+  - f: ney-6
+    s: 1.25
+    cy: 0.42
+- pt: As duas contas estão certas. O que muda é a régua.
+  en: Both counts are right. What changes is the ruler.
+  fotos:
+  - ney-7
+- pt: No dia 29 de novembro, contra o Vitória, ele comemorou o gol 500.
+  en: On November 29, against Vitória, he celebrated goal 500.
+  fotos:
+  - ney-5
+- pt: Foi de falta. Minutos depois, de pênalti, veio o 501.
+  en: It was a free kick. Minutes later, a penalty made it 501.
+  fotos:
+  - f: ney-3
+    s: 2.2
+    cx: 0.43
+    cy: 0.38
+- pt: Essa é a conta do próprio Neymar.
+  en: That is Neymar's own count.
+  fotos:
+  - f: ney-4
+    s: 2
+    cx: 0.5
+    cy: 0.45
+- pt: Pelo Santos, são 162 gols.
+  en: For Santos, 162 goals.
+  fotos:
+  - f: ney-2
+    s: 1.9
+    cx: 0.42
+    cy: 0.42
+- pt: Pelo Paris Saint-Germain, 126.
+  en: For Paris Saint-Germain, 126.
+  fotos:
+  - ney-12
+- pt: Pelo Barcelona, 114.
+  en: For Barcelona, 114.
+  fotos:
+  - ney-11
+- pt: Pela seleção principal, 80. Na conta da Fifa, Pelé tem 77.
+  en: For Brazil's senior team, 80. By FIFA's count, Pelé has 77.
+  fotos:
+  - ney-8
+- pt: E na Arábia Saudita, pelo Al Hilal, foi um gol só.
+  en: And in Saudi Arabia, for Al Hilal, just one goal.
+  fotos:
+  - ney-9
+- pt: Somando tudo, dá 483. Ainda não chega a 501.
+  en: Add it all up and you get 483. Still short of 501.
+  fotos:
+  - ney-6
+- pt: E os 18 que faltam? São das seleções de base e da olímpica.
+  en: And the missing 18? Youth and Olympic national teams.
+  fotos:
+  - ney-13
+  - ney-14
+- pt: 'Agora a outra régua: só jogo oficial.'
+  en: 'Now the other ruler: official games only.'
+  fotos:
+  - f: ney-3
+    s: 1.6
+    cx: 0.43
+    cy: 0.38
+- pt: Sem a base e sem os amistosos entre clubes, ficam 466.
+  en: Without youth games and club friendlies, 466 remain.
+  fotos:
+  - ney-15
+- pt: São 35 gols de diferença, e nenhum lance mudou. Só mudou a lista.
+  en: That is a 35-goal gap, and not a single play changed. Only the list did.
+  fotos:
+  - f: ney-2
+    s: 1.3
+- pt: Para mim, a conta oficial serve para comparar jogadores. A outra conta a história dele.
+  en: To me, the official count is for comparing players. The other one tells his story.
+  fotos:
+  - ney-7
+  - ney-8
+- pt: E você, fica com 501 ou com 466?
+  en: And you, do you go with 501 or with 466?
+  fotos:
+  - f: ney-6
+    s: 1.7
+    cy: 0.25
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - 501 GOLS
+  - OU 466?
+- t: fonte
+  de: 1
+  tit: As duas contas estão certas
+- t: numero
+  de: 2
+  v: 500
+  inicio: 480
+  em: 2:500
+  cor: ouro
+  rot:
+  - Santos x Vitória
+  - 29/11/2026
+- t: numero
+  de: 3
+  v: 501
+  inicio: 500
+  em: 3:501
+  dura: 0.3
+  cor: ouro
+  rot:
+  - falta e, depois, pênalti
+- t: fonte
+  de: 4
+  tit: A conta do próprio Neymar
+- t: lista
+  de: 5
+  ate: 10
+  tit: Gols do time principal
+  itens:
+  - n: Santos
+    v: 162
+    txt: '162'
+    em: 5:162
+    cor: cinza
+  - n: Paris Saint-Germain
+    v: 126
+    txt: '126'
+    em: 6:126
+    cor: azul
+  - n: Barcelona
+    v: 114
+    txt: '114'
+    em: 7:114
+    cor: vermelho
+  - n: Seleção
+    v: 80
+    txt: '80'
+    em: 8:80
+    cor: verde
+  - n: Al Hilal
+    v: 1
+    txt: '1'
+    em: 9:um
+    cor: roxo
+  - n: Soma
+    txt: '483'
+    em: 10:483
+    cor: laranja
+    cheia: true
+  fonte: Novabrasil e RN TV, nov. de 2026
+- t: numero
+  de: 11
+  v: 18
+  em: '11:18'
+  fmt: +{}
+  cor: verde
+  rot:
+  - base e seleção olímpica
+  fonte: 483 + 18 = 501
+- t: selo
+  de: 12
+  txt: SÓ JOGO OFICIAL
+  cor: azul
+- t: barras
+  de: 13
+  tit: As duas réguas
+  itens:
+  - n: Tudo
+    v: 501
+    txt: '501'
+    cor: cinza
+  - n: Só oficiais
+    v: 466
+    txt: '466'
+    em: 13:466
+    cor: azul
+  fonte: RN TV, nov. de 2026
+- t: numero
+  de: 14
+  v: 35
+  em: '14:35'
+  cor: ouro
+  rot:
+  - gols de diferença
+- t: lista
+  de: 15
+  tit: Para que serve cada uma
+  itens:
+  - n: '466: comparar jogadores'
+    em: 15:oficial
+    cor: azul
+  - n: '501: contar a história dele'
+    em: 15:outra
+    cor: laranja
+- t: gancho
+  de: 16
+  l:
+  - 501 OU 466?
+  - QUAL É A SUA?
+dizer:
+  Al Hilal: Al Rilál

@@ -1,0 +1,262 @@
+id: 2026-12-30-ia-que-voce-nao-usa
+conta: '@cortesecreto.br'
+forma: cheia
+cor: roxo
+monetizacao: recompensas
+formato_casa: anúncio contra prova
+entrada_mestre: radar 29/12, tema 3 (Soberano 2)
+titulo: A IA brasileira que você ainda não pode usar
+descricao: 'A IA brasileira que você ainda não pode usar.
+
+  O Piauí lançou o Soberano 2. O que ele promete, quem vai poder usar e as três perguntas que ficaram sem resposta. Números do governo do Piauí.
+
+  Fontes: Governo do Piauí, lançamento do Soberano 2 em 26/12/2026; Rota da IA; O Dia (PI); Cidade Verde.
+
+  Fotos: Derrick Coetzee (CC0); Educators .co.uk (CC BY 2.0); Jorge Franganillo (CC BY 2.0); Kecko (CC BY 2.0); Loominade (CC0); Thompson Sa (CC BY 2.0); Tony Webster (CC BY 2.0); elicrisko (CC
+  BY 2.0).
+
+  #ia #tecnologia #piaui'
+fontes:
+- Governo do Piauí, lançamento do Soberano 2 em 26/12/2026
+- Rota da IA
+- O Dia (PI)
+- Cidade Verde
+fotos:
+  teresina-3:
+    arq: fontes/fotos/dados/teresina-3.jpg
+    autor: elicrisko
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/45055029@N00/21043858479
+  teresina-1:
+    arq: fontes/fotos/dados/teresina-1.jpg
+    autor: Thompson Sa
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/87805711@N00/7834159872
+  teclado:
+    arq: fontes/fotos/teclado.jpg
+    autor: Jorge Franganillo
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Mars_Gaming-_MK6_gaming_keyboard.jpg
+  escritorio-1:
+    arq: fontes/fotos/escritorio-1.jpg
+    autor: Loominade
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:LOOM_office_workspaces.jpg
+  servidor-1:
+    arq: fontes/fotos/servidor-1.jpg
+    autor: Tony Webster
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg
+  datacenter:
+    arq: fontes/fotos/datacenter.jpg
+    autor: Kecko
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:CAMPUS_-_Military_Data_Center_(52106762896).jpg
+  sala-aula:
+    arq: fontes/fotos/sala-aula.jpg
+    autor: Educators .co.uk
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:School_Classroom_With_Equipment_-_Creative_Commons_Attribution_Only.jpg
+  servidor-2:
+    arq: fontes/fotos/servidor-2.jpg
+    autor: Derrick Coetzee
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
+  teresina-2:
+    arq: fontes/fotos/dados/teresina-2.jpg
+    autor: Thompson Sa
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/87805711@N00/13176853704
+falas:
+- pt: O Piauí lançou uma IA brasileira. E você ainda não pode usar.
+  en: Piauí state launched a Brazilian AI. And you can't use it yet.
+  fotos:
+  - f: teresina-3
+    quadro: 1
+- pt: Ela se chama Soberano 2 e foi apresentada no dia 26 de dezembro.
+  en: It is called Soberano 2 and was unveiled on December 26.
+  fotos:
+  - f: teresina-1
+    quadro: 1
+- pt: Segundo o governo do Piauí, ela lê texto e imagem na mesma pergunta.
+  en: The state government says it reads text and images in one question.
+  fotos:
+  - teclado
+- pt: Dá para mandar a foto de um documento e pedir uma explicação.
+  en: You could send a photo of a document and ask for an explanation.
+  fotos:
+  - escritorio-1
+- pt: Ela também aguenta textos bem maiores de uma vez só.
+  en: It also handles much longer texts in one go.
+  fotos:
+  - servidor-1
+- pt: Antes, lia 32 mil pedacinhos de texto por vez. Agora, são 256 mil.
+  en: It used to read 32 thousand bits of text at a time. Now it is 256 thousand.
+  fotos:
+  - datacenter
+- pt: Oito vezes mais. É sair de uma apostila e chegar a um livro grosso.
+  en: Eight times more. It's like going from a booklet to a thick book.
+  fotos:
+  - sala-aula
+- pt: E o acervo em português usado no treino chegou a 764 bilhões.
+  en: And its Portuguese training archive reached 764 billion.
+  fotos:
+  - servidor-2
+- pt: Então já dá para trocar de aplicativo? Ainda não.
+  en: So is it time to switch apps? Not yet.
+  fotos:
+  - f: teclado
+    s: 1.5
+    cx: 0.4
+- pt: O acesso começa em janeiro, e só para órgão público que contratar o serviço.
+  en: Access starts in January, only for public agencies that sign up.
+  fotos:
+  - f: teresina-2
+    quadro: 1
+- pt: Para o público, ainda não existe cadastro.
+  en: For the public, there is no sign-up yet.
+  fotos:
+  - f: teresina-1
+    quadro: 1
+    s: 1.4
+- pt: E o anúncio do governo deixou três perguntas no ar.
+  en: And the government's announcement left three questions open.
+  fotos:
+  - datacenter
+- pt: Quanto custa? Qual é o tamanho do modelo? Quem testou de fora?
+  en: What does it cost? How big is the model? Who tested it from outside?
+  fotos:
+  - servidor-1
+- pt: O governo diz que 227 órgãos mostraram interesse. Interesse não é contrato.
+  en: The government says 227 agencies showed interest. Interest is not a contract.
+  fotos:
+  - f: teresina-3
+    quadro: 1
+    s: 1.3
+- pt: Para mim, a ideia é boa. Mas promessa só vira prova com teste aberto.
+  en: To me, the idea is good. But a promise needs an open test to become proof.
+  fotos:
+  - f: servidor-2
+    s: 1.4
+    cy: 0.6
+- pt: O que você pediria primeiro a uma inteligência artificial brasileira?
+  en: What would you ask a Brazilian AI first?
+  fotos:
+  - f: teresina-3
+    quadro: 1
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - UMA IA BRASILEIRA
+  - QUE VOCÊ NÃO PODE USAR
+- t: selo
+  de: 1
+  txt: SOBERANO 2
+  cor: roxo
+  em: 1:soberano
+  rot:
+  - apresentada em 26/12/2026
+  y: 640
+- t: lista
+  de: 2
+  tit: Na mesma pergunta
+  itens:
+  - n: Texto
+    em: 2:texto
+    cor: azul
+  - n: Imagem
+    em: 2:imagem
+    cor: roxo
+  fonte: Governo do Piauí
+- t: fonte
+  de: 3
+  tit: Foto do documento
+  sub: e a explicação de volta
+- t: fonte
+  de: 4
+  tit: Textos bem maiores
+- t: barras
+  de: 5
+  tit: Quanto lê por vez
+  sub: em pedacinhos de texto
+  itens:
+  - n: Antes
+    v: 32
+    txt: 32 mil
+    em: '5:32'
+    cor: cinza
+  - n: Agora
+    v: 256
+    txt: 256 mil
+    em: 5:256
+    cor: roxo
+  fonte: Governo do Piauí
+- t: numero
+  de: 6
+  v: 8
+  em: 6:oito
+  fmt: '{}x'
+  cor: roxo
+  dura: 0.5
+- t: numero
+  de: 7
+  v: 764
+  em: 7:764
+  inicio: 573
+  fmt: '{} bi'
+  cor: verde
+  rot:
+  - era 573 bi na versão anterior
+  fonte: Governo do Piauí
+- t: selo
+  de: 8
+  txt: AINDA NÃO
+  cor: vermelho
+  em: 8:ainda
+- t: lista
+  de: 9
+  tit: Quem vai poder usar
+  itens:
+  - n: A partir de janeiro
+    em: 9:janeiro
+    cor: verde
+  - n: Só órgão público que contratar
+    em: 9:órgão
+    cor: azul
+- t: selo
+  de: 10
+  txt: SEM CADASTRO
+  cor: vermelho
+  em: 10:cadastro
+- t: lista
+  de: 11
+  ate: 12
+  tit: O que não foi dito
+  itens:
+  - n: Quanto custa?
+    em: 12:custa
+    cor: laranja
+  - n: Qual é o tamanho do modelo?
+    em: 12:tamanho
+    cor: azul
+  - n: Quem testou de fora?
+    em: 12:testou
+    cor: roxo
+- t: numero
+  de: 13
+  v: 227
+  em: 13:227
+  cor: azul
+  rot:
+  - órgãos com interesse
+  - interesse não é contrato
+  fonte: Governo do Piauí
+- t: fonte
+  de: 14
+  tit: Promessa pede teste aberto
+- t: gancho
+  de: 15
+  l:
+  - O QUE VOCÊ
+  - PEDIRIA?

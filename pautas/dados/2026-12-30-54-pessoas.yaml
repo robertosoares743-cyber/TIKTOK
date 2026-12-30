@@ -1,0 +1,309 @@
+id: 2026-12-30-54-pessoas
+conta: '@cortesecreto.br'
+forma: cheia
+cor: azul
+monetizacao: recompensas
+formato_casa: o tamanho real do número
+entrada_mestre: fila ampla 29/12 (Brasil)
+titulo: O estado que ganhou só 54 pessoas em um ano
+descricao: 'O estado que ganhou só 54 pessoas em um ano.
+
+  O Rio Grande do Sul parou de crescer enquanto o vizinho ganhou 125 mil moradores. Estimativas do IBGE.
+
+  Fontes: IBGE, estimativas da população de 2025 e 2026 (1º de julho).
+
+  Fotos: Aline Rebelo (CC BY 2.0); Ederson Brito - MTUR (CC0); Edgar Weber (CC BY 2.0); Jeka Toyota (CC BY 2.0); Just a Brazilian man (CC BY 2.0); NASA (domínio público); Pedro Belleza (CC BY
+  2.0); Rodrigo_Soldon (CC BY 2.0); Zeca Baronio (CC BY 2.0); atramos (CC BY 2.0); rawpixel (CC0).
+
+  #brasil #ibge #riograndedosul'
+fontes:
+- IBGE, estimativas da população de 2025 e 2026 (1º de julho)
+fotos:
+  poa-1:
+    arq: fontes/fotos/dados/poa-1.jpg
+    autor: Aline Rebelo
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/84186915@N00/14480670992
+  poa-noite:
+    arq: fontes/fotos/dados/poa-noite.jpg
+    autor: Pedro Belleza
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/41688571@N00/4328731417
+  poa-vista:
+    arq: fontes/fotos/dados/poa-vista.jpg
+    autor: Edgar Weber
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/w/index.php?curid=105693349
+  poa-3:
+    arq: fontes/fotos/dados/poa-3.jpg
+    autor: Zeca Baronio
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/7347051@N04/442837599
+  poa-2:
+    arq: fontes/fotos/dados/poa-2.jpg
+    autor: Zeca Baronio
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/7347051@N04/442830604
+  brasil-1:
+    arq: fontes/fotos/dados/brasil-1.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/iss064e014990
+  bv-1:
+    arq: fontes/fotos/dados/bv-1.jpg
+    autor: Ederson Brito - MTUR
+    licenca: CC0
+    url: https://commons.wikimedia.org/w/index.php?curid=82162769
+  bv-3:
+    arq: fontes/fotos/dados/bv-3.jpg
+    autor: Just a Brazilian man
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/w/index.php?curid=118169236
+  poa-4:
+    arq: fontes/fotos/dados/poa-4.jpg
+    autor: Jeka Toyota
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/27336765@N00/205703534
+  floripa-1:
+    arq: fontes/fotos/dados/floripa-1.jpg
+    autor: Rodrigo_Soldon
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/8865243@N02/3422539020
+  floripa-3:
+    arq: fontes/fotos/dados/floripa-3.jpg
+    autor: Rodrigo_Soldon
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/8865243@N02/3421825023
+  brasil-2:
+    arq: fontes/fotos/dados/brasil-2.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/iss064e016212
+  terra-3:
+    arq: fontes/fotos/dados/terra-3.jpg
+    autor: NASA
+    licenca: domínio público
+    url: https://images.nasa.gov/details/iss064e002872
+  reais-1:
+    arq: fontes/fotos/dados/reais-1.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6041167/photo-image-public-domain-note-brazil
+  reais-3:
+    arq: fontes/fotos/dados/reais-3.jpg
+    autor: rawpixel
+    licenca: CC0
+    url: https://www.rawpixel.com/image/6041177/photo-image-public-domain-note-brazil
+  floripa-2:
+    arq: fontes/fotos/dados/floripa-2.jpg
+    autor: atramos
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/14818554@N05/5273008194
+falas:
+- pt: Em um ano, o Rio Grande do Sul ganhou só 54 pessoas.
+  en: In one year, Rio Grande do Sul gained only 54 people.
+  fotos:
+  - f: poa-1
+    quadro: 1
+- pt: Não são 54 mil. São 54. Cabe todo mundo em um ônibus.
+  en: Not 54 thousand. Just 54. They would all fit on one bus.
+  fotos:
+  - f: poa-noite
+    quadro: 1
+- pt: O estado tem 11 milhões e 233 mil moradores, na estimativa do IBGE.
+  en: The state has 11.233 million residents, by the official estimate.
+  fotos:
+  - poa-vista
+- pt: Na prática, a população parou de crescer.
+  en: In practice, its population stopped growing.
+  fotos:
+  - f: poa-3
+    quadro: 1
+- pt: O estado de Alagoas ganhou 280 pessoas. O Rio de Janeiro, menos de 2 mil.
+  en: The state of Alagoas gained 280 people. Rio de Janeiro, under 2 thousand.
+  fotos:
+  - f: poa-2
+    quadro: 1
+- pt: Agora olha o outro lado do mapa.
+  en: Now look at the other side of the map.
+  fotos:
+  - brasil-1
+- pt: Lá em cima, Roraima ganhou mais de 22 mil. Cresceu 3%, o maior ritmo do país.
+  en: Up north, Roraima gained over 22 thousand. It grew 3%, the fastest in the country.
+  fotos:
+  - bv-1
+- pt: 'E é o estado com menos gente no país: 761 mil.'
+  en: 'And it is the country''s least populous state: 761 thousand.'
+  fotos:
+  - bv-3
+- pt: Mas o que mais chama atenção está na divisa.
+  en: But the most striking part is at the border.
+  fotos:
+  - f: poa-4
+    quadro: 1
+- pt: Santa Catarina, vizinha do Rio Grande do Sul, ganhou 125 mil pessoas.
+  en: Santa Catarina, right next door, gained 125 thousand people.
+  fotos:
+  - f: floripa-1
+    quadro: 1
+- pt: De um lado da divisa, parado. Do outro, enchendo.
+  en: On one side, standing still. On the other, filling up.
+  fotos:
+  - f: floripa-3
+    quadro: 1
+- pt: O Brasil inteiro cresceu só 0,37%.
+  en: Brazil as a whole grew just 0.37%.
+  fotos:
+  - brasil-2
+- pt: 'E quatro capitais perderam gente: Salvador, Natal, Belém e Belo Horizonte.'
+  en: 'And four capitals lost people: Salvador, Natal, Belém and Belo Horizonte.'
+  fotos:
+  - terra-3
+- pt: E isso mexe no seu bolso.
+  en: And this reaches your pocket.
+  fotos:
+  - reais-1
+- pt: Esse número entra na conta do dinheiro que cada cidade recebe.
+  en: This number helps set the money each city receives.
+  fotos:
+  - reais-3
+- pt: Para mim, o mapa do Brasil está mudando sem ninguém notar.
+  en: To me, Brazil's map is changing and nobody notices.
+  fotos:
+  - bv-1
+  - f: floripa-2
+    quadro: 1
+- pt: Na sua cidade, tem mais gente chegando ou saindo?
+  en: In your city, are more people arriving or leaving?
+  fotos:
+  - f: poa-1
+    quadro: 1
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - SÓ 54 PESSOAS
+  - EM UM ANO
+- t: numero
+  de: 1
+  v: 54
+  em: '1:54'
+  dura: 0.5
+  fmt: +{}
+  cor: azul
+  rot:
+  - cabem em um ônibus
+  fonte: IBGE, estimativas de 2025 e 2026
+- t: numero
+  de: 2
+  v: 11.233
+  casas: 3
+  em: '2:11'
+  fmt: '{} mi'
+  cor: azul
+  rot:
+  - de moradores no Rio Grande do Sul
+  fonte: IBGE, 2026
+- t: selo
+  de: 3
+  txt: PAROU DE CRESCER
+  cor: cinza
+  em: 3:parou
+- t: lista
+  de: 4
+  tit: Quase parados também
+  itens:
+  - n: Rio Grande do Sul
+    txt: '+54'
+    cor: azul
+  - n: Alagoas
+    txt: '+280'
+    em: 4:280
+    cor: laranja
+  - n: Rio de Janeiro
+    txt: menos de 2 mil
+    em: 4:rio
+    cor: cinza
+  fonte: IBGE, 2026
+- t: fonte
+  de: 5
+  tit: O outro lado do mapa
+- t: numero
+  de: 6
+  v: 3
+  em: 6:3%
+  fmt: +{}%
+  dura: 0.4
+  cor: verde
+  rot:
+  - 'Roraima: mais de 22 mil pessoas'
+  fonte: IBGE, 2026
+- t: fonte
+  de: 7
+  tit: 761 mil moradores
+  sub: Roraima, o estado com menos gente
+- t: fonte
+  de: 8
+  tit: Agora, a divisa
+- t: barras
+  de: 9
+  ate: 10
+  tit: Quem ganhou gente
+  sub: moradores a mais em um ano
+  itens:
+  - n: Rio Grande do Sul
+    v: 54
+    txt: '+54'
+    cor: cinza
+  - n: Santa Catarina
+    v: 125000
+    txt: +125 mil
+    em: 9:125
+    cor: azul
+  fonte: IBGE, 2026
+- t: numero
+  de: 11
+  v: 0.37
+  casas: 2
+  em: 11:0,37%
+  fmt: +{}%
+  cor: azul
+  rot:
+  - o Brasil inteiro
+  fonte: IBGE, 2026
+- t: lista
+  de: 12
+  tit: Capitais que perderam gente
+  itens:
+  - n: Salvador
+    txt: -0,17%
+    em: 12:salvador
+    cor: vermelho
+  - n: Natal
+    txt: -0,13%
+    em: 12:natal
+    cor: vermelho
+  - n: Belém
+    txt: -0,08%
+    em: 12:belém
+    cor: vermelho
+  - n: Belo Horizonte
+    txt: -0,02%
+    em: 12:belo
+    cor: vermelho
+  fonte: IBGE, 2026
+- t: fonte
+  de: 13
+  tit: E o seu bolso?
+- t: fonte
+  de: 14
+  tit: O número entra na conta
+  sub: do repasse para as cidades
+- t: fonte
+  de: 15
+  tit: O mapa está mudando
+- t: gancho
+  de: 16
+  l:
+  - CHEGANDO
+  - OU SAINDO?

@@ -1,0 +1,285 @@
+id: 2026-12-30-dois-artilheiros
+conta: '@cortesecreto.br'
+forma: cheia
+cor: laranja
+monetizacao: recompensas
+formato_casa: duas réguas
+entrada_mestre: fila ampla 29/12 (futebol)
+titulo: 'Pedro ou Viveros: 21 gols cada'
+descricao: 'Pedro ou Viveros: 21 gols cada.
+
+  O Brasileirão terminou com dois artilheiros. Trocando a régua, cada um ganha uma. Números da CBF. As fotos dos estádios são de outros anos.
+
+  Fontes: CBF, 3/12/2026: artilharia, passes e participações do Brasileirão 2026; CBF: Troféu Roberto Dinamite, 190 gols.
+
+  Fotos: Gustavo Paolo (CC0); J.M.Guimarães (domínio público); Pedro Lopez (CC BY 2.0); Rodrigo_Soldon (CC BY 2.0).
+
+  #brasileirao #flamengo #athletico'
+fontes:
+- 'CBF, 3/12/2026: artilharia, passes e participações do Brasileirão 2026'
+- 'CBF: Troféu Roberto Dinamite, 190 gols'
+fotos:
+  fla-1:
+    arq: fontes/fotos/dados/fla-1.jpg
+    autor: Pedro Lopez
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Ta%C3%A7a_Guanabara_de_2008_(Final_-_Flamengo_2-1_Botafogo.jpg
+  cap-2:
+    arq: fontes/fotos/dados/cap-2.jpg
+    autor: J.M.Guimarães
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Paranaense_x_Flamengo_-_Brasileir%C3%A3o_2009.JPG
+  cap-1:
+    arq: fontes/fotos/dados/cap-1.jpg
+    autor: Gustavo Paolo
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Arenadabaixada2.jpg
+  maraca-2:
+    arq: fontes/fotos/dados/maraca-2.jpg
+    autor: Rodrigo_Soldon
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/8865243@N02/3345360655
+  maraca-1:
+    arq: fontes/fotos/dados/maraca-1.jpg
+    autor: Rodrigo_Soldon
+    licenca: CC BY 2.0
+    url: https://www.flickr.com/photos/8865243@N02/3345373525
+falas:
+- pt: Dois artilheiros, 21 gols cada. Qual valeu mais?
+  en: Two top scorers, 21 goals each. Which was worth more?
+  fotos:
+  - fla-1
+- pt: O Brasileirão de 2026 terminou empatado na artilharia.
+  en: Brazil's 2026 league ended with a tie at the top.
+  fotos:
+  - cap-2
+- pt: De um lado, Pedro, do Flamengo, o campeão.
+  en: On one side, Pedro, of champions Flamengo.
+  fotos:
+  - fla-1
+- pt: Do outro, Kevin Viveros, do Athletico Paranaense, sexto colocado.
+  en: On the other, Kevin Viveros, of sixth-placed Athletico.
+  fotos:
+  - cap-1
+- pt: Nos gols, ninguém ganha. Então vamos trocar a régua.
+  en: On goals, nobody wins. So let's change the ruler.
+  fotos:
+  - f: maraca-2
+    quadro: 1
+- pt: Todos os números são da CBF, a dona do campeonato.
+  en: All the numbers come from CBF, which runs the league.
+  fotos:
+  - f: cap-2
+    cx: 0.7
+- pt: Primeiro, os passes para gol. Pedro deu seis. Viveros, três.
+  en: First, assists. Pedro had six. Viveros, three.
+  fotos:
+  - f: fla-1
+    s: 1.5
+    cx: 0.7
+- pt: Somando, Pedro participou de 27 gols. Foi o maior número do campeonato.
+  en: In total, Pedro took part in 27 goals. The most in the league.
+  fotos:
+  - f: fla-1
+    s: 1.3
+    cx: 0.3
+- pt: Ponto para o Pedro.
+  en: Point to Pedro.
+  fotos:
+  - f: fla-1
+    cx: 0.7
+- pt: Agora, o peso de cada um no próprio time.
+  en: Now, how much each one weighed on his own team.
+  fotos:
+  - f: cap-2
+    cx: 0.25
+- pt: O Flamengo fez 76 gols. Pedro marcou 27,6% deles.
+  en: Flamengo scored 76 goals. Pedro got 27.6% of them.
+  fotos:
+  - f: fla-1
+    s: 1.4
+- pt: O Athletico fez 57. Viveros marcou 36,8%.
+  en: Athletico scored 57. Viveros got 36.8%.
+  fotos:
+  - cap-1
+- pt: É mais de um gol em cada três.
+  en: That is more than one in every three.
+  fotos:
+  - f: cap-1
+    s: 1.4
+    cx: 0.6
+- pt: Ponto para o Viveros.
+  en: Point to Viveros.
+  fotos:
+  - cap-2
+- pt: E os dois ficam longe do dono do troféu.
+  en: And both are far from the man the trophy is named after.
+  fotos:
+  - f: maraca-2
+    quadro: 1
+    s: 1.2
+- pt: Roberto Dinamite, ídolo do Vasco, fez 190 gols em Brasileirões.
+  en: Roberto Dinamite, a Vasco legend, scored 190 league goals.
+  fotos:
+  - f: maraca-1
+    quadro: 1
+    s: 1.7
+    cx: 0.45
+    cy: 0.4
+- pt: Ninguém fez mais do que ele até hoje.
+  en: Nobody has scored more to this day.
+  fotos:
+  - f: maraca-2
+    quadro: 1
+    s: 1.4
+- pt: Para mim, Pedro foi o mais completo. Viveros fez mais falta ao time dele.
+  en: To me, Pedro was more complete. Viveros mattered more to his team.
+  fotos:
+  - fla-1
+  - cap-1
+- pt: 'E para você: Pedro ou Viveros?'
+  en: 'And for you: Pedro or Viveros?'
+  fotos:
+  - f: cap-2
+    cx: 0.6
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - 21 x 21
+  - QUEM VALEU MAIS?
+- t: fonte
+  de: 1
+  tit: Brasileirão 2026
+  sub: a artilharia terminou empatada
+  fonte: CBF, 3/12/2026
+- t: barras
+  de: 2
+  ate: 3
+  tit: Gols
+  itens:
+  - n: Pedro
+    n2: Flamengo, campeão
+    v: 21
+    txt: '21'
+    em: 2:pedro
+    cor: vermelho
+  - n: Viveros
+    n2: Athletico, 6º
+    v: 21
+    txt: '21'
+    em: 3:viveros
+    cor: cinza
+  fonte: CBF, 3/12/2026
+- t: selo
+  de: 4
+  txt: OUTRA RÉGUA
+  cor: azul
+  em: 4:trocar
+- t: fonte
+  de: 5
+  tit: 'Fonte: CBF'
+  sub: números finais do campeonato
+- t: barras
+  de: 6
+  tit: Passes para gol
+  itens:
+  - n: Pedro
+    v: 6
+    txt: '6'
+    em: 6:seis
+    cor: vermelho
+  - n: Viveros
+    v: 3
+    txt: '3'
+    em: 6:três
+    cor: cinza
+  fonte: CBF, 3/12/2026
+- t: barras
+  de: 7
+  tit: Participações em gols
+  sub: gols + passes para gol
+  itens:
+  - n: Pedro
+    v: 27
+    txt: '27'
+    em: '7:27'
+    cor: vermelho
+  - n: Viveros
+    v: 24
+    txt: '24'
+    cor: cinza
+  fonte: CBF, 3/12/2026
+- t: selo
+  de: 8
+  txt: 'PONTO: PEDRO'
+  cor: vermelho
+- t: fonte
+  de: 9
+  tit: O peso no próprio time
+- t: faixa
+  de: 10
+  tit: Os 76 gols do Flamengo
+  itens:
+  - n: Pedro
+    v: 27.6
+    txt: 27,6%
+    em: 10:27,6%
+    cor: vermelho
+  - n: o resto do time
+    v: 72.4
+    txt: 72,4%
+    cor: cinza
+  fonte: 21 de 76 gols, CBF
+- t: faixa
+  de: 11
+  ate: 12
+  tit: Os 57 gols do Athletico
+  itens:
+  - n: Viveros
+    v: 36.8
+    txt: 36,8%
+    em: 11:36,8%
+    cor: laranja
+  - n: o resto do time
+    v: 63.2
+    txt: 63,2%
+    cor: cinza
+  fonte: 21 de 57 gols, CBF
+- t: selo
+  de: 13
+  txt: 'PONTO: VIVEROS'
+  cor: laranja
+- t: fonte
+  de: 14
+  tit: Troféu Roberto Dinamite
+  sub: o prêmio do artilheiro
+- t: numero
+  de: 15
+  v: 190
+  em: 15:190
+  cor: ouro
+  rot:
+  - gols de Roberto Dinamite
+  - em Brasileirões
+  fonte: CBF
+- t: fonte
+  de: 16
+  tit: O recorde continua de pé
+- t: lista
+  de: 17
+  tit: Minha leitura
+  itens:
+  - n: 'Pedro: o mais completo'
+    em: 17:pedro
+    cor: vermelho
+  - n: 'Viveros: fez mais falta'
+    em: 17:viveros
+    cor: laranja
+- t: gancho
+  de: 18
+  l:
+  - PEDRO OU
+  - VIVEROS?
+dizer:
+  Athletico: Atlético
