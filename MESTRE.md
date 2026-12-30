@@ -1543,15 +1543,150 @@ Em rascunho no TikTok, com música e conteúdo sem problema e o rótulo de IA li
 - **Como foram feitos:** `src/dados.py`, gerador novo para pauta de dado ou documento, sem fala de criador; pautas em `pautas/dados/`. Isso fecha o primeiro furo de
   `AUDITORIA_CRIACAO.md`, parte 4. Voz Piper, legenda pequena em inglês, uma pergunta no fim, fonte na tela e na descrição.
 - **Produto:** só nos dois de finanças (notas-altas e selic-e-cartao), com "Sua marca" ligada e comentário com o link. **Falta fixar os dois comentários** no celular.
-  **Correção no mesmo dia:** não há o que fixar. O TikTok escondeu o comentário com o link nos três vídeos com o produto (salário mínimo, notas-altas e
-  selic-e-cartao); reescrito em notas-altas, apareceu e sumiu ao recarregar. Não veio aviso. A causa provável é o filtro de spam, sem prova. A lista de
-  comentários filtrados só abre no aplicativo. Texto novo, sem o endereço, espera o ok do Matheus.
-- **Link clicável:** exige mil seguidores (a conta tem 2) ou Conta Corporativa verificada, que fica fora das Recompensas (Central de Ajuda do TikTok, 30/12/2026).
-- **Visualizações cerca de 4 horas depois:** dois-artilheiros 62, selic-e-cartao 53, ia-que-voce-nao-usa 57, 501-ou-466 59, notas-altas 63; salario-minimo-2027 seguia em 0.
 - **Fotos:** 71 baixadas com licença livre (CC0, domínio público e CC BY); título, autor, origem, tamanho e licença em `registro/fotos_2026-12-30.csv`. Quadros de Casimiro,
   Podpah e Flow saíram de originais que já estavam no computador, por decisão do Matheus de 26/12/2026.
 - **Métricas lidas antes:** `registro/metricas_2026-12-30.csv`, 84 vídeos e cerca de 20.280 visualizações, 17.408 delas em vídeos de 26/12. Dos 6 vídeos de 29/12, 5 estavam
   com zero. O TikTok quase não está distribuindo os vídeos recentes; a causa não foi provada.
+
+### 2026-12-30 — Radar TikTok: Neymar e a Copa de 2030, lei do primeiro emprego e feriados de 2027
+
+- **Origem:** radar recorrente do Mestre (autorizado pelo Matheus em
+  26/12/2026), já sob o leque amplo do `TEMAS_AMPLOS.md` (29/12/2026).
+  Busca social no Instagram, posts em português de 28 a 30/12/2026,
+  ordenados por engajamento, mais conferência web das fontes, comparada
+  com as entradas anteriores e com a fila ampla de 29/12 — os três temas
+  abaixo não estão nela nem nos radares de 26 a 29/12. O salário mínimo
+  de R$ 1.743, que também está quente, ficou fora por já ter virado vídeo
+  publicado em 30/12 (tema 12 da fila ampla).
+- **Prioridade:** alta para o tema 1 (assunto mais forte da amostra e com
+  manchete maior que o fato; janela de dias), média para os temas 2 e 3.
+  Isto é registro de pauta, não ordem de postar fora da cadência/teto do
+  dia e das aprovações vigentes.
+- **Status:** pendente
+
+**Padrões observados (exemplos):**
+
+1. **"Neymar vai jogar a Copa de 2030" — a manchete correu mais que a
+   fonte** — em 29/12 o nome dominou a amostra: @tntsportsbr, 29/12,
+   ~320 mil curtidas/~5,1 mil comentários (a frase atribuída a ele):
+   https://www.instagram.com/p/DhjGLrbBv96/ · @cazetv, 29/12, ~230 mil
+   curtidas/~4,7 mil comentários:
+   https://www.instagram.com/p/DhjJRjQldcD/ · @cazetv, 29/12, ~210 mil
+   curtidas/~2,1 mil comentários:
+   https://www.instagram.com/p/DhjKf1Glglx/ · @tntsportsbr, 29/12,
+   ~160 mil curtidas/~4,7 mil comentários (possível escalação com a volta
+   dele): https://www.instagram.com/p/DhjMJ4Mh83t/
+   O fato verificável é menor que a manchete: quem falou foi o Craque
+   Neto, em vídeo, relatando uma conversa com Neymar — "Neymar falou que
+   vai jogar até 2030 e vai jogar a Copa. Vai jogar a quinta Copa". Não
+   há, nas fontes conferidas, anúncio do próprio Neymar, do Santos ou da
+   CBF. O contraste é o que segura a peça: depois da eliminação para a
+   Noruega na Copa de 2026, ele indicou que não disputaria outra Copa,
+   mas nunca descartou oficialmente voltar à Seleção. Se chegar a 2030,
+   terá 38 anos e será a quinta Copa dele. Conferência:
+   https://www.flashscore.com.br/noticias/craque-neto-revela-que-neymar-pretende-disputar-a-copa-do-mundo-de-2030/j7z6DCEk/
+   Atenção: tratar relato de terceiro como confirmação do jogador é o
+   erro que a nossa peça corrige, sem um frame de transmissão, treino ou
+   entrevista de terceiros.
+2. **Primeiro emprego virou lei — e o desconto no FGTS virou o debate** —
+   a Lei nº 15.601/2026, que cria o contrato de primeiro emprego, foi
+   publicada no Diário Oficial em 29/12/2026 e entrou em vigor na mesma
+   data, depois de o Congresso derrubar o veto integral ao PL 5.228/2019
+   em 17/12. Vale para jovens de 18 a 29 anos sem vínculo formal
+   anterior, com contrato de 6 a 24 meses, FGTS de 2%, 4% ou 6% do
+   salário conforme o porte do empregador (contra 8% da regra comum) e
+   contribuição patronal de 10% fora do Simples Nacional e do MEI
+   (contra 20%). Sinal social com polêmica nos comentários:
+   @contabilidadefacilitada, 29/12, ~3,5 mil curtidas/~2,8 mil
+   comentários: https://www.instagram.com/p/Dhh6qO9pqmI/ ·
+   @prof.rondinellycoelho, 29/12, ~4 mil curtidas/~270 comentários:
+   https://www.instagram.com/reel/Dhi0YBbSGmM/ · @movimento_vat, 29/12,
+   ~2,5 mil curtidas/~53 comentários:
+   https://www.instagram.com/p/DhjIMO1DvlG/
+   A letra miúda: ainda faltam normas complementares do Ministério do
+   Trabalho e o ato do Executivo sobre hipóteses de rescisão, e até
+   29/12 não havia orientação oficial localizada sobre o registro no
+   eSocial e no FGTS Digital — lei vigente não é contratação automática.
+   Conferência:
+   https://rafaelmendesadvogados.com.br/blog/lei-15601-contrato-primeiro-emprego-em-vigor
+   e https://mundoba.com.br/politica/lei-do-primeiro-emprego-entra-em-vigor-confira-quem-se-aplica/
+3. **Feriados de 2027: 10 no papel, 3 caem no sábado** — o Ministério da
+   Gestão publicou em 29/12/2026 a Portaria MGI nº 10.334/2026 com o
+   calendário oficial de 2027: 10 feriados nacionais e 10 dias de ponto
+   facultativo para a administração federal, dois deles só em Brasília
+   (4 e 5/01, posse presidencial). Sinal social: @metropoles, 29/12,
+   ~7,9 mil curtidas/~54 comentários:
+   https://www.instagram.com/p/DhjCQ9TFudU/ · @homeofficeeruim, 29/12,
+   ~660 curtidas: https://www.instagram.com/p/Dhiek_whWMA/
+   A conta que ninguém fez na amostra: dos 10 feriados nacionais, três
+   caem no sábado (1º/05, 20/11 e 25/12); feriadão de sexta ou segunda
+   mesmo, só 1º/01 (sexta), 26/03 (sexta) e 15/11 (segunda); 7/09,
+   12/10 e 2/11 caem na terça e só viram ponte se houver emenda.
+   Carnaval (8 e 9/02) e Corpus Christi (27/05, com emenda em 28/05)
+   são ponto facultativo federal, não feriado nacional — para quem é
+   CLT, folga depende da empresa e de lei estadual/municipal.
+   Conferência oficial:
+   https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2027
+
+**Descartado nesta rodada (trava de direitos/monetização/fato):** salário
+mínimo de 2027 (já publicado em 30/12, não duplicar); "maior show solo
+pago da história" da Anitta em conta de fã — superlativo sem documento e
+esgotamento do Parque Olímpico noticiado em setembro de 2026, velho para
+radar (capacidade de 100 mil não é 100 mil ingressos vendidos
+confirmados agora); exposição de pessoa comum no caso do banheiro de
+academia em Fortaleza; vaquinha/fofoca de ex-BBB sem documento; imagem de
+transmissão, treino e entrevista do Neymar de terceiros; repost de trecho
+de curso do Pablo Marçal sem fonte primária nem direito de uso; IA
+Soberano 2, já registrada no radar de 29/12. Números de reels são sinal de
+pauta, não promessa de views/receita.
+
+**Temas candidatos — já no formato monetizável (`MONETIZACAO.md`: 61-120s,
+condução e comentário nossos substanciais, trecho só como evidência, fonte
+original, crédito na tela e na legenda, sem música licenciada embutida,
+capa com o assunto real conforme `THUMBNAIL.md`):**
+
+1. **"Neymar confirmou a Copa de 2030? Quem falou foi o Neto"** —
+   condução nossa em linha do tempo com grafismo próprio: eliminação para
+   a Noruega e o sinal de fim de ciclo, o relato do Neto em 29/12, e o
+   que falta para virar fato (fala do jogador, Santos, CBF, convocação).
+   Fecho com a conta da idade: 38 anos, quinta Copa — sonho, teimosia ou
+   estratégia? Nenhuma imagem de jogo, treino, transmissão ou entrevista
+   de terceiros; foto com licença conferida ou grafismo nosso com o
+   assunto real na capa, fonte na tela.
+2. **"Primeiro emprego com FGTS menor: oportunidade ou desconto no
+   jovem?"** — condução nossa com simulação na tela sobre o piso de
+   R$ 1.743: FGTS de 8% são R$ 139,44/mês; a 2%, R$ 34,86; a 4%,
+   R$ 69,72; a 6%, R$ 104,58. Quem pode entrar (18 a 29 anos, sem
+   vínculo formal), duração de 6 a 24 meses, o que a empresa economiza e
+   o que ainda falta regulamentar. Pergunta no fecho sem torcida: a
+   porta de entrada vale o direito menor? Sem prometer vaga nem
+   contratação imediata.
+3. **"2027 tem 10 feriados — mas 3 caem no sábado"** — calendário
+   animado nosso, mês a mês, separando feriado nacional de ponto
+   facultativo federal: os três sábados perdidos, os três feriadões
+   reais, as três terças que dependem de emenda e o Carnaval/Corpus
+   Christi que não são feriado para todo mundo. Portaria na tela como
+   evidência; nada de prometer folga a quem é CLT.
+
+**Critérios de aceite:**
+
+- [ ] Nada postado por esta entrada fora da cadência/teto do dia e das
+      aprovações vigentes; produção só com liberação do Matheus
+- [ ] Cada tema produzido só em 61-120s com condução nossa, trecho como
+      evidência, crédito, capa com assunto real e gate de monetização
+      aprovado
+- [ ] Tema 1 sem afirmar confirmação do Neymar, do Santos ou da CBF que
+      não exista na fonte no dia da gravação, e sem nenhum frame de
+      transmissão/treino/entrevista de terceiros
+- [ ] Tema 2 com a Lei nº 15.601/2026 conferida na fonte no dia da
+      gravação (regulamentação do MTE, eSocial e rescisão podem sair) e
+      simulação refeita se o piso mudar
+- [ ] Tema 3 com feriado nacional e ponto facultativo separados na tela
+      e sem prometer folga fora da administração federal
+- [ ] Nenhum corte cru, compilação sem tese, imagem de transmissão
+      esportiva, montagem com música licenciada ou vídeo <60s como peça
+      principal; separação do projeto YouTube mantida (só repo TIKTOK,
+      peça própria se o tema aparecer lá)
 
 ---
 
