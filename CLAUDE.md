@@ -278,6 +278,9 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
   Nome, uso, preço, link e como comprar aparecem escritos na metade do produto, como uma propaganda muda.
 - Tela dividida desde o primeiro quadro, sem capa nem abertura antes: metade vídeo, metade produto, as duas em movimento.
 - A metade do produto mostra o tempo todo que o link está no comentário fixado e no perfil, e leva "Publicidade" escrito.
+- **Modelo:** o Short de teste da sessão YouTube (`short_teste_v3`, ordem dele em 30/12/2026: "Quero igual o que a sessão youtube fez").
+  Vídeo em cima; faixa preta com a legenda; faixa roxa fixa com o nome do produto e onde está o link, **sem o preço**; título da etapa;
+  planilha em movimento; no fim, o toque na conta, o link do perfil e o comentário fixado. Tudo com a marca `@cortesecreto.br`.
 - **Comentário fixado sempre** (ordem dele em 30/12/2026): ao publicar vídeo com o produto, postar um comentário nosso com o link
   https://cakto-rho.vercel.app/ e fixar. Sem o comentário fixado, a publicação não está terminada. Vale para todo vídeo curto com o produto.
 - Vídeo com o produto fica fora das Recompensas (`MONETIZACAO.md`) e sai com o aviso de conteúdo comercial do TikTok ligado.
