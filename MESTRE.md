@@ -1491,7 +1491,8 @@ como defeito da legenda traduzida. Versão 4 sem o assunto na narração, na tel
 
 **Regra nova do Matheus (30/12/2026), produto próprio:** a metade da tela com a planilha Organização Financeira 2027 só entra em vídeo
 de finanças (Pix, empresa, bolsa, banco, preço, contas). Teste de tela dividida montado com cenas do vídeo do Pix e a demonstração do
-produto; aguarda a aprovação dele. Regra completa no `CLAUDE.md`. Nada publicado.
+produto; aguarda a aprovação dele. Todo vídeo com o produto leva
+comentário nosso fixado com o link, e a fala avisa que ele está no comentário e no perfil. Regra completa no `CLAUDE.md`. Nada publicado.
 
 ---
 
