@@ -274,9 +274,10 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
 **somente** em vídeo cujo assunto seja dinheiro: Pix, empresa, bolsa, banco, preço, dívida, contas do dia a dia, tudo de finanças.
 
 - Jogo, streamer, podcast, futebol, famosos e qualquer tema sem ligação com finanças ficam sem o produto. Na dúvida, não entra.
-- Formato pedido por ele: metade vídeo, metade produto, as duas em movimento; capa no início; abertura que deixa claro que é um
-  produto dele e está à venda, em tom de conversa, sem cara de propaganda; no fim, a fala e a tela avisam que o link
-  está no comentário fixado e no perfil.
+- **Produto só no visual, sem fala** (correção dele em 30/12/2026): a narração e a legenda falam somente do assunto do vídeo do canal.
+  Nome, uso, preço, link e como comprar aparecem escritos na metade do produto, como uma propaganda muda.
+- Tela dividida desde o primeiro quadro, sem capa nem abertura antes: metade vídeo, metade produto, as duas em movimento.
+- A metade do produto mostra o tempo todo que o link está no comentário fixado e no perfil, e leva "Publicidade" escrito.
 - **Comentário fixado sempre** (ordem dele em 30/12/2026): ao publicar vídeo com o produto, postar um comentário nosso com o link
   https://cakto-rho.vercel.app/ e fixar. Sem o comentário fixado, a publicação não está terminada. Vale para todo vídeo curto com o produto.
 - Vídeo com o produto fica fora das Recompensas (`MONETIZACAO.md`) e sai com o aviso de conteúdo comercial do TikTok ligado.
