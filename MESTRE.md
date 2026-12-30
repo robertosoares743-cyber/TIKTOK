@@ -1494,7 +1494,7 @@ de finanças (Pix, empresa, bolsa, banco, preço, contas). Teste de tela dividid
 produto; teste feito e formato aprovado. Todo vídeo com o produto leva
 comentário nosso fixado com o link, e a tela avisa que ele está no comentário e no perfil. Correção dele: a fala é só do assunto do vídeo, o produto aparece
 mudo, só escrito, e a tela já abre dividida, sem capa. Modelo que ele mandou seguir: o Short de teste da sessão YouTube.
-Formato aprovado por ele em 30/12/2026, na versão 6 do teste. Regra completa no `CLAUDE.md`. Nada publicado.
+Formato aprovado por ele em 30/12/2026, na versão 6 do teste, e obrigatório em todo vídeo de finanças com o produto. Regra completa no `CLAUDE.md`. Nada publicado.
 
 ---
 

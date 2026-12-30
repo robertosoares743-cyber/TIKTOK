@@ -282,6 +282,15 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
 - **Modelo, aprovado pelo Matheus em 30/12/2026 ("Aprovo o formato"):** o Short de teste da sessão YouTube (`short_teste_v3`, ordem dele em 30/12/2026: "Quero igual o que a sessão youtube fez").
   Vídeo em cima; faixa preta com a legenda; faixa roxa fixa com o nome do produto e onde está o link, **sem o preço**; título da etapa;
   planilha em movimento; no fim, o toque na conta, o link do perfil e o comentário fixado. Tudo com a marca `@cortesecreto.br`.
+- **Sempre este formato** (ordem dele em 30/12/2026: "Inclua esse formato sempre como regra"): todo vídeo de finanças com o produto sai
+  assim, sem variar. Mudança só com ordem nova dele. Medidas na tela de 1080x1920, de cima para baixo:
+  - 0 a 900: vídeo do assunto, com cenas e gráficos próprios daquele tema.
+  - 900 a 1020: faixa preta com fio dourado, legenda em português com a palavra dita em dourado e a legenda pequena em inglês.
+  - 1020 a 1165: faixa roxa fixa, "Organização Financeira 2027" e "link no comentário e no perfil".
+  - 1165 a 1270: título da etapa em preto no branco. De 1270 até o fim: a planilha em movimento.
+  - Etapas: Para onde vai o seu dinheiro, Anote cada gasto, Todos os gastos do mês, Veja quanto sobrou, Compare com o planejado,
+    Planilha, guia, checklist e vídeo, 1. Toque no nome da conta, 2. Abra o link do perfil, Ou copie do comentário fixado.
+  - Referência: versão 6 do teste, em `saida/prova/kit/` (fora do Git), com a montagem em `saida/prova/kit/fonte/monta5.py`.
 - **Comentário automático e fixado** (ordem dele em 30/12/2026): em todo vídeo com a propaganda do produto financeiro, logo depois de
   publicar eu mesmo escrevo o comentário e fixo, sem perguntar de novo. Texto: `A planilha deste vídeo: https://cakto-rho.vercel.app/`.
   Sem o comentário fixado, a publicação não está terminada; se a tela não deixar fixar, aviso o Matheus.
