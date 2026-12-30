@@ -240,9 +240,11 @@ def roteiro(cfg, p):
     return erros
 
 
-def movimento(cfg, p, parados):
-    """NUNCA_ESTATICO.md: medido no vídeo pronto."""
-    return [f"tela parada por {d:.1f} s em {a:.1f} s" for a, d in parados] if p.get("molde_novo") else []
+def movimento(cfg, p, parados, comeco=None):
+    """NUNCA_ESTATICO.md e INTRO_3D.md: medido no vídeo pronto."""
+    if not p.get("molde_novo"): return []
+    lento = comeco is not None and p["id"][:10] >= "2026-12-31" and comeco < cfg["molde_novo"]["comeco_min"]
+    return [f"tela parada por {d:.1f} s em {a:.1f} s" for a, d in parados] + ([f"o primeiro segundo quase não se mexe ({comeco:.1f}); comece com a imagem já andando"] if lento else [])
 
 
 def abertura(cfg, p, ps):

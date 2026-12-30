@@ -14,10 +14,11 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from pathlib import Path
+from threading import Lock
 
 import yaml
 
-from . import sons, transcrever, voz
+from . import sons, transcrever, tresd3d, voz
 from .core import ff, legenda
 from .core.erros import ErroModulo
 from .core.fala import por_extenso
@@ -42,10 +43,15 @@ def ler(arq):
     return p
 
 
-def conferir(p):
+def conferir(p, liberado=False):
     """O que dá para reprovar antes de gastar voz e montagem."""
     e = []
     for k, f in p["fotos"].items():
+        if f.get("tresd"):  # cena desenhada por nós (src/tresd): sem licença de terceiro, mas só entra em vídeo final com o ok do Matheus
+            if not (tresd3d.AQUI / f"{f['tresd']}.glsl").is_file(): e.append(f"3D {k}: a cena {f['tresd']} não existe")
+            elif f.get("plano") not in tresd3d.planos(f["tresd"]): e.append(f"3D {k}: planos de {f['tresd']}: {', '.join(tresd3d.planos(f['tresd']))}")
+            if not p.get("prova") and not liberado: e.append(f"3D {k}: tela cheia desenhada espera o ok do Matheus (molde_novo.desenho_liberado)")
+            continue
         if not (R / f["arq"]).is_file(): e.append(f"foto {k}: arquivo não existe")
         if not LICENCAS.match(f["licenca"]) or "SA" in f["licenca"] or "NC" in f["licenca"] or "ND" in f["licenca"]:
             if not f.get("ordem"): e.append(f"foto {k}: licença {f['licenca']} não libera")
@@ -57,10 +63,58 @@ def conferir(p):
             if len(x.split()) > 18: e.append(f"fala {n}: frase com {len(x.split())} palavras")
         if re.search(r"\bingl[eê]s|tradu", f["pt"], re.I): e.append(f"fala {n}: o vídeo não fala de inglês")
         e += [f"fala {n}: foto {x['f']} não está na lista" for x in f["fotos"] if x["f"] not in p["fotos"]]
+    e += abertura(p) + desejo(p)
+    if p.get("prova"): return e  # amostra de abertura: não publica, então não precisa de pergunta final nem descrição
     if not p["falas"][-1]["pt"].strip().endswith("?"): e.append("a última fala precisa ser a pergunta")
     if "?" in " ".join(f["pt"] for f in p["falas"][-1:])[:-1]: e.append("um pedido só no fim")
     if not p.get("fontes"): e.append("faltam as fontes")
     return e
+
+
+# INTRO_3D.md: o que faz a pessoa sair antes de saber do que se trata
+FRACO = re.compile(r"^(ol[áa]|oi|fala|salve|e a[íi]|bem-vind|voc[êe]s? sabia|hoje|separei|vamos|antes de|o crit[ée]rio|a lista|existem?|h[áa] )\b|\b(tem um costume|n[ãa]o entra nest[ea]|neste v[íi]deo)\b", re.I)
+
+
+# As três listas abaixo nasceram na sessão do YouTube (src/intro.py e src/desejo.py, 30/12/2026): lá, a segunda frase com contexto foi onde mais gente saiu.
+ABRE = re.compile(r"\?|\d|\b(ningu[ée]m|nenhum\w*|perd\w+|nunca|at[ée] hoje|segredo|mist[ée]rio|proibid\w+|imposs[íi]vel|escond\w+|sumi\w+|desaparec\w+|sem resposta|de prop[óo]sito|invis[íi]vel|salva\w*|mat(a|ou|ar)|errad[oa]|mentira|n[ãa]o|quase|sozinh[oa])\b", re.I)
+CONTEXTO = re.compile(r"\b(segundo (o|a|os|as|um|uma|dados)|de acordo com|conforme|projeto de|publicou|divulgou|lei|decreto|portaria)\b|\b(a conta|o dado|o n[úu]mero|a estimativa|o c[áa]lculo) ([ée]|vem|foi)\b", re.I)
+UTILIDADE = re.compile(r"sal[áa]rio m[íi]nimo|\bferiad|\b(imposto|INSS|FGTS|IPVA|IPTU|prazo|lei|decreto)\b|calend[áa]rio d|regras? novas?|o que muda|\breajuste|\bcomo (pedir|sacar|declarar|consultar)", re.I)
+MOTIVOS = ("mistério", "segredo", "história", "número", "perigo", "dilema", "e se")
+
+
+def desejo(p):
+    """O tema dá vontade de ver? (PAUTA_DESEJO.md e ESTUDO_TOP50.md)"""
+    if not vale_abertura(p) or p.get("prova"): return []
+    e = [] if p.get("motivo") in MOTIVOS else [f"tema: falta o motivo ({', '.join(MOTIVOS)})"]
+    if UTILIDADE.search(p["titulo"]): e.append("tema: o título é utilidade pública; troque o tema ou mostre o número que espanta")
+    return e
+
+
+def vale_abertura(p): return bool(p.get("intro")) or p["id"][:10] >= "2026-12-31"
+
+
+def abertura(p):
+    """O começo no papel: frase curta, sem saudação nem contexto, pergunta escrita no primeiro quadro e a virada marcada."""
+    if not vale_abertura(p): return []
+    e, f = [], p["falas"][0]; x = voz.frases(f["pt"])[0]; n = len(x.split())
+    if n > 10: e.append(f"abertura: a primeira frase tem {n} palavras; o máximo é 10")
+    if FRACO.search(x): e.append("abertura: começa por saudação, critério ou contexto; comece pela dúvida, pela contradição ou pelo número")
+    if not ABRE.search(x): e.append("abertura: a primeira frase não abre dúvida: faça uma pergunta, negue algo ou mostre o número")
+    if m := CONTEXTO.search(" ".join(voz.frases(" ".join(f["pt"] for f in p["falas"]))[:2])): e.append(f"abertura: contexto cedo demais ('{m[0]}'); fonte, data e lei vêm depois da virada")
+    if not any(c["de"] == 0 and c["t"] == "gancho" and not c.get("em") for c in p["cenas"]): e.append("abertura: falta o texto na tela desde o primeiro quadro")
+    if not p.get("virada"): e.append("abertura: falta marcar a virada (virada: 'fala:palavra')")
+    return e
+
+
+def abertura_tempo(p, T, C):
+    """O começo no relógio, com a voz já gravada: som até 0,5 s, promessa até 3 s, duas imagens em 3 s, virada até 6,5 s."""
+    if not vale_abertura(p): return []
+    e, f = [], T.falas[0]["fr"][0]; v = T.quando(p["virada"], 0)
+    if f["ini"] > .5: e.append(f"a voz só entra em {f['ini']:.1f} s")
+    if f["fim"] > 3.1: e.append(f"a primeira frase só termina em {f['fim']:.1f} s")
+    if not any(.6 <= c[1] <= 3.1 for c in C): e.append("a imagem não troca nos primeiros 3 s")
+    if v > 6.5: e.append(f"a virada só chega em {v:.1f} s")
+    return ["abertura: " + x for x in e]
 
 
 def gravar_voz(p, S, cfg):
@@ -143,7 +197,7 @@ class Tela:
         for f in p["falas"]:
             n = len(voz.frases(f["pt"])); self.falas.append({**f, "fr": v["frases"][k:k + n]}); k += n
         self.F = [round(max(0, f["fr"][0]["ini"] - .1) * FPS) / FPS - .012 for f in self.falas]; self.F[0] = 0
-        self.FIM = round(max(v["frases"][-1]["fim"] + 1.1, 0 if self.meia else min(61.3, v["frases"][-1]["fim"] + 3)), 1); self.F.append(self.FIM)
+        self.FIM = round(max(v["frases"][-1]["fim"] + 1.1, 0 if self.meia or p.get("prova") else min(61.3, v["frases"][-1]["fim"] + 3)), 1); self.F.append(self.FIM)
         self.ws = [{**w, "nossa": True} for f in v["frases"] for w in f["palavras"]]
         self.Y = dict(tit=92, sub=156, topo=230, base=720, fonte=823, leg=942, en=993, cred=872, gan=(150, 315)) if self.meia else dict(tit=330, sub=402, topo=500, base=1110, fonte=1478, leg=1290, en=1378, cred=1540, gan=(960, 1125))
 
@@ -248,6 +302,17 @@ class Tela:
             self.por(i + .2, b, "Val", y if not fora else y - hh // 2 - 50, it["txt"], x=m if not fora else max(m, 200) if m < 540 else min(m, 860), ef=POP, larg=W); lados = 1 if k % 2 == 0 else -1
             self.por(i + .3, b, "Rot", y + lados * (hh // 2 + 50) + (-60 if fora and lados < 0 else 0), it["n"], x=max(x + int(largura(it["n"], 40)) // 2, min(x + W - int(largura(it["n"], 40)) // 2, m)), fs=40, larg=W); self.sons.append((i, "golpe")); x += w
 
+    def c_alvo(self, a, b, c):
+        """Círculo vermelho que pulsa no detalhe. alvo: [x, y]; r: o raio."""
+        x, y = c["alvo"]; r = c.get("r", 160)
+        self.ev(a, b, "Rot", f"{{\\an5\\pos({x},{y})\\bord14\\shad0\\3c{cor('FF2D2D')}\\1a&HFF&\\t(0,250,\\fscx108\\fscy108)\\t(250,500,\\fscx100\\fscy100)\\t(700,950,\\fscx108\\fscy108)\\t(950,1200,\\fscx100\\fscy100)\\p1}}{arco(r)}{{\\p0}}", 6)
+
+    def c_rotulo(self, a, b, c):
+        """O nome da parte com uma seta até ela, para a imagem se explicar sem som. y: altura do nome; alvo: [x, y] da parte."""
+        x, y = c["alvo"]; fs = 58; w = int(largura(c["txt"], fs)) + 70; cc = cor(CORES[c.get("cor", "laranja")][2]); d = 1 if y > c["y"] else -1; y0, y1 = c["y"] + d * 46, y - d * 14
+        self.ev(a, b, "Rot", f"{{\\an7\\pos(0,0)\\bord3\\3c{PRETO}\\shad0\\1c{BRANCO}\\fad(120,0)\\p1}}m {534} {y0} l {546} {y0} l {x + 6} {y1 - d * 24} l {x + 24} {y1 - d * 24} l {x} {y1 + d * 10} l {x - 24} {y1 - d * 24} l {x - 6} {y1 - d * 24}{{\\p0}}", 6)
+        self.des(a, b, 540, c["y"], cc, ret(w, 96, 24), POP, cam=7); self.por(a, b, "Rot", c["y"] - 2, c["txt"], fs=fs, ef="\\bord0" + POP, cam=8, larg=2000); self.sons.append((a, "clique"))
+
     def c_selo(self, a, b, c):
         y = c.get("y") or (430 if self.meia else 760); cc = cor(CORES[c.get("cor", "vermelho")][0]); fs = 120 if not self.meia else 104; w = largura(c["txt"], fs, "Anton-Regular.ttf"); fs = int(fs * min(1, (self.max - 90) / w)); w = int(largura(c["txt"], fs, "Anton-Regular.ttf"))
         gira = "\\frz4"; self.des(a, b, 540, y, cc, ret(w + 90, int(fs * 1.35), 22), cam=3, ef=gira + POP); self.por(a, b, "Gan", y, c["txt"], fs=fs, ef=f"\\1c{BRANCO}\\bord0" + gira + POP, larg=2000); self.sons.append((a, "golpe"))
@@ -294,13 +359,19 @@ def montar(p, S, saida):
     for n, f in enumerate(T.falas):
         escuro = f.get("escuro", any(c["de"] <= n <= c.get("ate", c["de"]) and c["t"] in ("numero", "barras", "lista", "faixa") for c in p["cenas"]))
         fs = [dict(x) for x in f["fotos"]]; dur = F[n + 1] - F[n]
-        while dur / len(fs) > 4.0: fs = [y for x in fs for y in (x, {**x, "s": x.get("s", 1) * 1.28})]
+        while dur / len(fs) > 4.0 and not any(p["fotos"][x["f"]].get("tresd") for x in fs): fs = [y for x in fs for y in (x, {**x, "s": x.get("s", 1) * 1.28})]
         for k, x in enumerate(fs):
             a, b = F[n] + dur * k / len(fs), F[n] + dur * (k + 1) / len(fs)
             C.append((x["f"], a, b, x.get("cx", .5), x.get("cy", .5), x.get("s", 1), x.get("quadro", 0), 1 if vez % 2 == 0 else -1, int(bool(x.get("escuro", escuro))))); vez += 1
 
     def clipe(c):
-        k, a, b, cx, cy, s, quadro, sinal, esc = c; arq = R / p["fotos"][k]["arq"]; n = nq(a, b); iw, ih = tamanho(str(arq))
+        k, a, b, cx, cy, s, quadro, sinal, esc = c
+        if (d3 := p["fotos"][k]).get("tresd"):  # a cena começa do zero neste plano e dura o tempo da fala
+            n, pl, glsl = nq(a, b), tresd3d.planos(d3["tresd"]).index(d3["plano"]), (tresd3d.AQUI / f"{d3['tresd']}.glsl").read_bytes() + (tresd3d.AQUI / "base.glsl").read_bytes()
+            nome = S / f"d-{hashlib.md5(repr((d3['tresd'], pl, n, H)).encode() + glsl).hexdigest()[:12]}.mp4"
+            if not nome.exists(): tresd3d.desenhar(d3["tresd"], nome.with_suffix(".tmp.mp4"), [0] * (pl + 1), n / FPS, tam=(1080, H), fps=FPS).replace(nome)
+            return nome
+        arq = R / p["fotos"][k]["arq"]; n = nq(a, b); iw, ih = tamanho(str(arq))
         alvo = 760 if quadro and not T.meia else H; ar = 1080 / alvo; lw = min(iw, ih * ar) / s; lh = lw / ar; x = min(max(cx * iw - lw / 2, 0), iw - lw); y = min(max(cy * ih - lh / 2, 0), ih - lh)
         nome = S / f"c-{hashlib.md5(repr((c, n, str(arq), iw, ih, alvo)).encode()).hexdigest()[:12]}.mp4"
         if nome.exists(): return nome
@@ -313,14 +384,20 @@ def montar(p, S, saida):
         ff.ffmpeg([str(z) for z in ["-loop", "1", "-framerate", FPS, "-i", arq, "-vf", vf + ",format=yuv420p", "-frames:v", n, "-c:v", "libx264", "-preset", "veryfast", "-crf", "15", nome.with_suffix(".tmp.mp4")]], cwd=S)
         nome.with_suffix(".tmp.mp4").replace(nome)
         return nome
-    with ThreadPoolExecutor(2) as ex: arqs = list(ex.map(clipe, C))
+    if e := abertura_tempo(p, T, C): raise ErroModulo("; ".join(e))  # antes de gastar a montagem
+    trava = Lock()  # a placa desenha um plano 3D por vez
+
+    def feito(c):
+        if not p["fotos"][c[0]].get("tresd"): return clipe(c)
+        with trava: return clipe(c)
+    with ThreadPoolExecutor(2) as ex: arqs = list(ex.map(feito, C))
     T.legendas()
     if T.meia: T.produto()
     else:
         T.por(0, T.FIM, "Marca", 236, p.get("conta", "@cortesecreto.br"))
-        T.des(0, T.FIM, 540, 1430, PRETO, chapa(1400, 380), ef="\\1a&H62&\\blur45", cam=0)  # sombra macia: a legenda se lê em cima de qualquer foto
+        T.des(0, T.FIM, 540, 1430, PRETO, chapa(1400, 380), ef="\\1a&HA8&\\blur60" if all(f.get("tresd") for f in p["fotos"].values()) else "\\1a&H62&\\blur45", cam=0)  # sombra macia: a legenda se lê em cima de qualquer foto
     for c in p["cenas"]: T.cena(c)
-    cred = lambda k: f"Foto: {p['fotos'][k]['autor']}, {p['fotos'][k]['licenca']}" if not p["fotos"][k].get("credito") else p["fotos"][k]["credito"]
+    cred = lambda k: "Ilustração 3D nossa" if p["fotos"][k].get("tresd") else f"Foto: {p['fotos'][k]['autor']}, {p['fotos'][k]['licenca']}" if not p["fotos"][k].get("credito") else p["fotos"][k]["credito"]
     for c in C:
         if not (T.meia and c[8]): T.por(c[1], c[2], "Cred", T.Y["cred"], cred(c[0]))
     (S / "t.ass").write_text(T.texto(), encoding="utf-8")
@@ -337,7 +414,7 @@ def montar(p, S, saida):
     ult = v["frases"][-1]
     ficha = {"id": p["id"], "conta": p.get("conta", "@cortesecreto.br"), "formato": "produto" if T.meia else "dados", "criador": "sem criador (dados oficiais)", "monetizacao": p["monetizacao"], "idioma": "pt-BR", "duracao_s": round(ff.sondar(saida)["duracao"], 2),
              "molde_novo": True, "embalagem": {"formato_casa": p.get("formato_casa", "")}, "cta": {"tipo": "comentar", "falado_em_s": round(ult["ini"], 2)}, "conducao": "tela", "voz": {"motor": "piper", "voz": "pt_BR-faber-medium", "licenca": "dados da voz em CC0"},
-             "roteiro": [f["pt"] for f in p["falas"]], "fontes": p["fontes"], "fotos": p["fotos"], "descricao": p["descricao"], "entrada_mestre": p.get("entrada_mestre", "")}
+             "roteiro": [f["pt"] for f in p["falas"]], "fontes": p["fontes"], "fotos": p["fotos"], "descricao": p.get("descricao", ""), "entrada_mestre": p.get("entrada_mestre", "")}
     saida.with_suffix(".json").write_text(json.dumps(ficha, ensure_ascii=False, indent=1), encoding="utf-8")
     return T
 
@@ -345,8 +422,10 @@ def montar(p, S, saida):
 if __name__ == "__main__":
     from .pipeline import Projeto
     p = ler(sys.argv[1]); S = R / "saida/trabalho/dados" / p["id"]; S.mkdir(parents=True, exist_ok=True); cfg = Projeto().cfg
-    if e := conferir(p): print(p["id"], "REPROVADO", *e, sep="\n  "); sys.exit(1)
+    if e := conferir(p, cfg["molde_novo"].get("desenho_liberado")): print(p["id"], "REPROVADO", *e, sep="\n  "); sys.exit(1)
     if sys.argv[2] == "voz":
         v, ruins = gravar_voz(p, S, cfg); print(p["id"], round(v["duracao"] + 1.1, 1), "s", len(v["frases"]), "frases"); [print("   ", *r, sep=" | ") for r in ruins]
     else:
-        SAI = R / "saida/revisao" / f"{p['id']}.mp4"; montar(p, S, SAI); print(p["id"], ff.sondar(SAI), ff.medir_som(SAI), "parado >= 1 s:", ff.parados(SAI, 1.0))
+        SAI = R / ("saida/prova" if p.get("prova") else "saida/revisao") / f"{p['id']}.mp4"; montar(p, S, SAI); mx = ff.comeco_mexe(SAI)
+        if vale_abertura(p) and mx < cfg["molde_novo"]["comeco_min"]: print("  REPROVADO abertura: a imagem quase não se mexe no primeiro segundo")
+        print("  movimento no 1º segundo:", round(mx, 2)); print(p["id"], ff.sondar(SAI), ff.medir_som(SAI), "parado >= 1 s:", ff.parados(SAI, 1.0))

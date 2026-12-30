@@ -307,7 +307,7 @@ def produzir(proj, vid, ouvir=None):
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)
     erros += gates.centralizado(proj.cfg, (pasta / "textos.ass").read_text(encoding="utf-8"))
     if p["molde_novo"]:
-        erros += gates.movimento(proj.cfg, p, ff.parados(video, proj.cfg["molde_novo"]["parado_max_s"]))
+        erros += gates.movimento(proj.cfg, p, ff.parados(video, proj.cfg["molde_novo"]["parado_max_s"]), ff.comeco_mexe(video))
     ficha = {"id": vid, "conta": p["conta"], "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "embalagem": p["embalagem"], "molde_novo": p["molde_novo"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
              "assinatura": gates.assinatura(p), "cenas": gates.sequencia(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma", "idioma": p["idioma"], "regravada": p["regravada"],
              "voz": {"motor": cv.get("motor") or "supertonic", "voz": Path(str(cv.get("piper_modelo") or "")).stem if cv.get("motor") == "piper" else f"{cv['local_modelo']} {cv['local_voz']}", "licenca": cv.get("licenca") or "",

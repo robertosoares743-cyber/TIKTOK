@@ -44,6 +44,7 @@ molde_novo:                   # AUDITORIA_ESPECTADOR.md e MILHOES.md, 29/12/2026
   hashtags: [2, 3]            # ESTUDO_MELHORIAS.md, F29
   imagem_max_s: 4.0           # VISUAL.md: a tela troca ou evolui a cada 2 a 4 s
   parado_max_s: 1.0           # NUNCA_ESTATICO.md: tela sem nenhum movimento por mais que isto reprova o vídeo pronto
+  comeco_min: 0.5             # INTRO_3D.md: movimento mínimo no primeiro segundo (0 = foto parada), medido na metade de cima
   frase_max: 18               # FALTAS_E_CORRECOES.md, 7: palavras por frase da narração
   animacoes_min: 1            # VISUAL.md: ao menos uma ideia do vídeo é explicada em movimento
   plano_max_s: 3.5            # ESTUDO_MELHORIAS.md, C16: a fala original também muda de enquadramento; ninguém fica mais que isto no mesmo plano

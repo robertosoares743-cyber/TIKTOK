@@ -320,3 +320,6 @@ mistério, segredo, número absurdo, perigo, dilema ou "e se" não é pauta.
 
 Leia e siga o `INTRO_3D.md`: frame 1 em movimento, primeira palavra até 0,5s
 no curto, promessa até 15s no longo; peça que falha no checklist não publica.
+
+Números da conta, trava e motor 3D próprio (`src/tresd3d.py`): `AUDITORIA_INTRO.md`. Vale para pauta com data a partir de 31/12/2026. Fila de temas em
+vigor: `FILA_CURIOSIDADE.md`. Ler a retenção aos 3 s no TikTok Studio e anotar em `registro/retencao_3s.csv` junto com as métricas.

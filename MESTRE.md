@@ -1701,7 +1701,7 @@ capa com o assunto real conforme `THUMBNAIL.md`):**
 - **Origem:** correção do Matheus em 30/12/2026 — temas sem nexo, pequenos,
   perguntas bobas; público quer misterioso, curiosidade, novidade mesmo.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito em 30/12/2026
 
 Criado `PAUTA_DESEJO.md` na raiz, referenciado no `CLAUDE.md`: pauta passa na
 porta da segurança e na porta do desejo; teste do dedo de dois segundos;
@@ -1711,12 +1711,15 @@ utilidade pública só disfarçada de curiosidade.
 passa no teste do dedo sai da frente ou é refeita como mistério/curiosidade;
 provar aqui a fila revisada.
 
+**Retorno do Claude Code (30/12/2026):** filtro aplicado e virou trava (`dados.desejo`). Fila revisada em `FILA_CURIOSIDADE.md`: primeiro emprego e feriados
+saíram; dos cinco rascunhos de 31/12, um passa na abertura nova e quatro têm abertura sugerida, sem nada mexido no TikTok.
+
 
 ### 2026-12-30 — Estudo top 50 registrado
 
 - **Origem:** pedido do Matheus em 30/12/2026, após correção de pauta.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito em 30/12/2026
 
 Criado `ESTUDO_TOP50.md` na raiz, referenciado no `CLAUDE.md`: zero dos 50
 estourados é utilidade pública; padrões com contagem (drama animado 11,
@@ -1727,12 +1730,15 @@ perigo/porta selada 5, "e se" 3).
 estudo, priorizando corpo/objeto comum em 3D e mistério documentado, com
 fonte na tela e sem material de terceiro; provar aqui a fila nova.
 
+**Retorno do Claude Code (30/12/2026):** fila nova em `FILA_CURIOSIDADE.md`, com 12 temas: sete com imagem real livre, quatro que dependem do 3D e um único
+que comporta o produto de finanças. Cada tema traz primeira frase, fonte e o que falta conferir. Nada foi produzido nem publicado.
+
 
 ### 2026-12-30 — Auditoria de intro e 3D registrada
 
 - **Origem:** pedido do Matheus em 30/12/2026 — a intro é onde prende.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** feito em 30/12/2026
 
 Criado `INTRO_3D.md` na raiz, referenciado no `CLAUDE.md`: checklists
 mensuráveis de intro curto/longo e de 3D, erros fatais proibidos, metas de
@@ -1741,6 +1747,13 @@ retenção (70% aos 3s; 65% aos 0:30).
 **Ordem para o Claude Code:** aplicar os checklists como gate de publicação,
 registrar retenção 3s/0:30 por peça e provar aqui com vídeo de prova da nova
 abertura antes de escalar lote.
+
+**Retorno do Claude Code (30/12/2026):** relatório em `AUDITORIA_INTRO.md`. Aos 3 s, os vídeos bons da conta seguram de 56% a 65% e os fracos, de 12% a 26%;
+nenhum chega à meta de 70%. A trava vale a partir de 31/12: completa nos vídeos narrados (`src/dados.py`) e, nos cortes de criador, só o movimento do primeiro
+segundo. Motor 3D próprio em `src/tresd3d.py`, sem programa novo; do Blender, espero o ok do Matheus. Prova da abertura em
+`saida/prova/2026-12-31-abertura-furo-da-tampa.mp4`, não publicada. Retenção aos 3 s registrada em dez vídeos (`registro/retencao_3s.csv`); 0:30 não se aplica
+ao vídeo curto. **Falta:** o ok do Matheus para 3D em tela cheia (`molde_novo.desenho_liberado`).
+
 
 ---
 

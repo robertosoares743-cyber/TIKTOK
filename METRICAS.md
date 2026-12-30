@@ -67,6 +67,23 @@ O TikTok não mostra taxa de clique da capa; por isso essa coluna não existe aq
 | antigo | 83 | 53 | 20286 | 0 | 4.0 s | 0.5% | 0.01 |
 | novo | 1 | 1 | 0 | 0 | 0.0 s | 0.0% | 0.00 |
 
+### Quem ainda estava assistindo aos 3 segundos
+
+A meta do INTRO_3D.md é 70%. Abaixo dela, o problema é a abertura.
+
+| Vídeo | Aos 3 s | Tempo médio | Visualizações |
+|---|---|---|---|
+| [2026-12-30-501-ou-466](https://www.tiktok.com/@cortesecreto.br/video/7725101290342092052) | 65% | ? s | ? |
+| [2026-12-28-bangalo-brasileiros](https://www.tiktok.com/@cortesecreto.br/video/7724726474334358785) | 60% | 11.51 s | 71 |
+| [2026-12-28-r34-raro-mesmo](https://www.tiktok.com/@cortesecreto.br/video/7724416934120344839) | 56% | 15.15 s | 102 |
+| [2026-12-30-ia-que-voce-nao-usa](https://www.tiktok.com/@cortesecreto.br/video/7725101775040105729) | 46% | ? s | ? |
+| [2026-12-30-dois-artilheiros](https://www.tiktok.com/@cortesecreto.br/video/7725102505960688917) | 40% | ? s | ? |
+| [2026-12-26-melhor-ano-dos-games](https://www.tiktok.com/@cortesecreto.br/video/7723692010137341204) | 26% | 3.53 s | 14000 |
+| [2026-12-30-notas-altas](https://www.tiktok.com/@cortesecreto.br/video/7725097870910770453) | 25% | ? s | ? |
+| [2026-12-30-selic-e-cartao](https://www.tiktok.com/@cortesecreto.br/video/7725101878010334485) | 20% | ? s | ? |
+| [2026-12-27-gta-6-misterios-que-duram](https://www.tiktok.com/@cortesecreto.br/video/7724076346300845364) | 17% | 2.06 s | 87 |
+| [2026-12-28-gta-6-fila-do-computador](https://www.tiktok.com/@cortesecreto.br/video/7724345050192203060) | 12% | 2.55 s | 278 |
+
 ### Fora da curva: 3 vezes a média da conta (242) ou mais
 
 É daqui que sai a próxima pauta (MILHOES.md): repetir a promessa, nunca a peça.

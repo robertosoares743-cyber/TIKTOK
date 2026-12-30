@@ -1,0 +1,31 @@
+# Prova da abertura nova (INTRO_3D.md). Não publica: a tela cheia em 3D espera o ok do Matheus.
+id: 2026-12-31-abertura-furo-da-tampa
+prova: true
+conta: '@cortesecreto.br'
+forma: cheia
+cor: azul
+monetizacao: nenhuma
+titulo: 'Pra que serve esse furo?'
+virada: '1:não'
+fontes:
+- 'BIC, perguntas frequentes: a tampa ventilada segue a norma ISO 11540, para reduzir o risco de a criança aspirar a tampa'
+fotos:
+  furo: {tresd: caneta, plano: furo}
+  tampa: {tresd: caneta, plano: tampa}
+  corte: {tresd: caneta, plano: corte}
+falas:
+- pt: Esse furo pode salvar uma vida.
+  en: This hole can save a life.
+  fotos: [furo]
+- pt: E não, não é para a tinta.
+  en: And no, it's not for the ink.
+  fotos: [tampa]
+- pt: Se a tampa parar na garganta, é por ele que o ar pode passar.
+  en: If the cap gets stuck in a throat, air can still get through it.
+  fotos: [corte]
+cenas:
+- {t: gancho, de: 0, l: ["PRA QUE SERVE", "ESSE FURO?"], y: [380, 545]}
+- {t: alvo, de: 0, alvo: [538, 805], r: 175}
+- {t: gancho, de: 1, l: [NÃO É, PRA TINTA], y: [380, 545]}
+- {t: rotulo, de: 2, em: '2:ar', txt: O AR PASSA AQUI, y: 520, alvo: [540, 840], cor: laranja}
+- {t: fonte, de: 2, fonte: 'BIC: tampa ventilada, norma ISO 11540'}

@@ -11,7 +11,7 @@ from collections import defaultdict
 
 CAMPOS = ["video", "conta", "publicado", "id", "formato", "ancora", "monetizacao", "idioma", "duracao_s", "voz", "pedido", "verificacao",
           "visualizacoes", "curtidas", "comentarios", "compartilhamentos", "salvos", "tempo_medio_s", "completo_pct", "seguidores", "parou_em", "medido_em", "link",
-          "formato_casa", "molde", "pedido_em_s"]
+          "formato_casa", "molde", "pedido_em_s", "retencao_3s"]
 PADRAO = "não anotada"  # quem publica anota em registro/verificacoes.csv; o registro não afirma o que ninguém escreveu
 
 
@@ -44,6 +44,7 @@ def montar(raiz):
     reg.mkdir(exist_ok=True)
     antigas = {l["video"]: l for l in _ler(reg / "videos.csv")} if (reg / "videos.csv").exists() else {}
     verif = {l["video"]: l["verificacao"] for l in _ler(reg / "verificacoes.csv")} if (reg / "verificacoes.csv").exists() else {}
+    ret = {l["video"]: l["retencao_3s"] for l in _ler(reg / "retencao_3s.csv")} if (reg / "retencao_3s.csv").exists() else {}  # INTRO_3D.md: lida no gráfico do TikTok Studio
     leituras = sorted(reg.glob("metricas_*.csv"))
     metr, medido = ({l["video"]: l for l in _ler(leituras[-1])}, leituras[-1].stem[9:]) if leituras else ({}, "")
     fichas = defaultdict(list)
@@ -54,7 +55,7 @@ def montar(raiz):
     for video, (conta, link, celulas) in links(raiz).items():
         cand = next((fichas[k] for c in celulas for k in ((conta, c), (conta, "gta-6-" + c)) if k in fichas), [])
         slug = max(celulas, key=len, default="")
-        l = dict(antigas.get(video) or {c: "" for c in CAMPOS}, video=video, conta=conta, link=link)
+        l = {**dict.fromkeys(CAMPOS, ""), **(antigas.get(video) or {}), "video": video, "conta": conta, "link": link}
         if cand:
             f = max(cand, key=lambda f: f["id"])
             voz = f.get("voz") or {}
@@ -64,6 +65,7 @@ def montar(raiz):
         elif not l["id"]:
             l["id"] = slug
         l["verificacao"] = verif.get(video) or l.get("verificacao") or PADRAO
+        l["retencao_3s"] = ret.get(video) or l.get("retencao_3s") or ""
         if m := metr.get(video):
             l.update(publicado=m["publicado"], visualizacoes=m["visualizacoes"], curtidas=m["curtidas"], comentarios=m["comentarios"], compartilhamentos=m["compartilhamentos"], salvos=m["salvos"],
                      tempo_medio_s=_num(m["tempo_medio"]), completo_pct=_num(m["completo"]), seguidores=m["seguidores"], parou_em=m["parou_em"], medido_em=medido)
@@ -137,6 +139,10 @@ def resumo(linhas, medido):
         saida += _grupo("Tema principal e tema sem receita", ls, lambda l: {"nenhuma": "GTA VI, sem receita", "recompensas": "podcast e streamer, monetizável"}.get(l["monetizacao"], l["monetizacao"]))
         saida += _grupo("Por verificação do TikTok ao publicar", ls, lambda l: l["verificacao"])
         saida += _grupo("Por formato da casa", ls, lambda l: l.get("formato_casa") or "sem formato da casa") + _grupo("Por molde", ls, lambda l: l.get("molde") or "antigo")
+        com3 = sorted((l for l in linhas if l["conta"] == conta and l.get("retencao_3s")), key=lambda l: -_num(l["retencao_3s"]))
+        if com3:
+            saida += ["### Quem ainda estava assistindo aos 3 segundos", "", "A meta do INTRO_3D.md é 70%. Abaixo dela, o problema é a abertura.", "", "| Vídeo | Aos 3 s | Tempo médio | Visualizações |", "|---|---|---|---|"]
+            saida += [f"| [{l['id']}]({l['link']}) | {_num(l['retencao_3s']):.0f}% | {l['tempo_medio_s'] or '?'} s | {l['visualizacoes'] or '?'} |" for l in com3] + [""]
         media = statistics.mean(_num(l["visualizacoes"]) for l in ls)
         fora = sorted((l for l in ls if media and _num(l["visualizacoes"]) >= 3 * media), key=lambda l: -_num(l["visualizacoes"]))
         saida += [f"### Fora da curva: 3 vezes a média da conta ({media:.0f}) ou mais", "", "É daqui que sai a próxima pauta (MILHOES.md): repetir a promessa, nunca a peça.", ""]

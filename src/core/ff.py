@@ -5,6 +5,8 @@ import shutil
 import subprocess
 from pathlib import Path
 
+import numpy as np
+
 from .erros import ErroModulo
 
 
@@ -83,3 +85,10 @@ def silencios(arq, ini, dur, limite_db, minimo):
     z = [float(x) for x in re.findall(r"silence_end: (-?[\d.]+)", r.stderr)]
     z += [dur] * (len(a) - len(z))
     return [(ini + max(x, 0), ini + min(y, dur)) for x, y in zip(a, z)]
+
+
+def comeco_mexe(video, seg=1.0):
+    """O trecho mais parado do começo (0 = foto parada), medido só na metade de cima: legenda e propaganda não contam como movimento. O arquivo é o vídeo pronto."""
+    b = subprocess.run(["ffmpeg", "-v", "error", "-t", str(seg), "-i", str(video), "-vf", "fps=5,scale=54:96,format=gray,crop=54:48:0:0", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    q = np.frombuffer(b, np.uint8).reshape(-1, 48 * 54).astype(float)
+    return float(np.abs(np.diff(q, axis=0)).mean(1).min()) if len(q) > 1 else 0.0
