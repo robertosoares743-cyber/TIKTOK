@@ -1695,6 +1695,22 @@ capa com o assunto real conforme `THUMBNAIL.md`):**
       principal; separação do projeto YouTube mantida (só repo TIKTOK,
       peça própria se o tema aparecer lá)
 
+
+### 2026-12-30 — Correção de pauta: mistério, curiosidade, novidade
+
+- **Origem:** correção do Matheus em 30/12/2026 — temas sem nexo, pequenos,
+  perguntas bobas; público quer misterioso, curiosidade, novidade mesmo.
+- **Prioridade:** máxima
+- **Status:** executar
+
+Criado `PAUTA_DESEJO.md` na raiz, referenciado no `CLAUDE.md`: pauta passa na
+porta da segurança e na porta do desejo; teste do dedo de dois segundos;
+utilidade pública só disfarçada de curiosidade.
+
+**Ordem para o Claude Code:** aplicar o filtro na fila atual — pauta que não
+passa no teste do dedo sai da frente ou é refeita como mistério/curiosidade;
+provar aqui a fila revisada.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

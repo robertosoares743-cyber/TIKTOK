@@ -305,3 +305,8 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
 - Vídeo com o produto fica fora das Recompensas (`MONETIZACAO.md`) e sai com o aviso de conteúdo comercial do TikTok ligado.
 - O corte de criador não divide tela com o produto: só material nosso ou de licença que aceite anúncio.
 - Ainda não há trava no pipeline: o formato é montado à parte e a conferência do tema é feita antes de montar.
+
+## Correção de pauta (obrigatório)
+
+Leia e siga o `PAUTA_DESEJO.md`: mistério, curiosidade e novidade de verdade;
+teste do dedo de dois segundos; tema pequeno e pergunta boba proibidos.
