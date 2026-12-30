@@ -50,8 +50,10 @@ O TikTok não mostra taxa de clique da capa; por isso essa coluna não existe aq
 | Grupo | Vídeos | Sem visualização | Visualizações | Mediana | Tempo médio | Viu até o fim | Seguidores por 100 visualizações |
 |---|---|---|---|---|---|---|---|
 | apagado em 29/12/2026, trocado pelo 7724715501544377652 (defeito de câmera), antes música e conteúdo sem problema | 1 | 0 | 6 | 6 | 9.1 s | 0.0% | 0.00 |
-| música e conteúdo sem problema | 74 | 48 | 20173 | 0 | 4.0 s | 0.5% | 0.01 |
-| música sem problema, conteúdo não verificado (limite diário, ordem "Publique agora" de 27/12/2026) | 9 | 6 | 107 | 0 | 3.3 s | 1.9% | 0.00 |
+| apagado em 30/12/2026 (ordem do Matheus: abaixo de 500 visualizações), antes música sem problema, conteúdo não verificado (limite diário, ordem "Publique agora" de 27/12/2026) | 8 | 6 | 88 | 0 | 2.1 s | 1.2% | 0.00 |
+| apagado em 30/12/2026 (ordem do Matheus: abaixo de 500 visualizações), antes não anotada | 69 | 47 | 1241 | 0 | 6.9 s | 2.3% | 0.00 |
+| música e conteúdo sem problema | 5 | 1 | 18932 | 1376 | 3.8 s | 0.4% | 0.01 |
+| música sem problema, conteúdo não verificado (limite diário, ordem "Publique agora" de 27/12/2026) | 1 | 0 | 19 | 19 | 9.1 s | 5.0% | 0.00 |
 
 ### Por formato da casa
 

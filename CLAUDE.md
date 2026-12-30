@@ -285,6 +285,15 @@ rigida para seguir esse padrão, intro que da curiosidade ganha o usuario". Todo
 - **Tamanho e fim:** 61 a 65 s e uma pergunta só, na última frase e na tela.
 - Vídeo de finanças com o produto mantém a tela dividida (abaixo) e segue esta abertura. Corte de criador continua abrindo na fala real, com a mesma curiosidade.
 
+## Sem agendamento: "pendente de postagem" (obrigatório)
+
+Ordem do Matheus em 30/12/2026: "O que ainda não foram postados deixe como pendente postagem, não agendamento, isso vira regra, por enquanto
+não vamos trabalhar com agendamento".
+
+- Vídeo pronto e não publicado tem o status **pendente de postagem**. Nada é agendado no TikTok nem em tarefa automática, e nenhum texto promete dia de publicação.
+- Ele fica salvo como rascunho no TikTok Studio, com descrição, rótulo de IA e as duas verificações, e só sai quando o Matheus mandar.
+- A fila única está em `registro/pendentes_postagem.md`. O rascunho expira em 60 dias; avisar antes disso.
+
 ## Produto próprio na metade da tela: só em vídeo de finanças (obrigatório)
 
 Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (planilha Organização Financeira 2027) aparece

@@ -39,7 +39,7 @@ O resto de cada vídeo é imagem real: falta achar as fotos livres destes quatro
 - **Noite dos OVNIs de 1986:** boa história, mas o número de caças muda de fonte para fonte. Só entra depois de lido o relatório no Arquivo Nacional.
 - **Janela do avião:** a sessão YouTube já está fazendo.
 
-## Rascunhos de 31/12 na trava nova
+## Rascunhos pendentes de postagem na trava nova
 
 | Rascunho | Resultado | Abertura sugerida |
 |---|---|---|
@@ -51,7 +51,7 @@ O resto de cada vídeo é imagem real: falta achar as fotos livres destes quatro
 
 Os cinco são anteriores à trava, que só vale a partir de 31/12. Trocar a abertura pede regravar e reenviar; nada foi mexido no TikTok.
 
-## Produzidos em 30/12/2026, aprovados pelo Matheus e em rascunho no TikTok
+## Produzidos em 30/12/2026, aprovados pelo Matheus, pendentes de postagem
 
 | Vídeo | Duração | Pauta | Conferido | O que não deu para confirmar |
 |---|---|---|---|---|

@@ -1538,7 +1538,7 @@ Formato aprovado por ele em 30/12/2026, na versão 6 do teste, e obrigatório em
 | dois-artilheiros | https://www.tiktok.com/@cortesecreto.br/video/7725102505960688917 |
 
 Em rascunho no TikTok, com música e conteúdo sem problema e o rótulo de IA ligado, nesta ordem: 23-milhoes-ao-vivo, recorde-e-queda, primeiro-mes-de-2-graus,
-54-pessoas, podcast-mais-ouvido. Não foram programados: o TikTok pede uma permissão para guardar vídeo agendado, e ela depende do Matheus.
+54-pessoas, podcast-mais-ouvido. **Pendentes de postagem, sem agendamento (ordem do Matheus de 30/12/2026).** Não foram programados: o TikTok pede uma permissão para guardar vídeo agendado, e ela depende do Matheus.
 
 - **Como foram feitos:** `src/dados.py`, gerador novo para pauta de dado ou documento, sem fala de criador; pautas em `pautas/dados/`. Isso fecha o primeiro furo de
   `AUDITORIA_CRIACAO.md`, parte 4. Voz Piper, legenda pequena em inglês, uma pergunta no fim, fonte na tela e na descrição.

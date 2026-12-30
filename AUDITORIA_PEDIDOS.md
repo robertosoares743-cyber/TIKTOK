@@ -227,3 +227,5 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 30/12/2026 | "Pode publicar" para os três. Já eram 6 no dia, o teto, e a pergunta que fiz não avisou disso. Os três subiram em rascunho, com música e conteúdo sem problema e rótulo de IA. Regra: antes de perguntar se posso publicar, contar o que já saiu no dia e dizer. |
 | 30/12/2026 | Ordem do Matheus: apagar todos os vídeos abaixo de 500 visualizações. Lista em `registro/exclusao_2026-12-30.md`; por ser exclusão permanente, espera a confirmação dele com o número na mão. |
 | 30/12/2026 | Erro: crédito de foto com nome cortado ("Henrique de Abreu Pi…") no vídeo da ilha. A foto foi trocada. Regra: autor com reticências não entra. |
+| 30/12/2026 | "Pode apagar os 84": 80 apagados na `@cortesecreto.br`, um a um, com o link e as visualizações conferidos antes. Quatro com aviso comercial só saem pelo aplicativo do celular. Regra: vídeo com "Sua marca" ligada não se edita nem apaga pelo computador. |
+| 30/12/2026 | Ordem do Matheus: vídeo não postado fica **pendente de postagem**, sem agendamento. Regra no `CLAUDE.md`, fila em `registro/pendentes_postagem.md`. |
