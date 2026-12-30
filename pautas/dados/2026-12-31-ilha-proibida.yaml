@@ -1,0 +1,327 @@
+id: 2026-12-31-ilha-proibida
+conta: '@cortesecreto.br'
+forma: cheia
+cor: verde
+monetizacao: recompensas
+formato_casa: o lugar proibido
+motivo: perigo
+virada: 1:mato
+entrada_mestre: estudo top 50 e intro/3D (30/12/2026)
+titulo: A ilha brasileira onde é proibido descer
+descricao: 'A ilha brasileira onde é proibido descer
+
+
+  A Ilha da Queimada Grande, no litoral de São Paulo, tem cerca de 2 mil cobras que só existem ali.
+
+
+  Fontes: ICMBio, Conhecendo a Ilha da Queimada Grande; Agência Fapesp, 17/01/2022.
+
+
+  Fotos: Henrique de Abreu Pi… (CC BY 3.0); Júlio Castellain (CC BY 4.0); Otavio A Marques (CC BY 4.0); Prefeitura Municipal de Itanhaém (CC BY 2.5).
+
+
+  #ilhadascobras #brasil #curiosidades #natureza'
+fontes:
+- ICMBio, Conhecendo a Ilha da Queimada Grande
+- Agência Fapesp, 17/01/2022
+fotos:
+  ilha2:
+    arq: fontes/fotos/curiosidade/ilha2.jpg
+    autor: Prefeitura Municipal de Itanhaém
+    licenca: CC BY 2.5
+    url: https://commons.wikimedia.org/wiki/File:Ilha_da_Queimada_Grande_-_Itanha%C3%A9m3.jpg
+  cobra4:
+    arq: fontes/fotos/curiosidade/cobra4.jpg
+    autor: Otavio A Marques
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Bothrops_insularis_macho_e_femea_Instituto_Butantan_SP_OAVM.jpg
+  cobra2:
+    arq: fontes/fotos/curiosidade/cobra2.jpg
+    autor: Otavio A Marques
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Bothrops_insularis_Queimada_Grande_SP_OAVM_1995.jpg
+  cobra5:
+    arq: fontes/fotos/curiosidade/cobra5.jpg
+    autor: Otavio A Marques
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Bothrops_insularis_Queimada_Grande_SP_OAVM_95.jpg
+  cobra10:
+    arq: fontes/fotos/curiosidade/cobra10.jpg
+    autor: Otavio A Marques
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Bothrops_insularis_Queimada_Grande2_SP_OAVM_03_1995.jpg
+  ilha1:
+    arq: fontes/fotos/curiosidade/ilha1.jpg
+    autor: Prefeitura Municipal de Itanhaém
+    licenca: CC BY 2.5
+    url: https://commons.wikimedia.org/wiki/File:Ilha_da_Queimada_Grande_-_Itanha%C3%A9m.jpg
+  cobra3:
+    arq: fontes/fotos/curiosidade/cobra3.jpg
+    autor: Otavio A Marques
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Bothrops_insularis_Ilha_Queimada_Grande_SP_OAVM.jpg
+  mar3:
+    arq: fontes/fotos/curiosidade/mar3.jpg
+    autor: Henrique de Abreu Pi…
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Av._Pres._Vargas,_1011_-_Centro,_Itanha%C3%A9m_-_SP,_14860-000,_Brazil_-_panoramio_(3).jpg
+  cobra1:
+    arq: fontes/fotos/curiosidade/cobra1.jpg
+    autor: Otavio A Marques
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Bothrops_insularis_Queimada_Grande_SP_OAVM.jpg
+  sabia:
+    arq: fontes/fotos/curiosidade/sabia.jpg
+    autor: Júlio Castellain
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Turdus_flavipes_276384930.jpg
+  cobra11:
+    arq: fontes/fotos/curiosidade/cobra11.jpg
+    autor: Otavio A Marques
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Bothrops_insularis_Queimada_Grande3_SP_OAVM_03_1995.jpg
+falas:
+- pt: Nesta ilha brasileira, é proibido descer.
+  en: On this Brazilian island, landing is forbidden.
+  fotos:
+  - f: ilha2
+    cy: 0.45
+- pt: E o motivo está no mato.
+  en: And the reason is in the bushes.
+  fotos:
+  - f: cobra4
+    cx: 0.55
+    cy: 0.5
+- pt: São cerca de 2 mil cobras, em uma área de 60 campos de futebol.
+  en: About 2 thousand snakes, in an area of 60 football fields.
+  fotos:
+  - f: cobra2
+  - f: cobra5
+- pt: Dá mais de uma cobra por quadra de tênis.
+  en: That is more than one snake per tennis court.
+  fotos:
+  - f: cobra10
+    cx: 0.45
+- pt: Ela fica a 33 quilômetros de Itanhaém, no litoral de São Paulo.
+  en: It is 33 kilometers from Itanhaém, on the São Paulo coast.
+  fotos:
+  - f: ilha1
+    cx: 0.6
+- pt: O nome dela é Queimada Grande. Pescadores botavam fogo no mato para espantar as cobras.
+  en: It is called Queimada Grande, "big burn". Fishermen set fires to scare off the snakes.
+  fotos:
+  - f: ilha2
+    s: 1.5
+    cy: 0.25
+  - f: ilha2
+    s: 1.6
+    cy: 0.6
+- pt: 'E essa cobra não existe em nenhum outro lugar do mundo: é a jararaca-ilhoa.'
+  en: 'And this snake lives nowhere else in the world: the golden lancehead.'
+  fotos:
+  - f: cobra3
+    cx: 0.36
+  - f: cobra10
+    s: 1.5
+    cx: 0.4
+    cy: 0.5
+- pt: Há 11 mil anos, a ilha ficou isolada do continente.
+  en: The island was cut off from the mainland 11 thousand years ago.
+  fotos:
+  - f: mar3
+- pt: Lá não tem rato para ela comer. Então a cobra subiu na árvore.
+  en: There are no rats there for it to eat. So the snake climbed the trees.
+  fotos:
+  - f: cobra1
+    cx: 0.6
+- pt: E passou a caçar pássaro.
+  en: And started hunting birds.
+  fotos:
+  - f: sabia
+    cx: 0.5
+- pt: Só que pássaro voa. O veneno dela ficou mais forte, para matar mais rápido.
+  en: But birds fly away. Its venom grew stronger, to kill faster.
+  fotos:
+  - f: cobra11
+    cx: 0.38
+  - f: cobra11
+    s: 1.6
+    cx: 0.36
+    cy: 0.55
+- pt: Quem pode descer? Pesquisadores e equipes ambientais, com autorização.
+  en: Who can land? Only researchers and environmental staff, with a permit.
+  fotos:
+  - f: ilha1
+    s: 1.5
+    cx: 0.75
+    cy: 0.45
+- pt: E até eles só andam lá com roupa de proteção e atenção o tempo todo.
+  en: And even they only walk there with protective gear and full attention.
+  fotos:
+  - f: cobra10
+    s: 1.25
+    cx: 0.42
+  - f: cobra2
+    s: 1.2
+- pt: 'E tem a lenda: as cobras teriam matado a família do faroleiro.'
+  en: 'And there is a legend: the snakes killed the lighthouse keeper''s family.'
+  fotos:
+  - f: ilha2
+    s: 1.9
+    cx: 0.6
+    cy: 0.37
+  - f: ilha2
+    s: 1.25
+    cx: 0.6
+    cy: 0.4
+- pt: Eu procurei e não achei nenhum registro disso.
+  en: I looked and found no record of it.
+  fotos:
+  - f: mar3
+    s: 1.3
+    cx: 0.5
+- pt: O perigo real, hoje, é outro. A cobra é que pode sumir.
+  en: The real danger today is another. The snake is the one that could vanish.
+  fotos:
+  - f: cobra2
+    s: 1.4
+- pt: Ela está criticamente ameaçada. E tem gente que rouba cobras de lá para vender.
+  en: It is critically endangered. And people steal snakes from there to sell.
+  fotos:
+  - f: cobra5
+    s: 1.5
+  - f: cobra4
+    s: 1.3
+    cx: 0.4
+- pt: Para mim, a proibição protege mais a cobra do que a gente.
+  en: To me, the ban protects the snake more than it protects us.
+  fotos:
+  - f: cobra1
+    s: 1.4
+    cx: 0.6
+- pt: Se liberassem a visita, você desceria?
+  en: If they allowed visits, would you go ashore?
+  fotos:
+  - f: ilha2
+    cy: 0.6
+    s: 1.1
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - PROIBIDO
+  - DESCER
+  y:
+  - 380
+  - 545
+- t: gancho
+  de: 1
+  l:
+  - OLHA O MATO
+  y:
+  - 545
+- t: numero
+  de: 2
+  v: 2000
+  em: '2:2'
+  dura: 0.6
+  cor: vermelho
+  rot:
+  - cobras, na conta do ICMBio
+  - em 43 hectares
+  fonte: ICMBio e Agência Fapesp
+- t: selo
+  de: 3
+  em: 3:cobra
+  txt: 1 POR QUADRA
+  cor: vermelho
+  y: 520
+  rot:
+  - de tênis, e ainda sobra
+- t: fonte
+  de: 4
+  tit: 33 km da costa
+  sub: Itanhaém, São Paulo
+  fonte: Agência Fapesp
+- t: fonte
+  de: 5
+  tit: Queimada Grande
+  sub: o fogo era para espantar cobra
+  fonte: ICMBio
+- t: fonte
+  de: 6
+  tit: Jararaca-ilhoa
+  sub: só existe nesta ilha
+- t: numero
+  de: 7
+  v: 11000
+  em: '7:11'
+  dura: 0.6
+  cor: azul
+  y: 560
+  rot:
+  - anos de isolamento
+  fonte: Agência Fapesp
+- t: fonte
+  de: 8
+  tit: Subiu na árvore
+- t: fonte
+  de: 9
+  tit: Virou caçadora de pássaro
+- t: fonte
+  de: 10
+  tit: Veneno mais forte
+  fonte: ICMBio
+- t: lista
+  de: 11
+  tit: Quem pode descer
+  itens:
+  - n: Pesquisador
+    em: 11:pesquisadores
+    cor: verde
+    cheia: true
+  - n: Equipe ambiental
+    em: 11:equipes
+    cor: azul
+    cheia: true
+  fonte: ICMBio
+- t: fonte
+  de: 12
+  tit: Roupa de proteção
+  sub: até para quem é treinado
+  fonte: ICMBio
+- t: fonte
+  de: 13
+  tit: A lenda do faroleiro
+  sub: o farol é este
+- t: alvo
+  de: 13
+  alvo:
+  - 532
+  - 905
+  r: 120
+- t: selo
+  de: 14
+  em: 14:nenhum
+  txt: SEM REGISTRO
+  cor: cinza
+  y: 560
+- t: fonte
+  de: 15
+  tit: Quem corre perigo é ela
+- t: selo
+  de: 16
+  em: 16:criticamente
+  txt: AMEAÇADA
+  cor: vermelho
+  y: 560
+- t: fonte
+  de: 17
+  tit: A ilha protege a cobra
+- t: gancho
+  de: 18
+  l:
+  - VOCÊ
+  - DESCERIA?
+dizer:
+  Itanhaém: Itanhaêm

@@ -1,0 +1,326 @@
+id: 2026-12-31-furo-da-tampa
+conta: '@cortesecreto.br'
+forma: cheia
+cor: azul
+monetizacao: recompensas
+formato_casa: o segredo do objeto comum
+motivo: segredo
+virada: 1:não
+entrada_mestre: estudo top 50 e intro/3D (30/12/2026)
+titulo: Pra que serve esse furo na tampa da caneta?
+descricao: 'Pra que serve esse furo na tampa da caneta?
+
+
+  Não é para a tinta. O furo existe para o ar passar se a tampa for engolida, e virou norma internacional.
+
+
+  Fontes: ISO 11540, tampas de instrumentos de escrita; Snopes, sobre as tampas com furo e as nove mortes no Reino Unido (1970 a 1984); Mental Floss, 2018 (caso de 2007); Wikipédia, Bic Cristal, com as
+  perguntas frequentes da BIC e o recorde do Guinness de 2006.
+
+
+  Fotos: NATO Training Mission-Afghanistan (domínio público); Rodrigo Paredes (CC BY 2.0); Trounce (CC BY 3.0); U.S. Air Force Tech. Sgt. Adam M. Stump (domínio público); Wellcome Collection (CC BY 4.0);
+  Wilfredo Rodríguez (Wilfredor) (CC0); autor desconhecido (domínio público).
+
+  Ilustração 3D: nossa.
+
+
+  #curiosidades #caneta #vocesabia #design'
+fontes:
+- ISO 11540, tampas de instrumentos de escrita
+- Snopes, sobre as tampas com furo e as nove mortes no Reino Unido (1970 a 1984)
+- Mental Floss, 2018 (caso de 2007)
+- Wikipédia, Bic Cristal, com as perguntas frequentes da BIC e o recorde do Guinness de 2006
+fotos:
+  3d-furo:
+    tresd: caneta
+    plano: furo
+  3d-tampa:
+    tresd: caneta
+    plano: tampa
+  3d-corte:
+    tresd: caneta
+    plano: corte
+  bic1:
+    arq: fontes/fotos/curiosidade/bic1.jpg
+    autor: Trounce
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:02-BICcristal2008-03-26.jpg
+  garganta:
+    arq: fontes/fotos/curiosidade/garganta.jpg
+    autor: Wellcome Collection
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Matthew_Baillie,_A_series_of_engravings...,_1812_Wellcome_L0028065.jpg
+  raiox:
+    arq: fontes/fotos/curiosidade/raiox.jpg
+    autor: autor desconhecido
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:PSM_V88_D082_X_ray_of_a_pin_stuck_in_the_throat.png
+  3d-fechada:
+    tresd: caneta
+    plano: fechada
+  bic6:
+    arq: fontes/fotos/curiosidade/bic6.jpg
+    autor: Rodrigo Paredes
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Colors_(24470712289).jpg
+  bic3:
+    arq: fontes/fotos/curiosidade/bic3.jpg
+    autor: Trounce
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:05-BICcristal2008-03-26.jpg
+  escreve:
+    arq: fontes/fotos/curiosidade/escreve.jpg
+    autor: NATO Training Mission-Afghanistan
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Afghan_National_Police_trainee_Nazem_Hosain_takes_notes_during_a_radio_communications_lesson_at_Regional_Training_Center,_Bamyan_(2).jpg
+  bic2:
+    arq: fontes/fotos/curiosidade/bic2.jpg
+    autor: Trounce
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:04-BICcristal2008-03-26.jpg
+  bic4:
+    arq: fontes/fotos/curiosidade/bic4.jpg
+    autor: Wilfredo Rodríguez (Wilfredor)
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:BIC_Ballpens_of_Canada.jpg
+  escreve2:
+    arq: fontes/fotos/curiosidade/escreve2.jpg
+    autor: U.S. Air Force Tech. Sgt. Adam M. Stump
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_080510-F-6684S-005.jpg
+falas:
+- pt: Esse furo pode salvar uma vida.
+  en: This hole can save a life.
+  fotos:
+  - f: 3d-furo
+- pt: E não, não é para a tinta.
+  en: And no, it's not for the ink.
+  fotos:
+  - f: 3d-tampa
+- pt: Se a tampa parar na garganta, é por ele que o ar pode passar.
+  en: If the cap gets stuck in a throat, air can still get through it.
+  fotos:
+  - f: 3d-corte
+- pt: Parece exagero, até você ver o número.
+  en: It sounds like too much, until you see the number.
+  fotos:
+  - f: bic1
+    s: 1.5
+    cx: 0.95
+    cy: 0.7
+- pt: No Reino Unido, nove crianças morreram sufocadas com tampas de caneta. Isso em 14 anos.
+  en: In the UK, nine children choked to death on pen caps. That was over 14 years.
+  fotos:
+  - f: garganta
+    cx: 0.7
+    cy: 0.5
+  - f: garganta
+    cx: 0.25
+    cy: 0.5
+- pt: 'Olha este raio X antigo: um alfinete preso na garganta.'
+  en: 'Look at this old X-ray: a pin stuck in the throat.'
+  fotos:
+  - f: raiox
+    cy: 0.42
+- pt: Com uma tampa fechada seria pior. O ar bate nela e não passa.
+  en: A closed cap would be worse. The air hits it and stops.
+  fotos:
+  - f: 3d-fechada
+  explica: true
+- pt: Com o furo, sobra um caminho. Pequeno, mas sobra.
+  en: With the hole, there is still a way. Small, but it is there.
+  fotos:
+  - f: 3d-corte
+  explica: true
+- pt: Em 1990, o Reino Unido criou uma norma de segurança para as tampas.
+  en: In 1990, the UK created a safety standard for pen caps.
+  fotos:
+  - f: bic6
+- pt: Depois a regra foi para o mundo. É a ISO 11540.
+  en: Then the rule went worldwide. It is ISO 11540.
+  fotos:
+  - f: bic1
+    cx: 0.8
+    cy: 0.4
+- pt: Ou a tampa deixa o ar passar, ou é grande demais para entrar na garganta.
+  en: Either the cap lets air through, or it is too big to enter the throat.
+  fotos:
+  - f: bic3
+    cx: 0.75
+    cy: 0.6
+  - f: bic6
+    s: 1.4
+- pt: Só que o furo diminui o risco. Ele não acaba com o risco.
+  en: But the hole lowers the risk. It does not end it.
+  fotos:
+  - f: bic3
+    s: 1.5
+    cx: 0.75
+    cy: 0.55
+- pt: Em 2007, um garoto de 13 anos morreu depois de engolir uma tampa.
+  en: In 2007, a 13-year-old boy died after swallowing a cap.
+  fotos:
+  - f: escreve
+    cx: 0.35
+    s: 1.15
+- pt: E o outro furinho, no corpo da caneta? Esse, sim, ajuda a tinta. Ele equilibra a pressão do ar.
+  en: And the other tiny hole, on the barrel? That one does help the ink. It balances the air pressure.
+  fotos:
+  - f: bic2
+    cx: 0.32
+    cy: 0.4
+  - f: bic1
+    cx: 0.35
+- pt: 'E pensa no tamanho disso: 100 bilhões de canetas dessa vendidas até 2006.'
+  en: 'And think of the scale: 100 billion of these pens sold by 2006.'
+  fotos:
+  - f: bic4
+- pt: 'Para mim, esse é o melhor tipo de invenção: protege e ninguém percebe.'
+  en: 'To me, this is the best kind of invention: it protects and nobody notices.'
+  fotos:
+  - f: escreve2
+    cx: 0.8
+  - f: bic6
+    s: 1.15
+- pt: Você já mordeu a tampa da caneta?
+  en: Have you ever chewed a pen cap?
+  fotos:
+  - f: bic2
+    cx: 0.72
+    cy: 0.62
+    s: 1.2
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - PRA QUE SERVE
+  - ESSE FURO?
+  y:
+  - 380
+  - 545
+- t: alvo
+  de: 0
+  alvo:
+  - 538
+  - 805
+  r: 175
+- t: gancho
+  de: 1
+  l:
+  - NÃO É
+  - PRA TINTA
+  y:
+  - 380
+  - 545
+- t: rotulo
+  de: 2
+  em: 2:ar
+  txt: O AR PASSA AQUI
+  y: 520
+  alvo:
+  - 540
+  - 840
+  cor: laranja
+- t: fonte
+  de: 3
+  tit: Parece exagero?
+  sub: o furo na tampa de verdade
+- t: alvo
+  de: 3
+  alvo:
+  - 866
+  - 911
+  r: 110
+- t: numero
+  de: 4
+  v: 9
+  em: 4:nove
+  dura: 0.4
+  cor: vermelho
+  rot:
+  - crianças no Reino Unido
+  - de 1970 a 1984
+  fonte: Snopes
+- t: fonte
+  de: 5
+  tit: Um alfinete na garganta
+  sub: raio X do começo do século 20
+- t: rotulo
+  de: 6
+  em: 6:bate
+  txt: 'SEM FURO: O AR PARA'
+  y: 520
+  alvo:
+  - 540
+  - 830
+  cor: vermelho
+- t: rotulo
+  de: 7
+  em: 7:caminho
+  txt: 'COM FURO: PASSA'
+  y: 520
+  alvo:
+  - 540
+  - 840
+  cor: verde
+- t: selo
+  de: 8
+  em: 8:1990
+  txt: '1990'
+  cor: azul
+  y: 560
+  rot:
+  - a norma britânica
+  fonte: Snopes
+- t: selo
+  de: 9
+  em: 9:iso
+  txt: ISO 11540
+  cor: azul
+  y: 560
+- t: lista
+  de: 10
+  tit: A regra da tampa
+  itens:
+  - n: O ar passa por ela
+    em: 10:ar
+    cor: verde
+    cheia: true
+  - n: Ou é grande demais
+    em: 10:grande
+    cor: azul
+    cheia: true
+  fonte: ISO 11540
+- t: fonte
+  de: 11
+  tit: Diminui, não acaba
+- t: fonte
+  de: 12
+  tit: '2007'
+  sub: um garoto de 13 anos
+  fonte: Mental Floss
+- t: fonte
+  de: 13
+  tit: O outro furo
+  sub: esse ajuda a tinta
+  fonte: BIC, citada na Wikipédia
+- t: numero
+  de: 14
+  v: 100
+  em: 14:100
+  fmt: '{} bilhões'
+  dura: 0.6
+  cor: azul
+  y: 560
+  fs: 150
+  rot:
+  - vendidas até 2006
+  fonte: Guinness World Records
+- t: fonte
+  de: 15
+  tit: Protege e ninguém percebe
+- t: gancho
+  de: 16
+  l:
+  - VOCÊ MORDE
+  - A TAMPA?

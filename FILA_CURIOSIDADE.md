@@ -1,6 +1,6 @@
 # Fila nova: segredo, mistério e história real
 
-30/12/2026, montada com o `ESTUDO_TOP50.md` e o `PAUTA_DESEJO.md` a pedido do Matheus ("Pode montar"). É fila de tema: nada foi produzido nem publicado.
+30/12/2026, montada com o `ESTUDO_TOP50.md` e o `PAUTA_DESEJO.md` a pedido do Matheus ("Pode montar"). É fila de tema; os três primeiros vídeos foram montados no mesmo dia (abaixo) e nada foi publicado.
 Os títulos e as primeiras frases passaram na trava de abertura e de tema (`src/dados.py`). Todos são `@cortesecreto.br`, sem material de terceiro.
 
 ## Prontos para roteiro com imagem real
@@ -50,3 +50,16 @@ O resto de cada vídeo é imagem real: falta achar as fotos livres destes quatro
 | Primeiro mês de 2 graus | não diz qual é o limite | "Nenhum mês tinha passado de 2 graus." |
 
 Os cinco são anteriores à trava, que só vale a partir de 31/12. Trocar a abertura pede regravar e reenviar; nada foi mexido no TikTok.
+
+## Produzidos em 30/12/2026, esperando o ok do Matheus
+
+| Vídeo | Duração | Pauta | Conferido | O que não deu para confirmar |
+|---|---|---|---|---|
+| Pra que serve esse furo na tampa da caneta? | 61,3 s | `pautas/dados/2026-12-31-furo-da-tampa.yaml` | nove mortes (Snopes), norma ISO 11540, furo visível na foto da tampa real | página da própria BIC (fora do ar para leitura); o caso de 2007 veio do Mental Floss |
+| O livro que ninguém no mundo consegue ler | 64,1 s | `pautas/dados/2026-12-31-livro-que-ninguem-le.yaml` | Yale, datação do Arizona, cifra de 2025 na Cryptologia | ficha de catálogo de Yale (não abriu) |
+| A ilha brasileira onde é proibido descer | 61,3 s | `pautas/dados/2026-12-31-ilha-proibida.yaml` | regra de acesso e 2 mil cobras no ICMBio; 43 hectares, 33 km e 11 mil anos na Fapesp | outra estimativa (2021) fala em 2.414 a 2.899 cobras; usei a do ICMBio |
+
+**Contas minhas:** 43 hectares dão 60 campos de futebol; 2 mil cobras dão mais de uma por quadra de tênis (261 m²).
+
+**Baixado sozinho neste lote** (`fontes/fotos/curiosidade/`, fora do Git): 55 fotos do Wikimedia Commons e do Internet Archive, em domínio público, CC0 ou CC BY. Nome,
+autor, licença e endereço das que entraram estão em cada pauta.

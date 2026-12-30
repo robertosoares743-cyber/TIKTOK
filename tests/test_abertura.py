@@ -53,7 +53,7 @@ def test_3d_nao_passa_da_metade():
     assert dados.parte_3d(p, [("a", 0, 4), ("b", 4, 10)], .5) == [] and tem(dados.parte_3d(p, [("a", 0, 7), ("b", 7, 10)], .5), "70% do vídeo")
 
 
-def test_plano_que_nao_existe(): assert tresd3d.planos("caneta") == ["furo", "tampa", "corte"] and tem(dados.conferir(pauta(fotos={"a": {"tresd": "caneta", "plano": "lua"}}), liberado=True), "planos de caneta")
+def test_plano_que_nao_existe(): assert tresd3d.planos("caneta") == ["furo", "tampa", "corte", "fechada"] and tem(dados.conferir(pauta(fotos={"a": {"tresd": "caneta", "plano": "lua"}}), liberado=True), "planos de caneta")
 
 
 def test_tempos_da_abertura():
