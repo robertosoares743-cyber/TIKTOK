@@ -295,6 +295,10 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
   publicar eu mesmo escrevo o comentário e fixo, sem perguntar de novo. Texto: `A planilha deste vídeo: https://cakto-rho.vercel.app/`.
   Sem o comentário fixado, a publicação não está terminada. Pelo computador só aparece "Excluir" (conferido em 30/12/2026): escrevo o
   comentário e peço ao Matheus para fixar no aplicativo do celular.
+  **O TikTok esconde este comentário** (conferido em 30/12/2026): sumiu dos três vídeos e, reescrito num deles, sumiu ao recarregar a página.
+  Não reescrever com o endereço até o Matheus decidir o texto novo. Depois de comentar, recarregar a página e ver se ele ficou.
+- **Link clicável no perfil:** o TikTok só libera com mil seguidores ou Conta Corporativa verificada, pelo aplicativo. Conta corporativa não
+  entra nas Recompensas (Central de Ajuda, lida em 30/12/2026). Trocar o tipo de conta é decisão do Matheus.
 - **Descrição com o link no perfil** (ordem dele em 30/12/2026): toda descrição de vídeo com o produto leva a linha
   `Planilha Organização Financeira 2027: link no perfil.`, depois do texto do assunto e antes dos créditos.
 - A ordem vale para o comentário e a descrição. Publicar o vídeo continua dependendo do ok dele e das duas verificações do TikTok.
