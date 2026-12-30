@@ -271,6 +271,20 @@ Ordem do Matheus em 29/12/2026: trabalhar **sempre centralizado ao meio**, com f
 - Texto que não se lê, embaralhado ou de enfeite não entra em vídeo.
 - **O vídeo não fala de inglês** (ordem do Matheus em 29/12/2026, repetida em 30/12/2026): nem a nossa narração, nem a tela, nem a fala original comentam inglês, idioma ou tradução. A legenda pequena em inglês continua. Trava: `gates.assunto_ingles`.
 
+## Padrão base dos vídeos (rígido)
+
+Ordem do Matheus em 30/12/2026, sobre o furo da tampa, o livro Voynich e a ilha proibida: "Os 3 videos ficaram perfeitos, utilize como base
+rigida para seguir esse padrão, intro que da curiosidade ganha o usuario". Todo vídeo novo parte deles. Modelos: `pautas/dados/2026-12-31-furo-da-tampa.yaml`,
+`2026-12-31-livro-que-ninguem-le.yaml` e `2026-12-31-ilha-proibida.yaml`, montados por `src/dados.py`.
+
+- **Abertura:** primeira frase de até 10 palavras que abre uma dúvida, já com movimento; voz até 0,5 s, primeira frase até 3,1 s, primeira troca de imagem
+  até 3,1 s e a virada até 6,5 s. Título na tela com a mesma dúvida. Sem saudação, contexto ou marca antes.
+- **Tema:** segredo, mistério, perigo ou proibição de verdade, com fonte lida. O que é lenda ou não foi provado é dito como tal.
+- **Imagem:** a foto real do que a frase diz, trocando sempre, com círculo ou selo no ponto que importa. 3D nosso só na abertura e na explicação.
+- **Texto:** frase de até 18 palavras, legenda em português com a palavra dita em destaque, legenda pequena em inglês, fonte e crédito na tela, tudo no meio.
+- **Tamanho e fim:** 61 a 65 s e uma pergunta só, na última frase e na tela.
+- Vídeo de finanças com o produto mantém a tela dividida (abaixo) e segue esta abertura. Corte de criador continua abrindo na fala real, com a mesma curiosidade.
+
 ## Produto próprio na metade da tela: só em vídeo de finanças (obrigatório)
 
 Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (planilha Organização Financeira 2027) aparece

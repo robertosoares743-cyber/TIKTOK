@@ -1,6 +1,6 @@
 # Fila nova: segredo, mistério e história real
 
-30/12/2026, montada com o `ESTUDO_TOP50.md` e o `PAUTA_DESEJO.md` a pedido do Matheus ("Pode montar"). É fila de tema; os três primeiros vídeos foram montados no mesmo dia (abaixo) e nada foi publicado.
+30/12/2026, montada com o `ESTUDO_TOP50.md` e o `PAUTA_DESEJO.md` a pedido do Matheus ("Pode montar"). É fila de tema; os três primeiros vídeos foram montados no mesmo dia (abaixo) e estão em rascunho, verificados.
 Os títulos e as primeiras frases passaram na trava de abertura e de tema (`src/dados.py`). Todos são `@cortesecreto.br`, sem material de terceiro.
 
 ## Prontos para roteiro com imagem real
@@ -51,7 +51,7 @@ O resto de cada vídeo é imagem real: falta achar as fotos livres destes quatro
 
 Os cinco são anteriores à trava, que só vale a partir de 31/12. Trocar a abertura pede regravar e reenviar; nada foi mexido no TikTok.
 
-## Produzidos em 30/12/2026, esperando o ok do Matheus
+## Produzidos em 30/12/2026, aprovados pelo Matheus e em rascunho no TikTok
 
 | Vídeo | Duração | Pauta | Conferido | O que não deu para confirmar |
 |---|---|---|---|---|

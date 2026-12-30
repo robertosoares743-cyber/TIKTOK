@@ -17,7 +17,7 @@ descricao: 'A ilha brasileira onde é proibido descer
   Fontes: ICMBio, Conhecendo a Ilha da Queimada Grande; Agência Fapesp, 17/01/2022.
 
 
-  Fotos: Henrique de Abreu Pi… (CC BY 3.0); Júlio Castellain (CC BY 4.0); Otavio A Marques (CC BY 4.0); Prefeitura Municipal de Itanhaém (CC BY 2.5).
+  Fotos: Júlio Castellain (CC BY 4.0); Otavio A Marques (CC BY 4.0); Prefeitura Municipal de Itanhaém (CC BY 2.5).
 
 
   #ilhadascobras #brasil #curiosidades #natureza'
@@ -60,11 +60,6 @@ fotos:
     autor: Otavio A Marques
     licenca: CC BY 4.0
     url: https://commons.wikimedia.org/wiki/File:Bothrops_insularis_Ilha_Queimada_Grande_SP_OAVM.jpg
-  mar3:
-    arq: fontes/fotos/curiosidade/mar3.jpg
-    autor: Henrique de Abreu Pi…
-    licenca: CC BY 3.0
-    url: https://commons.wikimedia.org/wiki/File:Av._Pres._Vargas,_1011_-_Centro,_Itanha%C3%A9m_-_SP,_14860-000,_Brazil_-_panoramio_(3).jpg
   cobra1:
     arq: fontes/fotos/curiosidade/cobra1.jpg
     autor: Otavio A Marques
@@ -128,7 +123,9 @@ falas:
 - pt: Há 11 mil anos, a ilha ficou isolada do continente.
   en: The island was cut off from the mainland 11 thousand years ago.
   fotos:
-  - f: mar3
+  - f: ilha1
+    cx: 0.8
+    s: 1.15
 - pt: Lá não tem rato para ela comer. Então a cobra subiu na árvore.
   en: There are no rats there for it to eat. So the snake climbed the trees.
   fotos:
@@ -177,9 +174,9 @@ falas:
 - pt: Eu procurei e não achei nenhum registro disso.
   en: I looked and found no record of it.
   fotos:
-  - f: mar3
+  - f: ilha1
+    cx: 0.35
     s: 1.3
-    cx: 0.5
 - pt: O perigo real, hoje, é outro. A cobra é que pode sumir.
   en: The real danger today is another. The snake is the one that could vanish.
   fotos:
