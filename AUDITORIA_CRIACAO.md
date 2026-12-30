@@ -11,7 +11,7 @@ A primeira prova do molde novo foi aprovada nas travas e estava errada. As trava
 | Dá para chorar com uma história que você não entendeu? | convidado sorrindo | alguém chorando diante da cena, com a dúvida ao lado |
 | Parece exagero. | convidado e console | a dúvida: verdade ou exagero |
 | Por que foi justo esse jogo | cabo de um PlayStation 2 | o jogo |
-| Nota em inglês | convidada ouvindo | a prova de inglês, descartada |
+| Nota em inglês (frase retirada em 30/12/2026: o vídeo não fala de inglês) | convidada ouvindo | a prova, descartada |
 | Do diálogo, pedaços. Da música, do silêncio e do rosto, tudo | PlayStation 2 em fundo branco | o diálogo se quebrando e o resto chegando inteiro |
 | O idioma ficou de fora. A cena entrou inteira | convidada com quadrinho por cima | uma coisa barrada, outra passando |
 | Pesou na hora mais difícil | retrato do criador do jogo | o peso |

@@ -43,4 +43,4 @@ Ficam para trecho com `imagens`. Campos comuns da animação: `na`, obrigatório
 
 | Vídeo | Peças | Situação |
 |---|---|---|
-| 2026-12-28-chorou-sem-entender | `assistir`, `medidor`, `caixa3d`, `prova`, `sobrou`, `porta`, `balanca`, `legendas`, `ordem`, `pergunta`; o Segredo; três sons | vídeo de prova, espera o julgamento do Matheus |
+| 2026-12-28-chorou-sem-entender | `assistir`, `medidor`, `caixa3d`, `prova`, `sobrou`, `porta`, `balanca`, `ordem`, `pergunta`; o Segredo; três sons | vídeo de prova, espera o julgamento do Matheus |

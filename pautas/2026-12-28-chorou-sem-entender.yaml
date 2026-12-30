@@ -1,8 +1,8 @@
 id: 2026-12-28-chorou-sem-entender
 conta: "@cortesecreto.br"
-regravada: "2026-12-29"
+regravada: "2026-12-30"
 entrada: "Banco de 30 dias, dia 18, vaga 1: podcast de nicho"
-resumo: "Um convidado do Controle² conta que chorou com Metal Gear Solid 3 sem falar inglês direito"
+resumo: "Um convidado do Controle² conta que chorou com Metal Gear Solid 3 sem entender a história toda"
 criador: patife
 formato: momento
 monetizacao: recompensas
@@ -11,7 +11,7 @@ embalagem:                    # decidida antes do roteiro (MILHOES.md)
   promessa: "Ele chorou com um jogo sem entender a história toda, e o vídeo diz se isso é exagero"
   demanda: "Final de Metal Gear Solid 3 é presença constante em listas de jogos que fazem chorar; é procura do tema, não prova de um vídeo acima da média: https://watchmojo.com/articles/top-10-emotional-video-game-endings"
   formato_casa: verdade ou exagero
-tese: "Emoção não precisa de tradução perfeita"
+tese: "Emoção não espera a gente entender tudo"
 
 fontes:
   - arquivo: fontes/patife_2026-12-23_controle21_trechos2.mp4
@@ -20,31 +20,31 @@ fontes:
     plataforma: YouTube
     publicado_em: 2026-12-23
 
-trechos:   # 29/12/2026: só quem chorou fala; a frase dele entra inteira e a resposta de outra pessoa saiu
-  - {inicio: 15.1, fim: 21.93, en: "It's the first game that ever made me cry. It was Metal Gear Solid 3, and my English wasn't good, I didn't get 100% of the story."}
+trechos:   # só quem chorou fala. 30/12/2026: nada no vídeo fala de inglês (ordem do Matheus); entre 19,0 e 20,42 ele diz que não falava inglês direito, e isso ficou fora
+  - {inicio: 15.1, fim: 19.0, en: "It's the first game that ever made me cry. It was Metal Gear Solid 3."}
+  - {inicio: 20.42, fim: 21.93, en: "I didn't get 100% of the story."}
   - inicio: 21.93                # continua de onde ele parou: a fechadura se abre por cima
-    en: "Can you cry over a story you didn't fully understand? Sounds exaggerated. But this isn't just any game to him. And grades in English have nothing to do with it."
-    narracao: "Dá para chorar com uma história que você não entendeu inteira? Parece exagero. Só que esse não é um jogo qualquer para ele. E nota em inglês não tem nada a ver com isso."
+    en: "Can you cry over a story you didn't fully understand? Sounds exaggerated. But this isn't just any game to him. And emotion isn't a test: nobody loses points for not getting everything."
+    narracao: "Dá para chorar com uma história que você não entendeu inteira? Parece exagero. Só que esse não é um jogo qualquer para ele. E emoção não é prova: ninguém perde nota por não entender tudo."
     cenas:
       - {cena: assistir, quando: [chorar, entendeu]}
       - {cena: medidor, quando: [exagero], alvo: esquerda}
       - {cena: caixa3d, quando: [jogo], linhas: ["METAL GEAR", "SOLID 3"]}
-      - {cena: prova, quando: [nota, nada], titulo: "INGLÊS"}
+      - {cena: prova, quando: [prova, nota], titulo: "PROVA"}
   - {inicio: 4.95, fim: 15.0, en: "I always stop and think about Metal Gear Solid 3, because it's the game that made me fall in love with video games. That's when I said: man, I love this medium so much."}
   - inicio: 15.0
-    en: "Think about what's left without the language: from the dialogue, only pieces. From the music, the silence and the characters' faces, everything. Part of the English stayed outside. The scene came in whole. The way we see it, that's what weighed more, and what he still remembers today isn't a line."
-    narracao: "Pense no que sobra sem o idioma: do diálogo, pedaços. Da música, do silêncio e do rosto dos personagens, tudo. Parte do inglês ficou de fora. A cena entrou inteira. Na nossa leitura, foi ela que pesou, e o que ele lembra até hoje não é uma frase."
+    en: "Think about what's left when you don't get everything: from the story, only pieces. From the music, the silence and the characters' faces, everything. Some of the details stayed outside. The scene came in whole, from start to finish. The way we see it, that's what weighed more, and what he still remembers today isn't a line."
+    narracao: "Pense no que sobra quando você não entende tudo: da história, pedaços. Da música, do silêncio e do rosto dos personagens, tudo. Parte dos detalhes ficou de fora. A cena entrou inteira, do começo ao fim. Na nossa leitura, foi ela que pesou, e o que ele lembra até hoje não é uma frase."
     cenas:
-      - {cena: sobrou, quando: [diálogo, pedaços, música, silêncio, rosto, tudo], balao: "DIÁLOGO", icones: [nota, silencio, rosto]}
-      - {cena: porta, quando: [inglês, fora, cena, entrou], fora: "INGLÊS"}
+      - {cena: sobrou, quando: [história, pedaços, música, silêncio, rosto, tudo], balao: "HISTÓRIA", icones: [nota, silencio, rosto]}
+      - {cena: porta, quando: [detalhes, fora, cena, entrou], fora: "DETALHES"}
       - {cena: balanca, quando: [pesou], esquerda: "FRASE", direita: "CENA"}
   - {inicio: 22.1, fim: 28.65, en: "But that final battle, Naked Snake against The Boss, in that field, in that..."}
   - inicio: 28.65
-    en: "So, true or exaggerated? True. Subtitles help, and every game should have them. But the scene comes first, then the tears, and the line only confirms it. That's why people rewatch an ending they already know and cry again. When a game made you cry, what hit harder: the scene or the line?"
-    narracao: "Então, verdade ou exagero? Verdade. Legenda ajuda, e todo jogo deveria ter. Só que primeiro vem a cena, depois o choro, e a frase só confirma. Por isso tem gente que revê um final que já conhece e chora de novo. Quando um jogo fez você chorar, o que pesou: a cena ou a frase?"
+    en: "So, true or exaggerated? True. First comes the scene, then the tears, and only at the end the line, confirming what you felt. That's why people rewatch an ending they know by heart and cry again. When a game made you cry, what hit harder: the scene or the line?"
+    narracao: "Então, verdade ou exagero? Verdade. Primeiro vem a cena, depois o choro, e só no fim a frase, confirmando o que você sentiu. Por isso tem gente que revê um final que já sabe de cor e chora de novo. Quando um jogo fez você chorar, o que pesou: a cena ou a frase?"
     cenas:
       - {cena: medidor, quando: [exagero, verdade], alvo: [esquerda, direita]}
-      - {cena: legendas, quando: [legenda, todo]}
       - {cena: ordem, quando: [cena, choro, frase], passos: [CENA, CHORO, FRASE]}
       - {cena: assistir, quando: [revê, chora], volta: true}
       - {cena: pergunta, quando: [você, cena, frase], opcoes: [CENA, FRASE]}
@@ -65,5 +65,5 @@ quadro:
     - {em: 28.7, x: 0.54}
 
 legenda_revisada: true
-descricao: "Ele não entendeu toda a história e chorou mesmo assim. A geração que jogava sem legenda vai se reconhecer."
+descricao: "Ele não entendeu toda a história e chorou mesmo assim. Quem já chorou com um final vai se reconhecer."
 hashtags: [metalgearsolid, jogos, nostalgia]

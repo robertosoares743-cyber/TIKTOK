@@ -257,6 +257,18 @@ def test_ingles_na_hora_da_fala():
     ps = [{"trecho": 0, "t0": 0, "t1": 6}]
     assert tem(gates.ingles_junto(p, ps, falas), "2 frases e o inglês tem 1")
     assert gates.ingles_junto({**p, "trechos": [{"en": "I cried. It was beautiful."}]}, ps, falas) == []
+    assert gates.ingles_junto({**p, "trechos": [{"en": "I cried. It was beautiful."}]}, ps, [*falas, w("Depois.", 5.9999999)]) == []  # a primeira palavra do trecho seguinte, na emenda
+
+
+def test_video_nao_fala_de_ingles(gravar):
+    p = {**gravar(), "molde_novo": True}
+    fala = lambda t: [{"p": w} for w in t.split()]
+    assert gates.assunto_ingles(p, fala("eu não entendi 100% da história")) == []
+    assert tem(gates.assunto_ingles(p, fala("eu não falava inglês direito")), "fala original")
+    t = p["trechos"][0]
+    assert tem(gates.assunto_ingles({**p, "trechos": [{**t, "narracao": "Pense no que sobra sem o idioma."}]}), "trecho 1")
+    assert tem(gates.assunto_ingles({**p, "trechos": [{**t, "cenas": [{"cena": "prova", "titulo": "INGLÊS"}]}]}), "trecho 1, cena")
+    assert gates.assunto_ingles(p, fala("ele joga no Campeonato Inglês")) == []
 
 
 def test_demanda_pede_numero(proj, gravar):

@@ -172,7 +172,7 @@ def _antes(proj, p):
     c = proj.criadores.get(p["criador"])
     erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.regras(p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
              + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.imagem_real(p) + gates.capa_real(p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"]))
-             + gates.idioma(proj.cfg, p) + gates.cta(proj.cfg, p) + gates.fato(p) + gates.embalagem(proj.cfg, p) + gates.enquadre(proj.cfg, p) + gates.animacoes(proj.cfg, p) + gates.cena_por_frase(proj.cfg, p) + gates.roteiro(proj.cfg, p) + gates.outra_conta(proj.cfg, p, _outras(proj, p)))
+             + gates.idioma(proj.cfg, p) + gates.cta(proj.cfg, p) + gates.fato(p) + gates.embalagem(proj.cfg, p) + gates.enquadre(proj.cfg, p) + gates.animacoes(proj.cfg, p) + gates.cena_por_frase(proj.cfg, p) + gates.assunto_ingles(p) + gates.roteiro(proj.cfg, p) + gates.outra_conta(proj.cfg, p, _outras(proj, p)))
     for f, arq in zip(p["fontes"], p["_arquivos"]):
         if not arq.is_file():
             erros.append(f"não achei o vídeo original {f.get('arquivo')}")
@@ -299,7 +299,7 @@ def produzir(proj, vid, ouvir=None):
     ps = montagem.pedacos(proj.cfg, p, p["_arquivos"], palavras, vozes, p["fps"])
     falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
     narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
-    _reprovar(gates.legenda(p, ps, falas) + gates.ingles_junto(p, ps, falas) + gates.legenda_en(proj.cfg, p) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.fonte_repetida(proj.cfg, p, ps, proj.usados(vid)) + (gates.gestos(proj.cfg, p, editor.roteiro_de_cenas(p, ps, falas)) if p["molde_novo"] else []) + gates.ritmo_imagem(proj.cfg, p, ps, falas) + gates.oficial(proj.cfg, p, ps) + gates.realidade(proj.cfg, p, ps) + gates.abertura(proj.cfg, p, ps))
+    _reprovar(gates.legenda(p, ps, falas) + gates.assunto_ingles(p, falas) + gates.ingles_junto(p, ps, falas) + gates.legenda_en(proj.cfg, p) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.fonte_repetida(proj.cfg, p, ps, proj.usados(vid)) + (gates.gestos(proj.cfg, p, editor.roteiro_de_cenas(p, ps, falas)) if p["molde_novo"] else []) + gates.ritmo_imagem(proj.cfg, p, ps, falas) + gates.oficial(proj.cfg, p, ps) + gates.realidade(proj.cfg, p, ps) + gates.abertura(proj.cfg, p, ps))
     editor.montar({**proj.cfg, "identidade": {**p["_identidade"], **({"destaque": proj.cfg["molde_novo"]["formatos_casa"][p["embalagem"]["formato_casa"]]} if p["molde_novo"] else {})}}, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
     _srt(falas, proj.cfg, video.with_suffix(".srt"))
     texto, som = descricao(p, criador), ff.medir_som(video)

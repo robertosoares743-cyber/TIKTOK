@@ -526,6 +526,18 @@ def legenda_en(cfg, p):
     return erros + [f"trecho {n}: o campo en está em português; escreva em inglês" for n, t in enumerate(p["trechos"], 1) if t["en"] and re.search(PORTUGUES, t["en"], re.I)]
 
 
+def assunto_ingles(p, falas=()):
+    """Ordem do Matheus em 29 e 30/12/2026: o vídeo não fala de inglês, de idioma nem de tradução; nem a nossa voz, nem a tela, nem a fala original. A legenda pequena em inglês continua."""
+    if not p.get("molde_novo"):
+        return []
+    erros = []
+    for onde, t in [*textos(p), ("fala original", " ".join(w["p"] for w in falas))]:
+        t = re.sub(r"(campeonato|futebol|time|clube|técnico|jogador|cantora?|atriz|ator|rei|príncipe) ingl[eê]s", "", t, flags=re.I)  # nacionalidade não é o assunto
+        if m := re.search(r"\bingl[eê]s\b|\bidiomas?\b|\btradu[zç]\w*", t, re.I):
+            erros.append(f"{onde}: fala de '{m[0]}'; o vídeo não comenta inglês nem tradução. Reescreva ou corte")
+    return erros
+
+
 def ingles_junto(p, ps, falas):
     """Correção do Matheus em 29/12/2026: o inglês diz o mesmo que está sendo falado, na mesma hora."""
     if not p.get("molde_novo"):
@@ -536,7 +548,7 @@ def ingles_junto(p, ps, falas):
         seus = [x for x in ps if x["trecho"] == n]
         if not t["en"] or not seus:
             continue
-        pt, en = len(por_frase([w for w in falas if seus[0]["t0"] - .01 <= w["ini"] < seus[-1]["t1"]])), len(_frases(t["en"]))
+        pt, en = len(por_frase([w for w in falas if seus[0]["t0"] - .01 <= w["ini"] < seus[-1]["t1"] - .01])), len(_frases(t["en"]))
         if pt != en:
             erros.append(f"trecho {n + 1}: a fala tem {pt} frases e o inglês tem {en}; escreva uma frase em inglês para cada frase dita, na mesma ordem")
     return erros

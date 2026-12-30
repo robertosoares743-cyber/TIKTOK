@@ -219,7 +219,7 @@ def fatias(texto, n):
 
 def em_ingles(texto, a, b, falas):
     """[(início, fim, frase)]: cada frase em inglês fica na tela junto da frase em português que ela traduz, e sai com ela."""
-    pt = legenda.por_frase([w for w in falas if a - .01 <= w["ini"] < b])
+    pt = legenda.por_frase([w for w in falas if a - .01 <= w["ini"] < b - .01])
     en = [x for x in re.split(r"(?<=[.!?…])\s+", _limpo(texto).strip()) if x]
     if len(pt) != len(en):  # sem par certo, reparte pelo tempo; no molde novo a trava reprova antes
         return [(a, b, texto)]

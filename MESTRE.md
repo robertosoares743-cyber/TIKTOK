@@ -1485,6 +1485,10 @@ Os mais graves estavam no próprio vídeo de prova: a edição mudava o sentido 
 como se fossem uma. Refeito: 61,4 s, 23,4 s de fala original (38%), 38,0 s de desenho, -14,21 LUFS. Treze brechas das travas fechadas com teste (66 testes rápidos e 16 de montagem passaram). Seis furos
 seguem abertos; o primeiro é que o leque amplo ainda não pode ser produzido sem fala de criador cadastrado. Nada publicado.
 
+**Quinto retorno do Claude Code (30/12/2026):** o Matheus repetiu a correção: o vídeo não pode falar de inglês. Em 29/12 eu tinha entendido
+como defeito da legenda traduzida. Versão 4 sem o assunto na narração, na tela e na fala dele, com a trava `gates.assunto_ingles`:
+61,7 s, 22,0 s de fala original (36%), 39,7 s de desenho, -14,17 LUFS. A legenda pequena em inglês continua, por ordem dele. Nada publicado.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

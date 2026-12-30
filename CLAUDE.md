@@ -266,3 +266,4 @@ Ordem do Matheus em 29/12/2026: trabalhar **sempre centralizado ao meio**, com f
 - Cena desenhada com personagem e objeto principal no meio.
 - A legenda em inglês traduz só o que está sendo dito naquele momento, uma frase para cada frase, com sentido em inglês. Trava: `gates.ingles_junto`.
 - Texto que não se lê, embaralhado ou de enfeite não entra em vídeo.
+- **O vídeo não fala de inglês** (ordem do Matheus em 29/12/2026, repetida em 30/12/2026): nem a nossa narração, nem a tela, nem a fala original comentam inglês, idioma ou tradução. A legenda pequena em inglês continua. Trava: `gates.assunto_ingles`.
