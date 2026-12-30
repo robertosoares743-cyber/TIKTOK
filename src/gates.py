@@ -111,7 +111,12 @@ def conducao(cfg, p):
             erros += [f"trecho {n}: podcast não leva voz de IA por cima; a narração precisa de cartela e de imagens próprias" for n, t in enumerate(p["trechos"], 1) if t["narracao"] and not t["cartela"]]
         if sum(nossas) < m["narracoes_min"]:
             erros.append(f"corte cru: {sum(nossas)} narrações nossas; o formato pede ao menos {m['narracoes_min']}")
-        if not nossas[0] or not nossas[-1]:
+        if p.get("molde_novo") and not p.get("oficial"):  # MILHOES.md e AUDITORIA_ESPECTADOR.md: o momento real abre, a nossa leitura fecha
+            if nossas[0]:
+                erros.append("o vídeo precisa abrir na fala original, com som; a nossa voz vem depois")
+            if not nossas[-1]:
+                erros.append("a nossa narração precisa fechar o vídeo")
+        elif not nossas[0] or not nossas[-1]:
             erros.append("a nossa narração precisa abrir e fechar o vídeo")
         if all(nossas) and not p.get("oficial"):
             erros.append("falta o trecho original que prova o que contamos")
@@ -119,6 +124,83 @@ def conducao(cfg, p):
         erros.append("falta a tese: a nossa leitura do momento em uma frase")
     if not p["cta"] and not p["pergunta"].strip().endswith("?"):
         erros.append("falta a pergunta que fecha o vídeo")
+    return erros
+
+
+def embalagem(cfg, p):
+    """MILHOES.md, 29/12/2026: promessa, prova de demanda e formato da casa são decididos antes do roteiro."""
+    if not p.get("molde_novo"):
+        return []
+    e, casa, erros = p["embalagem"], cfg["molde_novo"]["formatos_casa"], []
+    if not e["promessa"]:
+        erros.append("embalagem: falta a promessa que título e capa fazem e o vídeo cumpre")
+    if not re.search(r"https?://\S+", e["demanda"]):
+        erros.append("embalagem: falta a prova de demanda, com link")
+    if e["formato_casa"] not in casa:
+        erros.append(f"embalagem: formato_casa precisa ser um destes: {', '.join(casa)}")
+    return erros
+
+
+def enquadre(cfg, p):
+    """Cena ampliada demais fica borrada e corta o rosto."""
+    if not p.get("molde_novo"):
+        return []
+    teto, base = cfg["molde_novo"]["ampliacao_max"], 1920 / 1080
+    erros = [f"trecho {n}: cena em {i['em']:.1f} s ampliada {base * i['zoom']:.1f} vezes; o máximo é {teto}" for n, t in enumerate(p["trechos"], 1)
+             for i in t["imagens"] if not i.get("foto") and base * i["zoom"] > teto + .01]
+    if (b := p["quadro"].get("cheio")) and base / b[3] > teto + .01:
+        erros.append(f"quadro.cheio amplia a fala original {base / b[3]:.1f} vezes; o máximo é {teto}")
+    return erros
+
+
+def animacoes(cfg, p):
+    """VISUAL.md, 29/12/2026: comparação disputa na tela e número dito se move; enfeite sem função não entra."""
+    from .animacao import faltas, partes, tempos
+    com = [(n, t["animacao"]) for n, t in enumerate(p["trechos"], 1) if t.get("animacao")]
+    erros = [f"trecho {n}: {e}" for n, a in com for e in faltas(a)]
+    if p.get("molde_novo") and len(com) < cfg["molde_novo"]["animacoes_min"]:
+        erros.append("falta uma animação que explique uma ideia do vídeo (campo animacao num trecho de narração)")
+    for n, a in com if p.get("molde_novo") else []:
+        if faltas(a):
+            continue
+        ditas = [{"p": w, "ini": k} for k, w in enumerate(p["trechos"][n - 1]["narracao"].split())]
+        if len(a.get("na") or []) != partes(a):
+            erros.append(f"trecho {n}: ponha em animacao.na as {partes(a)} palavras da narração em que cada elemento aparece")
+        elif not tempos(a, ditas):
+            erros.append(f"trecho {n}: as palavras de animacao.na precisam estar na narração, nesta ordem: {', '.join(map(str, a['na']))}")
+    return erros
+
+
+def roteiro(cfg, p):
+    """FALTAS_E_CORRECOES.md, 29/12/2026: frase curta, e o fim retoma o começo para o vídeo emendar quando repete."""
+    if not p.get("molde_novo"):
+        return []
+    teto, erros = cfg["molde_novo"]["frase_max"], []
+    nossas = [t["narracao"] for t in p["trechos"] if t["narracao"]]
+    for f in (f for t in nossas for f in _frases(t) if len(f.split()) > teto):
+        erros.append(f"frase de {len(f.split())} palavras; o máximo é {teto}: {f[:50]}...")
+    raiz = lambda t: {w[:5] for w in _palavras(t, p["idioma"]) if len(w) >= 5}
+    if nossas and not raiz(p["gancho"]) & raiz(" ".join(_frases(nossas[-1])[-2:])):
+        erros.append("o fim não retoma o começo: a última frase precisa voltar a uma ideia do gancho")
+    return erros
+
+
+def movimento(cfg, p, parados):
+    """NUNCA_ESTATICO.md: medido no vídeo pronto."""
+    return [f"tela parada por {d:.1f} s em {a:.1f} s" for a, d in parados] if p.get("molde_novo") else []
+
+
+def abertura(cfg, p, ps):
+    """No vídeo montado: a fala real abre e ocupa a parte mínima."""
+    if not p.get("molde_novo") or p.get("oficial"):
+        return []
+    m, total, erros = cfg["molde_novo"], ps[-1]["t1"], []
+    um = next((x["t0"] for x in ps if x["voz"]), total)
+    if not m["abertura_s"][0] <= um <= m["abertura_s"][1]:
+        erros.append(f"a fala original abre por {um:.1f} s; o molde pede de {m['abertura_s'][0]} a {m['abertura_s'][1]} s")
+    deles = sum(x["t1"] - x["t0"] for x in ps if not x["voz"])
+    if deles < total * m["original_min"]:
+        erros.append(f"fala original em {deles / total:.0%} do vídeo; o mínimo é {m['original_min']:.0%}")
     return erros
 
 
@@ -159,7 +241,7 @@ def capa_real(p):
 
 def ritmo_imagem(cfg, p, ps):
     """Imagem parada demais vira apresentação de slides."""
-    teto = cfg["montagem"]["imagem_max_s"]
+    teto = cfg["molde_novo"]["imagem_max_s"] if p.get("molde_novo") else cfg["montagem"]["imagem_max_s"]
     return [f"trecho {x['trecho'] + 1}: imagem de {(x['t1'] - x['t0']) / len(i):.1f} s; o máximo é {teto} s, ponha mais imagens"
             for x in ps if x["voz"] and (i := p["trechos"][x["trecho"]]["imagens"]) and (x["t1"] - x["t0"]) / len(i) > teto]
 
@@ -298,8 +380,9 @@ def edicao(cfg, p):
         erros.append(f"a capa precisa ter de 1 a {tx['capa_palavras']} palavras")
     if not p["descricao"].strip():
         erros.append("falta a descrição da publicação")
-    if not 3 <= len(p["hashtags"]) <= 5:
-        erros.append("use de 3 a 5 hashtags")
+    a, b = cfg["molde_novo"]["hashtags"] if p.get("molde_novo") else (3, 5)
+    if not a <= len(p["hashtags"]) <= b:
+        erros.append(f"use de {a} a {b} hashtags")
     erros += [f"zoom {n}: escala de 1.1 a 1.3" for n, x in enumerate(p["zooms"], 1) if not 1.1 <= x["escala"] <= 1.3]
     for nome in ("y_gancho", "y_contexto", "y_capa"):
         y = p["quadro"].get(nome)

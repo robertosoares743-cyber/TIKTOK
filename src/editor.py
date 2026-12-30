@@ -3,6 +3,7 @@ import re
 import shutil
 from pathlib import Path
 
+from . import animacao
 from .core import ff, legenda
 from .gates import OFICIAL
 from .montagem import levar
@@ -86,6 +87,8 @@ def narracoes(pauta, ps, arquivos, cfg, fps, pasta):
         # escurece só a parte de baixo, onde ficam o título e a legenda
         sombra = (f";color=0x{cfg['identidade']['escuro']}:s=1080x1920:r={fps},format=rgba,trim=end_frame=1,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='215*clip((Y-760)/520,0,1)',loop=-1:1[sombra];"
                   "[f][sombra]overlay=shortest=1,scale=out_range=tv:out_color_matrix=bt709,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709:chroma_location=left,format=yuv420p[v]")  # foto e vídeo com os mesmos dados de cor: se mudam no meio, a imagem congela
+        if pauta.get("molde_novo"):  # sem mancha: só uma faixa escura e leve atrás da legenda
+            sombra = sombra.replace(f"0x{cfg['identidade']['escuro']}", "black").replace("215*clip((Y-760)/520,0,1)", "125*clip((Y-1180)/200,0,1)*clip((1760-Y)/200,0,1)")
         for k, i in enumerate(imgs):  # uma por vez: juntas, as fotos grandes esgotam a memória
             q = round(total * (k + 1) / len(imgs)) - round(total * k / len(imgs))
             if i.get("foto"):  # aproxima ou afasta devagar, alternando
@@ -100,6 +103,8 @@ def narracoes(pauta, ps, arquivos, cfg, fps, pasta):
                 entrada = ["-ss", f"{i['em']:.3f}", "-t", f"{q / fps * vel + .3:.3f}", "-i", arquivos[i["fonte"]]]
                 filtro = (f"[0:v]setpts=(PTS-STARTPTS)/{vel},fps={fps},scale=-2:{alt}:flags=lanczos,crop=1080:1920:x='(iw-1080)*{float(i['x'])}':y='(ih-1920)*{float(i.get('y', .5))}',setsar=1,"
                           f"tpad=stop_mode=clone:stop_duration=1,trim=end_frame={q},setpts=PTS-STARTPTS[f]")
+                if pauta.get("molde_novo"):  # a câmera empurra devagar; a cena nunca fica parada
+                    filtro = filtro[:-3] + f",zoompan=z='1+{.08 / q:.6f}*on':x='iw/2-iw/zoom/2':y='ih*.38-ih*.38/zoom':d=1:s=1080x1920:fps={fps},setsar=1[f]"
             partes.append(f"real{p['trecho']}_{k}.mp4")
             ff.ffmpeg([*entrada, "-filter_complex", filtro + sombra, "-map", "[v]", "-frames:v", q, "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-r", fps, partes[-1]], cwd=pasta)
         (pasta / "real.txt").write_text("".join(f"file '{x}'\n" for x in partes), encoding="utf-8")
@@ -156,13 +161,14 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     """Todo o texto da tela em um .ass, preso à área que a interface do TikTok não cobre."""
     ident, tx, z, dur = cfg["identidade"], cfg["texto"], cfg["zona"], ps[-1]["t1"]
     branco, escuro, destaque = _cor("FFFFFF"), _cor(ident["escuro"]), _cor(ident["destaque"])
+    novo = bool(pauta.get("molde_novo"))
     centro, esq, dir_ = (z["x0"] + z["x1"]) // 2, z["x0"], 1080 - z["x1"]
     estilo = lambda nome, corpo, cor, borda, caixa=1, fundo=escuro: (
         f"Style: {nome},{ident['fonte']},{corpo},{cor},{cor},{fundo},{fundo},0,0,0,0,100,100,1,0,{caixa},{borda},{0 if caixa == 3 else 2},5,{esq},{dir_},0,1")
     cab = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "", "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
            "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           estilo("Gancho", 100, branco, 7), estilo("Legenda", tx["legenda_tamanho"], branco, 6), estilo("Contexto", 44, escuro, 12, 3, destaque),
+           estilo("Gancho", 100, branco, 7), estilo("Legenda", cfg["molde_novo"]["legenda_tamanho"] if novo else tx["legenda_tamanho"], branco, 6), estilo("Contexto", 44, escuro, 12, 3, destaque),
            estilo("Credito", 32, branco, 3), estilo("Marca", 28, "&H60FFFFFF", 2), estilo("Numero", 150, destaque, 8), estilo("Painel", 62, branco, 0), estilo("Ingles", tx.get("en_tamanho", 34), "&H20FFFFFF", 3), "",
            "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     linhas = []
@@ -178,7 +184,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     pintar = lambda t: re.sub(r"\*([^*]+)\*", lambda m: f"{{\\c{destaque}&}}{m[1]}{{\\c{branco}&}}", _limpo(t))
     livre = min(tx["gancho_s"], dur)
     y_titulo = 1040 if nossa else 900  # com imagem própria, o título fica abaixo do rosto
-    por(0, livre, "Gancho", y_titulo if nossa else y_gancho, f"{{\\fs{100 if len(pauta['gancho']) <= 26 else 82}\\fad(0,150)}}{pintar(pauta['gancho'])}")
+    por(0, livre, "Gancho", y_titulo if nossa else y_gancho, f"{{\\fs{100 if len(pauta['gancho']) <= 26 else 82}{'' if not novo else chr(92) + 't(0,160,' + chr(92) + 'fscx108' + chr(92) + 'fscy108)' + chr(92) + 't(160,300,' + chr(92) + 'fscx100' + chr(92) + 'fscy100)'}\\fad(0,150)}}{pintar(pauta['gancho'])}")
 
     fim_pergunta = max(dur - (4 if painel else 2.5), livre)
     avisos = [(levar(ps, c["em"]), c["texto"]) for c in pauta["contexto"]]
@@ -202,6 +208,8 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
         por(fim_pergunta, dur, "Painel", PAINEL + 215, f"{{\\fs76\\c{destaque}&\\fad(150,0)}}{_limpo(pauta['fecho'])}")
     elif pauta["formato"] != "top":
         avisos += [(comeco[n], pauta["trechos"][n]["rotulo"]) for n in numerados]
+    if novo:
+        avisos = [x for x in avisos if x[0] is not None and x[0] >= livre]
     telas = []  # quando cada cartela fica na tela; os segundos do gancho não contam
     for p in ps:
         if titulo := pauta["trechos"][p["trecho"]]["cartela"]:
@@ -241,6 +249,9 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     for a, b, titulo in telas:  # cartela: a imagem escurece na cor da marca e uma linha avança com a narração
         linha = f"\\fscx0\\t(0,{round((b - a) * 1000)},\\fscx100)"
         fundo = [] if nossa else [forma(escuro, 0, 0, 1080, 1920, "\\1a&H78&\\fad(0,200)")]  # a imagem real continua à vista
+        if novo:  # o título de cada parte entra, é lido e sai: a tela fica com a imagem e a legenda
+            por(max(a, livre), min(a + cfg["molde_novo"]["cartela_s"], b), "Gancho", y_titulo, f"{{\\fs104\\fscx135\\fscy135\\t(0,180,\\fscx100\\fscy100)\\fad(80,150)}}{pintar(titulo)}")
+            continue
         for desenho in (*fundo, forma(destaque, esq, y_titulo + 85 if nossa else 1080, z["x1"] - esq, 10, linha)):
             linhas.append(f"Dialogue: 0,{_hora(a)},{_hora(b)},Legenda,,0,0,0,,{desenho}")
         por(max(a, livre), b, "Gancho", y_titulo, f"{{\\fs120\\fad(120,0)}}{pintar(titulo)}")
@@ -255,7 +266,16 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
                     por(troca(k), troca(k + 1), "Contexto", 320, f"{{\\fs60}}{_limpo(i['selo'])}")
             continue
         por(p["t0"], p["t1"], "Credito", Y["credito"], _limpo(credito(criador, pauta["fontes"][p["fonte"]])), esq, 4, 3)
-    por(0, dur, "Marca", Y["marca"], pauta["marca"], esq, 4, 3)
+    solto = lambda a, b, texto, camada=3: linhas.append(f"Dialogue: {camada},{_hora(a)},{_hora(b)},Legenda,,0,0,0,,{texto}") if b - a > .01 else None
+    for p in ps:
+        if a := pauta["trechos"][p["trecho"]].get("animacao"):
+            animacao.desenhar(a, *janela(a, p, livre), forma, por, solto, (branco, escuro, destaque), _limpo)
+    if novo and pauta["conta"] == "@cortesecreto.br":  # o elemento da casa é só desta conta; a outra terá o dela
+        viradas = [p["t0"] for k, p in enumerate(ps) if not k or ps[k - 1]["trecho"] != p["trecho"]] + [dur]
+        for a, b in zip(viradas, viradas[1:]):
+            for d in animacao.fechadura(destaque, escuro, esq + 34, Y["marca"], "\\frz-90\\t(0,350,\\frz0)"):
+                solto(a, b, d, 4)
+    por(0, dur, "Marca", Y["marca"], pauta["marca"], esq + (84 if novo else 0), 4, 3)
     arq.write_text("\n".join(cab + linhas) + "\n", encoding="utf-8")
 
 
@@ -280,6 +300,28 @@ def nivelar(a, pasta):
     return filtro(ganho)
 
 
+def janela(a, p, livre):
+    """Quando a animação do trecho entra e sai."""
+    ini = max(a["_em"][0] - .1 if a.get("_em") else p["t0"] + float(a.get("em", 2.7)), livre)
+    return ini, min(ini + float(a.get("dura", 6)), p["t1"])
+
+
+def momentos_de_som(cfg, pauta, ps):
+    """[(segundo, som)]: passagem na entrada da nossa parte, golpe na animação e clique quando o resultado fecha."""
+    sons, livre = [], cfg["texto"]["gancho_s"]
+    for p in ps:
+        t = pauta["trechos"][p["trecho"]]
+        if p["voz"]:
+            sons.append((max(p["t0"] - .12, 0), "passagem"))
+        if a := t.get("animacao"):
+            ini, fim = janela(a, p, livre)
+            if len(em := a.get("_em") or []) > 1:  # um som por elemento, na palavra que o nomeia
+                sons += [(max(x, ini), "golpe") for x in em[:-1]] + [(max(em[-1], ini), "clique")]
+                continue
+            sons += [(ini, "golpe"), (ini + {"versus": (fim - ini) * .55, "contador": min(1.4, (fim - ini) * .6)}.get(a["tipo"], .7), "clique")]
+    return sons
+
+
 def _som(cfg, pauta, ps, arquivos, vozes, pasta):
     """Som inteiro primeiro, para medir e só então levar ao volume certo."""
     filtros, emenda = [], cfg["montagem"]["emenda_ms"] / 1000
@@ -297,6 +339,12 @@ def _som(cfg, pauta, ps, arquivos, vozes, pasta):
         filtros.append(f"{origem}{limpeza}aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS,apad,atrim=0:{dur:.4f},"
                        f"afade=t=in:d={emenda},afade=t=out:st={dur - emenda:.4f}:d={emenda}[a{k}]")
     filtros.append("".join(f"[a{k}]" for k in range(len(ps))) + f"concat=n={len(ps)}:v=0:a=1[a]")
+    if pauta.get("molde_novo"):  # desenho de som: o movimento na tela tem o seu som, feito por nós
+        from .sons import trilha
+        trilha(momentos_de_som(cfg, pauta, ps), ps[-1]["t1"], cfg["molde_novo"]["sons_db"], pasta / "efeitos.wav")
+        filtros[-1] = filtros[-1][:-3] + "[fala]"
+        filtros.append(f"[fala][{len(ps) + len(narradas)}:a]amix=inputs=2:duration=first:normalize=0[a]")
+        args += ["-i", pasta / "efeitos.wav"]
     ff.ffmpeg([*args, "-filter_complex", ";".join(filtros), "-map", "[a]", "-c:a", "pcm_s16le", "som.wav"], cwd=pasta)
     return nivelar(cfg["audio"], pasta)
 
@@ -306,6 +354,9 @@ def montar(cfg, pauta, criador, arquivos, ps, falas, vozes, pasta, saida):
     fps = pauta["fps"]
     (pasta / "letras").mkdir(exist_ok=True)
     shutil.copy(LETRAS / "Anton-Regular.ttf", pasta / "letras")
+    for p in ps:
+        if a := pauta["trechos"][p["trecho"]].get("animacao"):
+            a["_em"] = animacao.tempos(a, [f for f in falas if f["nossa"] and p["t0"] - .01 <= f["ini"] < p["t1"]])
     escrever_textos(cfg, pauta, criador, ps, falas, pasta / "textos.ass")
     volume = _som(cfg, pauta, ps, arquivos, vozes, pasta)
     larg, alt = base["largura"] // 2 * 2, base["altura"] // 2 * 2

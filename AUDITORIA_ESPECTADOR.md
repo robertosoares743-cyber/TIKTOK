@@ -2,7 +2,7 @@
 
 29/12/2026, pedido do Matheus: "pensando como um usuário que assiste meus vídeos", com mais profissionalismo e cruzando com o que o Muse mandou. Conta: `@cortesecreto.br`.
 
-**Status:** diagnóstico pronto. Nenhuma correção aplicada; a parte 4 espera o ok do Matheus.
+**Status:** diagnóstico pronto. Em 29/12/2026 o Matheus mandou juntar a correção com as novidades do Muse; o que foi aplicado está na parte 5. Nenhum vídeo publicado foi alterado.
 
 ## Como foi feito
 
@@ -46,6 +46,8 @@ O que já está bom: volume padronizado (-14 LUFS), fonte e cor constantes, cré
 | Escada de internacionalização (executar) | Sinal de idioma lido: 98,8% Brasil. Não há idioma estrangeiro com demanda, nem vídeo com retenção provada; pela própria regra do Muse, dublar agora não se justifica. A legenda em inglês fica, por ordem do Matheus. |
 | Radar: notas de R$ 50/100/200, 500 gols do Neymar, IA Soberano 2 (pendente) | Três temas de público grande. Esperam o ok. O das notas é o de prazo mais curto. |
 
+Depois da auditoria o Muse enviou, no mesmo dia, `MILHOES.md`, `VISUAL.md` (com as camadas), `ESTUDO_MELHORIAS.md`, `NUNCA_ESTATICO.md` e `FALTAS_E_CORRECOES.md`, todos com status executar. Eles confirmam os achados e estão nas partes 5 e 7.
+
 ## 4. Correção proposta
 
 **Primeiro, o molde (vale para todo vídeo novo):**
@@ -63,3 +65,60 @@ O que já está bom: volume padronizado (-14 LUFS), fonte e cor constantes, cré
 **Depois, as travas:** rosto cortado, texto sobre rosto, ampliação acima do limite, capa sem rosto e abertura sem fala original passam a reprovar o vídeo.
 
 **Teste antes de escalar:** refazer só "Chorou sem entender" (rascunho) no molde novo e comparar com o atual. Aprovado, aplicar aos próximos e medir a saída em 0:01 e o tempo médio. Trocar também as quatro capas ruins de hoje.
+
+## 5. O molde novo: o que entrou e o que não entrou
+
+Vale para pauta com data a partir de 30/12/2026, nas duas contas, ou com `molde_novo: true`. Pauta antiga continua como era.
+
+| Pedido | Origem | Situação |
+|---|---|---|
+| Abrir na fala real, 2 a 8 s, com som | auditoria 1; `ESTUDO` B6 | feito, com trava (`gates.conducao`, `gates.abertura`) |
+| Fala original em ao menos 35% | auditoria 3 | feito, com trava |
+| Embalagem antes do roteiro: promessa, demanda com link, formato da casa | `MILHOES.md` 1, 2 e 4 | feito, com trava (`gates.embalagem`); a trava confere que há link, não se a demanda é real |
+| Sombra roxa trocada por faixa leve atrás da legenda | auditoria 4 | feito |
+| Ampliação de no máximo 2 vezes | auditoria 5 | feito, com trava (`gates.enquadre`) |
+| Título de cada parte aparece e sai; sem linha de progresso | auditoria 8 | feito |
+| Legenda maior (76 px) | `ESTUDO` C17 | feito |
+| Ideia explicada em animação; número que se move | `VISUAL.md` 1 | feito: cinco animações em `BIBLIOTECA_VISUAL.md`, uma obrigatória por vídeo |
+| Elemento fixo da casa | `VISUAL.md` 4 | feito para a `@cortesecreto.br` (a fechadura); a `@eduu343` precisa do dela |
+| Cor por formato, título que se monta, câmera que empurra devagar, troca em até 4 s | `VISUAL.md`, camadas | feito |
+| Desenho de som próprio | auditoria 12; `ESTUDO` D23 | feito |
+| Voz com pausa e velocidade variadas | `ESTUDO` D20 | feito dentro do que a voz permite; ênfase numa palavra só, a Piper não faz |
+| 2 ou 3 hashtags | `ESTUDO` F29 | feito, com trava |
+| Profundidade em camadas (parallax) e 3D | `VISUAL.md` 3 e camadas | não feito: recortar a pessoa do fundo e fazer 3D pedem programa novo, que só entra com ok do Matheus |
+| Trava automática de rosto cortado e texto sobre rosto | auditoria 5 e 6 | não feito: pede um programa de detecção de rosto; por ora entrou na lista de confirmação de quem aprova |
+| Música como tensão | `ESTUDO` D22 | não feito: falta trilha com direito registrado |
+| Reembalar o catálogo | `MILHOES.md` 6 | espera o ok: mexe em vídeo já publicado. Primeiras: "Azul-petróleo", "Expulso da creche", "Que ego é esse", "Pedra de ataque" |
+
+## 6. Leitura dos nossos vídeos acima da média
+
+A média da conta é de cerca de 260 visualizações por vídeo; quase tudo vem de três.
+
+| Vídeo | Visualizações | Tempo médio | O que tem de diferente |
+|---|---|---|---|
+| Melhor ano dos games | 14 mil | 3,5 s | disputa com contagem regressiva; pergunta que qualquer jogador responde ("1998 ganha de 2026") |
+| Oito mil capturas (Flow) | 2.890 | 6,0 s | número grande e tema de IA |
+| Portal da usina (GTA VI) | 1.376 | 2,6 s | mistério de um jogo em alta; sem receita |
+
+Leitura: os três têm tema largo e um número ou disputa no título. Nenhum segurou o público, então o que se aproveita é o tema e a embalagem, não a abertura. O próximo do banco deve ser um "debate com placar". São só três casos; é pista, não regra.
+
+## 7. As 12 faltas do `FALTAS_E_CORRECOES.md` e o `NUNCA_ESTATICO.md`, item a item
+
+"Feito" quer dizer: está no código e aparece no vídeo de prova. Efeito em visualização nenhum item tem ainda, porque nada foi publicado.
+
+| Falta | Situação | Onde |
+|---|---|---|
+| 1. Personagem ou elemento fixo | feito para a `@cortesecreto.br`: a fechadura, em todo quadro. Personagem desenhado não existe; é decisão de identidade do Matheus | `animacao.fechadura` |
+| 2. Movimento | feito: cena e foto com câmera andando, animação obrigatória, desenho que se traça; o vídeo pronto é medido e tela parada por mais de 1 s reprova. 3D não feito | `gates.movimento`, tipo `desenho` |
+| 3. Sincronia palavra e cena | feito nas animações: cada elemento entra na palavra que o nomeia (`animacao.na`). O tempo da palavra é calculado pela posição na frase, com erro de fração de segundo. A troca de fotos ainda é por tempo, não por palavra | `animacao.tempos` |
+| 4. Áudio com direção | feito em parte: pausa e velocidade variam por frase e há som em cada movimento. Ênfase em palavra e música não | `voz.py`, `sons.py` |
+| 5. Passagem com significado | feito em parte: corte seco com som, sem transição de pacote. Cena que se transforma na seguinte não foi feita | `editor.py` |
+| 6. Interação | feito em parte: a pergunta final é obrigatória e sai do assunto do vídeo. Pauta vinda de comentário é rotina semanal e ainda não começou | `gates.cta` |
+| 7. Linguagem | feito: frase de até 18 palavras; número com fonte já era trava. Virada e gancho escrito por último ficam com quem escreve | `gates.roteiro` |
+| 8. Embalagem | feito nas pautas novas; reembalar o catálogo espera o ok | `gates.embalagem` |
+| 9. Formato reconhecível | feito: quatro formatos, cada um com a sua cor | `molde_novo.formatos_casa` |
+| 10. Leitura de outlier | feito uma vez (parte 6); repete a cada lote. O gráfico de retenção por forma ainda não foi lido | parte 6 |
+| 11. Volta ao começo | feito: a última frase precisa retomar uma ideia do gancho | `gates.roteiro` |
+| 12. Som e legenda | legenda grande e versão em inglês feitas; música com direito registrado não | `config.yaml` |
+
+Teste de estilo do `NUNCA_ESTATICO.md` (mesmo roteiro, dois estilos): bloqueado. Só dá dado publicando as duas versões, e duas peças com o mesmo roteiro na mesma conta são conteúdo repetido, que a nossa trava reprova. Decisão do Matheus: testar os dois estilos em roteiros diferentes do mesmo formato, ou abrir exceção.

@@ -63,6 +63,17 @@ def medir_som(arq):
     return {k: float(d[k]) if d[k] not in ("-inf", "inf") else -99.0 for k in ("input_i", "input_tp", "input_lra", "input_thresh", "target_offset")}
 
 
+def parados(video, minimo, ruido_db=-55):
+    """Trechos do vídeo pronto em que nada se move: [(segundo, duração)]."""
+    r = subprocess.run([ferramenta("ffmpeg"), "-hide_banner", "-nostats", "-i", str(video), "-an", "-vf", f"scale=270:-2,freezedetect=n={ruido_db}dB:d={minimo}", "-f", "null", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode:
+        raise ErroModulo(f"não consegui conferir o movimento de {Path(video).name}")
+    a = [float(x) for x in re.findall(r"freeze_start: (-?[\d.]+)", r.stderr)]
+    d = [float(x) for x in re.findall(r"freeze_duration: ([\d.]+)", r.stderr)]
+    return list(zip(a, d + [minimo] * (len(a) - len(d))))
+
+
 def silencios(arq, ini, dur, limite_db, minimo):
     """Intervalos sem som dentro do trecho, no tempo do arquivo."""
     r = subprocess.run([ferramenta("ffmpeg"), "-hide_banner", "-nostats", "-ss", str(ini), "-t", str(dur), "-i", str(arq), "-vn", "-af",

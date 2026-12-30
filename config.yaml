@@ -32,6 +32,23 @@ texto:                        # EDICAO.md, seção 2
   srt_palavras: 8             # legenda fechada (.srt) que sai ao lado do vídeo
   srt_letras: 42
 
+molde_novo:                   # AUDITORIA_ESPECTADOR.md e MILHOES.md, 29/12/2026
+  desde: "2026-12-30"         # pauta com data a partir daqui; antes disso, só com molde_novo: true na pauta
+  abertura_s: [2, 8]          # o vídeo abre na fala real, com som
+  original_min: 0.35          # parte do vídeo com a fala original
+  ampliacao_max: 2.0          # quanto a cena pode ser ampliada; acima disso a imagem estoura
+  legenda_tamanho: 76
+  cartela_s: 2.5              # o título de cada parte aparece e sai; não fica o tempo todo
+  pausas_s: {".": 0.22, "?": 0.45, "!": 0.3}
+  ritmo_voz: {curta: 0.93, longa: 1.07, palavras: 4}   # ESTUDO_MELHORIAS.md, D20: frase curta com peso, explicação mais solta
+  hashtags: [2, 3]            # ESTUDO_MELHORIAS.md, F29
+  imagem_max_s: 4.0           # VISUAL.md: a tela troca ou evolui a cada 2 a 4 s
+  parado_max_s: 1.0           # NUNCA_ESTATICO.md: tela sem nenhum movimento por mais que isto reprova o vídeo pronto
+  frase_max: 18               # FALTAS_E_CORRECOES.md, 7: palavras por frase da narração
+  animacoes_min: 1            # VISUAL.md: ao menos uma ideia do vídeo é explicada em movimento
+  formatos_casa: {debate com placar: "D7FF3E", fato ou boato: "FF5C74", quanto custa: "FFC93C", verdade ou exagero: "4DE3FF"}   # cada formato tem a sua cor (VISUAL.md)
+  sons_db: -17                # entrada de título, animação e número: discreto, abaixo da voz; som feito por nós
+
 montagem:                     # EDICAO.md, seção 4
   silencio_s: 0.4             # silêncio maior que isto sai
   silencio_db: 24             # quanto abaixo do volume médio do trecho conta como silêncio
@@ -106,4 +123,6 @@ direitos:
     - "Sem música licenciada audível nem trecho de TV, filme ou jogo como base"
     - "Sem telefone, endereço ou outro dado pessoal, e sem humilhação de pessoa comum"
     - "Nada que não foi confirmado está dito como fato"
+    - "Na narração, ninguém aparece mexendo a boca como se a nossa voz fosse dele; nenhum rosto cortado"
+    - "Capa vista em miniatura: rosto inteiro, nítido, tema claro sem ler o título"
     - "Descrição e capa entregam o que o vídeo mostra"

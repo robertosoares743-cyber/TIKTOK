@@ -133,3 +133,69 @@ def test_legenda_pequena_em_ingles_em_todo_video(proj, gravar):
     assert tem(gates.legenda_en(proj.cfg, com("Ele não sabia de nada.")), "em português")
     partes = editor.fatias("He bet everything live. Look at his face right before the answer comes in, it says it all.", 46)
     assert all(len(x) <= 46 for x in partes) and " ".join(partes).startswith("He bet everything live. Look")
+
+
+EMB = {"promessa": "Ele sabia?", "demanda": "vídeo parecido passou da média: https://example.com/v", "formato_casa": "verdade ou exagero"}
+ABRE = [{"inicio": 2, "fim": 6}, *FIM[:1], {"inicio": 7, "fim": 10}, *FIM[2:3], {"inicio": 10, "narracao": "Para mim ele já sabia de tudo. Você pagaria essa aposta?", "cartela": "ELE JÁ SABIA"}]
+
+
+def test_molde_novo_abre_na_fala_real(proj, gravar):
+    p = gravar(id=NOVA, molde_novo=True, embalagem=EMB, trechos=ABRE)
+    assert not tem(gates.conducao(proj.cfg, p), "abrir") and gates.embalagem(proj.cfg, p) == []
+    assert tem(gates.conducao(proj.cfg, nova(gravar, molde_novo=True)), "abrir na fala original")
+    ps = lambda *d: [{"trecho": n, "voz": v, "t0": a, "t1": b} for n, (v, a, b) in enumerate(d)]
+    assert gates.abertura(proj.cfg, p, ps((False, 0, 5), (True, 5, 30), (False, 30, 50), (True, 50, 62))) == []
+    erros = gates.abertura(proj.cfg, p, ps((False, 0, 1), (True, 1, 60), (False, 60, 62)))
+    assert tem(erros, "abre por") and tem(erros, "fala original em")
+
+
+def test_embalagem_e_enquadre_no_molde_novo(proj, gravar):
+    p = gravar(id=NOVA, molde_novo=True, trechos=ABRE)
+    assert len(gates.embalagem(proj.cfg, p)) == 3
+    assert gates.embalagem(proj.cfg, nova(gravar)) == []  # pauta anterior ao molde segue como estava
+    p["trechos"][1]["imagens"] = [{"em": 3.0, "zoom": 1.7}]
+    p["quadro"]["cheio"] = [0, 0, 1, .5]
+    assert len(gates.enquadre(proj.cfg, p)) == 2
+
+
+def test_pausa_varia_no_molde_novo():
+    assert "pausas_s" in voz.FORA_DA_CHAVE
+
+
+def test_animacao_explica_e_e_conferida(proj, gravar):
+    from src import animacao
+    assert tem(gates.animacoes(proj.cfg, gravar(id=NOVA, molde_novo=True, trechos=ABRE)), "falta uma animação")
+    com = [*ABRE[:1], {**ABRE[1], "animacao": {"tipo": "versus", "esquerda": "A|1", "direita": "B|2", "na": ABRE[1]["narracao"].split()[:2]}}, *ABRE[2:]]
+    assert gates.animacoes(proj.cfg, gravar(id=NOVA, molde_novo=True, trechos=com)) == []
+    assert gates.animacoes(proj.cfg, nova(gravar)) == []
+    assert animacao.faltas({"tipo": "pizza"}) and animacao.faltas({"tipo": "contador", "de": 0}) == ["animação contador: falta ate"]
+    assert animacao.faltas({"tipo": "contador", "de": 0, "ate": 10}) == []
+
+
+def test_animacao_entra_na_palavra_dita(proj, gravar):
+    from src import animacao
+    a = {"tipo": "versus", "esquerda": "A|1", "direita": "B|2", "vence": "direita", "na": ["idioma", "cena", "inteira"]}
+    falas = [{"p": w, "ini": k * .5} for k, w in enumerate("O idioma ficou de fora. A cena entrou inteira.".split())]
+    assert animacao.tempos(a, falas) == [.5, 3.0, 4.0]
+    assert animacao.tempos({**a, "na": ["cena", "idioma"]}, falas) == []  # fora de ordem
+    sem = [*ABRE[:1], {**ABRE[1], "animacao": {k: v for k, v in a.items() if k != "na"}}, *ABRE[2:]]
+    assert tem(gates.animacoes(proj.cfg, gravar(id=NOVA, molde_novo=True, trechos=sem)), "animacao.na")
+
+
+def test_roteiro_curto_que_volta_ao_comeco(proj, gravar):
+    p = gravar(id=NOVA, molde_novo=True, trechos=ABRE)
+    p["gancho"] = "ELE APOSTOU TUDO"
+    assert gates.roteiro(proj.cfg, p) == []  # aposta, no fim, retoma o gancho
+    p["gancho"] = "NINGUÉM ESPERAVA ISSO"
+    p["trechos"][1]["narracao"] = "palavra " * 19 + "fim."
+    erros = gates.roteiro(proj.cfg, p)
+    assert tem(erros, "não retoma o começo") and tem(erros, "frase de 20 palavras")
+    assert gates.roteiro(proj.cfg, nova(gravar)) == []
+
+
+def test_tela_parada_reprova(proj, tmp_path):
+    from src.core import ff
+    parado, vivo = tmp_path / "p.mp4", tmp_path / "v.mp4"
+    ff.ffmpeg(["-f", "lavfi", "-i", "color=c=gray:s=270x480:d=2", "-pix_fmt", "yuv420p", parado], cwd=tmp_path)
+    ff.ffmpeg(["-f", "lavfi", "-i", "testsrc=s=270x480:r=30:d=2", "-pix_fmt", "yuv420p", "-vf", "rotate=t", vivo], cwd=tmp_path)
+    assert tem(gates.movimento(proj.cfg, {"molde_novo": True}, ff.parados(parado, 1)), "tela parada") and ff.parados(vivo, 1) == []

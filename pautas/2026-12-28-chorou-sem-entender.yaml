@@ -6,6 +6,11 @@ resumo: "Um convidado do Controle² conta que chorou com Metal Gear Solid 3 sem 
 criador: patife
 formato: momento
 monetizacao: recompensas
+molde_novo: true
+embalagem:                    # decidida antes do roteiro (MILHOES.md)
+  promessa: "Ele chorou com um jogo sem entender a história, e o vídeo diz se isso é exagero"
+  demanda: "Final de Metal Gear Solid 3 é presença constante em listas de jogos que fazem chorar; é procura do tema, não prova de um vídeo acima da média: https://watchmojo.com/articles/top-10-emotional-video-game-endings"
+  formato_casa: verdade ou exagero
 tese: "Emoção não precisa de tradução perfeita"
 
 fontes:
@@ -16,50 +21,54 @@ fontes:
     publicado_em: 2026-12-23
 
 trechos:
+  - {inicio: 15.1, fim: 21.93, en: "It's the first game that ever made me cry. It was Metal Gear Solid 3, and I didn't speak English well. I didn't get 100% of the story."}
   - inicio: 5
-    en: "The first game that made him cry was in English. And he barely understood English."
-    cartela: "CHOROU *SEM LEGENDA*"
-    narracao: "O primeiro jogo que fez ele chorar estava em inglês. E ele mal entendia inglês."
+    en: "Can you cry over a story you didn't understand? Sounds like an exaggeration. But he explains why it had to be this game, and it has nothing to do with grades in English."
+    cartela: "DÁ PARA *CHORAR ASSIM?*"
+    narracao: "Dá para chorar com uma história que você não entendeu? Parece exagero. Só que ele explica por que foi justo esse jogo. E a resposta não tem nada a ver com nota em inglês."
     imagens:
-      - {em: 6.3, zoom: 1.7, y: 0.87, x: 0.71}
-      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.5, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
-  - {inicio: 11.06, fim: 21.9, en: "The moment I said, man, I love this medium, the first game that ever made me cry was Metal Gear Solid 3, and I didn't speak English well, I didn't get 100% of the story."}
+      - {em: 30.95, x: 0.385, vel: 0.3}   # ele ouve, antes de responder
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.72, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {em: 3.1, x: 0.47, vel: 0.33}
+  - {inicio: 8.2, fim: 15.0, en: "Because it's the game that made me fall in love with video games. The moment I said, man, I love this medium."}
   - inicio: 5
-    en: "Think about it. Metal Gear Solid 3 is full of long talks, espionage and twists. Without the language, you miss half. Even so, the final scene landed whole. Anyone who played before games came in Portuguese knows it well. We learned the mission from the pictures, memorized the order of the answers and made up the rest. Many learned English with a controller in hand and a dictionary beside them. And picked the wrong mission plenty of times before getting it right."
-    cartela: "SEM *TRADUÇÃO*"
-    narracao: "Pense nisso. Metal Gear Solid 3 é cheio de conversa longa, espionagem e reviravolta. Sem o idioma, você perde metade. Mesmo assim, a cena final chegou inteira. Quem jogou antes dos jogos em português conhece bem. A gente aprendia a missão pelo desenho, decorava a ordem das respostas e inventava o resto. Muita gente aprendeu inglês com o controle na mão e o dicionário do lado. E errou de missão um monte de vezes antes de acertar."
+    en: "Think about what was left for him. Of the dialogue, pieces. Of the music, the silence and the characters' faces, everything. The language stayed out. The scene got in whole. And that's what weighed at the hardest moment of the game."
+    cartela: "O QUE *SOBROU*"
+    narracao: "Pense no que sobrou para ele. Do diálogo, pedaços. Da música, do silêncio e do rosto dos personagens, tudo. O idioma ficou de fora. A cena entrou inteira. E foi ela que pesou na hora mais difícil do jogo."
+    animacao: {tipo: versus, esquerda: "O idioma|pedaços", direita: "A cena|inteira", vence: direita, na: [idioma, cena, inteira], dura: 7}
     imagens:
-      - {em: 71.3, zoom: 1.7, y: 0.87, x: 0.24}
-      - {foto: fontes/fotos/ps2-console.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
-      - {em: 74.6, zoom: 1.7, y: 0.87, x: 0.71}
-      - {foto: fontes/fotos/kojima-2013.jpg, x: 0.55, autor: "Official GDC", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Hideo_Kojima_-_Game_Developers_Conference_2013.jpg"}
-      - {em: 77.9}
-      - {foto: fontes/fotos/ps2-deitado.jpg, x: 0.5, autor: "Deni Williams from São Paulo, Brasil / Brazil", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_(19452491266).jpg"}
-      - {em: 80.3, zoom: 1.7, y: 0.87, x: 0.24}
-      - {foto: fontes/fotos/ps1.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:PlayStation-SCPH-1000-with-Controller.jpg"}
+      - {em: 6.0, x: 0.1, y: 0.6, zoom: 1.12, vel: 0.6}   # quem está ouvindo, em plano aberto
+      - {foto: fontes/fotos/ps2-console.jpg, inteira: true, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
+      - {em: 4.3, x: 0.47, vel: 0.3}
+      - {foto: fontes/fotos/kojima-2018.jpg, x: 0.4, autor: "KniBaron from Bangkok, Thailand", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
+  - {inicio: 21.95, fim: 37.95, en: "But that final battle, Naked Snake against The Boss, in that field... Thanks for the spoiler! I only played 1 and 2, I was saving it. I was going to play it this Christmas."}
   - inicio: 5
-    en: "Our take: emotion doesn't need a perfect translation. The music, the pause and the silence tell half the story. Subtitles help, and every game should have them. But what stays is the scene, not the line. Ask anyone who played back then. That's why so many rewatch the ending and cry again, already knowing what comes. Which game marked you before you even understood the story?"
-    cartela: "O QUE FICA *É A CENA*"
-    narracao: "A nossa leitura: emoção não precisa de tradução perfeita. A música, a pausa e o silêncio contam metade da história. Legenda ajuda, e todo jogo deveria ter. Mas a lembrança que fica é a da cena, não a da frase. Pergunte para quem jogou naquela época. É por isso que tanta gente revê o final e chora de novo, já sabendo o que vem. Qual jogo marcou você antes mesmo de entender a história?"
+    en: "True or exaggerated? Our answer: true. First comes the scene, then the tears, and the line only confirms it. Subtitles help, and every game should have them. That's why people rewatch an ending they already know and cry again. Which game marked you before you even understood the story?"
+    cartela: "VERDADE *OU EXAGERO?*"
+    narracao: "Verdade ou exagero? A nossa resposta: verdade. Primeiro vem a cena, depois o choro, e a frase só confirma. Legenda ajuda, e todo jogo deveria ter. Por isso tem gente que revê um final que já conhece e chora de novo. Qual jogo marcou você antes mesmo de entender a história?"
+    animacao: {tipo: desenho, passos: [Cena, Choro, Frase], na: [cena, choro, frase], dura: 5}
     imagens:
-      - {em: 103.0, vel: 0.6, zoom: 1.7, y: 0.87, x: 0.71}
-      - {foto: fontes/fotos/ps2-fino.jpg, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-70001-Console-BR.jpg"}
-      - {em: 175.3, vel: 0.5, zoom: 1.7, y: 0.87, x: 0.24}
-      - {foto: fontes/fotos/ps123.jpg, x: 0.5, autor: "Hlynz", licenca: "CC BY 2.5", url: "https://commons.wikimedia.org/wiki/File:PlayStation_1,_2_and_3.jpg"}
-      - {em: 72.5, zoom: 1.7, y: 0.87, x: 0.71}
-      - {foto: fontes/fotos/pax.jpg, x: 0.6, autor: "Daniel Benavides from Austin, TX", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:PAX_South_2015_-_Playing_video_games_(16334943886).jpg"}
-      - {em: 76.0, zoom: 1.7, y: 0.87, x: 0.24}
-      - {em: 79.2, zoom: 1.7, y: 0.87, x: 0.71}
+      - {em: 110.42, x: 0.44, vel: 0.35}   # ela ouve e sorri
+      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.4, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
+      - {em: 9.6, x: 0.1, y: 0.6, zoom: 1.12, vel: 0.6}
+      - {foto: fontes/fotos/kojima-2018.jpg, x: 0.45, autor: "KniBaron from Bangkok, Thailand", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
 
-gancho: "ELE CHOROU *SEM ENTENDER*"
+gancho: "CHOROU SEM *ENTENDER A HISTÓRIA*"
 pergunta: "Qual jogo marcou você antes mesmo de entender a história?"
-capa: {em: 17, texto: "CHOROU SEM ENTENDER"}
+capa: {em: 20, texto: "CHOROU SEM ENTENDER"}
 quadro:
   layout: cheia
   y_capa: 1330
   foco:
-    - {em: 0, x: 0.5}
+    - {em: 8.2, x: 0.64}
+    - {em: 13.66, x: 0.64}
+    - {em: 13.67, x: 0.57}
+    - {em: 21.9, x: 0.555}
+    - {em: 30.86, x: 0.54}
+    - {em: 30.87, x: 0.385}
+    - {em: 34.76, x: 0.385}
+    - {em: 34.77, x: 0.54}
 
 legenda_revisada: true
 descricao: "Ele não entendeu toda a história e chorou mesmo assim. A geração que jogava sem legenda vai se reconhecer."
-hashtags: [metalgearsolid, jogos, nostalgia, podcast]
+hashtags: [metalgearsolid, jogos, nostalgia]

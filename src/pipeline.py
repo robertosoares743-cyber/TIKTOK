@@ -68,6 +68,8 @@ class Projeto:
         p["nova"] = vid[:10] >= str(self.cfg["auditoria_desde"]) or bool(p["regravada"])  # travas da auditoria de 28/12/2026 valem para pauta nova
         desde = str(self.cfg.get("legenda_en_desde") or "9999")  # legenda pequena em inglês em todo vídeo em português
         p["en_exigida"] = p["idioma"] == "pt-BR" and (vid[:10] >= desde or p["regravada"] >= desde)
+        p["molde_novo"] = bool(p.get("molde_novo")) or max(vid[:10], p["regravada"]) >= str((self.cfg.get("molde_novo") or {}).get("desde") or "9999")
+        p["embalagem"] = {k: str((p.get("embalagem") or {}).get(k) or "").strip() for k in ("promessa", "demanda", "formato_casa")}
         p["conta"] = str(p.get("conta") or self.cfg["canal"]["conta"])
         if p["conta"] not in self.cfg["canal"]["contas"]:
             raise ErroModulo(f"conta '{p['conta']}' não existe; use {', '.join(self.cfg['canal']['contas'])}")
@@ -89,7 +91,7 @@ class Projeto:
             trechos.append({"fonte": f, "ini": ini, "fim": fim, "narracao": fala, "rotulo": str(t.get("rotulo") or "").strip(),
                             "cartela": str(t.get("cartela") or "").strip() if fala else "",
                             "imagens": [{"fonte": f, "zoom": 1.0, "x": .5, **i, **({"em": seg(i["em"])} if "em" in i else {})} for i in t.get("imagens") or []] if fala else [],
-                            "comentario": "" if fala else str(t.get("comentario") or "").strip(), "en": str(t.get("en") or "").strip()})
+                            "animacao": dict(t.get("animacao") or {}) if fala else {}, "comentario": "" if fala else str(t.get("comentario") or "").strip(), "en": str(t.get("en") or "").strip()})
         if not trechos:
             raise ErroModulo("pauta sem trechos")
         c = p.get("capa") or {}
@@ -148,7 +150,7 @@ def _antes(proj, p):
     c = proj.criadores.get(p["criador"])
     erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.regras(p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
              + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.imagem_real(p) + gates.capa_real(p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"]))
-             + gates.idioma(proj.cfg, p) + gates.cta(proj.cfg, p) + gates.fato(p) + gates.outra_conta(proj.cfg, p, _outras(proj, p)))
+             + gates.idioma(proj.cfg, p) + gates.cta(proj.cfg, p) + gates.fato(p) + gates.embalagem(proj.cfg, p) + gates.enquadre(proj.cfg, p) + gates.animacoes(proj.cfg, p) + gates.roteiro(proj.cfg, p) + gates.outra_conta(proj.cfg, p, _outras(proj, p)))
     for f, arq in zip(p["fontes"], p["_arquivos"]):
         if not arq.is_file():
             erros.append(f"não achei o vídeo original {f.get('arquivo')}")
@@ -262,6 +264,8 @@ def produzir(proj, vid, ouvir=None):
     if not p["sem_fala"] and lidas and not p["legenda_revisada"]:
         _reprovar(["legenda não revisada: confira nomes e gírias e marque legenda_revisada: true"])
     cv = narrador.do_idioma(proj.cfg["voz"], p["idioma"])
+    if p["molde_novo"]:
+        cv = {**cv, "pausas_s": proj.cfg["molde_novo"]["pausas_s"], "ritmo": proj.cfg["molde_novo"]["ritmo_voz"]}
     vozes = {n: narrador.narrar(cv, t["narracao"], pasta, f"narracao{n}.wav") for n, t in enumerate(p["trechos"]) if t["narracao"]}
     trocas, ouvidas = _ouvir_voz(proj, p, vozes, pasta, cv, ouvir)
     _reprovar(trocas)
@@ -270,13 +274,15 @@ def produzir(proj, vid, ouvir=None):
     ps = montagem.pedacos(proj.cfg, p, p["_arquivos"], palavras, vozes, p["fps"])
     falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
     narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
-    _reprovar(gates.legenda(p, ps, falas) + gates.legenda_en(proj.cfg, p) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps) + gates.oficial(proj.cfg, p, ps) + gates.realidade(proj.cfg, p, ps))
-    editor.montar({**proj.cfg, "identidade": p["_identidade"]}, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
+    _reprovar(gates.legenda(p, ps, falas) + gates.legenda_en(proj.cfg, p) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps) + gates.oficial(proj.cfg, p, ps) + gates.realidade(proj.cfg, p, ps) + gates.abertura(proj.cfg, p, ps))
+    editor.montar({**proj.cfg, "identidade": {**p["_identidade"], **({"destaque": proj.cfg["molde_novo"]["formatos_casa"][p["embalagem"]["formato_casa"]]} if p["molde_novo"] else {})}}, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
     _srt(falas, proj.cfg, video.with_suffix(".srt"))
     texto, som = descricao(p, criador), ff.medir_som(video)
     pedido = next((round(next(x["t0"] for x in ps if x["trecho"] == n) + f["ini"], 2) for n, v in vozes.items() for f in v["frases"] if f["texto"] == p["fecho"]), None)
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)
-    ficha = {"id": vid, "conta": p["conta"], "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
+    if p["molde_novo"]:
+        erros += gates.movimento(proj.cfg, p, ff.parados(video, proj.cfg["molde_novo"]["parado_max_s"]))
+    ficha = {"id": vid, "conta": p["conta"], "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "embalagem": p["embalagem"], "molde_novo": p["molde_novo"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
              "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma", "idioma": p["idioma"], "regravada": p["regravada"],
              "voz": {"motor": cv.get("motor") or "supertonic", "voz": Path(str(cv.get("piper_modelo") or "")).stem if cv.get("motor") == "piper" else f"{cv['local_modelo']} {cv['local_voz']}", "licenca": cv.get("licenca") or "",
                      "frases_ouvidas": ouvidas, "conferida_a_mao": p["voz_conferida"]} if vozes else {},

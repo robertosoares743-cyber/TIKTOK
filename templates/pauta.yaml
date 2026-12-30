@@ -7,6 +7,15 @@ formato: momento                        # noticia | frase | momento | top | comu
 monetizacao: recompensas                # recompensas (o TikTok paga) | campeonato (o criador paga)
 tese: ""                                # a nossa leitura do momento, em uma frase
 
+# Molde novo (AUDITORIA_ESPECTADOR.md, MILHOES.md, VISUAL.md, ESTUDO_MELHORIAS.md). Obrigatório em pauta com data a partir de molde_novo.desde (config.yaml);
+# antes disso, molde_novo: true liga. Nele o vídeo ABRE na fala original (2 a 8 s) e fecha na nossa narração, a fala original ocupa ao menos 35%,
+# a cena é ampliada no máximo 2 vezes, a imagem troca em até 4 s e ao menos uma narração leva animacao (BIBLIOTECA_VISUAL.md). Hashtags: 2 ou 3.
+embalagem:                              # decidida antes do roteiro
+  promessa: ""                          # o que título e capa prometem e o vídeo cumpre
+  demanda: ""                           # prova de que o tema já rendeu: vídeo muito acima da média de outro canal, com link
+  # animacao leva "na": as palavras da narração em que cada elemento aparece, na ordem. Frase de até 18 palavras; a última volta a uma ideia do gancho.
+  formato_casa: ""                      # debate com placar | fato ou boato | quanto custa | verdade ou exagero
+
 fontes:
   - arquivo: fontes/live.mp4            # a live ou o episódio original
     url: https://kick.com/exemplo/videos/000

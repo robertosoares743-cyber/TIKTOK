@@ -11,7 +11,7 @@ from .core.erros import ErroModulo
 from .core.fala import por_extenso
 
 RAIZ = Path(__file__).resolve().parents[1]
-FORA_DA_CHAVE = ("pausa_s", "idiomas", "conferir", "entendido_min", "licenca")  # mudar isto não muda o som da frase
+FORA_DA_CHAVE = ("pausa_s", "pausas_s", "idiomas", "conferir", "entendido_min", "licenca")  # mudar isto não muda o som da frase
 
 
 def frases(texto):
@@ -63,8 +63,9 @@ def _piper(modelo):
 def _falar_piper(cfg, itens):
     from piper_tts import SynthesisConfig
     voz = _piper(cfg["piper_modelo"])
-    jeito = SynthesisConfig(length_scale=1 / float(cfg.get("piper_velocidade") or 1))
+    base, r = float(cfg.get("piper_velocidade") or 1), cfg.get("ritmo")
     for arq, texto in itens:
+        jeito = SynthesisConfig(length_scale=1 / (base * (r["curta" if len(texto.split()) <= r["palavras"] else "longa"] if r else 1)))
         _gravar(arq, np.concatenate([c.audio_int16_array for c in voz.synthesize(dizer(cfg, texto), jeito)]), voz.config.sample_rate)
 
 
@@ -104,7 +105,7 @@ def narrar(cfg, texto, pasta, nome_arq="narracao.wav", falar=None):
         if not len(ativos):
             raise ErroModulo(f"voz: frase sem som ({f[:40]})")
         som = som[max(ativos[0] - taxa // 50, 0):ativos[-1] + taxa // 20]
-        pausa, dur = np.zeros(int(cfg["pausa_s"] * taxa), np.int16), len(som) / taxa
+        pausa, dur = np.zeros(int((cfg.get("pausas_s") or {}).get(f.strip()[-1], cfg["pausa_s"]) * taxa), np.int16), len(som) / taxa
         linhas.append({"texto": f, "ini": round(t, 3), "fim": round(t + dur, 3)})
         partes += [som, pausa]
         t += dur + len(pausa) / taxa

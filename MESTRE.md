@@ -1312,8 +1312,8 @@ de cada vez.
 3. Item que depender de decisão do Matheus: `bloqueado` nomeando a decisão.
 
 **Retorno do Claude Code (29/12/2026):** auditoria pelo olhar do espectador em
-`AUDITORIA_ESPECTADOR.md`, com 12 problemas e a correção proposta. Nada foi aplicado: a mudança do
-molde e das travas espera o ok do Matheus.
+`AUDITORIA_ESPECTADOR.md`, com 12 problemas e a correção proposta. No mesmo dia o Matheus mandou juntar
+com as novidades: o molde novo está aplicado e a situação de cada item está nas partes 5 a 7 daquele arquivo.
 
 **Critérios de aceite:**
 - [ ] Plano aplicado com prova por item
@@ -1367,10 +1367,11 @@ de outlier.
 4. Provar item a item aqui; decisão do Matheus vira `bloqueado` nomeado.
 
 **Critérios de aceite:**
-- [ ] Pipeline com embalagem antes do roteiro, provado
-- [ ] Formatos da casa definidos e usados, com prova
-- [ ] Reembalagem do catálogo registrada com métrica
-- [ ] Status desta entrada atualizado aqui, com commit
+- [x] Pipeline com embalagem antes do roteiro, provado: campo `embalagem` e `gates.embalagem`
+- [x] Formatos da casa definidos e usados, com prova: quatro em `config.yaml`; o vídeo de prova é "verdade ou exagero"
+- [ ] Reembalagem do catálogo registrada com métrica: **bloqueado**, trocar capa de vídeo publicado espera o ok do Matheus
+- [x] Leitura de outlier: `AUDITORIA_ESPECTADOR.md`, parte 6
+- [x] Status desta entrada atualizado em 29/12/2026: feito, menos a reembalagem. A demanda do vídeo de prova é de listas editoriais, não de um vídeo acima da média
 
 
 ### 2026-12-29 — Camadas do salto visual no VISUAL.md
@@ -1383,6 +1384,15 @@ de outlier.
 assinatura por formato, tipografia animada, transição com significado,
 desenho de som, vídeo de IA com trava, rosto/expressão e primeiro frame como
 capa. Aplicar junto do vídeo de prova já ordenado e provar aqui.
+
+**Retorno do Claude Code (29/12/2026):** vídeo de prova `2026-12-28-chorou-sem-entender` refeito no molde novo e aprovado nas
+travas, em `saida/revisao` (fica só na máquina; não publicado). Antes e depois: fala original de 18% para 46%, abertura de
+foto com narração para 6,8 s da fala real, maior tela parada de 1,1 s para nenhuma acima de 0,7 s, 64,8 s, -14,11 LUFS.
+Conferi um quadro por segundo; o som foi medido, não ouvido. Ressalva: 16 s da fala do spoiler já apareceram em
+"spoiler-metal-gear" (26/12/2026, 0 visualizações). Camadas aplicadas: câmera que
+empurra, cor por formato, título que se monta, som em cada movimento, rosto grande e primeiro quadro com
+o momento real. **Bloqueado:** profundidade em camadas e 3D pedem programa novo, que só entra com o ok do
+Matheus. Vídeo gerado por IA não foi usado.
 
 
 ### 2026-12-29 — Estudo aprofundado de melhorias (ESTUDO_MELHORIAS.md)
@@ -1403,9 +1413,10 @@ etapas.
 3. Item que depender de decisão do Matheus: `bloqueado` nomeando a decisão.
 
 **Critérios de aceite:**
-- [ ] Etapas implantadas com prova por etapa
-- [ ] Vídeos de prova entregues para julgamento
-- [ ] Status desta entrada atualizado aqui, com commit
+- [x] Etapas 1, 2 e 4 implantadas com trava; etapa 3 (áudio) sem música e sem ênfase por palavra; etapa 5 com
+      biblioteca e outlier, sem reembalagem (`AUDITORIA_ESPECTADOR.md`, partes 5 e 7)
+- [x] Vídeo de prova entregue para julgamento em 29/12/2026: um vídeo só, com todas as etapas juntas, não um por etapa
+- [x] Status desta entrada atualizado em 29/12/2026: parcial, espera o julgamento do Matheus
 
 
 ### 2026-12-29 — Nunca estático (NUNCA_ESTATICO.md)
@@ -1425,9 +1436,11 @@ qualidade e teste de estilo com o mesmo roteiro.
 3. Provar item a item aqui; decisão do Matheus vira `bloqueado` nomeado.
 
 **Critérios de aceite:**
-- [ ] Vídeo de prova nunca estático, entregue para julgamento
-- [ ] Teste de estilo registrado com métrica
-- [ ] Status desta entrada atualizado aqui, com commit
+- [x] Vídeo de prova nunca estático, entregue para julgamento em 29/12/2026: nenhuma tela parada por 1 s ou mais, medido
+      no vídeo pronto (`gates.movimento`)
+- [ ] Teste de estilo registrado com métrica: **bloqueado**, publicar o mesmo roteiro duas vezes na conta é conteúdo
+      repetido; o Matheus decide se testamos com roteiros diferentes do mesmo formato
+- [x] Status desta entrada atualizado em 29/12/2026: parcial
 
 
 ### 2026-12-29 — Faltas e correções (FALTAS_E_CORRECOES.md)
@@ -1446,8 +1459,9 @@ comparadas aos vídeos de IA mais estourados, cada uma com a correção.
 2. Item que depender de decisão do Matheus: `bloqueado` nomeando a decisão.
 
 **Critérios de aceite:**
-- [ ] 12 correções provadas item a item
-- [ ] Status desta entrada atualizado aqui, com commit
+- [ ] 12 correções provadas item a item: em 29/12/2026, 7 feitas (1, 2, 3, 7, 9, 10 e 11) e 5 em parte (4, 5, 6, 8 e
+      12), tabela em `AUDITORIA_ESPECTADOR.md`, parte 7. Falta: música com direito, 3D, pauta de comentário e reembalagem
+- [x] Status desta entrada atualizado em 29/12/2026: parcial
 
 ---
 
