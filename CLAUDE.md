@@ -293,7 +293,8 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
   - Referência: versão 6 do teste, em `saida/prova/kit/` (fora do Git), com a montagem em `saida/prova/kit/fonte/monta5.py`.
 - **Comentário automático e fixado** (ordem dele em 30/12/2026): em todo vídeo com a propaganda do produto financeiro, logo depois de
   publicar eu mesmo escrevo o comentário e fixo, sem perguntar de novo. Texto: `A planilha deste vídeo: https://cakto-rho.vercel.app/`.
-  Sem o comentário fixado, a publicação não está terminada; se a tela não deixar fixar, aviso o Matheus.
+  Sem o comentário fixado, a publicação não está terminada. Pelo computador só aparece "Excluir" (conferido em 30/12/2026): escrevo o
+  comentário e peço ao Matheus para fixar no aplicativo do celular.
 - **Descrição com o link no perfil** (ordem dele em 30/12/2026): toda descrição de vídeo com o produto leva a linha
   `Planilha Organização Financeira 2027: link no perfil.`, depois do texto do assunto e antes dos créditos.
 - A ordem vale para o comentário e a descrição. Publicar o vídeo continua dependendo do ok dele e das duas verificações do TikTok.

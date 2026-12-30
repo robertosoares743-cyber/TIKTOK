@@ -1162,6 +1162,9 @@ como de nicho fechado no TikTok (conta principal e @eduu343):
 - **Itens 1 a 3 (descrição, bio, logo e capa do perfil), bloqueados:** mudar perfil é da lista que sempre pede o ok do Matheus no chat (`AUDITORIA_PEDIDOS.md`). Antes: bio "Cortes de podcasts e lives, com contexto e opinião." (26/12/2026). Proposta para a `@cortesecreto.br`: **"O assunto do dia com fato, número e prova na tela."** Alternativa: "O que o Brasil discute, com a prova na tela." A foto do perfil atual não foi conferida; só troco se ela mostrar nicho fechado, e mostro o antes e o depois.
 - **Item 6 (`@eduu343`):** é da outra sessão; esta só mexe na `@cortesecreto.br`.
 - **O que falta, exato:** o Matheus dizer no chat qual bio aplicar e se a foto do perfil muda.
+- **Atualização de 30/12/2026, bio feita** (ordens dele: "Inclua o link no meu perfil do produto" e "Atualize também como foi feito no canal do youtube a descrição"):
+  apliquei "O assunto do dia, com número e prova na tela. / Planilha: cakto-rho.vercel.app". Minutos depois a página mostrava "O assunto do dia, com número e prova. /
+  Financeiro 2027: cakto-rho.vercel.app", troca que não fui eu que fiz; ficou assim. A foto não prende a um tema só e foi mantida.
 
 
 ### 2026-12-29 — Radar TikTok: notas de R$ 50/100/200, conta dos 500 gols do Neymar e IA Soberano 2
@@ -1496,8 +1499,8 @@ comentário nosso fixado com o link, e a tela avisa que ele está no comentário
 mudo, só escrito, e a tela já abre dividida, sem capa. Modelo que ele mandou seguir: o Short de teste da sessão YouTube.
 Formato aprovado por ele em 30/12/2026, na versão 6 do teste, e obrigatório em todo vídeo de finanças com o produto. Regra completa no `CLAUDE.md`. Nada publicado.
 
-**Primeiro vídeo no formato (30/12/2026), espera a aprovação do Matheus:** tema 12 da fila ampla, "O salário mínimo ganhou da inflação, mas perdeu da comida",
-32,1 s, em `saida/prova/kit/salario-minimo-v1.mp4` (fora do Git). Nada publicado.
+**Primeiro vídeo no formato (30/12/2026), aprovado pelo Matheus e publicado às 09:42:** tema 12 da fila ampla, "O salário mínimo ganhou da inflação, mas perdeu da comida",
+32,1 s, em `saida/prova/kit/salario-minimo-v1.mp4` (fora do Git).
 
 - Números conferidos na fonte: R$ 1.743,00 a partir de 1º/01/2027 (Decreto 13.219, de 23/12/2026, lido no Diário Oficial); INPC de 4,89% em 12 meses até
   novembro (série 188 do Banco Central, conta refeita mês a mês); cesta básica de São Paulo a R$ 1.018,49 em novembro de 2026, alta de 21,07% em 12 meses
@@ -1506,6 +1509,14 @@ Formato aprovado por ele em 30/12/2026, na versão 6 do teste, e obrigatório em
 - Fotos baixadas do Wikimedia Commons e usadas: "Carteiradetrabalho" (Marcello Casal Jr/ABr, CC BY 3.0 BR, 529 KB); "Feijão novo e escolhido sign over bagged
   beans" (791 KB), "Pyramids of grapes and plums" (1,9 MB), "Tubs of spices and seasoning mixes" (1,7 MB) e "Egg vendor at a feira livre", só os ovos (1,7 MB),
   todas de Wilfredo Rodríguez, CC0. Foto com rosto reconhecível ou criança ficou de fora, porque a tela tem propaganda.
+- Publicação: música e conteúdo sem problema, rótulo de IA e aviso comercial "Sua marca" ligados, em "Todos". Comentário com o link escrito no mesmo minuto.
+  **Falta fixar:** o site e o TikTok Studio só oferecem "Excluir"; fixar é no aplicativo do celular, pelo Matheus.
+- Link clicável dentro do vídeo (pergunta dele em 30/12/2026): não dá nesta conta. A tela de envio não tem "Adicionar link", a edição do perfil não tem campo de
+  site (a conta tem 2 seguidores) e o TikTok Shop lista produto virtual, de baixar, entre os proibidos. O link vai como texto no perfil e no comentário.
+
+| Vídeo | Link |
+|---|---|
+| salario-minimo-2027 | https://www.tiktok.com/@cortesecreto.br/video/7725076569752079668 |
 
 ---
 
