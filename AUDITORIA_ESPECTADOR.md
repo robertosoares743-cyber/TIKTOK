@@ -102,7 +102,11 @@ A média da conta é de cerca de 260 visualizações por vídeo; quase tudo vem 
 
 Leitura: os três têm tema largo e um número ou disputa no título. Nenhum segurou o público, então o que se aproveita é o tema e a embalagem, não a abertura. O próximo do banco deve ser um "debate com placar". São só três casos; é pista, não regra.
 
-## 7. As 12 faltas do `FALTAS_E_CORRECOES.md` e o `NUNCA_ESTATICO.md`, item a item
+## 7. As 12 faltas (corrigido no mesmo dia: ver `AUDITORIA_CRIACAO.md`)
+
+O Matheus reprovou a primeira prova: foto de console enquanto a voz falava do jogo. A tabela abaixo descreve aquela primeira prova. As linhas 1, 2, 3 e 5 mudaram: personagem fixo, cena desenhada por frase, tempo ouvido em cada palavra e passagem pela fechadura.
+
+### As 12 faltas do `FALTAS_E_CORRECOES.md` e o `NUNCA_ESTATICO.md`, item a item
 
 "Feito" quer dizer: está no código e aparece no vídeo de prova. Efeito em visualização nenhum item tem ainda, porque nada foi publicado.
 

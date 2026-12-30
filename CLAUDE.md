@@ -123,6 +123,7 @@ O público é brasileiro (ordem do Matheus em 26/12/2026). Narração, legenda, 
 
 Todo vídeo, de qualquer formato, mostra **imagem real do começo ao fim** (ordem do Matheus em 26/12/2026): cena do episódio ou da live, ou foto real do assunto. Tela só com arte criada (fundo liso, cartela, desenho) não segura o público e não entra sozinha: título, legenda e cor da marca vão **por cima** da imagem real.
 
+- **Em teste desde 29/12/2026:** na nossa narração, a imagem precisa mostrar o que a frase diz (correção do Matheus). Sem imagem real daquilo, o `NUNCA_ESTATICO.md`, do Muse, pede desenho demonstrativo, e a prova usa cena desenhada em tela cheia (`cenas`). Isso muda a ordem de 26/12 acima, então só vira regra se o Matheus aprovar. O vídeo continua abrindo na fala real, com ao menos 35% de original.
 - Na pauta, cada narração leva `imagens`: fotos (`foto`, `url`, `autor`, `licenca`) ou cenas do original (`em`). A imagem troca em até 4,5 s e nunca fica parada.
 - Foto só com licença que libere uso comercial e edição (domínio público, CC0 ou CC BY), com crédito na tela e na descrição. Imagem feita por IA não conta como real.
 - Em podcast, a nossa voz não corre sobre quem está falando: use foto do assunto, plano aberto ou quem está ouvindo.
@@ -250,3 +251,8 @@ IA mais estourados, cada uma com a correção, provadas item a item.
 Reúne `VISUAL.md`, `MILHOES.md`, `ESTUDO_MELHORIAS.md`, `NUNCA_ESTATICO.md` e `FALTAS_E_CORRECOES.md` no pipeline: bloco
 `molde_novo` do `config.yaml`, modelo em `templates/pauta.yaml` e animações em `BIBLIOTECA_VISUAL.md`. Vale para pauta com data a
 partir de 30/12/2026 ou com `molde_novo: true`. O que entrou e o que falta está em `AUDITORIA_ESPECTADOR.md`, partes 5 a 7.
+
+## Cena por frase (obrigatório)
+
+Leia e siga o `AUDITORIA_CRIACAO.md` (a tela cheia desenhada espera o ok do Matheus): a ordem de criação, a cena que nasce de cada frase, o personagem fixo e a conferência
+frase por frase antes de mostrar o vídeo ao Matheus. Trava: `gates.cena_por_frase`.

@@ -158,7 +158,7 @@ def animacoes(cfg, p):
     from .animacao import faltas, partes, tempos
     com = [(n, t["animacao"]) for n, t in enumerate(p["trechos"], 1) if t.get("animacao")]
     erros = [f"trecho {n}: {e}" for n, a in com for e in faltas(a)]
-    if p.get("molde_novo") and len(com) < cfg["molde_novo"]["animacoes_min"]:
+    if p.get("molde_novo") and not any(t.get("cenas") for t in p["trechos"]) and len(com) < cfg["molde_novo"]["animacoes_min"]:
         erros.append("falta uma animação que explique uma ideia do vídeo (campo animacao num trecho de narração)")
     for n, a in com if p.get("molde_novo") else []:
         if faltas(a):
@@ -168,6 +168,48 @@ def animacoes(cfg, p):
             erros.append(f"trecho {n}: ponha em animacao.na as {partes(a)} palavras da narração em que cada elemento aparece")
         elif not tempos(a, ditas):
             erros.append(f"trecho {n}: as palavras de animacao.na precisam estar na narração, nesta ordem: {', '.join(map(str, a['na']))}")
+    return erros
+
+
+def cena_por_frase(cfg, p):
+    """Toda frase nossa tem na tela o que ela diz (FALTAS_E_CORRECOES.md, 3). Foto de fundo solta reprova: correção do Matheus em 29/12/2026."""
+    if not p.get("molde_novo"):
+        return []
+    from .animacao import chave
+    from .cenas import CENAS, MARCAS
+    erros = []
+    for n, t in enumerate(p["trechos"], 1):
+        if not t["narracao"]:
+            continue
+        ditas = [(chave(w), k) for k, f in enumerate(_frases(t["narracao"])) for w in f.split()]
+        if t.get("cenas"):
+            onde, vistas = 0, {0}
+            for c in t["cenas"]:
+                nome, quando = c.get("cena"), [chave(w) for w in c.get("quando") or []]
+                if nome not in CENAS:
+                    erros.append(f"trecho {n}: a cena '{nome}' não existe; use {', '.join(CENAS)}")
+                    break
+                if not MARCAS[nome][0] <= len(quando) <= MARCAS[nome][1]:
+                    erros.append(f"trecho {n}: a cena {nome} pede de {MARCAS[nome][0]} a {MARCAS[nome][1]} palavras em quando")
+                for w in quando:
+                    k = next((k for k in range(onde, len(ditas)) if ditas[k][0] == w), None)
+                    if k is None:
+                        erros.append(f"trecho {n}: '{w}' não é dita na narração, nesta ordem (cena {nome})")
+                        break
+                    vistas.add(ditas[k][1])
+                    onde = k + 1
+            erros += [f"trecho {n}: frase sem nada na tela que a mostre: {f[:60]}" for k, f in enumerate(_frases(t["narracao"])) if k not in vistas and not erros]
+            continue
+        onde = 0
+        for i in t["imagens"]:
+            nome = str(i.get("foto") or f"cena em {i.get('em')}")
+            k = next((k for k in range(onde, len(ditas)) if i.get("na") and ditas[k][0] == chave(i["na"])), None)
+            if k is None:
+                erros.append(f"trecho {n}: {nome} está solta; diga em na a palavra da narração em que ela entra, ou troque por uma cena desenhada")
+                continue
+            onde, frase = k + 1, {w[:5] for w, f in ditas if f == ditas[k][1] and len(w) >= 4}
+            if not frase & {chave(w)[:5] for w in str(i.get("mostra") or "").split()}:
+                erros.append(f"trecho {n}: {nome} não mostra o que a frase diz; em mostra, descreva o que aparece com a palavra falada")
     return erros
 
 
@@ -208,7 +250,7 @@ def imagem_real(p):
     """Tela só com arte criada não segura ninguém: toda narração corre sobre foto ou cena real (ordem de 26/12/2026)."""
     erros = []
     for n, t in enumerate(p["trechos"], 1):
-        if p["conducao"] == "tela" and t["narracao"] and not t["imagens"]:
+        if p["conducao"] == "tela" and t["narracao"] and not t["imagens"] and not (p.get("molde_novo") and t.get("cenas")):
             erros.append(f"trecho {n}: narração sem imagem real; ponha em imagens fotos ou cenas do assunto")
         for i in t["imagens"]:
             if not i.get("foto"):
@@ -533,9 +575,12 @@ def outra_conta(cfg, p, outras):
 
 def tela(p, ps):
     """Quanto do vídeo mostra o original, cena do original sob a nossa voz e foto. Conta foto e vídeo em separado."""
-    t = {"original_s": 0.0, "cena_s": 0.0, "foto_s": 0.0}
+    t = {"original_s": 0.0, "cena_s": 0.0, "foto_s": 0.0, "desenho_s": 0.0}
     for x in ps:
         d, imgs = x["t1"] - x["t0"], p["trechos"][x["trecho"]]["imagens"]
+        if x["voz"] and p["trechos"][x["trecho"]].get("cenas"):
+            t["desenho_s"] += d
+            continue
         if not x["voz"] or not imgs:
             t["original_s"] += d
             continue

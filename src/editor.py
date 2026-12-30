@@ -3,7 +3,7 @@ import re
 import shutil
 from pathlib import Path
 
-from . import animacao
+from . import animacao, cenas
 from .core import ff, legenda
 from .gates import OFICIAL
 from .montagem import levar
@@ -76,6 +76,38 @@ def _zoom(pauta, ps):
     return e
 
 
+def trocas(p, imgs, fps):
+    """Quadro em que cada imagem entra: na palavra que ela mostra, quando a pauta diz (na); senão, em partes iguais."""
+    total = round((p["t1"] - p["t0"]) * fps)
+    if len(p.get("_em") or []) == len(imgs):
+        return [0, *(round((x - p["t0"]) * fps) for x in p["_em"][1:]), total]
+    return [round(total * k / len(imgs)) for k in range(len(imgs) + 1)]
+
+
+def roteiro_de_cenas(pauta, ps, falas):
+    """[(cena, entra, sai, segundos de cada palavra, parâmetros)]: a cena entra no começo da frase e age na palavra dita."""
+    saida = []
+    for p in ps:
+        cs = pauta["trechos"][p["trecho"]].get("cenas") if p["voz"] else None
+        if not cs:
+            continue
+        ditas = [f for f in falas if f["nossa"] and p["t0"] - .01 <= f["ini"] < p["t1"]]
+        cortes, marcas, k = [], [], 0
+        for c in cs:
+            i = k
+            em = animacao.tempos({"na": c["quando"]}, ditas[k:])
+            for w in c["quando"]:
+                k = next(j for j in range(k, len(ditas)) if animacao.chave(ditas[j]["p"]) == animacao.chave(w)) + 1
+            um = next(j for j in range(i, len(ditas)) if animacao.chave(ditas[j]["p"]) == animacao.chave(c["quando"][0]))
+            while um > i and ditas[um - 1]["p"][-1] not in ".?!…":
+                um -= 1
+            cortes.append(ditas[um]["ini"] - .08)
+            marcas.append(em)
+        cortes[0] = p["t0"]
+        saida += [(c["cena"], a, z, m, c) for c, a, z, m in zip(cs, cortes, cortes[1:] + [p["t1"]], marcas)]
+    return saida
+
+
 def narracoes(pauta, ps, arquivos, cfg, fps, pasta):
     """Imagem real das nossas narrações: fotos do assunto e cenas mudas do original, sempre em movimento. Devolve [(arquivo, pedaço)]."""
     saida = []
@@ -89,8 +121,9 @@ def narracoes(pauta, ps, arquivos, cfg, fps, pasta):
                   "[f][sombra]overlay=shortest=1,scale=out_range=tv:out_color_matrix=bt709,setparams=range=tv:colorspace=bt709:color_primaries=bt709:color_trc=bt709:chroma_location=left,format=yuv420p[v]")  # foto e vídeo com os mesmos dados de cor: se mudam no meio, a imagem congela
         if pauta.get("molde_novo"):  # sem mancha: só uma faixa escura e leve atrás da legenda
             sombra = sombra.replace(f"0x{cfg['identidade']['escuro']}", "black").replace("215*clip((Y-760)/520,0,1)", "125*clip((Y-1180)/200,0,1)*clip((1760-Y)/200,0,1)")
+        cortes = trocas(p, imgs, fps)
         for k, i in enumerate(imgs):  # uma por vez: juntas, as fotos grandes esgotam a memória
-            q = round(total * (k + 1) / len(imgs)) - round(total * k / len(imgs))
+            q = cortes[k + 1] - cortes[k]
             if i.get("foto"):  # aproxima ou afasta devagar, alternando
                 anda, entrada = f"{.12 / q:.6f}*on", ["-i", i["_arquivo"]]
                 cheia = f"scale=2160:3840:force_original_aspect_ratio=increase:flags=lanczos,crop=2160:3840:x='(iw-2160)*{float(i['x'])}':y=(ih-3840)/2,setsar=1"
@@ -115,7 +148,7 @@ def narracoes(pauta, ps, arquivos, cfg, fps, pasta):
 
 def imagem(pauta, ps, cfg, fps):
     """Filtros que levam [src] a [q], em 1080x1920."""
-    ps = [p for p in ps if not (p["voz"] and pauta["trechos"][p["trecho"]]["imagens"])] or ps  # foco e zoom valem para o trecho, não para a narração com imagem própria
+    ps = [p for p in ps if not (p["voz"] and (pauta["trechos"][p["trecho"]]["imagens"] or pauta["trechos"][p["trecho"]].get("cenas")))] or ps  # foco e zoom valem para o trecho, não para a narração com imagem própria
     q, tipo, foco, zoom = pauta["quadro"], layout(pauta), _foco(pauta, ps), _zoom(pauta, ps)
     recorte = lambda b: f"crop=w=iw*{b[2]}:h=ih*{b[3]}:x=iw*{b[0]}:y=ih*{b[1]}," if b else ""
     cobrir = lambda alt, x="0.5": (f"scale=1080:{alt}:force_original_aspect_ratio=increase:flags=lanczos,"
@@ -212,7 +245,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
         avisos = [x for x in avisos if x[0] is not None and x[0] >= livre]
     telas = []  # quando cada cartela fica na tela; os segundos do gancho não contam
     for p in ps:
-        if titulo := pauta["trechos"][p["trecho"]]["cartela"]:
+        if (titulo := pauta["trechos"][p["trecho"]]["cartela"]) and not pauta["trechos"][p["trecho"]].get("cenas"):  # a cena já traz as suas palavras
             telas.append((p["t0"], p["t1"] if nossa else min(max(p["t0"], livre) + tx["cartela_s"], p["t1"]), titulo))
     fora = lambda a: a if nossa else next((z for i, z, _ in telas if i <= a < z), a)  # aviso não divide a tela com a cartela, salvo na tela nossa, que tem lugar para os dois
     avisos = sorted((fora(max(a, livre)), _limpo(t)) for a, t in avisos if a is not None and t.strip())
@@ -256,9 +289,13 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
             linhas.append(f"Dialogue: 0,{_hora(a)},{_hora(b)},Legenda,,0,0,0,,{desenho}")
         por(max(a, livre), b, "Gancho", y_titulo, f"{{\\fs120\\fad(120,0)}}{pintar(titulo)}")
     for p in ps:
+        if p["voz"] and pauta["trechos"][p["trecho"]].get("cenas"):  # desenho nunca passa por registro real
+            por(p["t0"], p["t1"], "Credito", Y["credito"], f"Cena desenhada • {_limpo(pauta['marca'])}", esq, 4, 3)
+            continue
         if p["voz"] and (imgs := pauta["trechos"][p["trecho"]]["imagens"]):  # cada imagem leva o seu crédito
             fps = pauta.get("fps") or 30  # a troca cai no mesmo quadro em que narracoes() troca a imagem; senão o selo erra por um instante
-            troca = lambda k: p["t0"] if not k else p["t1"] if k == len(imgs) else p["t0"] + round(round((p["t1"] - p["t0"]) * fps) * k / len(imgs)) / fps - .01
+            cortes = trocas(p, imgs, fps)
+            troca = lambda k: p["t0"] if not k else p["t1"] if k == len(imgs) else p["t0"] + cortes[k] / fps - .01
             for k, i in enumerate(imgs):
                 dito = credito_foto(i, pauta.get('idioma', 'pt-BR')) if i.get("foto") else credito(criador, pauta["fontes"][i["fonte"]])
                 por(troca(k), troca(k + 1), "Credito", Y["credito"], _limpo(dito), esq, 4, 3)
@@ -319,6 +356,8 @@ def momentos_de_som(cfg, pauta, ps):
                 sons += [(max(x, ini), "golpe") for x in em[:-1]] + [(max(em[-1], ini), "clique")]
                 continue
             sons += [(ini, "golpe"), (ini + {"versus": (fim - ini) * .55, "contador": min(1.4, (fim - ini) * .6)}.get(a["tipo"], .7), "clique")]
+    for k, (_, a, _, em, _) in enumerate(pauta.get("_cenas") or []):  # cada gesto da cena tem o seu som, na palavra dita
+        sons += [(max(a - .06, 0), "passagem")] * bool(k) + [(x, "golpe") for x in em[:-1]] + [(em[-1], "clique" if len(em) > 1 else "golpe")]
     return sons
 
 
@@ -357,7 +396,14 @@ def montar(cfg, pauta, criador, arquivos, ps, falas, vozes, pasta, saida):
     for p in ps:
         if a := pauta["trechos"][p["trecho"]].get("animacao"):
             a["_em"] = animacao.tempos(a, [f for f in falas if f["nossa"] and p["t0"] - .01 <= f["ini"] < p["t1"]])
+        imgs = pauta["trechos"][p["trecho"]]["imagens"] if p["voz"] else []
+        if imgs and all(i.get("na") for i in imgs):
+            p["_em"] = animacao.tempos({"na": [i["na"] for i in imgs]}, [f for f in falas if f["nossa"] and p["t0"] - .01 <= f["ini"] < p["t1"]])
+    pauta["_cenas"] = roteiro_de_cenas(pauta, ps, falas)
     escrever_textos(cfg, pauta, criador, ps, falas, pasta / "textos.ass")
+    if pauta["_cenas"]:
+        cab = (pasta / "textos.ass").read_text(encoding="utf-8").split("[V4+ Styles]")[0]
+        (pasta / "cenas.ass").write_text(cab + cenas.ESTILO + "\n".join(cenas.eventos(pauta["_cenas"], cfg["identidade"]["destaque"])) + "\n", encoding="utf-8")
     volume = _som(cfg, pauta, ps, arquivos, vozes, pasta)
     larg, alt = base["largura"] // 2 * 2, base["altura"] // 2 * 2
     filtros = []
@@ -372,6 +418,9 @@ def montar(cfg, pauta, criador, arquivos, ps, falas, vozes, pasta, saida):
     for k, (_, p) in enumerate(reais):
         filtros.append(f"[{len(ps) + 1 + k}:v]setpts=PTS-STARTPTS+{p['t0']:.4f}/TB[r{k}];{base_q}[r{k}]overlay=eof_action=pass:enable='between(t,{p['t0'] - .5 / fps:.4f},{p['t1'] - .5 / fps:.4f})'[q{k}]")
         base_q = f"[q{k}]"
+    if pauta["_cenas"]:
+        filtros.append(base_q + "ass=cenas.ass[desenho]")
+        base_q = "[desenho]"
     filtros.append(base_q + "ass=textos.ass:fontsdir=letras,format=yuv420p[v]")
     v = cfg["video"]
     ff.ffmpeg([*_entradas(ps, arquivos), "-i", "som.wav", *(x for r, _ in reais for x in ("-i", r)), "-filter_complex", ";".join(filtros) + f";[{len(ps)}:a]{volume}[a]", "-map", "[v]", "-map", "[a]",

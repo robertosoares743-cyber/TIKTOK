@@ -36,6 +36,24 @@ def repartir(texto, ini, fim):
     return saida
 
 
+def casar(texto, ini, fim, ouvidas):
+    """Palavras do texto no tempo em que foram ouvidas; a que não casou fica entre as vizinhas."""
+    import difflib
+    chave = lambda s: re.sub(r"\W", "", s.lower())
+    saida = repartir(texto, ini, fim)
+    fixas = {}
+    for a, b, n in difflib.SequenceMatcher(None, [chave(w["p"]) for w in saida], [chave(w["p"]) for w in ouvidas], autojunk=False).get_matching_blocks():
+        fixas.update({a + k: ouvidas[b + k] for k in range(n)})
+    marcos = [(-1, ini)] + [(k, None) for k in sorted(fixas)] + [(len(saida), fim)]
+    for (a, _), (b, _) in zip(marcos, marcos[1:]):
+        t0, t1 = fixas[a]["fim"] if a in fixas else ini, fixas[b]["ini"] if b in fixas else fim
+        for w, r in zip(saida[a + 1:b], repartir(" ".join(w["p"] for w in saida[a + 1:b]), t0, max(t1, t0))):
+            w.update(ini=r["ini"], fim=r["fim"])
+        if b in fixas:
+            saida[b].update(ini=max(fixas[b]["ini"], ini), fim=min(max(fixas[b]["fim"], fixas[b]["ini"] + .05), fim + .2))
+    return saida
+
+
 def _marcadas(linha, ini, fim):
     """Legenda automática do YouTube (.vtt) já traz o tempo de cada palavra."""
     partes = re.split(_MARCA, linha)

@@ -1463,6 +1463,13 @@ comparadas aos vídeos de IA mais estourados, cada uma com a correção.
       12), tabela em `AUDITORIA_ESPECTADOR.md`, parte 7. Falta: música com direito, 3D, pauta de comentário e reembalagem
 - [x] Status desta entrada atualizado em 29/12/2026: parcial
 
+**Segundo retorno do Claude Code (29/12/2026):** o Matheus reprovou a primeira prova (foto de console sem relação com a
+frase). Refeita com a criação mudada de verdade: motor de desenho próprio (`src/desenho.py`, `src/cenas.py`), uma cena por
+frase, gesto na palavra ouvida, personagem fixo (o Segredo), caixa em 3D, passagem pela fechadura e trava
+`gates.cena_por_frase`. Resultado medido: 64,5 s, 29,6 s de fala original (46%), 34,9 s de cena desenhada, nenhuma foto,
+16 frases conferidas uma a uma no quadro, nada parado por 0,5 s ou mais, 72 testes passaram. Estudo completo em `AUDITORIA_CRIACAO.md`. Espera o julgamento do Matheus, inclusive sobre a
+tela cheia desenhada, que muda a ordem dele de 26/12 (imagem real o tempo todo). Nada publicado.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

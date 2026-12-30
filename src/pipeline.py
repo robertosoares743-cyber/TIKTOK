@@ -91,7 +91,7 @@ class Projeto:
             trechos.append({"fonte": f, "ini": ini, "fim": fim, "narracao": fala, "rotulo": str(t.get("rotulo") or "").strip(),
                             "cartela": str(t.get("cartela") or "").strip() if fala else "",
                             "imagens": [{"fonte": f, "zoom": 1.0, "x": .5, **i, **({"em": seg(i["em"])} if "em" in i else {})} for i in t.get("imagens") or []] if fala else [],
-                            "animacao": dict(t.get("animacao") or {}) if fala else {}, "comentario": "" if fala else str(t.get("comentario") or "").strip(), "en": str(t.get("en") or "").strip()})
+                            "animacao": dict(t.get("animacao") or {}) if fala else {}, "cenas": [dict(c) for c in t.get("cenas") or []] if fala else [], "comentario": "" if fala else str(t.get("comentario") or "").strip(), "en": str(t.get("en") or "").strip()})
         if not trechos:
             raise ErroModulo("pauta sem trechos")
         c = p.get("capa") or {}
@@ -150,7 +150,7 @@ def _antes(proj, p):
     c = proj.criadores.get(p["criador"])
     erros = (gates.politica(p["criador"], c) + gates.pagamento(proj.cfg, p, c) + gates.regras(p, c) + gates.origem(proj.cfg, p, c) + gates.conducao(proj.cfg, p)
              + gates.linguagem(p) + gates.edicao(proj.cfg, p) + gates.imagem_real(p) + gates.capa_real(p) + gates.repetido(proj.cfg, p, _aprovados(proj, p["id"]))
-             + gates.idioma(proj.cfg, p) + gates.cta(proj.cfg, p) + gates.fato(p) + gates.embalagem(proj.cfg, p) + gates.enquadre(proj.cfg, p) + gates.animacoes(proj.cfg, p) + gates.roteiro(proj.cfg, p) + gates.outra_conta(proj.cfg, p, _outras(proj, p)))
+             + gates.idioma(proj.cfg, p) + gates.cta(proj.cfg, p) + gates.fato(p) + gates.embalagem(proj.cfg, p) + gates.enquadre(proj.cfg, p) + gates.animacoes(proj.cfg, p) + gates.cena_por_frase(proj.cfg, p) + gates.roteiro(proj.cfg, p) + gates.outra_conta(proj.cfg, p, _outras(proj, p)))
     for f, arq in zip(p["fontes"], p["_arquivos"]):
         if not arq.is_file():
             erros.append(f"não achei o vídeo original {f.get('arquivo')}")
@@ -237,7 +237,10 @@ def _ouvir_voz(proj, p, vozes, pasta, cv, ouvir=None):
         ws = (ouvir or ouvido.ouvir)(proj.cfg, [(pasta / v["arquivo"], 0, v["duracao"] + .3)], pasta, lingua)
         for n, f in enumerate(v["frases"]):
             fim = v["frases"][n + 1]["ini"] if n + 1 < len(v["frases"]) else f["fim"] + 1
-            ditas.append((f["texto"], " ".join(w["p"] for w in ws if f["ini"] - .12 <= (w["ini"] + w["fim"]) / 2 < fim - .12)))
+            suas = [w for w in ws if f["ini"] - .12 <= (w["ini"] + w["fim"]) / 2 < fim - .12]
+            ditas.append((f["texto"], " ".join(w["p"] for w in suas)))
+            if p["molde_novo"]:  # o tempo ouvido de cada palavra: é nele que a cena e a legenda entram
+                f["palavras"] = legenda.casar(f["texto"], f["ini"], f["fim"], suas)
     return gates.pronuncia(ditas, cv["entendido_min"], lingua), len(ditas)
 
 

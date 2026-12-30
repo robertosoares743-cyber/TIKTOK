@@ -12,10 +12,32 @@ Pedida no `VISUAL.md` (seção 6) e no `ESTUDO_MELHORIAS.md` (C18). Tudo aqui é
 | fechadura | elemento fixo da `@cortesecreto.br`, ao lado do @; gira a cada virada | automático no molde novo | `src/animacao.py` |
 | passagem, golpe, clique | som da troca de bloco, da animação e do resultado | automático no molde novo | `src/sons.py` |
 
-Campos comuns da animação: `na`, obrigatório no molde novo, são as palavras da narração em que cada elemento aparece, na ordem (no `versus` com vencedor são três: esquerda, direita e a palavra em que o vencedor acende); `dura` é o tempo na tela (padrão 6 s). Número em animação segue a regra de sempre: precisa de `fato_fonte`.
+## Cenas desenhadas (em teste, espera a aprovação do Matheus)
+
+Na prova de 29/12/2026 cada frase da narração tem a sua cena, em tela cheia. O campo é `cenas`, no trecho narrado, no lugar de `imagens`. A cena entra no começo da frase, e cada gesto acontece na palavra de `quando`, no tempo ouvido na gravação. Motor em `src/desenho.py`, cenas em `src/cenas.py`, travas em `gates.cena_por_frase`.
+
+**O Segredo** é o personagem fixo da `@cortesecreto.br`. Ficha travada: cadeado dourado, arco de aço, dois olhos grandes, fechadura como boca, moletom roxo, tênis branco. Muda a situação e a expressão, nunca o visual. A `@eduu343` não usa o Segredo.
+
+| Cena | O que mostra | `quando` | Outros campos |
+|---|---|---|---|
+| `assistir` | reação diante da tela: choro, legenda que não se entende ou que se entende, cena que repete | choro, legenda; com `volta: true`, repetição e choro | `legenda: embaralhada` ou `certa`, `frase`, `volta` |
+| `medidor` | verdade ou exagero, ou outros dois lados; o ponteiro decide | uma palavra por movimento | `alvo: esquerda`, `direita` ou lista; `esquerda`, `direita` (nomes) |
+| `caixa3d` | um objeto apresentado, girando em 3D | a palavra que o nomeia | `linhas` (até 2) |
+| `prova` | documento que chega e é descartado | chegada, risco | `titulo`, `nota` |
+| `sobrou` | uma coisa se quebra, as outras enchem o coração | nome, quebra, um por ícone, total | `balao`, `icones` (`nota`, `silencio`, `rosto`) |
+| `porta` | um lado barrado, outro que passa pela fechadura | quem fica, "fora", quem passa, "entrou" | `fora` |
+| `balanca` | o que pesa mais | a palavra do peso | `esquerda`, `direita` |
+| `legendas` | uma chave que liga e se espalha por várias telas | liga, espalha | `titulo` |
+| `pergunta` | o Segredo aponta para quem assiste | a palavra que chama, a que abre o balão | |
+
+Tema novo pede cena nova: some em `src/cenas.py`, com a sua linha aqui. Repetir as mesmas cenas na mesma ordem em outro vídeo é molde. O desenho é nosso e aparece na tela como "Cena desenhada"; ele explica, nunca finge ser registro do fato.
+
+## Animações pequenas
+
+Ficam para trecho com `imagens`. Campos comuns da animação: `na`, obrigatório no molde novo, são as palavras da narração em que cada elemento aparece, na ordem (no `versus` com vencedor são três: esquerda, direita e a palavra em que o vencedor acende); `dura` é o tempo na tela (padrão 6 s). Número em animação segue a regra de sempre: precisa de `fato_fonte`.
 
 ## Uso
 
 | Vídeo | Peças | Situação |
 |---|---|---|
-| 2026-12-28-chorou-sem-entender | versus, desenho, fechadura, três sons | vídeo de prova, espera o julgamento do Matheus |
+| 2026-12-28-chorou-sem-entender | `assistir`, `medidor`, `caixa3d`, `prova`, `sobrou`, `porta`, `balanca`, `legendas`, `pergunta`; o Segredo; três sons | vídeo de prova, espera o julgamento do Matheus |

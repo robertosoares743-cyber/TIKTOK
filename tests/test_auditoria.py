@@ -93,7 +93,7 @@ def test_foto_e_video_contados_em_separado(proj, gravar):
     foto = {"foto": "fontes/f.jpg", "autor": "A", "licenca": "CC0", "url": "https://example.com/f"}
     p = gravar(id=NOVA, trechos=[{"inicio": 0, "narracao": "Abre.", "cartela": "A", "imagens": [foto, {"em": 3}]}, {"inicio": 2, "fim": 6}, {"inicio": 6, "narracao": "Fecha.", "imagens": [foto, foto]}])
     ps = [{"trecho": 0, "t0": 0, "t1": 4, "voz": True}, {"trecho": 1, "t0": 4, "t1": 8, "voz": False}, {"trecho": 2, "t0": 8, "t1": 18, "voz": True}]
-    assert gates.tela(p, ps) == {"original_s": 4.0, "cena_s": 2.0, "foto_s": 12.0}
+    assert gates.tela(p, ps) == {"original_s": 4.0, "cena_s": 2.0, "foto_s": 12.0, "desenho_s": 0.0}
     erros = gates.realidade(proj.cfg, p, ps)
     assert tem(erros, "foto em 67%") and tem(erros, "abre com foto")
     p["trechos"][0]["imagens"] = [{"em": 3}]
@@ -199,3 +199,32 @@ def test_tela_parada_reprova(proj, tmp_path):
     ff.ffmpeg(["-f", "lavfi", "-i", "color=c=gray:s=270x480:d=2", "-pix_fmt", "yuv420p", parado], cwd=tmp_path)
     ff.ffmpeg(["-f", "lavfi", "-i", "testsrc=s=270x480:r=30:d=2", "-pix_fmt", "yuv420p", "-vf", "rotate=t", vivo], cwd=tmp_path)
     assert tem(gates.movimento(proj.cfg, {"molde_novo": True}, ff.parados(parado, 1)), "tela parada") and ff.parados(vivo, 1) == []
+
+
+def test_foto_solta_reprova_e_cena_por_frase(proj, gravar):
+    """Correção do Matheus, 29/12/2026: console de fundo enquanto a voz fala de outra coisa."""
+    foto = {"foto": "fontes/f.jpg", "autor": "A", "licenca": "CC0", "url": "https://example.com/f"}
+    narra = lambda **k: gravar(id=NOVA, molde_novo=True, trechos=[ABRE[0], {"inicio": 7, "narracao": "Ele chorou no fim. Parece exagero.", "cartela": "A", **k}, *ABRE[2:3]])
+    ver = lambda **k: gates.cena_por_frase(proj.cfg, narra(**k))
+    assert tem(ver(imagens=[foto]), "está solta")
+    assert tem(ver(imagens=[{**foto, "na": "chorou", "mostra": "um console de videogame"}]), "não mostra o que a frase diz")
+    assert ver(imagens=[{**foto, "na": "chorou", "mostra": "homem que chorou na plateia"}]) == []
+    chora, mede = {"cena": "assistir", "quando": ["chorou"]}, {"cena": "medidor", "quando": ["exagero"]}
+    assert ver(cenas=[chora, mede]) == []
+    assert tem(ver(cenas=[chora]), "frase sem nada na tela")
+    assert tem(ver(cenas=[mede, chora]), "nesta ordem") and tem(ver(cenas=[{"cena": "pizza"}]), "não existe")
+
+
+def test_palavra_no_tempo_ouvido():
+    from src.core import legenda
+    ws = legenda.casar("Ele chorou no fim.", 0, 4, [{"p": "chorou", "ini": 1.5, "fim": 2.0}, {"p": "fim", "ini": 3, "fim": 3.4}])
+    assert [w["p"] for w in ws] == ["Ele", "chorou", "no", "fim."] and (ws[1]["ini"], ws[3]["ini"]) == (1.5, 3)
+    assert ws[0]["fim"] <= 1.5 and 2.0 <= ws[2]["ini"] < 3
+
+
+def test_toda_cena_se_desenha():
+    from src import cenas
+    for nome, f in cenas.CENAS.items():
+        ev = [.4 + .4 * k for k in range(cenas.MARCAS[nome][1])]
+        a, b = (cenas.quadro(nome, t, ev, {}, 4, "4DE3FF").itens for t in (1.0, 1.5))
+        assert len(a) > 20 and a != b, nome  # desenha e se move

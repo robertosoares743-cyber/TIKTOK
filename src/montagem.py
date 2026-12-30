@@ -62,7 +62,7 @@ def falas(ps, palavras, vozes):
             if p["trecho"] not in vistos:
                 vistos.add(p["trecho"])
                 for f in vozes[p["trecho"]]["frases"]:
-                    saida += [{**w, "ini": p["t0"] + w["ini"], "fim": p["t0"] + w["fim"], "nossa": True} for w in repartir(f["texto"], f["ini"], f["fim"])]
+                    saida += [{**w, "ini": p["t0"] + w["ini"], "fim": p["t0"] + w["fim"], "nossa": True} for w in f.get("palavras") or repartir(f["texto"], f["ini"], f["fim"])]
             continue
         for w in palavras.get(p["fonte"], []):
             meio = (w["ini"] + w["fim"]) / 2

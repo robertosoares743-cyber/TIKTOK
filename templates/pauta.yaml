@@ -13,6 +13,11 @@ tese: ""                                # a nossa leitura do momento, em uma fra
 embalagem:                              # decidida antes do roteiro
   promessa: ""                          # o que título e capa prometem e o vídeo cumpre
   demanda: ""                           # prova de que o tema já rendeu: vídeo muito acima da média de outro canal, com link
+  # NARRAÇÃO: cada frase tem a cena que a mostra. No trecho narrado, no lugar de imagens:
+  #   cenas:
+  #     - {cena: assistir, quando: [chorou, entendeu], legenda: embaralhada}   # quando: palavras da narração, na ordem em que são ditas
+  #     - {cena: medidor, quando: [exagero], alvo: esquerda}
+  # Catálogo em BIBLIOTECA_VISUAL.md. Foto só entra com na (a palavra em que aparece) e mostra (o que se vê, com uma palavra da frase).
   # animacao leva "na": as palavras da narração em que cada elemento aparece, na ordem. Frase de até 18 palavras; a última volta a uma ideia do gancho.
   formato_casa: ""                      # debate com placar | fato ou boato | quanto custa | verdade ou exagero
 

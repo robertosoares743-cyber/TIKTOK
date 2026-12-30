@@ -22,37 +22,38 @@ fontes:
 
 trechos:
   - {inicio: 15.1, fim: 21.93, en: "It's the first game that ever made me cry. It was Metal Gear Solid 3, and I didn't speak English well. I didn't get 100% of the story."}
-  - inicio: 5
-    en: "Can you cry over a story you didn't understand? Sounds like an exaggeration. But he explains why it had to be this game, and it has nothing to do with grades in English."
+  - inicio: 21.93                # continua de onde ele parou: a fechadura se abre por cima
+    en: "Can you cry over a story you didn't understand? Sounds like an exaggeration. But he explains why it had to be this game. And grades in English have nothing to do with it."
     cartela: "DÁ PARA *CHORAR ASSIM?*"
-    narracao: "Dá para chorar com uma história que você não entendeu? Parece exagero. Só que ele explica por que foi justo esse jogo. E a resposta não tem nada a ver com nota em inglês."
-    imagens:
-      - {em: 30.95, x: 0.385, vel: 0.3}   # ele ouve, antes de responder
-      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.72, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
-      - {em: 3.1, x: 0.47, vel: 0.33}
+    narracao: "Dá para chorar com uma história que você não entendeu? Parece exagero. Só que ele explica por que foi justo esse jogo. E nota em inglês não tem nada a ver com isso."
+    cenas:
+      - {cena: assistir, quando: [chorar, entendeu], legenda: embaralhada}
+      - {cena: medidor, quando: [exagero], alvo: esquerda}
+      - {cena: caixa3d, quando: [jogo], linhas: ["METAL GEAR", "SOLID 3"]}
+      - {cena: prova, quando: [nota, nada], titulo: "INGLÊS"}
   - {inicio: 8.2, fim: 15.0, en: "Because it's the game that made me fall in love with video games. The moment I said, man, I love this medium."}
-  - inicio: 5
+  - inicio: 15.0
     en: "Think about what was left for him. Of the dialogue, pieces. Of the music, the silence and the characters' faces, everything. The language stayed out. The scene got in whole. And that's what weighed at the hardest moment of the game."
     cartela: "O QUE *SOBROU*"
     narracao: "Pense no que sobrou para ele. Do diálogo, pedaços. Da música, do silêncio e do rosto dos personagens, tudo. O idioma ficou de fora. A cena entrou inteira. E foi ela que pesou na hora mais difícil do jogo."
-    animacao: {tipo: versus, esquerda: "O idioma|pedaços", direita: "A cena|inteira", vence: direita, na: [idioma, cena, inteira], dura: 7}
-    imagens:
-      - {em: 6.0, x: 0.1, y: 0.6, zoom: 1.12, vel: 0.6}   # quem está ouvindo, em plano aberto
-      - {foto: fontes/fotos/ps2-console.jpg, inteira: true, x: 0.5, autor: "Evan-Amos", licenca: "Domínio público", url: "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-wController-L.jpg"}
-      - {em: 4.3, x: 0.47, vel: 0.3}
-      - {foto: fontes/fotos/kojima-2018.jpg, x: 0.4, autor: "KniBaron from Bangkok, Thailand", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
+    cenas:
+      - {cena: sobrou, quando: [diálogo, pedaços, música, silêncio, rosto, tudo], balao: "DIÁLOGO", icones: [nota, silencio, rosto]}
+      - {cena: porta, quando: [idioma, fora, cena, entrou], fora: "IDIOMA"}
+      - {cena: balanca, quando: [pesou], esquerda: "FRASE", direita: "CENA"}
   - {inicio: 21.95, fim: 37.95, en: "But that final battle, Naked Snake against The Boss, in that field... Thanks for the spoiler! I only played 1 and 2, I was saving it. I was going to play it this Christmas."}
-  - inicio: 5
+  - inicio: 37.95
     en: "True or exaggerated? Our answer: true. First comes the scene, then the tears, and the line only confirms it. Subtitles help, and every game should have them. That's why people rewatch an ending they already know and cry again. Which game marked you before you even understood the story?"
     cartela: "VERDADE *OU EXAGERO?*"
     narracao: "Verdade ou exagero? A nossa resposta: verdade. Primeiro vem a cena, depois o choro, e a frase só confirma. Legenda ajuda, e todo jogo deveria ter. Por isso tem gente que revê um final que já conhece e chora de novo. Qual jogo marcou você antes mesmo de entender a história?"
-    animacao: {tipo: desenho, passos: [Cena, Choro, Frase], na: [cena, choro, frase], dura: 5}
-    imagens:
-      - {em: 110.42, x: 0.44, vel: 0.35}   # ela ouve e sorri
-      - {foto: fontes/fotos/ps2-controle.jpg, x: 0.4, autor: "Hayden Schiff", licenca: "CC BY 4.0", url: "https://commons.wikimedia.org/wiki/File:PlayStation_2_connecting_a_controller.jpg"}
-      - {em: 9.6, x: 0.1, y: 0.6, zoom: 1.12, vel: 0.6}
-      - {foto: fontes/fotos/kojima-2018.jpg, x: 0.45, autor: "KniBaron from Bangkok, Thailand", licenca: "CC BY 2.0", url: "https://commons.wikimedia.org/wiki/File:Kojima_Death_Stranding_2018.jpg"}
+    cenas:
+      - {cena: medidor, quando: [exagero, verdade], alvo: [esquerda, direita]}
+      - {cena: assistir, quando: [choro, frase], legenda: certa}
+      - {cena: legendas, quando: [legenda, todo]}
+      - {cena: assistir, quando: [revê, chora], volta: true}
+      - {cena: pergunta, quando: [você, história]}
 
+zooms:
+  - {em: 29.9, dura: 1.3, escala: 1.12}   # o riso do spoiler
 gancho: "CHOROU SEM *ENTENDER A HISTÓRIA*"
 pergunta: "Qual jogo marcou você antes mesmo de entender a história?"
 capa: {em: 20, texto: "CHOROU SEM ENTENDER"}
