@@ -277,12 +277,17 @@ Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (
 - **Produto só no visual, sem fala** (correção dele em 30/12/2026): a narração e a legenda falam somente do assunto do vídeo do canal.
   Nome, uso, preço, link e como comprar aparecem escritos na metade do produto, como uma propaganda muda.
 - Tela dividida desde o primeiro quadro, sem capa nem abertura antes: metade vídeo, metade produto, as duas em movimento.
-- A metade do produto mostra o tempo todo que o link está no comentário fixado e no perfil, e leva "Publicidade" escrito.
+- A metade do produto mostra o tempo todo que o link está no comentário fixado e no perfil. Sem a linha
+  "publicidade • números de exemplo" (ele mandou tirar em 30/12/2026): o aviso de publicidade é o do próprio TikTok, sempre ligado.
 - **Modelo:** o Short de teste da sessão YouTube (`short_teste_v3`, ordem dele em 30/12/2026: "Quero igual o que a sessão youtube fez").
   Vídeo em cima; faixa preta com a legenda; faixa roxa fixa com o nome do produto e onde está o link, **sem o preço**; título da etapa;
   planilha em movimento; no fim, o toque na conta, o link do perfil e o comentário fixado. Tudo com a marca `@cortesecreto.br`.
-- **Comentário fixado sempre** (ordem dele em 30/12/2026): ao publicar vídeo com o produto, postar um comentário nosso com o link
-  https://cakto-rho.vercel.app/ e fixar. Sem o comentário fixado, a publicação não está terminada. Vale para todo vídeo curto com o produto.
+- **Comentário automático e fixado** (ordem dele em 30/12/2026): em todo vídeo com a propaganda do produto financeiro, logo depois de
+  publicar eu mesmo escrevo o comentário e fixo, sem perguntar de novo. Texto: `A planilha deste vídeo: https://cakto-rho.vercel.app/`.
+  Sem o comentário fixado, a publicação não está terminada; se a tela não deixar fixar, aviso o Matheus.
+- **Descrição com o link no perfil** (ordem dele em 30/12/2026): toda descrição de vídeo com o produto leva a linha
+  `Planilha Organização Financeira 2027: link no perfil.`, depois do texto do assunto e antes dos créditos.
+- A ordem vale para o comentário e a descrição. Publicar o vídeo continua dependendo do ok dele e das duas verificações do TikTok.
 - Vídeo com o produto fica fora das Recompensas (`MONETIZACAO.md`) e sai com o aviso de conteúdo comercial do TikTok ligado.
 - O corte de criador não divide tela com o produto: só material nosso ou de licença que aceite anúncio.
 - Ainda não há trava no pipeline: o formato é montado à parte e a conferência do tema é feita antes de montar.
