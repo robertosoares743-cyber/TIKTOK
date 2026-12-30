@@ -256,3 +256,13 @@ partir de 30/12/2026 ou com `molde_novo: true`. O que entrou e o que falta está
 
 Leia e siga o `AUDITORIA_CRIACAO.md` (a tela cheia desenhada espera o ok do Matheus): a ordem de criação, a cena que nasce de cada frase, o personagem fixo e a conferência
 frase por frase antes de mostrar o vídeo ao Matheus. Trava: `gates.cena_por_frase`.
+
+## Tudo no meio da tela (obrigatório)
+
+Ordem do Matheus em 29/12/2026: trabalhar **sempre centralizado ao meio**, com frase, escrita e imagem. Vale para todo formato.
+
+- Texto, legenda, crédito, marca e capa em x = 540, o meio da tela; `zona` com margens iguais. Trava: `gates.centralizado`.
+- Imagem real com o rosto de quem fala no meio; com duas pessoas, o meio entre elas. Conferir com a linha do meio antes de mostrar.
+- Cena desenhada com personagem e objeto principal no meio.
+- A legenda em inglês traduz só o que está sendo dito naquele momento, uma frase para cada frase, com sentido em inglês. Trava: `gates.ingles_junto`.
+- Texto que não se lê, embaralhado ou de enfeite não entra em vídeo.

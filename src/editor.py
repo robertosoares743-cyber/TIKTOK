@@ -4,6 +4,7 @@ import shutil
 from pathlib import Path
 
 from . import animacao, cenas
+from .desenho import largura
 from .core import ff, legenda
 from .gates import OFICIAL
 from .montagem import levar
@@ -13,6 +14,7 @@ ROSTO = 820                      # altura da parte de cima na tela dividida (43%
 DIVISOR = 6
 PAINEL = 1150                    # onde começa o painel de comentário, no layout de podcast
 Y = {"credito": 1530, "marca": 250, "legenda": 1390, "pergunta": 1180}
+Y_NOVO = {"credito": 312, "marca": 256, "legenda": 1420, "pergunta": 1312}  # marca e crédito no alto; imagem e legenda no meio da tela
 
 
 def _cor(rgb, alfa="00"):
@@ -146,10 +148,43 @@ def narracoes(pauta, ps, arquivos, cfg, fps, pasta):
     return saida
 
 
+def recorte_cheio(q):
+    b = q.get("cheio")
+    return f"crop=w=iw*{b[2]}:h=ih*{b[3]}:x=iw*{b[0]}:y=ih*{b[1]}," if b else ""
+
+
+def planos(m, ps, falas):
+    """[(início, fim, perto)]: na fala original, o enquadramento troca no começo de uma palavra, sem passar de plano_max_s."""
+    saida, perto = [], False
+    for p in (p for p in ps if not p["voz"]):
+        a, inicios = p["t0"], [f["ini"] for f in falas if p["t0"] < f["ini"] < p["t1"]]
+        while a < p["t1"] - .01:
+            z = p["t1"]
+            if z - a > m["plano_max_s"]:
+                cabem = [x for x in inicios if a + 1.6 <= x <= a + m["plano_max_s"] and z - x >= 1.2]
+                z = cabem[-1] if cabem else min(a + m["plano_max_s"], (a + z) / 2 if z - a < m["plano_max_s"] + 1.2 else z)
+            saida.append((a, z, perto))
+            a, perto = z, not perto
+    return saida
+
+
+def _avanco(pauta, cfg):
+    """Zoom dos planos: aberto e perto se alternam em corte seco, e cada um avança devagar."""
+    e = "1"
+    for a, z, perto in reversed(pauta.get("_planos") or []):
+        base = cfg["molde_novo"]["plano_perto"] if perto else 1
+        e = f"if(between(in_time,{a - .001:.3f},{z - .001:.3f}),{base:.3f}+.04*(in_time-{a:.3f})/{max(z - a, .1):.3f},{e})"
+    return e
+
+
 def imagem(pauta, ps, cfg, fps):
     """Filtros que levam [src] a [q], em 1080x1920."""
     ps = [p for p in ps if not (p["voz"] and (pauta["trechos"][p["trecho"]]["imagens"] or pauta["trechos"][p["trecho"]].get("cenas")))] or ps  # foco e zoom valem para o trecho, não para a narração com imagem própria
     q, tipo, foco, zoom = pauta["quadro"], layout(pauta), _foco(pauta, ps), _zoom(pauta, ps)
+    if pauta.get("_planos") and tipo == "cheia":  # escala o dobro antes de aproximar, para o avanço não tremer; a aproximação mira o rosto
+        zoom = f"max({zoom},{_avanco(pauta, cfg)})"
+        return (f"[src]{recorte_cheio(q)}scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=w=1080:h=1920:x='(iw-1080)*({foco})':y=(ih-1920)/2,setsar=1,"
+                f"scale=2160:3840:flags=bilinear,zoompan=z='{zoom}':x='iw/2-iw/zoom/2':y='ih*.38-ih*.38/zoom':d=1:s=1080x1920:fps={fps},setsar=1[q]")
     recorte = lambda b: f"crop=w=iw*{b[2]}:h=ih*{b[3]}:x=iw*{b[0]}:y=ih*{b[1]}," if b else ""
     cobrir = lambda alt, x="0.5": (f"scale=1080:{alt}:force_original_aspect_ratio=increase:flags=lanczos,"
                                    f"crop=w=1080:h={alt}:x='(iw-1080)*({x})':y=(ih-{alt})/2,setsar=1")
@@ -182,6 +217,15 @@ def fatias(texto, n):
     return partes + ([atual] if atual else [])
 
 
+def em_ingles(texto, a, b, falas):
+    """[(início, fim, frase)]: cada frase em inglês fica na tela junto da frase em português que ela traduz, e sai com ela."""
+    pt = legenda.por_frase([w for w in falas if a - .01 <= w["ini"] < b])
+    en = [x for x in re.split(r"(?<=[.!?…])\s+", _limpo(texto).strip()) if x]
+    if len(pt) != len(en):  # sem par certo, reparte pelo tempo; no molde novo a trava reprova antes
+        return [(a, b, texto)]
+    return [(g[0]["ini"], min(g[-1]["fim"] + .15, pt[k + 1][0]["ini"] if k + 1 < len(pt) else b), x) for k, (g, x) in enumerate(zip(pt, en))]
+
+
 def alturas(pauta):
     """Onde ficam gancho e contexto. Na tela dividida eles fogem do rosto."""
     dividida = layout(pauta) == "dividida"
@@ -195,6 +239,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     ident, tx, z, dur = cfg["identidade"], cfg["texto"], cfg["zona"], ps[-1]["t1"]
     branco, escuro, destaque = _cor("FFFFFF"), _cor(ident["escuro"]), _cor(ident["destaque"])
     novo = bool(pauta.get("molde_novo"))
+    Y = Y_NOVO if novo else globals()["Y"]
     centro, esq, dir_ = (z["x0"] + z["x1"]) // 2, z["x0"], 1080 - z["x1"]
     estilo = lambda nome, corpo, cor, borda, caixa=1, fundo=escuro: (
         f"Style: {nome},{ident['fonte']},{corpo},{cor},{cor},{fundo},{fundo},0,0,0,0,100,100,1,0,{caixa},{borda},{0 if caixa == 3 else 2},5,{esq},{dir_},0,1")
@@ -255,10 +300,10 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
         for k, n in enumerate(numerados):
             a, b = comeco[n], comeco[numerados[k + 1]] if k + 1 < len(numerados) else dur
             b = next((p["t0"] for p in ps if p["trecho"] > n and p["voz"] and pauta["trechos"][p["trecho"]]["cartela"]), b)  # a cartela do próximo item não leva o número do anterior
-            por(a, b, "Numero", 1190, str(len(numerados) - k), z["x0"] + 60, 5)
+            por(a, min(b, fim_pergunta) if pauta["fecho"] else b, "Numero", 1190, str(len(numerados) - k))
             por(max(a, livre), min(max(a, livre) + 2.5, b), "Contexto", y_contexto, _limpo(pauta["trechos"][n]["rotulo"]))
     if pauta["frase"]:  # fala-âncora fixa no topo, como nos podcasts que o público printa
-        por(livre, dur, "Contexto", 320, f"{{\\fs60}}{_limpo(pauta['frase'])}")
+        por(livre, dur, "Contexto", 400 if novo else 320, f"{{\\fs60}}{_limpo(pauta['frase'])}")
     if pauta["fecho"] and not painel:
         por(fim_pergunta, dur, "Contexto", Y["pergunta"], _limpo(pauta["fecho"]))
 
@@ -272,12 +317,13 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
     for n, t in enumerate(pauta["trechos"]):
         seus = [p for p in ps if p["trecho"] == n]
         if t.get("en") and seus:
-            a, b, partes = seus[0]["t0"], seus[-1]["t1"], fatias(t["en"], tx.get("en_letras", 46))
-            total, c = sum(len(x) for x in partes), a
-            for x in partes:
-                d = (b - a) * len(x) / total
-                por(c, c + d, "Ingles", y_en, _limpo(x), camada=1)
-                c += d
+            for a, b, frase in em_ingles(t["en"], seus[0]["t0"], seus[-1]["t1"], falas):
+                partes = fatias(frase, tx.get("en_letras", 46))
+                total, c = sum(len(x) for x in partes), a
+                for x in partes:
+                    d = (b - a) * len(x) / total
+                    por(c, c + d, "Ingles", y_en, _limpo(x), camada=1)
+                    c += d
     forma = lambda cor, x, y, larg, alt, extra: f"{{\\an7\\pos({x},{y})\\bord0\\shad0\\1c{cor}&{extra}\\p1}}m 0 0 l {larg} 0 {larg} {alt} 0 {alt}{{\\p0}}"
     for a, b, titulo in telas:  # cartela: a imagem escurece na cor da marca e uma linha avança com a narração
         linha = f"\\fscx0\\t(0,{round((b - a) * 1000)},\\fscx100)"
@@ -290,7 +336,7 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
         por(max(a, livre), b, "Gancho", y_titulo, f"{{\\fs120\\fad(120,0)}}{pintar(titulo)}")
     for p in ps:
         if p["voz"] and pauta["trechos"][p["trecho"]].get("cenas"):  # desenho nunca passa por registro real
-            por(p["t0"], p["t1"], "Credito", Y["credito"], f"Cena desenhada • {_limpo(pauta['marca'])}", esq, 4, 3)
+            por(p["t0"], p["t1"], "Credito", Y["credito"], f"Cena desenhada • {_limpo(pauta['marca'])}", camada=3)
             continue
         if p["voz"] and (imgs := pauta["trechos"][p["trecho"]]["imagens"]):  # cada imagem leva o seu crédito
             fps = pauta.get("fps") or 30  # a troca cai no mesmo quadro em que narracoes() troca a imagem; senão o selo erra por um instante
@@ -298,21 +344,24 @@ def escrever_textos(cfg, pauta, criador, ps, falas, arq):
             troca = lambda k: p["t0"] if not k else p["t1"] if k == len(imgs) else p["t0"] + cortes[k] / fps - .01
             for k, i in enumerate(imgs):
                 dito = credito_foto(i, pauta.get('idioma', 'pt-BR')) if i.get("foto") else credito(criador, pauta["fontes"][i["fonte"]])
-                por(troca(k), troca(k + 1), "Credito", Y["credito"], _limpo(dito), esq, 4, 3)
+                por(troca(k), troca(k + 1), "Credito", Y["credito"], _limpo(dito), camada=3)
                 if i.get("selo"):  # comparação: diz o que é jogo e o que é vida real
-                    por(troca(k), troca(k + 1), "Contexto", 320, f"{{\\fs60}}{_limpo(i['selo'])}")
+                    por(troca(k), troca(k + 1), "Contexto", 400 if novo else 320, f"{{\\fs60}}{_limpo(i['selo'])}")
             continue
-        por(p["t0"], p["t1"], "Credito", Y["credito"], _limpo(credito(criador, pauta["fontes"][p["fonte"]])), esq, 4, 3)
+        por(p["t0"], p["t1"], "Credito", Y["credito"], _limpo(credito(criador, pauta["fontes"][p["fonte"]])), camada=3)
     solto = lambda a, b, texto, camada=3: linhas.append(f"Dialogue: {camada},{_hora(a)},{_hora(b)},Legenda,,0,0,0,,{texto}") if b - a > .01 else None
     for p in ps:
         if a := pauta["trechos"][p["trecho"]].get("animacao"):
             animacao.desenhar(a, *janela(a, p, livre), forma, por, solto, (branco, escuro, destaque), _limpo)
-    if novo and pauta["conta"] == "@cortesecreto.br":  # o elemento da casa é só desta conta; a outra terá o dela
+    com_simbolo = novo and pauta["conta"] == "@cortesecreto.br"
+    larg = largura(pauta["marca"], 13.7) + len(pauta["marca"])  # símbolo e nome formam um grupo só, no meio da tela
+    lado = round(centro - (84 + larg) / 2)
+    if com_simbolo:  # o elemento da casa é só desta conta; a outra terá o dela
         viradas = [p["t0"] for k, p in enumerate(ps) if not k or ps[k - 1]["trecho"] != p["trecho"]] + [dur]
         for a, b in zip(viradas, viradas[1:]):
-            for d in animacao.fechadura(destaque, escuro, esq + 34, Y["marca"], "\\frz-90\\t(0,350,\\frz0)"):
+            for d in animacao.fechadura(destaque, escuro, lado + 34, Y["marca"], "\\frz-90\\t(0,350,\\frz0)"):
                 solto(a, b, d, 4)
-    por(0, dur, "Marca", Y["marca"], pauta["marca"], esq + (84 if novo else 0), 4, 3)
+    por(0, dur, "Marca", Y["marca"], pauta["marca"], *((lado + 84, 4) if com_simbolo else (centro, 5)), 3)
     arq.write_text("\n".join(cab + linhas) + "\n", encoding="utf-8")
 
 
@@ -400,10 +449,11 @@ def montar(cfg, pauta, criador, arquivos, ps, falas, vozes, pasta, saida):
         if imgs and all(i.get("na") for i in imgs):
             p["_em"] = animacao.tempos({"na": [i["na"] for i in imgs]}, [f for f in falas if f["nossa"] and p["t0"] - .01 <= f["ini"] < p["t1"]])
     pauta["_cenas"] = roteiro_de_cenas(pauta, ps, falas)
+    pauta["_planos"] = planos(cfg["molde_novo"], ps, falas) if pauta.get("molde_novo") else []
     escrever_textos(cfg, pauta, criador, ps, falas, pasta / "textos.ass")
     if pauta["_cenas"]:
         cab = (pasta / "textos.ass").read_text(encoding="utf-8").split("[V4+ Styles]")[0]
-        (pasta / "cenas.ass").write_text(cab + cenas.ESTILO + "\n".join(cenas.eventos(pauta["_cenas"], cfg["identidade"]["destaque"])) + "\n", encoding="utf-8")
+        (pasta / "cenas.ass").write_text(cab + cenas.ESTILO + "\n".join(cenas.eventos(pauta["_cenas"], cfg["identidade"]["destaque"], [f for f in falas if f["nossa"]])) + "\n", encoding="utf-8")
     volume = _som(cfg, pauta, ps, arquivos, vozes, pasta)
     larg, alt = base["largura"] // 2 * 2, base["altura"] // 2 * 2
     filtros = []
@@ -462,7 +512,7 @@ def capa(cfg, pauta, ps, video, pasta):
     foco = pauta["quadro"].get("foco", .5)
     if isinstance(foco, list):  # vale o enquadramento do instante da capa, não o primeiro da lista
         foco = float(([f for f in foco if legenda.tempo(f["em"]) <= pauta["capa"]["em"]] or foco[:1])[-1]["x"])
-    limpa = {**pauta, "zooms": [], "quadro": {**pauta["quadro"], "foco": foco}}
+    limpa = {**pauta, "zooms": [], "_planos": [], "quadro": {**pauta["quadro"], "foco": foco}}
     ff.ffmpeg(["-ss", f"{p['ini'] + t - p['t0']:.3f}", "-i", pauta["_arquivos"][p["fonte"]], "-filter_complex",
                "[0:v]trim=end_frame=1,setpts=0[src];" + imagem(limpa, ps, cfg, 30) + ";[q]ass=capa.ass:fontsdir=letras[v]",
                "-map", "[v]", "-frames:v", "1", "-update", "1", "-q:v", "2", video.with_name(video.stem + "_capa.jpg")], cwd=pasta)

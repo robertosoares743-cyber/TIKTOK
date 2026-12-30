@@ -1,4 +1,5 @@
 """Da pauta ao vídeo aprovado. Nada aqui publica: postar é um passo separado, depois da aprovação."""
+import csv
 import hashlib
 import json
 import re
@@ -65,10 +66,11 @@ class Projeto:
         p["idioma"], p["voz_conferida"] = str(p.get("idioma") or "pt-BR"), bool(p.get("voz_conferida"))
         p["fecho"] = p["cta"].strip() or p["pergunta"].strip()  # o pedido único do vídeo: falado e na tela no fim
         p["regravada"] = str(p.get("regravada") or "")  # pauta antiga remontada depois da auditoria: diz a data e passa pelas mesmas travas
-        p["nova"] = vid[:10] >= str(self.cfg["auditoria_desde"]) or bool(p["regravada"])  # travas da auditoria de 28/12/2026 valem para pauta nova
+        solta = self._solta(vid)  # pauta que ainda não saiu não escapa das travas pela data no nome
+        p["nova"] = solta or vid[:10] >= str(self.cfg["auditoria_desde"]) or bool(p["regravada"])  # travas da auditoria de 28/12/2026 valem para pauta nova
         desde = str(self.cfg.get("legenda_en_desde") or "9999")  # legenda pequena em inglês em todo vídeo em português
-        p["en_exigida"] = p["idioma"] == "pt-BR" and (vid[:10] >= desde or p["regravada"] >= desde)
-        p["molde_novo"] = bool(p.get("molde_novo")) or max(vid[:10], p["regravada"]) >= str((self.cfg.get("molde_novo") or {}).get("desde") or "9999")
+        p["en_exigida"] = p["idioma"] == "pt-BR" and (solta or vid[:10] >= desde or p["regravada"] >= desde)
+        p["molde_novo"] = bool(p.get("molde_novo")) or solta or max(vid[:10], p["regravada"]) >= str((self.cfg.get("molde_novo") or {}).get("desde") or "9999")
         p["embalagem"] = {k: str((p.get("embalagem") or {}).get(k) or "").strip() for k in ("promessa", "demanda", "formato_casa")}
         p["conta"] = str(p.get("conta") or self.cfg["canal"]["conta"])
         if p["conta"] not in self.cfg["canal"]["contas"]:
@@ -113,6 +115,26 @@ class Projeto:
             i["_arquivo"] = (self.raiz / str(i["foto"])).resolve()
         p["_arquivos"] = [(self.raiz / str(f.get("arquivo") or "-")).resolve() for f in p["fontes"]]
         return p
+
+    def _solta(self, vid):
+        """Verdadeiro quando há registro de publicados e este id não está nele."""
+        arq = self.raiz / "registro" / "videos.csv"
+        if not arq.exists():
+            return False
+        with open(arq, encoding="utf-8", newline="") as f:
+            ids = {r["id"] for r in csv.DictReader(f, delimiter=";")}
+        return vid not in ids and vid[11:] not in ids
+
+    def usados(self, menos):
+        """Os trechos de fala original de cada vídeo já aprovado, lidos da pauta dele."""
+        saida = []
+        for f in _aprovados(self, menos):
+            arq = self.raiz / "pautas" / f"{f['id']}.yaml"
+            o = _yaml(arq) if arq.exists() else {}
+            for n, fonte in enumerate(o.get("fontes") or []):
+                ts = [(legenda.tempo(t.get("inicio", 0)), legenda.tempo(t["fim"])) for t in o.get("trechos") or [] if t.get("fim") and t.get("fonte", 0) == n]
+                saida.append({"id": f["id"], "arquivo": str(fonte.get("arquivo")), "trechos": ts})
+        return saida
 
     def legenda(self, p):
         return self.raiz / (p["legenda"] or f"pautas/{p['id']}.legenda.tsv")
@@ -241,7 +263,7 @@ def _ouvir_voz(proj, p, vozes, pasta, cv, ouvir=None):
             ditas.append((f["texto"], " ".join(w["p"] for w in suas)))
             if p["molde_novo"]:  # o tempo ouvido de cada palavra: é nele que a cena e a legenda entram
                 f["palavras"] = legenda.casar(f["texto"], f["ini"], f["fim"], suas)
-    return gates.pronuncia(ditas, cv["entendido_min"], lingua), len(ditas)
+    return gates.pronuncia(ditas, cv["entendido_min"], lingua, curtas=p["molde_novo"]), len(ditas)
 
 
 def _srt(falas, cfg, arq):
@@ -277,16 +299,17 @@ def produzir(proj, vid, ouvir=None):
     ps = montagem.pedacos(proj.cfg, p, p["_arquivos"], palavras, vozes, p["fps"])
     falas, dur = montagem.falas(ps, palavras, vozes), ps[-1]["t1"]
     narrado = sum(x["t1"] - x["t0"] for x in ps if x["voz"])
-    _reprovar(gates.legenda(p, ps, falas) + gates.legenda_en(proj.cfg, p) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.ritmo_imagem(proj.cfg, p, ps) + gates.oficial(proj.cfg, p, ps) + gates.realidade(proj.cfg, p, ps) + gates.abertura(proj.cfg, p, ps))
+    _reprovar(gates.legenda(p, ps, falas) + gates.ingles_junto(p, ps, falas) + gates.legenda_en(proj.cfg, p) + gates.proporcao(proj.cfg, ps, [t["comentario"] for t in p["trechos"]] if p["conducao"] == "texto" else None) + gates.fonte_repetida(proj.cfg, p, ps, proj.usados(vid)) + (gates.gestos(proj.cfg, p, editor.roteiro_de_cenas(p, ps, falas)) if p["molde_novo"] else []) + gates.ritmo_imagem(proj.cfg, p, ps, falas) + gates.oficial(proj.cfg, p, ps) + gates.realidade(proj.cfg, p, ps) + gates.abertura(proj.cfg, p, ps))
     editor.montar({**proj.cfg, "identidade": {**p["_identidade"], **({"destaque": proj.cfg["molde_novo"]["formatos_casa"][p["embalagem"]["formato_casa"]]} if p["molde_novo"] else {})}}, p, criador, p["_arquivos"], ps, falas, vozes, pasta, video)
     _srt(falas, proj.cfg, video.with_suffix(".srt"))
     texto, som = descricao(p, criador), ff.medir_som(video)
     pedido = next((round(next(x["t0"] for x in ps if x["trecho"] == n) + f["ini"], 2) for n, v in vozes.items() for f in v["frases"] if f["texto"] == p["fecho"]), None)
     erros = gates.tecnico(proj.cfg, ff.sondar(video), ff.fps(video), som, dur, texto, _creditos(p, criador), _marcacoes(p, criador) + _links(p, criador), com_som=som["input_i"] > -70)
+    erros += gates.centralizado(proj.cfg, (pasta / "textos.ass").read_text(encoding="utf-8"))
     if p["molde_novo"]:
         erros += gates.movimento(proj.cfg, p, ff.parados(video, proj.cfg["molde_novo"]["parado_max_s"]))
     ficha = {"id": vid, "conta": p["conta"], "entrada_mestre": p["entrada"], "resumo": p["resumo"], "tese": p["tese"], "embalagem": p["embalagem"], "molde_novo": p["molde_novo"], "conducao": p["conducao"], "roteiro": [t["narracao"] or t["comentario"] for t in p["trechos"] if t["narracao"] or t["comentario"]],
-             "assinatura": gates.assinatura(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma", "idioma": p["idioma"], "regravada": p["regravada"],
+             "assinatura": gates.assinatura(p), "cenas": gates.sequencia(p), "fato_fonte": p["fato_fonte"], "consentimento": p["consentimento"], "criador": criador["nome"], "formato": p["formato"], "monetizacao": p["monetizacao"], "sem_receita": p["monetizacao"] == "nenhuma", "idioma": p["idioma"], "regravada": p["regravada"],
              "voz": {"motor": cv.get("motor") or "supertonic", "voz": Path(str(cv.get("piper_modelo") or "")).stem if cv.get("motor") == "piper" else f"{cv['local_modelo']} {cv['local_voz']}", "licenca": cv.get("licenca") or "",
                      "frases_ouvidas": ouvidas, "conferida_a_mao": p["voz_conferida"]} if vozes else {},
              "cta": {"tipo": gates.tipo_cta(p), "texto": p["fecho"], "falado_em_s": pedido}, "legenda_en": [t["en"] for t in p["trechos"] if t["en"]], "tela": gates.tela(p, ps),
@@ -294,10 +317,16 @@ def produzir(proj, vid, ouvir=None):
                          for t in p["trechos"] if t["fonte"] == n]} for n, f in enumerate(p["fontes"])],
              "gancho": p["gancho"].replace("*", ""), "credito": _creditos(p, criador), "politica": {k: str(criador.get(k) or "") for k in ("politica", "politica_fonte", "verificada_em", "condicoes")},
              "duracao_s": round(dur, 2), "narracao_s": round(narrado, 2), "cortes": len(ps), "fps": p["fps"], "lufs": som["input_i"], "pico_db": som["input_tp"],
-             "descricao": texto, "ao_postar": ao_postar(p, vozes), "gate_direitos": "reprovado" if erros else "passou", "motivos": erros, "status": "em revisão", "impressao": impressao(video, texto)}
+             "descricao": texto, "ao_postar": ao_postar(p, vozes), "gate_direitos": "reprovado" if erros else "passou", "motivos": erros, "status": "em revisão", "impressao": impressao(video, texto), "pauta": _marca(proj, p)}
     video.with_suffix(".json").write_text(json.dumps(ficha, ensure_ascii=False, indent=2), encoding="utf-8")
     _reprovar(erros)
     return video, ficha
+
+
+def _marca(proj, p):
+    """Identifica a pauta e a legenda de que o vídeo saiu: mudou uma vírgula depois de montar, o vídeo é da versão antiga."""
+    leg = proj.legenda(p)
+    return hashlib.sha256((proj.raiz / "pautas" / f"{p['id']}.yaml").read_bytes() + (leg.read_bytes() if leg.exists() else b"")).hexdigest()
 
 
 def impressao(video, texto):
@@ -315,11 +344,16 @@ def aprovar(proj, vid, quem, hoje=None):
     if not quem.strip():
         raise ErroModulo("diga quem viu e aprovou o vídeo")
     ficha = json.loads(ficha_arq.read_text(encoding="utf-8"))
-    erros = list(ficha["motivos"]) + gates.politica(p["criador"], criador) + gates.pagamento(proj.cfg, p, criador, hoje) + gates.regras(p, criador, hoje, publicar=True) + gates.repetido(proj.cfg, p, _aprovados(proj, vid))
+    erros = list(ficha["motivos"]) + _antes(proj, p) + gates.legenda_en(proj.cfg, p) + gates.pagamento(proj.cfg, p, criador, hoje) + gates.regras(p, criador, hoje, publicar=True) + (gates.leitura(proj.raiz, p["conta"]) if p["molde_novo"] else [])
+    desenho = (ficha.get("tela") or {}).get("desenho_s", 0) > 0
+    if desenho and not proj.cfg["molde_novo"]["desenho_liberado"]:
+        erros.append("o desenho em tela cheia espera o ok do Matheus: ele contraria a ordem de imagem real o tempo todo; com o ok, ligue molde_novo.desenho_liberado")
+    if ficha.get("pauta") != _marca(proj, p):
+        erros.append("a pauta ou a legenda mudou depois de o vídeo ser montado; rode produzir de novo")
     if ficha["impressao"] != impressao(video, ficha["descricao"]):
         erros.append("o vídeo ou o texto mudou depois de produzido; rode produzir de novo")
     _reprovar(erros)
-    ficha |= {"status": "aprovado", "aprovado_por": quem.strip(), "aprovado_em": datetime.now().isoformat(timespec="seconds"), "confirmou": proj.cfg["direitos"]["confirmar"]}
+    ficha |= {"status": "aprovado", "aprovado_por": quem.strip(), "aprovado_em": datetime.now().isoformat(timespec="seconds"), "confirmou": [("Imagem real na fala original; na nossa narração, desenho em tela cheia liberado pelo Matheus" if desenho and c.startswith("Imagem real") else c) for c in proj.cfg["direitos"]["confirmar"]]}
     destino = proj.arquivo(p, "aprovados")
     shutil.copy(video, destino)
     capa = video.with_name(video.stem + "_capa.jpg")

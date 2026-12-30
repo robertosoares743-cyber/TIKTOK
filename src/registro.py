@@ -10,8 +10,9 @@ import statistics
 from collections import defaultdict
 
 CAMPOS = ["video", "conta", "publicado", "id", "formato", "ancora", "monetizacao", "idioma", "duracao_s", "voz", "pedido", "verificacao",
-          "visualizacoes", "curtidas", "comentarios", "compartilhamentos", "salvos", "tempo_medio_s", "completo_pct", "seguidores", "parou_em", "medido_em", "link"]
-PADRAO = "música e conteúdo sem problema"
+          "visualizacoes", "curtidas", "comentarios", "compartilhamentos", "salvos", "tempo_medio_s", "completo_pct", "seguidores", "parou_em", "medido_em", "link",
+          "formato_casa", "molde", "pedido_em_s"]
+PADRAO = "não anotada"  # quem publica anota em registro/verificacoes.csv; o registro não afirma o que ninguém escreveu
 
 
 def _ler(arq):
@@ -58,6 +59,7 @@ def montar(raiz):
             f = max(cand, key=lambda f: f["id"])
             voz = f.get("voz") or {}
             l.update(id=f["id"], formato=f["formato"], ancora=f["criador"], monetizacao=f["monetizacao"], idioma=f.get("idioma") or "pt-BR", duracao_s=f["duracao_s"],
+                     formato_casa=(f.get("embalagem") or {}).get("formato_casa") or "", molde="novo" if f.get("molde_novo") else "antigo", pedido_em_s=(f.get("cta") or {}).get("falado_em_s") or "",
                      voz=(voz.get("voz") or "supertonic-3 F2") if f.get("conducao") != "texto" else "sem voz", pedido=(f.get("cta") or {}).get("tipo") or "comentar")
         elif not l["id"]:
             l["id"] = slug
@@ -134,7 +136,12 @@ def resumo(linhas, medido):
         saida += _grupo("Por dia de publicação", ls, lambda l: l["publicado"]) + _grupo("Por formato", ls, lambda l: l["formato"]) + _grupo("Por âncora", ls, lambda l: l["ancora"])
         saida += _grupo("Tema principal e tema sem receita", ls, lambda l: {"nenhuma": "GTA VI, sem receita", "recompensas": "podcast e streamer, monetizável"}.get(l["monetizacao"], l["monetizacao"]))
         saida += _grupo("Por verificação do TikTok ao publicar", ls, lambda l: l["verificacao"])
-        saida += ["### Os dez mais vistos", "", "| Vídeo | Formato | Âncora | Visualizações | Tempo médio | Viu até o fim |", "|---|---|---|---|---|---|"]
+        saida += _grupo("Por formato da casa", ls, lambda l: l.get("formato_casa") or "sem formato da casa") + _grupo("Por molde", ls, lambda l: l.get("molde") or "antigo")
+        media = statistics.mean(_num(l["visualizacoes"]) for l in ls)
+        fora = sorted((l for l in ls if media and _num(l["visualizacoes"]) >= 3 * media), key=lambda l: -_num(l["visualizacoes"]))
+        saida += [f"### Fora da curva: 3 vezes a média da conta ({media:.0f}) ou mais", "", "É daqui que sai a próxima pauta (MILHOES.md): repetir a promessa, nunca a peça.", ""]
+        saida += [f"- [{l['id']}]({l['link']}): {l['visualizacoes']} visualizações, {_num(l['visualizacoes']) / media:.1f} vezes a média" for l in fora] or ["Nenhum nesta leitura."]
+        saida += ["", "### Os dez mais vistos", "", "| Vídeo | Formato | Âncora | Visualizações | Tempo médio | Viu até o fim |", "|---|---|---|---|---|---|"]
         saida += [f"| [{l['id']}]({l['link']}) | {l['formato']} | {l['ancora']} | {l['visualizacoes']} | {l['tempo_medio_s']} s | {l['completo_pct']}% |" for l in sorted(ls, key=lambda l: -_num(l["visualizacoes"]))[:10]]
         saida.append("")
     return "\n".join(saida)

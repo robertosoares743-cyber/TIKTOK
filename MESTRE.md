@@ -30,6 +30,13 @@ Mantido pelo Claude Code a cada mudança de status. As entradas continuam inteir
 | 2026-12-28 — Correções da auditoria completa (verificar item a item) | feito em 28/12/2026: 13 itens provados, 1 bloqueado (14) e 2 com parte que depende de decisão (9 e 15), todos nomeados abaixo |
 | 2026-12-29 — Sem regra de nicho: leque amplo de temas | feito em 29/12/2026: manuais corrigidos e fila ampla de 12 pautas proposta; a fila espera a aprovação do Matheus |
 | 2026-12-29 — Recriar descrições, bio e logo sem nicho fechado | bloqueado em parte (29/12/2026): manuais feitos; bio e foto do perfil esperam o ok do Matheus |
+| 2026-12-29 — Plano de melhoria do sistema sem perder a monetização | parcial (29/12/2026): aplicado no pipeline; o ciclo de métrica só se prova com vídeo publicado no molde novo |
+| 2026-12-29 — Escada de internacionalização: legenda, dublagem, conta separada | parcial (29/12/2026): legenda em inglês em todo vídeo; dublagem e conta separada bloqueadas por falta de demanda de fora (98,8% do Brasil) e pela decisão de conta do Matheus |
+| 2026-12-29 — O que diferencia quem bate milhões (MILHOES.md) | parcial (29/12/2026): embalagem, formato da casa e outlier no pipeline; reembalagem bloqueada pelo ok do Matheus; a prova não tem demanda provada |
+| 2026-12-29 — Camadas do salto visual no VISUAL.md | parcial (29/12/2026): profundidade, câmera, 3D desenhado, cor, tipografia, passagem e som aplicados; recorte da pessoa real em camadas bloqueado (programa novo); espera o julgamento do Matheus |
+| 2026-12-29 — Estudo aprofundado de melhorias (ESTUDO_MELHORIAS.md) | parcial (29/12/2026): falta música com direito, silêncio planejado e reembalagem; espera o julgamento do Matheus |
+| 2026-12-29 — Nunca estático (NUNCA_ESTATICO.md) | parcial (29/12/2026): provado no vídeo; cenas para os outros temas do mapa ainda não existem; teste de estilo bloqueado pelo Matheus |
+| 2026-12-29 — Faltas e correções (FALTAS_E_CORRECOES.md) | parcial (29/12/2026): espera o julgamento do Matheus; os furos abertos estão em `AUDITORIA_CRIACAO.md`, parte 4 |
 
 **Arquivo (feitas)**
 
@@ -1090,7 +1097,7 @@ proibição de boato/difamação continuam valendo.
 
 **Retorno do Claude Code (29/12/2026):**
 
-1. **Travas de nicho:** no código não havia nenhuma (`src/` e `config.yaml` não filtram tema; as travas são de direito, monetização, fato, formato e conta). As regras de nicho estavam nos manuais e foram reescritas no corpo: `CLAUDE.md` (abertura, tabela e regra da "Separação dos projetos", linha "Tema principal" da auditoria de 28/12 e a seção das correções), `BANCO_30_DIAS.md` (linha "Tema principal"), `AUDITORIA_PEDIDOS.md` (ordem das correções) e `AUDITORIA_VIDEOS.md` (cabeçalho). Caiu também a regra que eu tinha posto em 28/12, de não entrar GTA VI novo enquanto fosse a maior parte da conta. Continuam: GTA VI sem receita, lei de monetização, direitos, número com fonte, boato fora.
+1. **Travas de nicho** (corrigido na auditoria da noite de 29/12/2026: **estava errado**. Não há filtro de tema, mas `gates.origem`, `gates.politica` e `gates.conducao` só aceitam vídeo com fala de criador cadastrado; pauta de dado ou documento, como Selic, notas de R$ 100 ou os gols do Neymar, ainda não passa): no código não havia nenhuma (`src/` e `config.yaml` não filtram tema; as travas são de direito, monetização, fato, formato e conta). As regras de nicho estavam nos manuais e foram reescritas no corpo: `CLAUDE.md` (abertura, tabela e regra da "Separação dos projetos", linha "Tema principal" da auditoria de 28/12 e a seção das correções), `BANCO_30_DIAS.md` (linha "Tema principal"), `AUDITORIA_PEDIDOS.md` (ordem das correções) e `AUDITORIA_VIDEOS.md` (cabeçalho). Caiu também a regra que eu tinha posto em 28/12, de não entrar GTA VI novo enquanto fosse a maior parte da conta. Continuam: GTA VI sem receita, lei de monetização, direitos, número com fonte, boato fora.
 2. **Fila ampla proposta (para o Matheus aprovar; nenhuma pauta foi produzida).** [P] = número lido na fonte primária; [S] = lido em imprensa que cita a primária, e a pauta só é gravada depois de conferir na primária.
 
 | # | Tema | Título de trabalho | Fato central | Fonte | Situação |
@@ -1298,7 +1305,7 @@ capa com o assunto real conforme `THUMBNAIL.md`):**
 
 - **Origem:** pergunta do Matheus e aprovação dele em 29/12/2026.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** parcial (29/12/2026): aplicado no pipeline; o ciclo de métrica só se prova com vídeo publicado no molde novo
 
 Criado `MELHORIA_SISTEMA.md` na raiz, referenciado no `CLAUDE.md`: ciclo de
 aprendizado fechado, identidade pelo formato, trava de monetização por peça,
@@ -1325,7 +1332,7 @@ com as novidades: o molde novo está aplicado e a situação de cada item está 
 
 - **Origem:** verificação pedida pelo Matheus e aprovação dele em 29/12/2026.
 - **Prioridade:** alta
-- **Status:** executar
+- **Status:** parcial (29/12/2026): legenda em inglês em todo vídeo; dublagem e conta separada bloqueadas por falta de demanda de fora (98,8% do Brasil) e pela decisão de conta do Matheus
 
 `INTERNACIONAL.md` atualizado com a escada: 1) legenda + metadados traduzidos
 para testar demanda; 2) áudio dublado para converter; 3) canal/conta separada
@@ -1352,7 +1359,7 @@ não por chute. Cota prioriza tema global monetizável com retenção provada;
 
 - **Origem:** verificação pedida pelo Matheus e aprovação dele em 29/12/2026.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** parcial (29/12/2026): embalagem, formato da casa e outlier no pipeline; reembalagem bloqueada pelo ok do Matheus; a prova não tem demanda provada
 
 Criado `MILHOES.md` na raiz, referenciado no `CLAUDE.md`: demanda provada
 (outlier), embalagem antes do roteiro, gancho que confirma a promessa,
@@ -1378,7 +1385,7 @@ de outlier.
 
 - **Origem:** aprovação do Matheus em 29/12/2026.
 - **Prioridade:** alta
-- **Status:** executar
+- **Status:** parcial (29/12/2026): profundidade, câmera, 3D desenhado, cor, tipografia, passagem e som aplicados; recorte da pessoa real em camadas bloqueado (programa novo); espera o julgamento do Matheus
 
 `VISUAL.md` acrescido das camadas: profundidade/parallax e câmera, cor com
 assinatura por formato, tipografia animada, transição com significado,
@@ -1392,7 +1399,7 @@ Conferi um quadro por segundo; o som foi medido, não ouvido. Ressalva: 16 s da 
 "spoiler-metal-gear" (26/12/2026, 0 visualizações). Camadas aplicadas: câmera que
 empurra, cor por formato, título que se monta, som em cada movimento, rosto grande e primeiro quadro com
 o momento real. **Bloqueado:** profundidade em camadas e 3D pedem programa novo, que só entra com o ok do
-Matheus. Vídeo gerado por IA não foi usado.
+Matheus. (Revisto na mesma noite: profundidade e 3D desenhados saíram com motor próprio; só o recorte da pessoa real pede programa.) Vídeo gerado por IA não foi usado.
 
 
 ### 2026-12-29 — Estudo aprofundado de melhorias (ESTUDO_MELHORIAS.md)
@@ -1400,7 +1407,7 @@ Matheus. Vídeo gerado por IA não foi usado.
 - **Origem:** ordem do Matheus em 29/12/2026 — estudo aprofundado incluindo o
   máximo de melhoria de uma só vez, junto do que já foi achado.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** parcial (29/12/2026): falta música com direito, silêncio planejado e reembalagem; espera o julgamento do Matheus
 
 Criado `ESTUDO_MELHORIAS.md` na raiz, referenciado no `CLAUDE.md`: plano
 mestre de pauta/embalagem, roteiro, imagem/animação, áudio, edição,
@@ -1424,7 +1431,7 @@ etapas.
 - **Origem:** leitura do Matheus verificada fora e aprovação dele em
   29/12/2026.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** parcial (29/12/2026): provado no vídeo; cenas para os outros temas do mapa ainda não existem; teste de estilo bloqueado pelo Matheus
 
 Criado `NUNCA_ESTATICO.md` na raiz, referenciado no `CLAUDE.md`: nenhuma cena
 parada, quatro famílias de movimento, mapa por tema do leque, travas de
@@ -1448,7 +1455,7 @@ qualidade e teste de estilo com o mesmo roteiro.
 - **Origem:** pesquisa completa pedida pelo Matheus e aprovação dele em
   29/12/2026.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** parcial (29/12/2026): espera o julgamento do Matheus; os furos abertos estão em `AUDITORIA_CRIACAO.md`, parte 4
 
 Criado `FALTAS_E_CORRECOES.md` na raiz, referenciado no `CLAUDE.md`: 12 faltas
 comparadas aos vídeos de IA mais estourados, cada uma com a correção.
@@ -1469,6 +1476,14 @@ frase, gesto na palavra ouvida, personagem fixo (o Segredo), caixa em 3D, passag
 `gates.cena_por_frase`. Resultado medido: 64,5 s, 29,6 s de fala original (46%), 34,9 s de cena desenhada, nenhuma foto,
 16 frases conferidas uma a uma no quadro, nada parado por 0,5 s ou mais, 72 testes passaram. Estudo completo em `AUDITORIA_CRIACAO.md`. Espera o julgamento do Matheus, inclusive sobre a
 tela cheia desenhada, que muda a ordem dele de 26/12 (imagem real o tempo todo). Nada publicado.
+
+**Terceiro retorno do Claude Code (29/12/2026):** ordem do Matheus: tudo sempre no meio da tela (frase, escrita, imagem) e
+nada de frase que não faz sentido em inglês. Feito em todo formato, com as travas `gates.centralizado` e `gates.ingles_junto`.
+
+**Quarto retorno do Claude Code (29/12/2026, noite):** auditoria dos furos, por ordem do Matheus, em `AUDITORIA_CRIACAO.md`, parte 4.
+Os mais graves estavam no próprio vídeo de prova: a edição mudava o sentido de uma fala do convidado e juntava duas pessoas
+como se fossem uma. Refeito: 61,4 s, 23,4 s de fala original (38%), 38,0 s de desenho, -14,21 LUFS. Treze brechas das travas fechadas com teste (66 testes rápidos e 16 de montagem passaram). Seis furos
+seguem abertos; o primeiro é que o leque amplo ainda não pode ser produzido sem fala de criador cadastrado. Nada publicado.
 
 ---
 

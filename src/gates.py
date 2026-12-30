@@ -108,7 +108,7 @@ def conducao(cfg, p):
         erros += [f"trecho {n}: comentário com mais de {m['comentario_palavras']} palavras não dá tempo de ler" for n, d in enumerate(ditos, 1) if len(d.split()) > m["comentario_palavras"]]
     else:
         if p["conducao"] == "tela":
-            erros += [f"trecho {n}: podcast não leva voz de IA por cima; a narração precisa de cartela e de imagens próprias" for n, t in enumerate(p["trechos"], 1) if t["narracao"] and not t["cartela"]]
+            erros += [f"trecho {n}: podcast não leva voz de IA por cima; a narração precisa de cartela e de imagens próprias" for n, t in enumerate(p["trechos"], 1) if t["narracao"] and not t["cartela"] and not t.get("cenas")]
         if sum(nossas) < m["narracoes_min"]:
             erros.append(f"corte cru: {sum(nossas)} narrações nossas; o formato pede ao menos {m['narracoes_min']}")
         if p.get("molde_novo") and not p.get("oficial"):  # MILHOES.md e AUDITORIA_ESPECTADOR.md: o momento real abre, a nossa leitura fecha
@@ -136,6 +136,8 @@ def embalagem(cfg, p):
         erros.append("embalagem: falta a promessa que título e capa fazem e o vídeo cumpre")
     if not re.search(r"https?://\S+", e["demanda"]):
         erros.append("embalagem: falta a prova de demanda, com link")
+    elif not re.search(r"\d[\d.,]*\s*(mil|milh\w+)?\s*(de )?(visualiza|curtida|views)", e["demanda"], re.I) and not re.search(r"\bnão prova", e["demanda"], re.I):
+        erros.append("embalagem: a demanda pede o número do vídeo que estourou (visualizações ou curtidas); se não há, escreva que não prova e por que a pauta vale mesmo assim")
     if e["formato_casa"] not in casa:
         erros.append(f"embalagem: formato_casa precisa ser um destes: {', '.join(casa)}")
     return erros
@@ -148,8 +150,13 @@ def enquadre(cfg, p):
     teto, base = cfg["molde_novo"]["ampliacao_max"], 1920 / 1080
     erros = [f"trecho {n}: cena em {i['em']:.1f} s ampliada {base * i['zoom']:.1f} vezes; o máximo é {teto}" for n, t in enumerate(p["trechos"], 1)
              for i in t["imagens"] if not i.get("foto") and base * i["zoom"] > teto + .01]
-    if (b := p["quadro"].get("cheio")) and base / b[3] > teto + .01:
-        erros.append(f"quadro.cheio amplia a fala original {base / b[3]:.1f} vezes; o máximo é {teto}")
+    perto = max([z["escala"] for z in p.get("zooms") or []] + [1])
+    for lado, larg, alt in (("cheio", 1080, 1920), ("cima", 1080, 960), ("baixo", 1080, 960)):
+        if (b := p["quadro"].get(lado)) or lado == "cheio":
+            b = b or [0, 0, 1, 1]
+            k = max(alt / (b[3] * 1080), larg / (b[2] * 1920)) * perto
+            if k > teto + .01:
+                erros.append(f"quadro.{lado} amplia a fala original {k:.1f} vezes, contando os zooms; o máximo é {teto}")
     return erros
 
 
@@ -177,13 +184,17 @@ def cena_por_frase(cfg, p):
         return []
     from .animacao import chave
     from .cenas import CENAS, MARCAS
-    erros = []
+    m, erros = cfg["molde_novo"], []
+    if any(t.get("cenas") for t in p["trechos"]) and not (cfg["canal"]["contas"].get(p["conta"]) or {}).get("personagem"):
+        erros.append(f"a {p['conta']} não tem personagem próprio: as cenas desenhadas são do Segredo, de outra conta")
+    todas = [c.get("cena") for t in p["trechos"] for c in t.get("cenas") or []]
+    erros += [f"cena {c} aparece {todas.count(c)} vezes; o máximo é {m['cena_max']}: a mesma cena repetida arrasta" for c in dict.fromkeys(todas) if todas.count(c) > m["cena_max"]]
     for n, t in enumerate(p["trechos"], 1):
         if not t["narracao"]:
             continue
         ditas = [(chave(w), k) for k, f in enumerate(_frases(t["narracao"])) for w in f.split()]
         if t.get("cenas"):
-            onde, vistas = 0, {0}
+            onde, vistas, antes = 0, set(), len(erros)
             for c in t["cenas"]:
                 nome, quando = c.get("cena"), [chave(w) for w in c.get("quando") or []]
                 if nome not in CENAS:
@@ -198,8 +209,10 @@ def cena_por_frase(cfg, p):
                         break
                     vistas.add(ditas[k][1])
                     onde = k + 1
-            erros += [f"trecho {n}: frase sem nada na tela que a mostre: {f[:60]}" for k, f in enumerate(_frases(t["narracao"])) if k not in vistas and not erros]
+            erros += [f"trecho {n}: frase sem nada na tela que a mostre: {f[:60]}" for k, f in enumerate(_frases(t["narracao"])) if k not in vistas and len(erros) == antes]
             continue
+        if not t["imagens"]:
+            erros.append(f"trecho {n}: a nossa voz corre sem cena nem imagem do que ela diz; ponha cenas ou imagens")
         onde = 0
         for i in t["imagens"]:
             nome = str(i.get("foto") or f"cena em {i.get('em')}")
@@ -221,7 +234,7 @@ def roteiro(cfg, p):
     nossas = [t["narracao"] for t in p["trechos"] if t["narracao"]]
     for f in (f for t in nossas for f in _frases(t) if len(f.split()) > teto):
         erros.append(f"frase de {len(f.split())} palavras; o máximo é {teto}: {f[:50]}...")
-    raiz = lambda t: {w[:5] for w in _palavras(t, p["idioma"]) if len(w) >= 5}
+    raiz = lambda t: {w[:4] for w in _palavras(t, p["idioma"]) if len(w) >= 5}
     if nossas and not raiz(p["gancho"]) & raiz(" ".join(_frases(nossas[-1])[-2:])):
         erros.append("o fim não retoma o começo: a última frase precisa voltar a uma ideia do gancho")
     return erros
@@ -281,11 +294,53 @@ def capa_real(p):
     return erros
 
 
-def ritmo_imagem(cfg, p, ps):
-    """Imagem parada demais vira apresentação de slides."""
-    teto = cfg["molde_novo"]["imagem_max_s"] if p.get("molde_novo") else cfg["montagem"]["imagem_max_s"]
-    return [f"trecho {x['trecho'] + 1}: imagem de {(x['t1'] - x['t0']) / len(i):.1f} s; o máximo é {teto} s, ponha mais imagens"
-            for x in ps if x["voz"] and (i := p["trechos"][x["trecho"]]["imagens"]) and (x["t1"] - x["t0"]) / len(i) > teto]
+def ritmo_imagem(cfg, p, ps, falas=()):
+    """Imagem parada demais vira apresentação de slides. Com na, cada imagem fica o tempo que a fala dá a ela: mede a mais longa, não a média."""
+    from .animacao import tempos
+    teto, erros = cfg["molde_novo"]["imagem_max_s"] if p.get("molde_novo") else cfg["montagem"]["imagem_max_s"], []
+    for x in ps:
+        imgs = p["trechos"][x["trecho"]]["imagens"] if x["voz"] else []
+        if not imgs:
+            continue
+        maior, ditas = (x["t1"] - x["t0"]) / len(imgs), [f for f in falas if f["nossa"] and x["t0"] - .01 <= f["ini"] < x["t1"]]
+        if ditas and all(i.get("na") for i in imgs):
+            pontos = [x["t0"], *tempos({"na": [i["na"] for i in imgs]}, ditas)[1:], x["t1"]]
+            maior = max(z - a for a, z in zip(pontos, pontos[1:]))
+        if maior > teto:
+            erros.append(f"trecho {x['trecho'] + 1}: imagem de {maior:.1f} s; o máximo é {teto} s, ponha mais imagens")
+    return erros
+
+
+def gestos(cfg, p, roteiro):
+    """Dentro de uma cena desenhada também acontece algo a cada poucos segundos: conta a entrada da cena e cada palavra que faz algo entrar."""
+    teto, erros = cfg["molde_novo"]["imagem_max_s"], []
+    for nome, a, z, marcas, _ in roteiro:
+        pontos = sorted({a, *(x for x in marcas if a < x < z), z})
+        maior = max(y - x for x, y in zip(pontos, pontos[1:]))
+        if maior > teto:
+            erros.append(f"cena {nome}, em {a:.1f} s: {maior:.1f} s sem nada novo na tela; o máximo é {teto} s")
+    return erros
+
+
+def fonte_repetida(cfg, p, ps, usados):
+    """A mesma fala em dois vídeos da conta é conteúdo reaproveitado. usados: [{id, arquivo, trechos: [(início, fim)]}] do que já foi aprovado."""
+    if not p.get("molde_novo"):
+        return []
+    total, soma, de = ps[-1]["t1"], 0, set()
+    for t in (t for t in p["trechos"] if t["fim"]):
+        arq, dentro = str(p["fontes"][t["fonte"]].get("arquivo")), []
+        for u in usados:
+            for a, z in u["trechos"] if u["arquivo"] == arq else []:
+                a, z = max(a, t["ini"]), min(z, t["fim"])
+                if z > a:
+                    dentro.append((a, z))
+                    de.add(u["id"])
+        fim = 0
+        for a, z in sorted(dentro):
+            soma += max(z - max(a, fim), 0)
+            fim = max(fim, z)
+    teto = cfg["molde_novo"]["fonte_repetida_max"]
+    return [f"{soma:.1f} s de fala já publicada em {', '.join(sorted(de))}: {soma / total:.0%} do vídeo; o máximo é {teto:.0%}"] if soma / total > teto else []
 
 
 def oficial(cfg, p, ps):
@@ -342,6 +397,21 @@ def assinatura(p):
     return p["formato"] + ":" + "".join("C" if t["cartela"] else "N" if t["narracao"] else "T" if t["comentario"] else "o" for t in p["trechos"])
 
 
+def sequencia(p):
+    return [c.get("cena") for t in p["trechos"] for c in t.get("cenas") or []]
+
+
+def leitura(raiz, conta):
+    """MELHORIA_SISTEMA.md, 1: sem ler as métricas do que já saiu na conta, vídeo novo não é aprovado."""
+    import csv
+    arq = raiz / "registro" / "videos.csv"
+    if not arq.exists():
+        return []
+    with open(arq, encoding="utf-8", newline="") as f:
+        faltam = [r["id"] or r["video"] for r in csv.DictReader(f, delimiter=";") if r["conta"] == conta and not r.get("medido_em")]
+    return [f"{len(faltam)} vídeo(s) da {conta} sem leitura de métricas ({', '.join(faltam[:3])}): leia no TikTok Studio e rode registro antes de aprovar outro"] if faltam else []
+
+
 def repetido(cfg, p, anteriores):
     """Mesmo molde trocando só o trecho é produção em massa. `anteriores`: fichas aprovadas, da mais nova para a mais velha."""
     erros, meu = [], _janelas(" ".join(t["narracao"] or t["comentario"] for t in p["trechos"]))
@@ -353,6 +423,10 @@ def repetido(cfg, p, anteriores):
             erros.append(f"molde repetido: esta estrutura já saiu {cfg['monetizacao']['molde_max']} vezes nos últimos {len(meus)} vídeos da conta")
         g2 = lambda t: " ".join(re.findall(r"\w+", str(t).lower())[:2])
         erros += [f"gancho começa igual ao de {f['id']}" for f in meus if g2(p["gancho"]) and g2(f.get("gancho")) == g2(p["gancho"])]
+    if cenas := sequencia(p):  # trocar o texto e repetir as mesmas cenas na mesma ordem também é molde
+        import difflib
+        erros += [f"mesmas cenas desenhadas de {f['id']}, na mesma ordem: varie" for f in anteriores
+                  if f.get("cenas") and difflib.SequenceMatcher(None, cenas, f["cenas"], autojunk=False).ratio() > cfg["molde_novo"]["cenas_parecidas"]]
     abre = " ".join(re.findall(r"\w+", (p["trechos"][0]["narracao"] or p["trechos"][0]["comentario"]).lower())[:4])
     for f in anteriores:
         dele = " ".join(f.get("roteiro") or [])
@@ -381,10 +455,18 @@ def origem(cfg, pauta, criador):
     return erros
 
 
+def _palavras_de(x, fora=("cena", "quando", "na", "tipo", "alvo", "icones", "legenda", "volta")):
+    """Tudo o que uma cena ou animação escreve na tela, sem os campos que só dizem quando e como."""
+    if isinstance(x, dict):
+        return [w for k, v in x.items() if k not in fora for w in _palavras_de(v)]
+    return [w for v in x for w in _palavras_de(v)] if isinstance(x, (list, tuple)) else [str(x)] if x not in (None, True, False, "") else []
+
+
 def textos(p):
     return [("resumo", p["resumo"]), ("tese", p["tese"]), ("gancho", p["gancho"]), *((f"contexto {n}", c["texto"]) for n, c in enumerate(p["contexto"], 1)),
             *((f"trecho {n}", f"{t['rotulo']} {t['cartela']} {t['narracao']} {t['comentario']}") for n, t in enumerate(p["trechos"], 1)),
-            ("pergunta", p["pergunta"]), ("frase", p["frase"]), ("capa", p["capa"]["texto"]), ("descrição", p["descricao"])]
+            *((f"trecho {n}, {onde}", " ".join(_palavras_de(x))) for n, t in enumerate(p["trechos"], 1) for onde, x in (("cena", t.get("cenas")), ("animação", t.get("animacao")))),
+            ("pergunta", p["pergunta"]), ("pedido", p.get("cta") or ""), ("frase", p["frase"]), ("capa", p["capa"]["texto"]), ("descrição", p["descricao"])]
 
 
 def linguagem(pauta):
@@ -442,6 +524,37 @@ def legenda_en(cfg, p):
     erros = [f"trecho {n}: falta a legenda em inglês (campo en)" for n, t in enumerate(p["trechos"], 1)
              if not t["en"] and (t["narracao"] or not p["sem_fala"])]
     return erros + [f"trecho {n}: o campo en está em português; escreva em inglês" for n, t in enumerate(p["trechos"], 1) if t["en"] and re.search(PORTUGUES, t["en"], re.I)]
+
+
+def ingles_junto(p, ps, falas):
+    """Correção do Matheus em 29/12/2026: o inglês diz o mesmo que está sendo falado, na mesma hora."""
+    if not p.get("molde_novo"):
+        return []
+    from .core.legenda import por_frase
+    erros = []
+    for n, t in enumerate(p["trechos"]):
+        seus = [x for x in ps if x["trecho"] == n]
+        if not t["en"] or not seus:
+            continue
+        pt, en = len(por_frase([w for w in falas if seus[0]["t0"] - .01 <= w["ini"] < seus[-1]["t1"]])), len(_frases(t["en"]))
+        if pt != en:
+            erros.append(f"trecho {n + 1}: a fala tem {pt} frases e o inglês tem {en}; escreva uma frase em inglês para cada frase dita, na mesma ordem")
+    return erros
+
+
+def centralizado(cfg, texto):
+    """Ordem do Matheus em 29/12/2026: frase, escrita e imagem sempre no meio da tela."""
+    z, erros = cfg["zona"], set()
+    if z["x0"] + z["x1"] != 1080:
+        erros.add("a zona de texto não está no meio: as margens dos lados precisam ser iguais")
+    for l in texto.splitlines():
+        campos = l.split(",", 9)
+        if not l.startswith("Dialogue") or campos[3] in ("Marca", "Painel") or "\\p1" in l:  # a marca é símbolo e nome, um grupo já medido; Painel são os rótulos de cada lado de uma comparação
+            continue
+        m = re.search(r"\\an(\d)\\pos\((-?[\d.]+),", campos[9])
+        if m and (float(m[2]) != 540 or m[1] not in "258"):
+            erros.add(f"texto fora do meio da tela ({campos[3]}): {re.sub(r'{[^}]*}', '', campos[9])[:40]}")
+    return sorted(erros)
 
 
 def legenda(p, ps, falas):
@@ -610,7 +723,7 @@ def _palavras(t, lingua):
     return re.findall(r"[a-z0-9]+", unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode())
 
 
-def pronuncia(ditas, minimo, lingua="pt"):
+def pronuncia(ditas, minimo, lingua="pt", curtas=False):
     """ditas: [(texto da pauta, o que se ouviu na gravação)]. Frase engolida ou trocada pela voz reprova antes de montar (auditoria de 28/12/2026).
 
     Conta quantas palavras do texto foram ouvidas, aceitando a pequena diferença de quem transcreve ("repare"/"reparem").
@@ -620,6 +733,6 @@ def pronuncia(ditas, minimo, lingua="pt"):
     for texto, ouvido in ditas:
         a, b = _palavras(texto, lingua), _palavras(ouvido, lingua)
         igual = lambda x: any(x == y or SequenceMatcher(None, x, y).ratio() >= .75 for y in b)
-        if len(a) >= 4 and sum(map(igual, a)) / len(a) < minimo:
+        if a and (sum(map(igual, a)) / len(a) < minimo if len(a) >= 4 else curtas and not any(map(igual, a))):  # molde novo: na frase curta, como "Verdade.", ao menos uma palavra precisa ser ouvida
             erros.append(f"a voz não disse o que está escrito: \"{texto[:70]}\" soou como \"{str(ouvido)[:70]}\"; reescreva a frase ou, depois de ouvir, marque voz_conferida: true")
     return erros

@@ -185,13 +185,13 @@ class Quadro:
     """Um instante da cena. As formas saem na ordem em que são desenhadas; prof < 1 fica longe e anda menos com a câmera."""
 
     def __init__(self, camera=(540, 800, 1.0), recorte=""):
-        self.cam, self.recorte, self.itens = camera, recorte, []
+        self.cam, self.recorte, self.itens, self.fala = camera, recorte, [], False
 
     def _lente(self, prof):
         cx, cy, z = self.cam
         z = 1 + (z - 1) * prof
         # PALCO: tudo cabe entre o símbolo da conta, no alto, e a legenda, embaixo
-        return lambda p: (((p[0] - 540 - (cx - 540) * prof) * z) * PALCO + 540, ((p[1] - 800 - (cy - 800) * prof) * z + 800 - 300) * PALCO + 340)
+        return lambda p: (((p[0] - 540 - (cx - 540) * prof) * z) * PALCO + 540, ((p[1] - 800 - (cy - 800) * prof) * z + 800 - 300) * PALCO + 380)
 
     def forma(self, caminho, cor, *lug, alfa=0, borda=0, cor_borda=TINTA, prof=1, desfoque=0):
         if alfa >= 255 or not caminho:

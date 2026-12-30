@@ -36,6 +36,16 @@ def repartir(texto, ini, fim):
     return saida
 
 
+def por_frase(ws):
+    """Palavras com tempo, separadas em frases pela pontuação."""
+    grupos = [[]]
+    for w in ws:
+        grupos[-1].append(w)
+        if w["p"][-1] in ".?!…":
+            grupos.append([])
+    return [g for g in grupos if g]
+
+
 def casar(texto, ini, fim, ouvidas):
     """Palavras do texto no tempo em que foram ouvidas; a que não casou fica entre as vizinhas."""
     import difflib

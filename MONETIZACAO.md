@@ -34,7 +34,8 @@ Todo vídeo nasce para poder monetizar. O momento do streamer/podcast vira
    momento, desfecho. O trecho original entra em partes curtas como prova,
    intercalado com a nossa condução. Se tirar nossa parte e o vídeo continuar
    igual, está errado: é corte disfarçado.
-3. **Estrutura:** gancho nosso (0-3s, situação + promessa) → contexto rápido →
+3. **Estrutura** (abertura revista em 29/12/2026: no molde novo o vídeo abre na fala real, de 2 a 8 s,
+   com o nosso título por cima, e a narração vem logo depois; o resto continua): gancho nosso (0-3s, situação + promessa) → contexto rápido →
    trecho-chave original → comentário/leitura nossa → segundo trecho ou
    consequência → fechamento com pergunta específica. Um momento, uma tese.
 4. **Visual próprio:** layout com identidade, texto de contexto nosso, gráficos/

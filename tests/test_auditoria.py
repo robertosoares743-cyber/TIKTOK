@@ -106,7 +106,8 @@ def test_voz_que_troca_palavra_reprova():
     assert gates.pronuncia([("Repare bem na ordem.", "Reparem bem na ordem.")], .7) == []  # diferença de quem transcreve não reprova
     assert tem(gates.pronuncia([("Teve fã que desconfiou do preço.", "tem fá que disco fio do prédio")], .7), "não disse o que está escrito")
     assert tem(gates.pronuncia([("Ele ficou, e ficar já era a resposta.", "")], .7), "não disse o que está escrito")  # frase engolida
-    assert gates.pronuncia([("Olha só.", "")], .7) == []  # frase muito curta não decide nada
+    assert gates.pronuncia([("Olha só.", "")], .7) == []  # molde antigo: frase muito curta não decide nada
+    assert tem(gates.pronuncia([("Verdade.", "")], .7, curtas=True), "não disse") and gates.pronuncia([("Verdade.", "verdade")], .7, curtas=True) == []
 
 
 def test_registro_liga_video_e_pauta(tmp_path):
@@ -135,7 +136,7 @@ def test_legenda_pequena_em_ingles_em_todo_video(proj, gravar):
     assert all(len(x) <= 46 for x in partes) and " ".join(partes).startswith("He bet everything live. Look")
 
 
-EMB = {"promessa": "Ele sabia?", "demanda": "vídeo parecido passou da média: https://example.com/v", "formato_casa": "verdade ou exagero"}
+EMB = {"promessa": "Ele sabia?", "demanda": "2,3 milhões de visualizações, 8 vezes a média do canal: https://example.com/v", "formato_casa": "verdade ou exagero"}
 ABRE = [{"inicio": 2, "fim": 6}, *FIM[:1], {"inicio": 7, "fim": 10}, *FIM[2:3], {"inicio": 10, "narracao": "Para mim ele já sabia de tudo. Você pagaria essa aposta?", "cartela": "ELE JÁ SABIA"}]
 
 
@@ -228,3 +229,103 @@ def test_toda_cena_se_desenha():
         ev = [.4 + .4 * k for k in range(cenas.MARCAS[nome][1])]
         a, b = (cenas.quadro(nome, t, ev, {}, 4, "4DE3FF").itens for t in (1.0, 1.5))
         assert len(a) > 20 and a != b, nome  # desenha e se move
+
+
+def test_tudo_no_meio_da_tela(proj):
+    """Ordem do Matheus, 29/12/2026: frase, escrita e imagem sempre centralizadas."""
+    linha = lambda x, an=5, estilo="Legenda": f"Dialogue: 2,0:00:00.00,0:00:01.00,{estilo},,0,0,0,,{{\\an{an}\\pos({x},1420)}}{{\\c&HFF&}}OI, TUDO"
+    assert gates.centralizado(proj.cfg, linha(540)) == []
+    assert tem(gates.centralizado(proj.cfg, linha(470)), "fora do meio") and tem(gates.centralizado(proj.cfg, linha(540, 4, "Credito")), "Credito")
+    assert tem(gates.centralizado({**proj.cfg, "zona": {"x0": 60, "x1": 880}}, ""), "margens")
+
+
+def test_personagem_no_meio_em_toda_cena(monkeypatch):
+    from src import cenas
+    onde, de_verdade = [], cenas.segredo
+    monkeypatch.setattr(cenas, "segredo", lambda q, t, x, *a, **k: (onde.append(x), de_verdade(q, t, x, *a, **k)))
+    for nome in cenas.CENAS:
+        cenas.quadro(nome, 1.0, [.2 + .1 * k for k in range(cenas.MARCAS[nome][1])], {}, 3, "4DE3FF")
+    assert onde == [540] * len(cenas.CENAS)
+
+
+def test_ingles_na_hora_da_fala():
+    from src import editor
+    w = lambda p, a: {"p": p, "ini": a, "fim": a + .4, "nossa": False}
+    falas = [w("Eu", 0), w("chorei.", 1), w("Foi", 4), w("lindo.", 5)]
+    assert editor.em_ingles("I cried. It was beautiful.", 0, 6, falas) == [(0, pytest.approx(1.55), "I cried."), (4, pytest.approx(5.55), "It was beautiful.")]
+    p = {"molde_novo": True, "trechos": [{"en": "I cried a lot, it was beautiful."}]}
+    ps = [{"trecho": 0, "t0": 0, "t1": 6}]
+    assert tem(gates.ingles_junto(p, ps, falas), "2 frases e o inglês tem 1")
+    assert gates.ingles_junto({**p, "trechos": [{"en": "I cried. It was beautiful."}]}, ps, falas) == []
+
+
+def test_demanda_pede_numero(proj, gravar):
+    ver = lambda d: gates.embalagem(proj.cfg, gravar(id=NOVA, molde_novo=True, trechos=ABRE, embalagem={**EMB, "demanda": d}))
+    assert tem(ver("está em toda lista: https://example.com/v"), "pede o número")
+    assert ver("tema de lista editorial; não prova demanda, vale pela fala: https://example.com/v") == []
+
+
+def test_fala_original_muda_de_plano(proj):
+    """Furo da auditoria de 29/12/2026: 16 s do convidado no mesmo enquadramento passavam, porque a trava só media tela congelada."""
+    from src import editor
+    m = proj.cfg["molde_novo"]
+    falas = [{"p": "x", "ini": k * .5, "fim": k * .5 + .4, "nossa": False} for k in range(32)]
+    ps = [{"t0": 0, "t1": 16, "voz": False}, {"t0": 16, "t1": 20, "voz": True}]
+    for ws in (falas, []):
+        q = editor.planos(m, ps, ws)
+        assert q[0][0] == 0 and q[-1][1] == 16 and all(z - a <= m["plano_max_s"] + .01 for a, z, _ in q)
+        assert all(x[2] != y[2] and x[1] == y[0] for x, y in zip(q, q[1:]))
+    assert 1920 / 1080 * (m["plano_perto"] + .04) <= m["ampliacao_max"]
+
+
+def test_cena_repetida_e_molde_de_cenas(proj, gravar):
+    c = lambda n, w: {"cena": n, "quando": [w]}
+    p = gravar(id=NOVA, molde_novo=True, trechos=[ABRE[0], {"inicio": 7, "narracao": "Ele chorou, chorou e chorou.", "cartela": "A", "cenas": [c("assistir", "chorou")] * 3}, *ABRE[2:3]])
+    assert tem(gates.cena_por_frase(proj.cfg, p), "aparece 3 vezes")
+    ficha = {"id": "outro", "assinatura": "x", "roteiro": [], "cenas": gates.sequencia(p)}
+    assert tem(gates.repetido(proj.cfg, p, [ficha]), "mesmas cenas") and not tem(gates.repetido(proj.cfg, p, [{**ficha, "cenas": ["porta", "medidor"]}]), "mesmas cenas")
+
+
+def test_metrica_antes_de_aprovar(tmp_path):
+    reg = tmp_path / "registro"
+    reg.mkdir()
+    linhas = "video;conta;id;medido_em\n1;@a;um;2026-12-29\n2;@a;dois;\n3;@b;tres;\n"
+    (reg / "videos.csv").write_text(linhas, encoding="utf-8")
+    assert tem(gates.leitura(tmp_path, "@a"), "dois") and gates.leitura(tmp_path, "@c") == []
+    (reg / "videos.csv").write_text(linhas.replace("dois;", "dois;2026-12-30"), encoding="utf-8")
+    assert gates.leitura(tmp_path, "@a") == []
+
+
+def test_fala_ja_publicada_tem_limite(proj, gravar):
+    """Segunda leitura, 29/12/2026: dois terços da fala da prova já tinham saído em outro vídeo e nenhuma trava via."""
+    p = gravar(id=NOVA, molde_novo=True, trechos=ABRE)
+    a, z = p["trechos"][0]["ini"], p["trechos"][0]["fim"]
+    arq = p["fontes"][0]["arquivo"]
+    ver = lambda ini, fim, total=20: gates.fonte_repetida(proj.cfg, p, [{"t1": total}], [{"id": "velho", "arquivo": arq, "trechos": [(ini, fim), (ini, fim)]}])
+    assert tem(ver(a, z, (z - a) * 2), "já publicada em velho: 50%") and ver(z, z + 9) == [] and ver(a, z, (z - a) * 5) == []
+
+
+def test_brechas_da_segunda_leitura(proj, gravar):
+    c = lambda n, *w, **k: {"cena": n, "quando": list(w), **k}
+    fala = lambda **k: gravar(id=NOVA, molde_novo=True, trechos=[ABRE[0], {"inicio": 7, "narracao": "Ele parou. Ele chorou.", **k}, *ABRE[2:3]])
+    ver = lambda p: gates.cena_por_frase(proj.cfg, p)
+    assert tem(ver(fala()), "corre sem cena nem imagem")
+    assert tem(ver(fala(cenas=[c("assistir", "chorou")])), "Ele parou")  # a primeira frase também precisa do seu desenho
+    p = fala(cenas=[c("caixa3d", "parou", linhas=["R$ 9 BI"]), c("assistir", "chorou")])
+    assert tem(gates.fato(p), "cena") and ver(p) == []
+    p["conta"] = "@eduu343"
+    assert tem(ver(p), "não tem personagem próprio")
+    assert tem(gates.gestos(proj.cfg, p, [("porta", 0, 9, [1, 2], {})]), "7.0 s sem nada novo") and gates.gestos(proj.cfg, p, [("porta", 0, 6, [3], {})]) == []
+    p["zooms"] = [{"em": 1, "dura": 1, "escala": 1.3}]
+    assert tem(gates.enquadre(proj.cfg, p), "contando os zooms")
+
+
+def test_pauta_solta_nao_escapa_pela_data(proj, gravar):
+    velha = "2026-12-20-pauta-solta"
+    assert not gravar(id=velha)["molde_novo"]
+    (proj.raiz / "registro").mkdir(exist_ok=True)
+    (proj.raiz / "registro" / "videos.csv").write_text("video;id\n1;outra\n", encoding="utf-8")
+    p = gravar(id=velha)
+    assert p["molde_novo"] and p["nova"] and p["en_exigida"]
+    (proj.raiz / "registro" / "videos.csv").write_text(f"video;id\n1;{velha}\n", encoding="utf-8")
+    assert not gravar(id=velha)["molde_novo"]

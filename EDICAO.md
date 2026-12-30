@@ -41,7 +41,7 @@ Nada importante nestas áreas, porque a interface cobre:
 - **Topo:** primeiros ~180px (busca, abas).
 - **Direita:** faixa de ~180px na metade inferior (curtir, comentar, compartilhar).
 - **Base:** últimos ~320px (descrição, nome, música).
-- **Área útil real:** centro, aprox. x 60-880, y 220-1560. Rosto, legenda e
+- **Área útil real:** centro, x 180-900 (os botões do TikTok cobrem perto de 180 pontos à direita; margens iguais, meio em 540; ordem do Matheus em 29/12/2026), y 220-1560. Rosto, legenda e
   texto de gancho vivem aqui.
 
 ### Layouts por tipo de material

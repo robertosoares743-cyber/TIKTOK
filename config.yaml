@@ -1,7 +1,7 @@
 canal:
   conta: "@cortesecreto.br"       # vale quando a pauta não diz a conta
   contas:                         # cada vídeo é de uma conta só; a marca sai gravada nele
-    "@cortesecreto.br": {}        # marca = o próprio @; cores do bloco identidade
+    "@cortesecreto.br": {personagem: segredo}   # marca = o próprio @; cores do bloco identidade; personagem: só esta conta usa as cenas do Segredo (VISUAL.md, 4)
     "@eduu343": {marca: Pausa na Fase, destaque: "2EE6C5", escuro: "0B1F2A"}   # símbolo em marca/pausanafase; o @ ainda vai mudar
 
 video:                        # EDICAO.md, seção 1
@@ -12,7 +12,7 @@ video:                        # EDICAO.md, seção 1
   bitrate_mbps: 14
   bitrate_max_mbps: 16
 
-zona: {x0: 60, x1: 880, y0: 220, y1: 1560}   # fora dela, a interface do TikTok cobre
+zona: {x0: 180, x1: 900, y0: 220, y1: 1560}   # margens iguais: o meio é 540, o meio da tela. Fora dela, a interface do TikTok cobre
 
 identidade:                   # cores do símbolo do canal; a conta pode ter as suas em canal.contas
   fonte: Anton
@@ -46,6 +46,12 @@ molde_novo:                   # AUDITORIA_ESPECTADOR.md e MILHOES.md, 29/12/2026
   parado_max_s: 1.0           # NUNCA_ESTATICO.md: tela sem nenhum movimento por mais que isto reprova o vídeo pronto
   frase_max: 18               # FALTAS_E_CORRECOES.md, 7: palavras por frase da narração
   animacoes_min: 1            # VISUAL.md: ao menos uma ideia do vídeo é explicada em movimento
+  plano_max_s: 3.5            # ESTUDO_MELHORIAS.md, C16: a fala original também muda de enquadramento; ninguém fica mais que isto no mesmo plano
+  plano_perto: 1.08           # o plano mais fechado que se alterna com o aberto; com o avanço de 4% fica dentro de ampliacao_max
+  fonte_repetida_max: 0.25    # MONETIZACAO.md: parte do vídeo com fala que a conta já publicou em outro
+  desenho_liberado: false     # tela cheia desenhada só é aprovada depois do ok do Matheus (contraria a ordem de 26/12, imagem real o tempo todo)
+  cena_max: 2                 # NUNCA_ESTATICO.md: a mesma cena desenhada repetida arrasta
+  cenas_parecidas: 0.7        # MONETIZACAO.md: sequência de cenas igual à de outro vídeo é molde
   formatos_casa: {debate com placar: "D7FF3E", fato ou boato: "FF5C74", quanto custa: "FFC93C", verdade ou exagero: "4DE3FF"}   # cada formato tem a sua cor (VISUAL.md)
   sons_db: -17                # entrada de título, animação e número: discreto, abaixo da voz; som feito por nós
 

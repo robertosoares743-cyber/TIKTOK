@@ -20,7 +20,7 @@ Na prova de 29/12/2026 cada frase da narração tem a sua cena, em tela cheia. O
 
 | Cena | O que mostra | `quando` | Outros campos |
 |---|---|---|---|
-| `assistir` | reação diante da tela: choro, legenda que não se entende ou que se entende, cena que repete | choro, legenda; com `volta: true`, repetição e choro | `legenda: embaralhada` ou `certa`, `frase`, `volta` |
+| `assistir` | reação diante da tela: choro, dúvida, legenda que se entende, cena que repete | choro, dúvida ou legenda; com `volta: true`, repetição e choro | `legenda: certa`, `frase`, `volta` |
 | `medidor` | verdade ou exagero, ou outros dois lados; o ponteiro decide | uma palavra por movimento | `alvo: esquerda`, `direita` ou lista; `esquerda`, `direita` (nomes) |
 | `caixa3d` | um objeto apresentado, girando em 3D | a palavra que o nomeia | `linhas` (até 2) |
 | `prova` | documento que chega e é descartado | chegada, risco | `titulo`, `nota` |
@@ -28,9 +28,12 @@ Na prova de 29/12/2026 cada frase da narração tem a sua cena, em tela cheia. O
 | `porta` | um lado barrado, outro que passa pela fechadura | quem fica, "fora", quem passa, "entrou" | `fora` |
 | `balanca` | o que pesa mais | a palavra do peso | `esquerda`, `direita` |
 | `legendas` | uma chave que liga e se espalha por várias telas | liga, espalha | `titulo` |
-| `pergunta` | o Segredo aponta para quem assiste | a palavra que chama, a que abre o balão | |
+| `ordem` | o que vem primeiro, depois e por último, em três placas numeradas | a palavra de cada passo | `passos` |
+| `pergunta` | o Segredo aponta para quem assiste e mostra as duas respostas | a palavra que chama e a de cada resposta | `opcoes` (duas) |
 
-Tema novo pede cena nova: some em `src/cenas.py`, com a sua linha aqui. Repetir as mesmas cenas na mesma ordem em outro vídeo é molde. O desenho é nosso e aparece na tela como "Cena desenhada"; ele explica, nunca finge ser registro do fato.
+Tudo fica no meio da tela: personagem e objeto principal em x = 540, e o que tem dois lados com a mesma distância do meio. Texto na cena só se der para ler e fizer sentido; frase embaralhada ou inventada para enfeite não entra.
+
+Tema novo pede cena nova: some em `src/cenas.py`, com a sua linha aqui. Repetir as mesmas cenas na mesma ordem em outro vídeo é molde (`gates.repetido`), e a mesma cena entra no máximo 2 vezes no vídeo. Cada cena tem a sua cor de sala. Número e acusação escritos numa cena pedem fonte, como na fala. **Limite conhecido:** `assistir`, `porta` e `balanca` desenham sempre o campo do final de Metal Gear Solid 3; para outro tema, o conteúdo da tela precisa virar parâmetro antes. O desenho é nosso e aparece na tela como "Cena desenhada"; ele explica, nunca finge ser registro do fato.
 
 ## Animações pequenas
 
@@ -40,4 +43,4 @@ Ficam para trecho com `imagens`. Campos comuns da animação: `na`, obrigatório
 
 | Vídeo | Peças | Situação |
 |---|---|---|
-| 2026-12-28-chorou-sem-entender | `assistir`, `medidor`, `caixa3d`, `prova`, `sobrou`, `porta`, `balanca`, `legendas`, `pergunta`; o Segredo; três sons | vídeo de prova, espera o julgamento do Matheus |
+| 2026-12-28-chorou-sem-entender | `assistir`, `medidor`, `caixa3d`, `prova`, `sobrou`, `porta`, `balanca`, `legendas`, `ordem`, `pergunta`; o Segredo; três sons | vídeo de prova, espera o julgamento do Matheus |

@@ -12,10 +12,10 @@ tese: ""                                # a nossa leitura do momento, em uma fra
 # a cena é ampliada no máximo 2 vezes, a imagem troca em até 4 s e ao menos uma narração leva animacao (BIBLIOTECA_VISUAL.md). Hashtags: 2 ou 3.
 embalagem:                              # decidida antes do roteiro
   promessa: ""                          # o que título e capa prometem e o vídeo cumpre
-  demanda: ""                           # prova de que o tema já rendeu: vídeo muito acima da média de outro canal, com link
+  demanda: ""                           # prova de que o tema já rendeu: vídeo muito acima da média, com número de visualizações e link; se não há, escreva que "não prova" e por que vale
   # NARRAÇÃO: cada frase tem a cena que a mostra. No trecho narrado, no lugar de imagens:
   #   cenas:
-  #     - {cena: assistir, quando: [chorou, entendeu], legenda: embaralhada}   # quando: palavras da narração, na ordem em que são ditas
+  #     - {cena: assistir, quando: [chorou, entendeu] }   # quando: palavras da narração, na ordem em que são ditas
   #     - {cena: medidor, quando: [exagero], alvo: esquerda}
   # Catálogo em BIBLIOTECA_VISUAL.md. Foto só entra com na (a palavra em que aparece) e mostra (o que se vê, com uma palavra da frase).
   # animacao leva "na": as palavras da narração em que cada elemento aparece, na ordem. Frase de até 18 palavras; a última volta a uma ideia do gancho.
@@ -28,17 +28,22 @@ fontes:
     plataforma: Kick
     # publicado_em: 2026-12-20          # obrigatório quando o criador pede espera antes dos cortes
 
-# Nossa narração conduz; o trecho original é a prova. Estrutura: gancho nosso, contexto, trecho, leitura nossa, trecho, fechamento.
-# Trecho narrado dura o tempo da fala. A imagem é sempre real: "cartela" é só o título por cima.
+# A fala original abre (2 a 8 s) e prova; a nossa narração explica e fecha. Um momento, uma tese, uma pessoa por vez.
+# Confira na fonte a frase inteira de quem fala: "porque" cortado do começo responde outra pergunta. Se duas pessoas falam, diga quem é quem.
+# Fala que a conta já publicou em outro vídeo ocupa no máximo fonte_repetida_max do vídeo (config.yaml).
 trechos:
-  # en: a tradução do bloco em inglês; vira a legenda pequena abaixo da legenda em português. Obrigatória em todo trecho.
-  - {fonte: 0, inicio: "00:09:30", narracao: "Ele apostou o pix com o chat inteiro vendo.", cartela: "A APOSTA", en: "He bet the money with the whole chat watching."}
-  - {fonte: 0, inicio: "00:10:05", fim: "00:10:22", rotulo: ""}
-  - {fonte: 0, inicio: "00:10:22", narracao: "Repare no que ele faz antes de responder."}
-  - {fonte: 0, inicio: "00:10:30", fim: "00:10:45"}
-  - {fonte: 0, inicio: "00:10:45", narracao: "Para mim, ele já sabia que ia perder.", cartela: "ELE JÁ SABIA"}
+  # en: a tradução, com uma frase em inglês para cada frase dita. Obrigatória em todo trecho.
+  - {fonte: 0, inicio: "00:10:05", fim: "00:10:12", en: "I bet it all on one shot."}
+  - inicio: "00:10:12"
+    en: "He bet the money with the whole chat watching. Brave or careless?"
+    narracao: "Ele apostou o pix com o chat inteiro vendo. Coragem ou descuido?"
+    cenas:                              # toda frase tem a sua, inclusive a primeira
+      - {cena: assistir, quando: [vendo]}
+      - {cena: medidor, quando: [coragem, descuido], esquerda: "CORAGEM", direita: "DESCUIDO", alvo: [esquerda, direita]}
+  - {fonte: 0, inicio: "00:10:30", fim: "00:10:45", en: "..."}
+  # ... e a última é nossa, terminando na pergunta ou no cta
 
-# Podcast (tipo: podcast em criadores.yaml): a nossa voz nunca corre sobre quem fala, então toda narracao leva cartela (o título) e imagens reais:
+# Podcast (tipo: podcast em criadores.yaml): a nossa voz nunca corre sobre quem fala, então toda narracao leva cenas, ou cartela (o título) e imagens reais:
 #   - inicio: "00:09:30"
 #     narracao: "..."
 #     cartela: "A APOSTA"
@@ -66,7 +71,7 @@ legenda: ""                             # vazio usa pautas/ID.legenda.tsv, criad
 legenda_revisada: false                 # vira true depois de conferir nomes e gírias
 sem_fala: false                         # true dispensa a legenda
 descricao: ""                           # o crédito entra sozinho
-hashtags: []                            # de 3 a 5
+hashtags: []                            # 2 ou 3
 fato_fonte: ""                          # link que confirma o fato; obrigatório em noticia, quando há número na tela ou na fala e quando o texto cita crime ou acusação
 voz_conferida: false                    # true só depois de ouvir a narração, quando a conferência automática acusa palavra trocada que está certa
 # regravada: "AAAA-MM-DD"               # pauta antiga remontada depois de 28/12/2026: passa pelas travas novas (voz, pedido final, foto, molde)

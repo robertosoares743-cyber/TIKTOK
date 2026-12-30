@@ -6,7 +6,7 @@ import re
 import unicodedata
 
 TIPOS = {"desenho": ("passos",), "versus": ("esquerda", "direita"), "barras": ("itens",), "contador": ("de", "ate"), "linha": ("marcos",)}
-X0, X1, TOPO, ALTURA = 60, 880, 940, 320      # dentro da área que a interface do TikTok não cobre, acima da legenda
+X0, X1, TOPO, ALTURA = 180, 900, 940, 320      # dentro da área que a interface do TikTok não cobre, acima da legenda
 
 
 def faltas(a):

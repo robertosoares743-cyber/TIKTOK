@@ -50,6 +50,26 @@ O TikTok não mostra taxa de clique da capa; por isso essa coluna não existe aq
 | música e conteúdo sem problema | 73 | 48 | 20083 | 0 | 4.0 s | 0.5% | 0.01 |
 | música sem problema, conteúdo não verificado (limite diário, ordem "Publique agora" de 27/12/2026) | 9 | 6 | 106 | 0 | 3.2 s | 1.9% | 0.00 |
 
+### Por formato da casa
+
+| Grupo | Vídeos | Sem visualização | Visualizações | Mediana | Tempo médio | Viu até o fim | Seguidores por 100 visualizações |
+|---|---|---|---|---|---|---|---|
+| sem formato da casa | 83 | 54 | 20195 | 0 | 4.0 s | 0.5% | 0.01 |
+
+### Por molde
+
+| Grupo | Vídeos | Sem visualização | Visualizações | Mediana | Tempo médio | Viu até o fim | Seguidores por 100 visualizações |
+|---|---|---|---|---|---|---|---|
+| antigo | 83 | 54 | 20195 | 0 | 4.0 s | 0.5% | 0.01 |
+
+### Fora da curva: 3 vezes a média da conta (243) ou mais
+
+É daqui que sai a próxima pauta (MILHOES.md): repetir a promessa, nunca a peça.
+
+- [2026-12-26-melhor-ano-dos-games](https://www.tiktok.com/@cortesecreto.br/video/7723692010137341204): 14000 visualizações, 57.5 vezes a média
+- [2026-12-26-flow-oito-mil-capturas](https://www.tiktok.com/@cortesecreto.br/video/7723772703630478644): 2,890 visualizações, 11.9 vezes a média
+- [2026-12-27-gta-6-portal-da-usina](https://www.tiktok.com/@cortesecreto.br/video/7723974426760318214): 1,376 visualizações, 5.7 vezes a média
+
 ### Os dez mais vistos
 
 | Vídeo | Formato | Âncora | Visualizações | Tempo médio | Viu até o fim |

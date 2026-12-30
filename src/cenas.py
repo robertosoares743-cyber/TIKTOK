@@ -6,7 +6,8 @@ import math
 
 from .desenho import (ACO, AZUL, BRANCO, LIMA, NOITE, OURO, QPS, ROSA, ROXO, TINTA, Quadro, arco, buraco, curva, elipse, letras, linhas, largura, lugar, mover, poli, ret, salta, treme, vai)
 
-PAREDE, CHAO, SOMBRA = "2B1D6B", "170E40", "231758"
+PAREDES = {"assistir": "14264F", "medidor": "3A1C5C", "caixa3d": "2B1D6B", "prova": "1C4B43", "sobrou": "571D4B", "balanca": "57391C", "legendas": "1A4C63", "ordem": "31215F", "pergunta": "1D3C6E"}  # cada cena no seu lugar: a mesma sala o vídeo inteiro cansa
+tom = lambda c, f: "".join(f"{round(int(c[k:k + 2], 16) * f):02X}" for k in (0, 2, 4))
 
 
 # ---------- personagem ----------
@@ -33,7 +34,8 @@ def segredo(q, t, x, y, e=1, olhar=(0, 0), choro=0, mao_e=(-190, 60), mao_d=(190
     q.traco(arco(0, -118, 80, math.pi, 2 * math.pi, 20, ry=104), 36, ACO, base, cab, contorno=8)
     q.forma(ret(-142, -128, 284, 232, 58), OURO, base, cab, borda=9)
     q.forma(ret(-142, 40, 284, 64, 44), "F0A92B", base, cab, alfa=70)
-    q.forma(buraco(0, 52, .62 * boca), TINTA, base, cab)
+    fala = 1 + .3 * abs(math.sin(t * 13)) if q.fala else 1  # a boca só mexe enquanto a narração fala
+    q.forma(buraco(0, 52, .62 * boca * fala), TINTA, base, cab)
     pisca = .08 if (t % 3.1) > 2.98 else 1
     for lado in (-1, 1):
         q.forma(elipse(lado * 62, -30, 45, 50 * pisca), BRANCO, base, cab, borda=7)
@@ -53,8 +55,10 @@ def segredo(q, t, x, y, e=1, olhar=(0, 0), choro=0, mao_e=(-190, 60), mao_d=(190
 
 
 # ---------- objetos ----------
-def quarto(q, t, luz=AZUL, piso=1230):
+def quarto(q, t, luz=AZUL, piso=1230, onde="caixa3d"):
     """Fundo em camadas: a parede anda menos que a frente."""
+    PAREDE = PAREDES[onde]
+    CHAO, SOMBRA = tom(PAREDE, .48), tom(PAREDE, .8)
     q.forma(ret(-400, -400, 1880, 2800), NOITE, prof=0)
     q.forma(ret(-400, -400, 1880, piso + 400), PAREDE, prof=.3)
     for k in range(5):
@@ -87,15 +91,11 @@ def campo(q, t, L, w=900, h=500):
         q.forma(elipse(x0 + w * f, y0 + h * (.2 + .5 * ((k * .37) % 1)) + 18 * math.sin(t * 2 + k * 2), 8, 5), BRANCO, *L, alfa=40)
 
 
-SIGNOS = "XKVZWQJHYR?&%#"
-
-
-def legendinha(q, t, L, texto, y, trocada, cor=BRANCO, w=760):
-    """A faixa de legenda da tela. trocada: 0 certa, 1 toda embaralhada."""
+def legendinha(q, t, L, texto, y, cor=BRANCO, w=760):
+    """A faixa de legenda da tela. Só texto que se lê: frase embaralhada saiu por ordem do Matheus em 29/12/2026."""
     q.forma(ret(-w / 2, y - 40, w, 80, 16), TINTA, *L, alfa=50)
-    s = "".join(c if c == " " or (k * 7919 % 100) / 100 >= trocada else SIGNOS[(k * 5 + int(t * 9) * (k % 3 + 1)) % len(SIGNOS)] for k, c in enumerate(texto))
-    alt = min(50, 50 * (w - 50) / max(largura(s, 50), 1))
-    q.texto(s, alt, cor, *L, lugar(0, y))
+    alt = min(50, 50 * (w - 50) / max(largura(texto, 50), 1))
+    q.texto(texto, alt, cor, *L, lugar(0, y))
 
 
 def tv(q, t, L, dentro, w=900, h=500):
@@ -112,30 +112,26 @@ def interroga(q, t, a, x, y, alt=190, cor=OURO, s="?"):
 
 # ---------- cenas ----------
 def assistir(q, t, ev, par, dur, cor):
-    """O Segredo diante da tela. quando: a palavra do choro e, se houver, a da legenda. legenda: embaralhada | certa. volta: true mostra a cena repetindo."""
-    quarto(q, t)
+    """O Segredo diante da tela. quando: a palavra do choro e, se houver, a da legenda. legenda: certa mostra a frase. volta: true mostra a cena repetindo."""
+    quarto(q, t, onde="assistir")
     if par.get("volta"):  # aqui a volta é dita antes do choro
         ev = ev[1:2] + ev[:1]
     chora = vai(t, ev[0], .5) if ev else 0
     vira = ev[1] if len(ev) > 1 else 1e9
     L = (lugar(540, 560),)
     tv(q, t, L, campo)
-    if par.get("legenda"):
-        certa = par["legenda"] == "certa"
-        if not certa:
-            legendinha(q, t, L, par.get("frase", "ESTA É A HISTÓRIA DO JOGO"), 190, .35 + .65 * vai(t, vira, .3))
-        elif t >= vira:
-            f, frase = vai(t, vira, .7), par.get("frase", "AGORA FEZ SENTIDO")
-            legendinha(q, t, L, frase[:max(1, round(len(frase) * f))], 190, 0, OURO)
+    if par.get("legenda") == "certa" and t >= vira:
+        f, frase = vai(t, vira, .7), par.get("frase", "AGORA FEZ SENTIDO")
+        legendinha(q, t, L, frase[:max(1, round(len(frase) * f))], 190, OURO)
     if par.get("volta"):  # a mesma cena, de novo
         g = -360 * vai(t, ev[1] if len(ev) > 1 else 0, .8) - 50 * t
-        V = lugar(880, 330, salta(t, .1), g)
+        V = lugar(540, 540, .8 * salta(t, .1), g)
         q.forma(elipse(0, 0, 92), TINTA, V)
         q.traco(arco(0, 0, 56, 0, 4.9), 20, cor, V, contorno=0)
         q.forma(poli((30, -4), (86, -4), (58, -52)), cor, V)
     if not par.get("volta") and par.get("legenda") != "certa":
-        interroga(q, t, vira, 820, 950)
-        interroga(q, t, vira + .15, 270, 990, 130, ROSA)
+        interroga(q, t, vira, 810, 960, 170)
+        interroga(q, t, vira + .15, 270, 960, 170, ROSA)
     q.forma(elipse(540, 1412, 200, 24), TINTA, alfa=110)
     m = (-70, -16 - 24 * chora) if chora > .5 else (-150, 118)
     segredo(q, t, 540, 1140, .92, olhar=(0, -.9), choro=chora * 1.2, testa=chora, mao_e=m, mao_d=(150, 118), inclina=2 * math.sin(t * 1.3))
@@ -143,7 +139,7 @@ def assistir(q, t, ev, par, dur, cor):
 
 def medidor(q, t, ev, par, dur, cor):
     """Verdade ou exagero: o ponteiro anda até o lado dito. quando: a palavra que decide. alvo: esquerda | direita."""
-    quarto(q, t, cor)
+    quarto(q, t, cor, onde="medidor")
     lados = par.get("alvo") or "direita"  # um lado por palavra de `quando`; a última decide
     lados = lados if isinstance(lados, list) else [lados]
     k = max((n for n, x in enumerate(ev) if t >= x), default=0)
@@ -166,7 +162,7 @@ def medidor(q, t, ev, par, dur, cor):
 
 def caixa3d(q, t, ev, par, dur, cor):
     """Objeto que gira em 3D de verdade, com perspectiva: caixa de jogo, livro, produto. quando: a palavra que o apresenta. linhas: o que vai na frente."""
-    quarto(q, t, cor)
+    quarto(q, t, cor, onde="caixa3d")
     a = ev[0] if ev else .2
     if t < a - .1:  # antes de dizer qual, a dúvida ocupa o lugar do objeto
         interroga(q, t, .15, 540, 640, 430 + 24 * math.sin(t * 6), cor)
@@ -206,11 +202,11 @@ def caixa3d(q, t, ev, par, dur, cor):
 
 def prova(q, t, ev, par, dur, cor):
     """Papel que chega e é descartado. quando: a palavra que traz o papel e a que o risca. titulo: a matéria ou o documento."""
-    quarto(q, t, ROSA)
+    quarto(q, t, ROSA, onde="prova")
     a, z = (ev + [1e9, 1e9])[:2]
     a = max(a - .3, 0)
     cai = vai(t, z + .55, .6)
-    P = lugar(540 + 60 * cai, 1500 - 860 * salta(t, a, .5) + 1200 * cai * cai, 1, -4 + 40 * cai + treme(t, z, 5))
+    P = lugar(540 + 60 * cai, 1500 - 815 * salta(t, a, .5) + 1200 * cai * cai, 1, -4 + 40 * cai + treme(t, z, 5))
     segredo(q, t, 540, 1160, .85, olhar=(0, -.7 + .9 * cai), mao_e=(-190, -40), mao_d=(190, -40), testa=-.5)
     q.forma(ret(-290, -330, 580, 660, 16), BRANCO, P, borda=9)
     q.texto(str(par.get("titulo", "PROVA")).upper(), 92, TINTA, P, lugar(-60, -240))
@@ -245,7 +241,7 @@ def _icone(q, nome, t, *L):
 
 def sobrou(q, t, ev, par, dur, cor):
     """O que chega inteiro enche o coração; o que chega quebrado cai. quando: balão, quebra, um por ícone e a palavra que completa. balao: o nome do que se quebra."""
-    quarto(q, t, ROSA)
+    quarto(q, t, ROSA, onde="sobrou")
     icones = par.get("icones") or ["nota", "silencio", "rosto"]
     ev = ev + [1e9] * (3 + len(icones) - len(ev))
     a, quebra, chegam, tudo = ev[0], ev[1], ev[2:2 + len(icones)], ev[2 + len(icones)]
@@ -327,14 +323,15 @@ def porta(q, t, ev, par, dur, cor):
             C = lugar(fx + 250 * (1 - entra), fy - 20 + 260 * (1 - entra), e, 6 * (1 - entra))
             q.forma(ret(-486, -286, 972, 572, 30), BRANCO, C, borda=9)
             campo(q, t, (C,))
-    segredo(q, t, 290, 1190, .72, olhar=(.7, -.9), mao_e=(-170, 80), mao_d=(190, -60 - 60 * luz), testa=.3)
+    segredo(q, t, 540, 1240, .64, olhar=(-.7 if t < b - .15 else .7 * (1 - luz), -.9), mao_e=(-190, -30 - 60 * luz), mao_d=(190, -30 - 60 * luz), testa=.3)
     if luz > 0:
-        interroga(q, t, passa + .2, 860, 1130, 200, OURO, "!")
+        for x in (270, 810):
+            interroga(q, t, passa + .2, x, 1180, 200, OURO, "!")
 
 
 def balanca(q, t, ev, par, dur, cor):
     """Dois pesos na balança. quando: a palavra em que o lado direito desce. esquerda, direita: os nomes."""
-    quarto(q, t, OURO)
+    quarto(q, t, OURO, onde="balanca")
     a = ev[0] if ev else .5
     g = -7 + 2 * math.sin(t * 3) * (1 - vai(t, a, .2)) + 24 * salta(t, a, .6)
     cx, cy = 540, 470 + treme(t, a + .2, 12)
@@ -362,12 +359,15 @@ def balanca(q, t, ev, par, dur, cor):
 
 def legendas(q, t, ev, par, dur, cor):
     """Chave que liga e acende a legenda em todas as telas. quando: a palavra que liga e a que espalha."""
-    quarto(q, t, cor)
+    quarto(q, t, cor, onde="legendas")
     a, b = (ev + [1e9, 1e9])[:2]
     lig = vai(t, a, .22)
-    q.texto(str(par.get("titulo", "LEGENDA")).upper(), 84, BRANCO, lugar(330, 330), borda=9)
-    q.forma(ret(600, 260, 300, 140, 70), LIMA if lig > .5 else "6A6090", borda=10)
-    q.forma(elipse(670 + 160 * lig, 330, 54), BRANCO, borda=9)
+    nome = str(par.get("titulo", "LEGENDA")).upper()
+    w = largura(nome, 84)  # título e chave formam um grupo só, no meio
+    esq = 540 - (w + 50 + 300) / 2
+    q.texto(nome, 84, BRANCO, lugar(esq + w / 2, 330), borda=9)
+    q.forma(ret(esq + w + 50, 260, 300, 140, 70), LIMA if lig > .5 else "6A6090", borda=10)
+    q.forma(elipse(esq + w + 120 + 160 * lig, 330, 54), BRANCO, borda=9)
     for k in range(6):
         x, y = 220 + 320 * (k % 3), 590 + 260 * (k // 3)
         C = lugar(x, y, salta(t, .06 * k, .4))
@@ -382,22 +382,46 @@ def legendas(q, t, ev, par, dur, cor):
     segredo(q, t, 540, 1190, .72, olhar=(.4, -.9), mao_e=(-170, 60), mao_d=(190, 40 - 190 * lig), boca=1 + .3 * lig)
 
 
+def ordem(q, t, ev, par, dur, cor):
+    """O que vem primeiro, depois e por último. quando: a palavra de cada passo. passos: os nomes, na mesma ordem."""
+    quarto(q, t, cor, onde="ordem")
+    nomes = [str(x).upper() for x in par.get("passos") or ["CENA", "CHORO", "FRASE"]]
+    for k, (nome, a) in enumerate(zip(nomes, ev)):
+        e = salta(t, max(a - .12, 0), .4)
+        if e <= 0:
+            continue
+        atual = k == max(n for n, x in enumerate(ev) if t >= x - .12)
+        C = lugar(540, 400 + 200 * k, e * (1.06 if atual else .92), 1.5 * math.sin(t * 2 + k))
+        q.forma(ret(-330, -82, 660, 164, 36), (OURO, AZUL, BRANCO)[k % 3], C, borda=10, alfa=0 if atual else 70)
+        q.forma(elipse(-236, 0, 58), TINTA, C)
+        q.texto(str(k + 1), 66, BRANCO, C, lugar(-236, 0))
+        q.texto(nome, min(92, 92 * 400 / max(largura(nome, 92), 1)), TINTA, C, lugar(60, 0))
+    n = sum(t >= x for x in ev)
+    segredo(q, t, 540, 1200, .74, olhar=(0, -.95 + .2 * n), choro=vai(t, ev[1], .4) if len(ev) > 1 and "CHORO" in nomes[1] else 0, testa=.5, mao_e=(-190, 40 - 30 * n), mao_d=(190, 40 - 30 * n))
+
+
 def pergunta(q, t, ev, par, dur, cor):
     """O Segredo olha para quem assiste e aponta. quando: a palavra que chama a pessoa e a que abre o balão."""
-    quarto(q, t, cor)
+    quarto(q, t, cor, onde="pergunta")
     a, b = (ev + [1e9, 1e9])[:2]
     p = vai(t, a, .25)
     q.forma(elipse(540, 640, 460 + 20 * math.sin(t * 2)), cor, alfa=200)
-    segredo(q, t, 540, 860, 1.42, olhar=(0, .1), mao_e=(-180, 110), mao_d=(150 - 60 * p, 120 - 60 * p), testa=.2, inclina=5 * math.sin(t * 1.6), boca=1 + .25 * abs(math.sin(t * 7)))
+    segredo(q, t, 540, 960, 1.18, olhar=(0, .1), mao_e=(-180, 110), mao_d=(150 - 150 * p, 110 - 60 * p), testa=.2, inclina=5 * math.sin(t * 1.6), boca=1 + .25 * abs(math.sin(t * 7)))
     if p > 0:  # a mão cresce na direção da tela
-        q.forma(elipse(668, 946, 54 + 30 * p), OURO, borda=10)
-        q.traco([(668, 946), (668, 946 + 1)], 60, OURO, contorno=10)
-        q.forma(elipse(668, 946, 30 + 14 * p), "F0A92B", borda=6)
-    e = salta(t, max(b - .1, 0))
+        q.forma(elipse(540, 1050, 54 + 26 * p), OURO, borda=10)
+        q.forma(elipse(540, 1050, 30 + 12 * p), "F0A92B", borda=6)
+    ops = [str(x).upper() for x in par.get("opcoes") or []]
+    for k, (nome, a) in enumerate(zip(ops, ev[1:])):  # as duas respostas possíveis, uma de cada lado do meio
+        e = salta(t, max(a - .1, 0))
+        if e > 0:
+            C = lugar(540 + (-215 if k == 0 else 215), 410, e * (1 + .04 * math.sin(t * 5 + 3 * k)), -4 if k == 0 else 4)
+            q.forma(ret(-185, -90, 370, 180, 40), (OURO, BRANCO)[k], C, borda=10)
+            q.texto(nome, min(96, 96 * 300 / max(largura(nome, 96), 1)), TINTA, C)
+    e = salta(t, max(b - .1, 0)) if not ops else 0
     if e > 0:
-        B = lugar(790, 330, e, 4 * math.sin(t * 2))
+        B = lugar(540, 400, e, 3 * math.sin(t * 2))
         q.forma(ret(-160, -92, 320, 170, 60), BRANCO, B, borda=10)
-        q.forma(poli((-90, 66), (-10, 66), (-100, 136)), BRANCO, B, borda=10)
+        q.forma(poli((-44, 66), (44, 66), (0, 136)), BRANCO, B, borda=10)
         q.forma(ret(-130, 30, 260, 44), BRANCO, B)
         for k in range(3):
             q.forma(elipse(-70 + 70 * k, -8 - 16 * max(math.sin(t * 6 - k * .8), 0), 21), ROXO, B)
@@ -405,29 +429,30 @@ def pergunta(q, t, ev, par, dur, cor):
 
 ESTILO = ("[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
           "Style: Cena,Anton,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
-MARCAS = {"assistir": (1, 2), "medidor": (1, 3), "caixa3d": (1, 1), "prova": (2, 2), "sobrou": (4, 7), "porta": (4, 4), "balanca": (1, 1), "legendas": (2, 2), "pergunta": (2, 2)}  # quantas palavras cada cena espera em quando
-CENAS = {f.__name__: f for f in (assistir, medidor, caixa3d, prova, sobrou, porta, balanca, legendas, pergunta)}
+MARCAS = {"assistir": (1, 2), "medidor": (1, 3), "caixa3d": (1, 1), "prova": (2, 2), "sobrou": (4, 7), "porta": (4, 4), "balanca": (1, 1), "legendas": (2, 2), "ordem": (2, 3), "pergunta": (2, 3)}  # quantas palavras cada cena espera em quando
+CENAS = {f.__name__: f for f in (assistir, medidor, caixa3d, prova, sobrou, porta, balanca, legendas, ordem, pergunta)}
 PASSAGEM = .32  # a fechadura se abre e revela a cena seguinte
 
 
-def quadro(nome, t, ev, par, dur, cor, abre=None):
+def quadro(nome, t, ev, par, dur, cor, abre=None, fala=False):
     """Um instante de uma cena. abre: 0 a 1, o quanto a fechadura de entrada já abriu."""
     recorte = ""
     if abre is not None and abre < 1:
         e = .3 + 46 * abre ** 2.2
         n = lambda p: f"{round(p[0])} {round(p[1])}"
         recorte = "\\clip(" + " ".join(f"{o[0]} {n(o[1])}" for o in buraco(540, 700, e)[0]) + ")"
-    q = Quadro((540 + 26 * math.sin(t * .7), 800, 1.0 + .07 * min(t / max(dur, 1), 1)), recorte)
+    q = Quadro((540 + 6 * math.sin(t * .7), 800, 1.0 + .07 * min(t / max(dur, 1), 1)), recorte)
+    q.fala = fala
     CENAS[nome](q, t, list(ev), par, dur, cor)
     return q
 
 
-def eventos(roteiro, cor):
+def eventos(roteiro, cor, falas=()):
     """roteiro: [(nome, início, fim, tempos absolutos, parâmetros)]. Devolve os eventos ASS, com a passagem de uma cena para a outra."""
-    saida = []
+    saida, falando = [], lambda t: any(w["ini"] <= t < w["fim"] for w in falas)
     for nome, a, z, ev, par in roteiro:
         n0, n1 = round(a * QPS), round((z + (PASSAGEM if z != roteiro[-1][2] and any(abs(r[1] - z) < .01 for r in roteiro) else 0)) * QPS)
-        qs = [(k / QPS, (k + 1) / QPS, quadro(nome, k / QPS - a, [x - a for x in ev], par, z - a, cor, (k / QPS - a + 1 / QPS) / PASSAGEM)) for k in range(n0, n1)]
+        qs = [(k / QPS, (k + 1) / QPS, quadro(nome, k / QPS - a, [x - a for x in ev], par, z - a, cor, (k / QPS - a + 1 / QPS) / PASSAGEM, falando(k / QPS))) for k in range(n0, n1)]
         saida.append(linhas(qs))
     prontos = []
     for k, bloco in enumerate(saida):  # a cena que entra fica por cima da que sai
