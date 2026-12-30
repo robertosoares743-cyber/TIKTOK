@@ -1489,6 +1489,10 @@ seguem abertos; o primeiro é que o leque amplo ainda não pode ser produzido se
 como defeito da legenda traduzida. Versão 4 sem o assunto na narração, na tela e na fala dele, com a trava `gates.assunto_ingles`:
 61,7 s, 22,0 s de fala original (36%), 39,7 s de desenho, -14,17 LUFS. A legenda pequena em inglês continua, por ordem dele. Nada publicado.
 
+**Regra nova do Matheus (30/12/2026), produto próprio:** a metade da tela com a planilha Organização Financeira 2027 só entra em vídeo
+de finanças (Pix, empresa, bolsa, banco, preço, contas). Teste de tela dividida montado com cenas do vídeo do Pix e a demonstração do
+produto; aguarda a aprovação dele. Regra completa no `CLAUDE.md`. Nada publicado.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)

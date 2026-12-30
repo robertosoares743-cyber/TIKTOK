@@ -267,3 +267,15 @@ Ordem do Matheus em 29/12/2026: trabalhar **sempre centralizado ao meio**, com f
 - A legenda em inglês traduz só o que está sendo dito naquele momento, uma frase para cada frase, com sentido em inglês. Trava: `gates.ingles_junto`.
 - Texto que não se lê, embaralhado ou de enfeite não entra em vídeo.
 - **O vídeo não fala de inglês** (ordem do Matheus em 29/12/2026, repetida em 30/12/2026): nem a nossa narração, nem a tela, nem a fala original comentam inglês, idioma ou tradução. A legenda pequena em inglês continua. Trava: `gates.assunto_ingles`.
+
+## Produto próprio na metade da tela: só em vídeo de finanças (obrigatório)
+
+Ordem do Matheus em 30/12/2026: a metade da tela com o produto financeiro dele (planilha Organização Financeira 2027) aparece
+**somente** em vídeo cujo assunto seja dinheiro: Pix, empresa, bolsa, banco, preço, dívida, contas do dia a dia, tudo de finanças.
+
+- Jogo, streamer, podcast, futebol, famosos e qualquer tema sem ligação com finanças ficam sem o produto. Na dúvida, não entra.
+- Formato pedido por ele: metade vídeo, metade produto, as duas em movimento; capa no início; abertura que deixa claro que é um
+  produto dele e está à venda, em tom de conversa, sem cara de propaganda; no fim, a tela mostra que o link está no perfil.
+- Vídeo com o produto fica fora das Recompensas (`MONETIZACAO.md`) e sai com o aviso de conteúdo comercial do TikTok ligado.
+- O corte de criador não divide tela com o produto: só material nosso ou de licença que aceite anúncio.
+- Ainda não há trava no pipeline: o formato é montado à parte e a conferência do tema é feita antes de montar.
