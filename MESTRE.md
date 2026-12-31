@@ -1790,8 +1790,8 @@ documento, lendo retenção do lote anterior antes do próximo; provar aqui.
 **Retorno do Claude Code (31/12/2026):** `FILA_CURIOSIDADE.md` refeita com 16 propostas nas famílias do documento, oito com fonte e imagem mais adiantadas. Do radar de
 31/12, que está só no repositório do YouTube, entraram o ornitorrinco e a Lagoa Misteriosa; o Lago Azul ficou em reserva e o jovem da chaminé entrou
 por ordem do Matheus ("Pode entrar"), com cuidado por envolver morte. Retenção do lote anterior: 10 a 14 visualizações por vídeo às 08h45, cedo para decidir. Nada foi produzido.
-**Separação dos radares:** o Muse explicou em 31/12/2026 que cada radar escreve só no seu repositório, para os canais não repetirem pauta. Os temas do radar do YouTube
-foram para o fim da fila; o radar do TikTok (por volta das 10h52) entra na frente.
+**Fila única (ordem do Matheus, mais tarde em 31/12/2026):** "pode ser a mesma fila de conteudo". A fila daqui passou a ser a do YouTube, na mesma ordem (18 temas), mais 12
+que só existiam aqui. Muse: radar de qualquer um dos dois repositórios vale para os dois; o vídeo é que continua próprio.
 
 ---
 

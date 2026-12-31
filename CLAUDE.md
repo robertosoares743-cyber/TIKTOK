@@ -68,7 +68,7 @@ Limites que valem sempre:
 | Formato | Corte editado, reação, compilação comentada, tema do momento | Documentário/análise com roteiro e visual próprios |
 | Fonte de pauta | Radar de cortes/podcasts/streamers do Mestre neste repo | Radar Instagram do Mestre no repo YOUTUBE |
 
-Regra (revista em 29/12/2026, `TEMAS_AMPLOS.md`): o tema não separa mais os projetos; o que separa é a peça. Um assunto pode sair nos dois, cada um com roteiro, título, capa e material próprios, nunca o mesmo vídeo. A regra antiga, que proibia pauta de corte no YouTube e pauta de IA e negócios aqui, caiu.
+Regra (revista em 29/12/2026, `TEMAS_AMPLOS.md`): o tema não separa mais os projetos; o que separa é a peça. Um assunto pode sair nos dois, cada um com roteiro, título, capa e material próprios, nunca o mesmo vídeo. **A fila de conteúdo pode ser a mesma nos dois** (ordem do Matheus em 31/12/2026: `FILA_CURIOSIDADE.md`). A regra antiga, que proibia pauta de corte no YouTube e pauta de IA e negócios aqui, caiu.
 
 ## Trava de direitos e monetização (não negociável)
 
