@@ -1779,13 +1779,18 @@ Os seis rascunhos antigos, fora do padrão base, continuam pendentes em `registr
 - **Origem:** decisão do Matheus em 31/12/2026 — vídeo do furo na janela do
   avião viralizou bem; manter curiosidades nos dois projetos.
 - **Prioridade:** máxima
-- **Status:** executar
+- **Status:** parcial em 31/12/2026: fila refeita; produção espera a ordem do Matheus ("sem criar nada por enquanto")
 
 Criado `CURIOSIDADES.md` na raiz, referenciado no `CLAUDE.md`: curiosidade
 como formato/filtro principal sobre qualquer tema de público grande.
 
 **Ordem para o Claude Code:** fila nova só de curiosidades nas famílias do
 documento, lendo retenção do lote anterior antes do próximo; provar aqui.
+
+**Retorno do Claude Code (31/12/2026):** `FILA_CURIOSIDADE.md` refeita com 15 propostas nas famílias do documento, nove com fonte e imagem mais adiantadas. Do radar de
+31/12, que está só no repositório do YouTube, entraram o ornitorrinco e a Lagoa Misteriosa; o Lago Azul ficou em reserva e o jovem da chaminé espera decisão do
+Matheus. Retenção do lote anterior: 10 a 14 visualizações por vídeo às 08h45, cedo para decidir. Nada foi produzido.
+**Pedido ao Muse:** publicar o radar de curiosidades também neste repositório.
 
 ---
 

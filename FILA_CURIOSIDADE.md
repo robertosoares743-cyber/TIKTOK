@@ -1,43 +1,65 @@
-# Fila nova: segredo, mistério e história real
+# Fila de curiosidades da `@cortesecreto.br`
 
-30/12/2026, montada com o `ESTUDO_TOP50.md` e o `PAUTA_DESEJO.md` a pedido do Matheus ("Pode montar"). É fila de tema; os três primeiros vídeos foram montados no mesmo dia (abaixo) e estão em rascunho, verificados.
-Os títulos e as primeiras frases passaram na trava de abertura e de tema (`src/dados.py`). Todos são `@cortesecreto.br`, sem material de terceiro.
+Refeita em 31/12/2026 com o `CURIOSIDADES.md`, a pedido do Matheus: "Refaz a fila de com o que o muse incluiu porem sem criar nada por enquanto".
+**Situação de todos: proposta. Nenhum vídeo, voz ou imagem foi feito, e nada sai daqui sem a ordem dele.** O número é a ordem, não o dia; não há agendamento.
 
-## Prontos para roteiro com imagem real
+- **Como foi montada:** só as famílias do Muse, sem duas iguais seguidas. Vêm antes os temas com fonte e imagem mais adiantadas; objeto e corpo comum pesam mais, porque é a família que ele apontou.
+- **Conferido:** título, primeira frase e virada passaram nas regras de escrita das travas (`src/dados.py`). Voz, tempo e imagem só se conferem na produção.
+- **Fontes:** lidas pelo resumo da busca, não página por página. Abrir cada uma antes do roteiro.
+- **Imagem:** quantidade no Openverse em domínio público, CC0 ou CC BY. É contagem, ninguém escolheu foto ainda.
 
-| Nº | Título | Primeira frase | Motivo | O que é fato | Fonte | Imagens livres | O que falta conferir |
-|---|---|---|---|---|---|---|---|
-| 1 | Ninguém consegue ler este livro | Ninguém consegue ler este livro. | mistério | Manuscrito Voynich, pergaminho datado de 1404 a 1438, escrita sem leitura aceita | Biblioteca Beinecke, Yale (MS 408) | 42 | abrir a ficha da própria Yale |
-| 2 | A ilha brasileira onde é proibido descer | Nesta ilha brasileira, é proibido descer. | perigo | Queimada Grande: desembarque só para pesquisador; a jararaca-ilhoa só existe ali | [Fapesp](https://agencia.fapesp.br/37723) | 17 | número de cobras (as fontes divergem) e regra atual do ICMBio |
-| 3 | O roubo que nunca foi resolvido | Dois falsos policiais levaram 13 obras de arte. | mistério | Museu Gardner, Boston, 18/03/1990; caso ainda aberto | [Museu Gardner](https://www.gardnermuseum.org/theft) | 17 | valor da recompensa e molduras vazias |
-| 4 | O túmulo que ninguém abre | Ninguém abre a câmara deste túmulo. | mistério | Qin Shi Huang: mercúrio de até 27 ng/m³ no ar em volta, contra 5 a 10 na região; não prova o que há dentro | [Scientific Reports, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949/) | 11 | fonte de que a câmara segue fechada |
-| 5 | Ele pulou do avião e sumiu | Ele pulou do avião com 200 mil dólares e sumiu. | mistério | D. B. Cooper, 24/11/1971; o FBI encerrou a busca em 2016 sem nome | [FBI Seattle](https://www.fbi.gov/seattle/press-releases/2016/update-on-investigation-of-1971-hijacking-by-d.b.-cooper) | 5 | ler a página do FBI (recusou leitura automática) |
-| 6 | O rinoceronte mais votado de São Paulo | Um rinoceronte teve 100 mil votos em São Paulo. | história | Cacareco, eleição de 1959, votos anulados | imprensa e Rhino Resource Center | 17 de rinoceronte, nenhuma dele achada | número exato de votos em jornal da época |
-| 7 | A cidade que Henry Ford perdeu na Amazônia | Henry Ford perdeu uma cidade inteira na Amazônia. | história | Fordlândia e Belterra, 1928 a 1945, vendidas ao governo | museu The Henry Ford | 6 | valor da venda (as fontes divergem) e página do museu |
+## Primeiro bloco: fonte e imagem mais adiantadas
 
-## Com 3D na abertura e na explicação (liberado pelo Matheus em 30/12/2026)
+| Nº | Título | Primeira frase | Virada | Família | Motivo | O que é fato | Fonte | Imagem | Falta conferir |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | O animal que os cientistas acharam que era falso | Este animal era tão estranho que parecia mentira. | Um cientista cortou o bico procurando a costura. | Objeto ou corpo | mistério | Ornitorrinco: em 1799, George Shaw, do Museu Britânico, procurou costura no bico. A mãe fecha a toca com 2 a 9 tampões de terra | [Discover](https://www.discovermagazine.com/planet-earth/when-scientists-believed-the-adorable-platypus-was-a-hoax), [Australian Platypus Conservancy](https://platypus.asn.au/platypus-burrows/) | 240 livres | tamanho da toca: 3 a 10 m em cativeiro, até 30 m segundo o governo australiano; dizer as duas ou nenhuma |
+| 2 | O roubo que nunca foi resolvido | Dois falsos policiais levaram 13 obras de arte. | E as molduras vazias continuam na parede até hoje. | Mistério sem solução | mistério | Museu Gardner, Boston, 18/03/1990; recompensa de 10 milhões de dólares, nada recuperado | [Museu Gardner](https://www.gardnermuseum.org/theft), [NPR](https://www.npr.org/sections/thetwo-way/2017/05/24/529848502/hot-tip-on-old-heist-could-be-worth-10-million-gardner-museum-says) | 37 livres | nada |
+| 3 | Para onde vai o ponto que some na pele? | Para onde vai o ponto que some na pele? | Ele não cai: o seu corpo desmancha. | Objeto ou corpo | segredo | O fio sintético é quebrado pela água do corpo e some em 8 a 10 semanas; o antigo era feito de tripa de carneiro ou boi | [revisão no PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11432777), [Vicryl](https://www.wikipedia.org/wiki/Vicryl) | 89 livres | ler a revisão inteira; nada de sangue nem ferida aberta na tela |
+| 4 | O rinoceronte mais votado de São Paulo | Um rinoceronte teve quase 100 mil votos em São Paulo. | Nenhum candidato humano chegou perto. | História absurda | história | Cacareco, eleição de 1959, votos anulados; o vereador mais votado teve cerca de 10 mil | [Gazeta de S.Paulo](https://www.gazetasp.com.br/estado/conheca-cacareco-o-animal-eleito-para-a-camara-de-sp-em-1959/), [Rhino Resource Center](https://rhinoresourcecenter.com/wp-content/uploads/2026/05/2018-Historia-M-undia-Cacareco.pdf) | 17 de rinoceronte, nenhuma do próprio | número exato em jornal de 1959: as fontes divergem, por isso "quase" |
+| 5 | E se você pulasse num buraco que atravessa a Terra? | E se você pulasse num buraco que atravessa a Terra? | Você não sairia do outro lado: voltaria. | E se | e se | A queda levaria 38 minutos, não os 42 dos livros, sem contar o ar e o calor | [Klotz, American Journal of Physics, 2015](https://arxiv.org/abs/1308.1342) | Terra vista do espaço: contar antes | dizer na tela que é hipótese |
+| 6 | O músculo que talvez você não tenha | Talvez este músculo não exista no seu braço. | Junte o polegar com o mindinho e olhe o pulso. | Objeto ou corpo | segredo | Palmar longo: faltava em 26,2% de 1.008 brasileiros examinados, em um braço ou nos dois | [Revista Brasileira de Ortopedia, 2023](https://scielo.br/j/rbort/a/gX3hMZzCcdQ7WX47rxqsbFB/?lang=pt) | 2 livres; o resto em 3D nosso | mais fotos livres de mão e pulso; conferir no artigo o teste mostrado |
+| 7 | O túmulo que ninguém abre | Ninguém abre a câmara deste túmulo. | E o ar em volta dele tem mercúrio. | Lugar proibido | mistério | Qin Shi Huang: até 27 ng/m³ de mercúrio em volta, contra 5 a 10 na região; não prova o que há dentro | [Scientific Reports, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7319949/), [Correio Braziliense](https://www.correiobraziliense.com.br/cbradar/tumulo-primeiro-imperador-china-continua-fechado-ha-2/) | 11 livres | armadilhas são relato antigo: dizer assim; "100 toneladas" não entra |
+| 8 | Quantos quilômetros cabem em você? | Seus vasos não dão duas voltas na Terra. | O número que todo mundo repete é de cem anos atrás. | Número absurdo | número | A revisão fala em 9 a 19 mil km de capilares, e não 100 mil | [figura do artigo no PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7867635/figure/F1) | contar antes; explicação em 3D | ler o artigo: ano da conta antiga (1922 ou 1929) e nome da revista |
+| 9 | A cidade que Henry Ford perdeu na Amazônia | Henry Ford perdeu uma cidade inteira na Amazônia. | E ele nunca pisou lá. | História absurda | história | Fordlândia e Belterra, 1928 a 1945, vendidas ao governo | museu The Henry Ford | 6 livres | fonte de que ele nunca foi; valor da venda; mais fotos |
 
-O resto de cada vídeo é imagem real: falta achar as fotos livres destes quatro.
+## Segundo bloco: falta foto livre ou fonte
 
-| Nº | Título | Primeira frase | Motivo | O que é fato | Fonte | O que falta conferir |
-|---|---|---|---|---|---|---|
-| 8 | Pra que serve esse furo? | Esse furo pode salvar uma vida. | segredo | Tampa ventilada da BIC, norma ISO 11540, para reduzir o risco se uma criança aspirar a tampa | BIC, perguntas frequentes | a página da BIC mudou de endereço: achar a nova |
-| 9 | Quantos quilômetros cabem em você? | Seus vasos não dão duas voltas na Terra. | número | A conta de 100 mil km é de 1922; a revisão fala em 9 a 19 mil km de capilares | Poole e outros, Journal of Physiology | ler o artigo original (ano e números) |
-| 10 | O sinal que nunca se repetiu | Este sinal do espaço durou 72 segundos. | mistério | Sinal "Wow!", 1977; estudo de 2025 aponta origem natural provável | [arXiv 2508.10657](https://arxiv.org/abs/2508.10657) | os 72 segundos e a não repetição |
-| 11 | O código dentro da CIA | Ninguém decifrou a última parte deste código da CIA. | mistério | Kryptos, trecho K4: o texto foi achado em arquivo em 2025, mas ninguém o decifrou em público | Wikipédia; falta fonte primária | situação do trecho no dia da gravação |
+| Nº | Título | Primeira frase | Virada | Família | Motivo | O que é fato | Fonte | Imagem | Falta conferir |
+|---|---|---|---|---|---|---|---|---|---|
+| 10 | Seu dedo não enruga porque encharcou | Seu dedo não enruga porque encharcou. | Quem manda enrugar é o seu nervo. | Objeto ou corpo | segredo | Com o nervo do dedo lesionado, não enruga; os vasos se fecham e a pele afunda. Se isso ajuda a segurar coisa molhada, os estudos discordam | [Nature, 2013](https://www.nature.com/articles/nature.2013.12175), [estudo de 2003](https://pubmed.ncbi.nlm.nih.gov/12826076/), [estudo contrário, 2014](https://pubmed.ncbi.nlm.nih.gov/24416318/) | nenhuma na busca feita | foto livre de dedo enrugado |
+| 11 | A lagoa brasileira que ninguém mediu até o fim | Ele desceu 220 metros e não achou o fundo. | E essa lagoa fica no Brasil. | Mistério sem solução | mistério | Lagoa Misteriosa, Jardim (MS): mergulho de Gilberto Menezes de Oliveira em 1998 | [Guinness](https://www.guinnessworldrecords.com/world-records/385986-largest-underwater-panoramic-image), [Olhar Digital](https://olhardigital.com.br/curiosidades/?p=1270) | nenhuma na busca feita | foto livre do lugar e relatório técnico do mergulho; o som estranho é lenda, dizer assim |
+| 12 | A caverna que ninguém aguenta | Ninguém aguenta muito tempo dentro desta caverna. | Faz 58 graus, com quase 100% de umidade. | Lugar proibido | perigo | Naica, México: cristal de 11,40 m e 12 toneladas; caverna hoje inacessível | [National Geographic](https://www.nationalgeographic.com/science/article/giant-crystal-cave-mexico-mystery-solved), [Live Science](https://www.livescience.com/planet-earth/geology/cave-of-crystals-the-deadly-cavern-in-mexico-dubbed-the-sistine-chapel-of-crystals) | 1 da caverna | mais fotos livres; tempo de resistência muda de 10 a 30 minutos conforme a fonte |
+| 13 | A moeda de 50 centavos que saiu errada | Essa moeda de 50 centavos saiu escrita 5. | E nem todas foram recolhidas. | Objeto ou corpo | segredo | Lote de 2012 sem o zero, cerca de 40 mil moedas. **Finanças: leva o produto na tela dividida** | [InfoMoney](https://www.infomoney.com.br/?p=2982626) | contar antes | nota da Casa da Moeda; nunca prometer preço de venda |
+| 14 | O buraco mais fundo do mundo foi lacrado | Ninguém cavou mais fundo do que este buraco. | E a boca dele é do tamanho de um prato. | Lugar proibido | perigo | Kola, Rússia: 12.262 m, parou com cerca de 180 °C no fundo e falta de dinheiro; tampa de metal | [Scientific American](https://www.scientificamerican.com/article/how-deep-is-the-deepest-hole-in-the-world/), [Atlas Obscura](https://www.atlasobscura.com/places/kola-superdeep-borehole) | nenhuma da tampa | foto livre da tampa e largura do furo (23 cm, sem fonte lida ainda) |
+| 15 | O código dentro da CIA | Ninguém decifrou a última parte deste código da CIA. | Acharam a resposta, mas ninguém sabe como chegar nela. | Mistério sem solução | mistério | Kryptos, trecho K4: texto achado em arquivo em 2025, método nunca publicado; vendido por 962.500 dólares | [RR Auction](https://content.rrauction.com/kryptos-k4-discovered-not-solved-heres-what-actually-happened/), [Scientific American](https://www.scientificamerican.com/article/cia-kryptos-puzzle-creator-releases-final-clues/) | contar antes | situação do trecho no dia da gravação; foto livre da escultura |
 
-## Único com o produto de finanças
+## Antes de produzir
 
-| Nº | Título | Primeira frase | Motivo | Cuidado |
-|---|---|---|---|---|
-| 12 | A moeda de 50 centavos que saiu errada | Essa moeda de 50 centavos saiu escrita 5. | segredo | Lote de 2012 sem o zero. Confirmar na Casa da Moeda; nunca prometer preço de venda. |
+O Muse mandou ler a retenção do lote anterior antes do próximo. Em 31/12/2026, 08h45, os três vídeos no ar tinham de 10 a 14 visualizações, pouco para decidir:
 
-## Fora da fila
+| Vídeo | Visualizações | Tempo médio |
+|---|---|---|
+| Furo da tampa | 12 | 1,6 s |
+| Livro Voynich | 10 | 10,7 s |
+| Ilha proibida | 14 | 11,7 s |
 
-- **Já no ar:** Neymar 501 ou 466 passou no teste da conta (65% aos 3 s) e mostra o caminho: dúvida em cima de gente conhecida.
-- **Radar de 30/12:** lei do primeiro emprego e feriados de 2027 saem, são utilidade pública. Neymar na Copa de 2030 só volta como dúvida, não como aviso.
-- **Noite dos OVNIs de 1986:** boa história, mas o número de caças muda de fonte para fonte. Só entra depois de lido o relatório no Arquivo Nacional.
-- **Janela do avião:** a sessão YouTube já está fazendo.
+Ler de novo aos 3 s quando houver mais público. Se objeto comum segurar menos que mistério, a ordem muda.
+
+## Radar de 31/12 do Muse (está no repositório do YouTube)
+
+| Tema | Decisão aqui |
+|---|---|
+| Ornitorrinco | entrou, nº 1 |
+| Lagoa Misteriosa (MS) | entrou, nº 11, sem foto livre por enquanto |
+| Lago Azul de Niquelândia (GO) | reserva: não achei fonte para os 274 m, e é parecido com o nº 11 |
+| Jovem na chaminé | fora até o Matheus decidir: envolve morte e pode ficar sem monetização. "A 400 metros de casa" não se confirmou; o legista disse menos de uma milha |
+| Máscaras de Chumbo, Niterói | reserva, como o Muse pediu; falta documento do inquérito |
+
+## Saiu da fila anterior
+
+- **Já no ar:** furo da tampa, livro Voynich e ilha proibida.
+- **Reserva, porque o YouTube já tem na fila dele:** D. B. Cooper e o sinal "Wow!". O tema pode sair nos dois, em peça própria, mas há outros na frente.
+- **Continua fora:** lei do primeiro emprego, feriados de 2027, Noite dos OVNIs e janela do avião (as duas últimas já saíram no YouTube).
 
 ## Rascunhos pendentes de postagem na trava nova
 
