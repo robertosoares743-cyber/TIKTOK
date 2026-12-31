@@ -1773,6 +1773,20 @@ explicações, imagem real no resto (`molde_novo.tresd_liberado`).
 Os seis rascunhos antigos, fora do padrão base, continuam pendentes em `registro/pendentes_postagem.md`. Falta ler a retenção aos 3 s destes três no TikTok Studio.
 
 
+
+### 2026-12-31 — Nicho de curiosidades
+
+- **Origem:** decisão do Matheus em 31/12/2026 — vídeo do furo na janela do
+  avião viralizou bem; manter curiosidades nos dois projetos.
+- **Prioridade:** máxima
+- **Status:** executar
+
+Criado `CURIOSIDADES.md` na raiz, referenciado no `CLAUDE.md`: curiosidade
+como formato/filtro principal sobre qualquer tema de público grande.
+
+**Ordem para o Claude Code:** fila nova só de curiosidades nas famílias do
+documento, lendo retenção do lote anterior antes do próximo; provar aqui.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
