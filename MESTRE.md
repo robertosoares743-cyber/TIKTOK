@@ -1814,6 +1814,148 @@ Os três publicados de manhã tinham 32, 16 e 32 visualizações às 9h45: cedo 
 
 ---
 
+### 2026-12-31 — Radar TikTok: baleia reconhecida 35 anos depois, usina dentro da montanha, ilha sem moradores, árvore-caixa-d'água e concreto que não seca
+
+- **Origem:** radar recorrente do Mestre (autorizado pelo Matheus em
+  26/12/2026), já sob o nicho de curiosidades do `CURIOSIDADES.md`
+  (31/12/2026), o `PAUTA_DESEJO.md` e a lei do `MONETIZACAO.md`. Busca
+  social no Instagram, posts em português de 26 a 31/12/2026 ordenados
+  por engajamento, mais conferência web das fontes. Comparado com o
+  `MESTRE.md` e com a fila única de 30 temas do `FILA_CURIOSIDADE.md`:
+  os cinco temas abaixo não estão nela. O que a amostra repetiu e já
+  está na fila ou feito ficou fora: Lagoa Misteriosa (nº 1, pronta em
+  rascunho), jovem da chaminé (nº 4) e Lago Azul de Niquelândia
+  (reserva, sem fonte). Isto é registro de pauta, não ordem de produzir
+  ou postar: produção e postagem seguem a ordem do Matheus, a cadência
+  e o teto do dia.
+- **Prioridade:** alta para o tema 1 (maior engajamento da amostra e
+  número absurdo com documento), média para os temas 2 a 5.
+- **Status:** pendente
+
+**Padrões observados (exemplos):**
+
+1. **A mesma baleia, reconhecida pela cauda 35 anos depois** —
+   @fatosdesconhecidos, 30/12/2026, ~32 mil curtidas/~82 comentários,
+   foto da cauda em 1985 (Nayarit, México) ao lado da de 2017:
+   https://www.instagram.com/p/Dhl3agKlAt6/
+   O fato com documento é maior que a foto: a jubarte CRC-10724 foi
+   fotografada em Nayarit em 1985 e reidentificada em Los Cabos em
+   2020 — 35 anos depois — pelo padrão de manchas e pela lesão na
+   cauda, como uma impressão digital; registros de foto-identificação
+   a acompanham desde então. Conferência:
+   https://www.thetravel.com/same-whale-photographed-35-years-apart-in-north-america/
+   Cuidado: a foto de 2017 do post é um dos registros, não "o reencontro
+   de 32 anos" como parte da imprensa conta; dizer 1985 → 2020 = 35
+   anos, com registros no meio. As fotos da cauda são de terceiros:
+   evidência curta e creditada no máximo, nunca a peça; a explicação é
+   nossa, em 3D (cauda em corte, padrão de manchas acendendo).
+2. **A usina escondida dentro da montanha, com 100 anos** —
+   @cnnbrasil, 29/12/2026, ~13 mil curtidas/~73 comentários, a Usina
+   Henry Borden na Serra do Mar:
+   https://www.instagram.com/reel/DhjKOSnJCVI/
+   O segredo é o lugar: além dos tubos que todo mundo vê descendo a
+   serra, há uma casa de força subterrânea escavada na rocha — caverna
+   de cerca de 120 m de comprimento, 21 m de largura e 39 m de altura,
+   com seis geradores, operando desde 1956; a primeira unidade externa
+   entrou em 10/10/1926 e o conjunto usa cerca de 720 m de desnível.
+   Conferência (EMAE, operadora):
+   https://emae.com.br/usina-henry-borden-completa-100-anos-como-estrutura-essencial-para-setor-eletrico/
+   Cuidado: 720 m é o desnível aproveitado, não altura de barragem nem
+   de cachoeira; largura da caverna diverge entre páginas da própria
+   EMAE (21 m × 26 m) — usar a da página técnica ou não citar a largura.
+   Imagem da CNN é evidência creditada no máximo; o corte da serra é 3D
+   nosso.
+3. **A ilha sem moradores onde ninguém pode entrar com metal** —
+   @amazoniaurbana_oficial, 27/12/2026, ~5,6 mil curtidas/~160
+   comentários, carrossel sobre a ilha de Tatuoca, a meia hora de barco
+   de Icoaraci, Belém:
+   https://www.instagram.com/p/DhdMxWIiLKe/
+   O mistério tem documento: Tatuoca abriga desde 1957 o Observatório
+   Magnético do Observatório Nacional, um dos dois do Brasil, numa
+   ilha sem moradores nem carros porque qualquer metal interfere na
+   medição — não se entra nem com brinco ou cinto com metal. O equador
+   magnético cruzou a ilha em 2012/2013 (as fontes divergem no ano).
+   Conferência:
+   https://serrapilheira.org/no-para-pequena-ilha-se-destaca-na-pesquisa-sobre-o-geomagnetismo-da-terra/
+   e https://www.climatempo.com.br/noticia/norte/ilha-na-amazonia-ajuda-a-desvendar-campo-magnetico-da-terra
+   Cuidado: "ilha magnética" é apelido de manchete — a ilha não atrai
+   metal; ela mede o campo da Terra. Dizer isso na peça é a virada.
+4. **A árvore com caixa-d'água de 2.000 litros nas raízes** —
+   @piauimeuamor, 26/12/2026, ~1,5 mil curtidas/~80 comentários,
+   carrossel "Curiosidade do Piauí" sobre o umbuzeiro:
+   https://www.instagram.com/p/DhaWycVpcSf/
+   O número tem fonte: as raízes modificadas (xilopódios) do umbuzeiro
+   armazenam cerca de 2.000 litros de água e sais minerais, segundo a
+   Embrapa Semiárido — é o que atravessa a seca e ainda dá fruto.
+   Conferência:
+   https://ainfo.cnptia.embrapa.br/digital/bitstream/item/129639/1/ID-45393.pdf
+   Cuidado: páginas menores falam em 4.000 litros; ficar com os 2.000
+   da Embrapa e dizer "cerca de". Nada de incentivar cavar raiz de
+   árvore alheia; a peça é a escala demonstrada em 3D (raiz em corte
+   enchendo até a marca de 2.000 L ao lado de uma caixa-d'água comum).
+5. **O concreto não seca: ele bebe a água** — @pyonglee, 25/12/2026
+   (noite de 25, fora da janela por horas, mantido pelo padrão),
+   ~2,3 mil curtidas/~25 comentários, animação 3D de concreto
+   endurecendo debaixo d'água:
+   https://www.instagram.com/reel/DhZEISlR1KX/
+   Família do vídeo que viralizou (objeto comum com segredo): concreto
+   endurece por reação química com a água (hidratação), não por secar;
+   por isso pilar de ponte pode ser concretado submerso, e secar cedo
+   demais enfraquece a peça. Conferência inicial (fraca, ver aceite):
+   https://knowledge.integ.life/en/engineering/materials/why-concrete-hardens/
+   Cuidado: antes do roteiro, trocar a conferência por fonte técnica
+   (ACI, ABCP ou universidade) e abrir a fonte; sem isso o tema não
+   entra em produção. Não copiar a animação do reel: 3D nosso, grão de
+   cimento reagindo com a água em corte.
+
+**Temas candidatos, já no formato monetizável (condução e comentário
+nossos, 61-120s, trecho de terceiro só como evidência creditada, fonte
+na tela, intro pelo `INTRO_3D.md`):**
+
+1. "Reconheceram a mesma baleia 35 anos depois — pela cauda" (número
+   absurdo + documento; frame 1: cauda em 3D com o padrão acendendo e
+   os anos 1985 → 2020 contando na tela).
+2. "Tem uma usina inteira escondida dentro desta montanha" (lugar
+   proibido/escondido; frame 1: serra em corte 3D abrindo e mostrando
+   a caverna com os geradores).
+3. "Nesta ilha, é proibido entrar com metal" (lugar proibido +
+   mistério documentado; frame 1: ilha em 3D, bússola girando, cinto e
+   brinco barrados na porta).
+4. "Esta árvore guarda 2.000 litros de água debaixo da terra" (número
+   absurdo demonstrado; frame 1: raiz em corte enchendo ao lado de
+   caixas-d'água empilhadas até a marca).
+5. "O concreto não seca. Ele bebe a água" (objeto comum com segredo;
+   frame 1: bloco em 3D submerso endurecendo, água entrando no grão).
+
+**Fora, e por quê:** chave de carro com câmera espiã (@jornadatop,
+29/12, ~7,7 mil curtidas/~800 comentários) — desejo alto, mas a peça
+viraria vitrine de aparelho de espionagem; fora pela trava de
+monetização e de direitos. Fenômeno de Nuremberg de 1561
+(@caiofabiodaraujofilho, 26/12, ~5,9 mil curtidas) — o documento
+existe, mas a amostra o vende como OVNI com imagem gerada; só entra um
+dia como "o panfleto de 1561", sem afirmar nave nenhuma, e não é
+prioridade com a fila atual. Limão gigante (@rgottino, 31/12) —
+número sem documento nem segredo; pergunta boba pela porta do desejo.
+
+**Critérios de aceite:**
+
+- [ ] Temas 1 a 4 conferidos nas fontes citadas antes do roteiro, com
+      a fonte prevista para aparecer na tela; divergências anotadas
+      acima respeitadas no texto (35 anos com registros no meio; 720 m
+      é desnível; "ilha magnética" é apelido; 2.000 L "cerca de").
+- [ ] Tema 5 só entra em produção com fonte técnica (ACI, ABCP ou
+      universidade) aberta e registrada aqui; sem isso fica pendente.
+- [ ] Nenhuma peça usa foto, vídeo ou animação dos posts citados como
+      base; terceiro só como evidência curta e creditada, explicação
+      em 3D nosso, capa com o assunto real.
+- [ ] Entrada na fila única segue a regra do `FILA_CURIOSIDADE.md`
+      (radar novo entra na frente se passar no filtro), sem apagar
+      tema existente e sem produzir nem postar sem ordem do Matheus.
+- [ ] Ao concluir ou travar cada tema, marcar aqui com data e commit,
+      sem apagar esta entrada.
+
+---
+
 ## Modelo de nova entrada (para o Mestre)
 
 **Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
