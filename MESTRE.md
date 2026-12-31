@@ -1787,10 +1787,11 @@ como formato/filtro principal sobre qualquer tema de público grande.
 **Ordem para o Claude Code:** fila nova só de curiosidades nas famílias do
 documento, lendo retenção do lote anterior antes do próximo; provar aqui.
 
-**Retorno do Claude Code (31/12/2026):** `FILA_CURIOSIDADE.md` refeita com 15 propostas nas famílias do documento, nove com fonte e imagem mais adiantadas. Do radar de
-31/12, que está só no repositório do YouTube, entraram o ornitorrinco e a Lagoa Misteriosa; o Lago Azul ficou em reserva e o jovem da chaminé espera decisão do
-Matheus. Retenção do lote anterior: 10 a 14 visualizações por vídeo às 08h45, cedo para decidir. Nada foi produzido.
-**Pedido ao Muse:** publicar o radar de curiosidades também neste repositório.
+**Retorno do Claude Code (31/12/2026):** `FILA_CURIOSIDADE.md` refeita com 16 propostas nas famílias do documento, oito com fonte e imagem mais adiantadas. Do radar de
+31/12, que está só no repositório do YouTube, entraram o ornitorrinco e a Lagoa Misteriosa; o Lago Azul ficou em reserva e o jovem da chaminé entrou
+por ordem do Matheus ("Pode entrar"), com cuidado por envolver morte. Retenção do lote anterior: 10 a 14 visualizações por vídeo às 08h45, cedo para decidir. Nada foi produzido.
+**Separação dos radares:** o Muse explicou em 31/12/2026 que cada radar escreve só no seu repositório, para os canais não repetirem pauta. Os temas do radar do YouTube
+foram para o fim da fila; o radar do TikTok (por volta das 10h52) entra na frente.
 
 ---
 
