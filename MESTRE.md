@@ -1755,6 +1755,23 @@ segundo. Motor 3D próprio em `src/tresd3d.py`, sem programa novo; do Blender, e
 ao vídeo curto. **Liberado pelo Matheus em 30/12/2026:** 3D em tela cheia na abertura e nas
 explicações, imagem real no resto (`molde_novo.tresd_liberado`).
 
+---
+
+### 2026-12-31 — Três primeiros vídeos do padrão base publicados
+
+- **Origem:** ordem do Matheus em 31/12/2026: "Poste o que esta pronto e pendente no formato novo"
+- **Prioridade:** alta
+- **Status:** feito em 31/12/2026: três publicados na `@cortesecreto.br`, em "Todos", com música e conteúdo sem problema (as duas verificações refeitas antes de
+  publicar) e rótulo de IA ligado. Três postagens no dia; o teto é seis.
+
+| Vídeo | Link | Publicado |
+|---|---|---|
+| furo-da-tampa | https://www.tiktok.com/@cortesecreto.br/video/7725422956779769108 | 31/12/2026, 08:06 |
+| livro-que-ninguem-le | https://www.tiktok.com/@cortesecreto.br/video/7725423363790753044 | 31/12/2026, 08:08 |
+| ilha-proibida | https://www.tiktok.com/@cortesecreto.br/video/7725423698810850580 | 31/12/2026, 08:09 |
+
+Os seis rascunhos antigos, fora do padrão base, continuam pendentes em `registro/pendentes_postagem.md`. Falta ler a retenção aos 3 s destes três no TikTok Studio.
+
 
 ---
 

@@ -51,7 +51,7 @@ O resto de cada vídeo é imagem real: falta achar as fotos livres destes quatro
 
 Os cinco são anteriores à trava, que só vale a partir de 31/12. Trocar a abertura pede regravar e reenviar; nada foi mexido no TikTok.
 
-## Produzidos em 30/12/2026, aprovados pelo Matheus, pendentes de postagem
+## Produzidos em 30/12/2026, aprovados pelo Matheus, publicados em 31/12/2026
 
 | Vídeo | Duração | Pauta | Conferido | O que não deu para confirmar |
 |---|---|---|---|---|

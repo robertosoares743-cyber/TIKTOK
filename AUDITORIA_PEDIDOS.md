@@ -229,3 +229,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 30/12/2026 | Erro: crédito de foto com nome cortado ("Henrique de Abreu Pi…") no vídeo da ilha. A foto foi trocada. Regra: autor com reticências não entra. |
 | 30/12/2026 | "Pode apagar os 84": 80 apagados na `@cortesecreto.br`, um a um, com o link e as visualizações conferidos antes. Quatro com aviso comercial só saem pelo aplicativo do celular. Regra: vídeo com "Sua marca" ligada não se edita nem apaga pelo computador. |
 | 30/12/2026 | Ordem do Matheus: vídeo não postado fica **pendente de postagem**, sem agendamento. Regra no `CLAUDE.md`, fila em `registro/pendentes_postagem.md`. |
+| 31/12/2026 | "Poste o que esta pronto e pendente no formato novo": os três do padrão base publicados. Regra: o rascunho do TikTok não guarda o resultado das verificações; ligar as duas de novo e esperar o verde antes de publicar. |
