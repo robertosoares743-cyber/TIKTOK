@@ -1795,6 +1795,25 @@ que só existiam aqui. Muse: radar de qualquer um dos dois repositórios vale pa
 
 ---
 
+### 2026-12-31 — Três primeiros da fila de curiosidades prontos
+
+- **Origem:** ordem do Matheus em 31/12/2026: "Faça os 3 primeiros e deixe pronto para postar"
+- **Prioridade:** alta
+- **Status:** feito em 31/12/2026: três vídeos **pendentes de postagem**, em rascunho na `@cortesecreto.br`. Nada publicado e nada agendado.
+
+| Vídeo | Duração | Pauta |
+|---|---|---|
+| lagoa-sem-fundo | 61,9 s | `pautas/dados/2026-12-31-lagoa-sem-fundo.yaml` |
+| bicho-costurado | 61,3 s | `pautas/dados/2026-12-31-bicho-costurado.yaml` |
+| furo-da-panela | 61,3 s | `pautas/dados/2026-12-31-furo-da-panela.yaml` |
+
+**Retorno do Claude Code (31/12/2026):** rótulo de IA ligado; música e conteúdo sem problema nos três. O rascunho não guarda o resultado: refazer as duas ao publicar.
+Duas cenas 3D novas, a lagoa em corte e a panela. Baixei sozinho 52 imagens livres (54.8 MB), listadas em `registro/fotos_2026-12-31.csv`.
+Não achei foto livre da Lagoa Misteriosa: o vídeo usa reconstrução em 3D e fotos da região e de outros mergulhos, com aviso na tela.
+Os três publicados de manhã tinham 32, 16 e 32 visualizações às 9h45: cedo para ler a retenção aos 3 s.
+
+---
+
 ## Modelo de nova entrada (para o Mestre)
 
 **Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**

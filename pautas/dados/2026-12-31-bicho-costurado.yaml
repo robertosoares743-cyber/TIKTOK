@@ -1,0 +1,371 @@
+id: 2026-12-31-bicho-costurado
+conta: '@cortesecreto.br'
+forma: cheia
+cor: laranja
+monetizacao: recompensas
+formato_casa: o bicho que parece mentira
+motivo: história
+virada: 1:cortou
+entrada_mestre: FILA_CURIOSIDADE.md, nºs 1 a 3 (31/12/2026)
+titulo: Acharam que esse bicho era costurado
+descricao: 'Acharam que esse bicho era costurado
+
+
+  Em 1799, um cientista inglês procurou a linha da costura no corpo de um ornitorrinco. Não achou, porque o bicho é de verdade.
+
+
+  Fontes: Discover Magazine, 29/08/2023, sobre a suspeita de fraude; Hoaxes.org, The Duckbilled Platypus (texto de George Shaw); Universidade de Cambridge, 12/05/2022 (os ovos, em 1884); Australian Museum,
+  30/07/2026 (veneno, olhos e bico); Wikipédia em inglês, Platypus (sensores do bico e luz ultravioleta).
+
+
+  Fotos (com corte e giro nossos): Brisbane City Council (CC BY 2.0); Ctac (CC BY 4.0); Eviatar Bach (CC0); Frederick Nodder, 1799 (CC0); George Cruikshank (domínio público); Ramit Singal (CC BY 4.0); State
+  Government Photographer (CC0); Tim (CC BY 4.0); Vertebrate Zoology Curator (CC0); Wairambar Rainforest (CC BY 4.0); Wellcome Collection (CC BY 4.0); autor desconhecido (domínio público); garywwilson (CC
+  BY 4.0); robertpaulyoung (CC BY 2.0).
+
+
+  #ornitorrinco #animais #curiosidades #ciencia'
+fontes:
+- Discover Magazine, 29/08/2023, sobre a suspeita de fraude
+- Hoaxes.org, The Duckbilled Platypus (texto de George Shaw)
+- Universidade de Cambridge, 12/05/2022 (os ovos, em 1884)
+- Australian Museum, 30/07/2026 (veneno, olhos e bico)
+- Wikipédia em inglês, Platypus (sensores do bico e luz ultravioleta)
+fotos:
+  o_nada_v:
+    arq: fontes/fotos/curiosidade/o_nada_v.jpg
+    autor: Brisbane City Council
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Feeding_Platypus_(6811147158).jpg
+  o_pele_v:
+    arq: fontes/fotos/curiosidade/o_pele_v.jpg
+    autor: Vertebrate Zoology Curator
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Platypus_NML-VZ_1966.327.1.jpg
+  o_1799_v:
+    arq: fontes/fotos/curiosidade/o_1799_v.jpg
+    autor: Frederick Nodder, 1799
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Platypus_(Ornithorhynchus_anatinus)._First_Description_1799.jpg
+  o_emp_v:
+    arq: fontes/fotos/curiosidade/o_emp_v.jpg
+    autor: Ctac
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Chuchelo_utkonosa.jpg
+  o_sereia:
+    arq: fontes/fotos/curiosidade/o_sereia.jpg
+    autor: George Cruikshank
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Fiji_mermaid_1822_ad.jpg
+  o_sereia2:
+    arq: fontes/fotos/curiosidade/o_sereia2.jpg
+    autor: Eviatar Bach
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Banff_Merman.jpg
+  o_i2:
+    arq: fontes/fotos/curiosidade/o_i2.jpg
+    autor: Ramit Singal
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/191668480
+  o_i3:
+    arq: fontes/fotos/curiosidade/o_i3.jpg
+    autor: garywwilson
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/67233845
+  o_toca:
+    arq: fontes/fotos/curiosidade/o_toca.jpg
+    autor: State Government Photographer
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Platypus_in_a_burrow(GN04204).jpg
+  o_1835:
+    arq: fontes/fotos/curiosidade/o_1835.jpg
+    autor: autor desconhecido
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Penny_Magazine_1835_225_Ornithorhynchus_Paradoxus.jpg
+  o_bicop:
+    arq: fontes/fotos/curiosidade/o_bicop.jpg
+    autor: Wellcome Collection
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Illustration_of_beaks_and_feet_of_a_duck-billed_platypus._Wellcome_L0075038.jpg
+  o_i7:
+    arq: fontes/fotos/curiosidade/o_i7.jpg
+    autor: Tim
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/95959684
+  o_come:
+    arq: fontes/fotos/curiosidade/o_come.jpg
+    autor: robertpaulyoung
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Ornithorhynchus_anatinus_-_feeding.jpg
+  o_i1:
+    arq: fontes/fotos/curiosidade/o_i1.jpg
+    autor: Wairambar Rainforest
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/186779694
+falas:
+- pt: Este bicho era tão estranho que parecia mentira.
+  en: This animal was so strange it looked fake.
+  fotos:
+  - f: o_nada_v
+- pt: Um cientista cortou a pele dele para procurar a costura.
+  en: A scientist cut its skin to look for stitches.
+  fotos:
+  - f: o_pele_v
+    cx: 0.5
+    cy: 0.5
+    s: 1.15
+- pt: Era 1799. O corpo veio da Austrália para a Inglaterra, e ninguém tinha visto nada igual.
+  en: It was 1799. The body came from Australia to England, and nobody had seen anything like it.
+  fotos:
+  - f: o_1799_v
+  - f: o_1799_v
+    cx: 0.47
+    cy: 0.8
+    s: 1.9
+- pt: Bico de pato, rabo de castor e pé de lontra.
+  en: A duck's bill, a beaver's tail and an otter's feet.
+  fotos:
+  - f: o_nada_v
+- pt: Tudo no mesmo corpo.
+  en: All on the same body.
+  fotos:
+  - f: o_emp_v
+- pt: 'E eles tinham motivo para desconfiar: naquela época, circulavam sereias falsas.'
+  en: 'And they had reason to doubt: back then, fake mermaids were going around.'
+  fotos:
+  - f: o_sereia
+    cx: 0.5
+    cy: 0.42
+    s: 1.0
+- pt: Eram pedaços de bichos diferentes, costurados à mão.
+  en: They were pieces of different animals, sewn together by hand.
+  fotos:
+  - f: o_sereia2
+    cx: 0.28
+    cy: 0.5
+    s: 1.05
+- pt: Então George Shaw procurou os pontos. E não achou nenhum.
+  en: So George Shaw looked for the stitches. And he found none.
+  fotos:
+  - f: o_1799_v
+    cx: 0.5
+    cy: 0.55
+    s: 1.35
+- pt: O ornitorrinco era de verdade. E ficou cada vez mais estranho.
+  en: The platypus was real. And it kept getting stranger.
+  fotos:
+  - f: o_i2
+    cx: 0.55
+    cy: 0.5
+  - f: o_i3
+    cx: 0.72
+    cy: 0.5
+- pt: Ele é mamífero, mas bota ovo.
+  en: It is a mammal, but it lays eggs.
+  fotos:
+  - f: o_toca
+    cx: 0.55
+    cy: 0.6
+- pt: A ciência levou 85 anos para provar isso.
+  en: Science took 85 years to prove that.
+  fotos:
+  - f: o_1835
+    cx: 0.5
+    cy: 0.5
+- pt: O macho tem veneno, em um esporão na pata de trás.
+  en: The male has venom, in a spur on its hind leg.
+  fotos:
+  - f: o_bicop
+    cx: 0.63
+    cy: 0.245
+    s: 2.3
+- pt: Em gente, não mata. Mas a dor pode durar meses.
+  en: It does not kill people. But the pain can last for months.
+  fotos:
+  - f: o_bicop
+    cx: 0.7
+    cy: 0.27
+    s: 4.0
+- pt: Embaixo d'água, ele fecha os olhos e os ouvidos.
+  en: Underwater, it closes its eyes and ears.
+  fotos:
+  - f: o_i7
+    cx: 0.5
+    cy: 0.6
+    s: 1.1
+- pt: Quem acha a comida é o bico, que sente a eletricidade dos bichos.
+  en: The bill finds the food, by sensing the electricity of its prey.
+  fotos:
+  - f: o_nada_v
+    cx: 0.59
+    cy: 0.22
+    s: 2.0
+  - f: o_come
+    cx: 0.3
+    cy: 0.5
+- pt: São cerca de 40 mil sensores.
+  en: It has about 40 thousand sensors.
+  fotos:
+  - f: o_bicop
+    cx: 0.3
+    cy: 0.24
+    s: 2.6
+- pt: E sob luz ultravioleta, o pelo dele brilha em verde e azul.
+  en: And under ultraviolet light, its fur glows green and blue.
+  fotos:
+  - f: o_i1
+    cx: 0.5
+    cy: 0.5
+  - f: o_nada_v
+    cx: 0.45
+    cy: 0.5
+    s: 1.3
+- pt: 'Para mim, o cientista não errou: duvidar primeiro e conferir depois é o certo.'
+  en: 'To me, the scientist was not wrong: doubt first, then check, is the right way.'
+  fotos:
+  - f: o_1799_v
+    cx: 0.47
+    cy: 0.75
+    s: 1.5
+  - f: o_emp_v
+    cx: 0.5
+    cy: 0.6
+    s: 1.1
+- pt: E você, em 1799, acreditaria?
+  en: And you, in 1799, would you have believed it?
+  fotos:
+  - f: o_i2
+    cx: 0.55
+    cy: 0.5
+    s: 1.2
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - ISSO É
+  - DE VERDADE?
+  y:
+  - 860
+  - 1025
+- t: gancho
+  de: 1
+  l:
+  - CADÊ
+  - A COSTURA?
+  y:
+  - 860
+  - 1025
+- t: selo
+  de: 2
+  em: 2:1799
+  txt: '1799'
+  cor: laranja
+  y: 560
+  rot:
+  - a gravura daquele ano
+- t: rotulo
+  de: 3
+  em: 3:bico
+  txt: BICO DE PATO
+  y: 304
+  alvo:
+  - 625
+  - 430
+  cor: laranja
+- t: rotulo
+  de: 3
+  em: 3:pé
+  txt: PÉ DE LONTRA
+  y: 620
+  alvo:
+  - 250
+  - 790
+  cor: verde
+- t: rotulo
+  de: 3
+  em: 3:rabo
+  txt: RABO DE CASTOR
+  y: 1610
+  alvo:
+  - 640
+  - 1740
+  cor: azul
+- t: fonte
+  de: 5
+  tit: A sereia falsa
+  sub: cartaz de Londres, 1822
+- t: fonte
+  de: 6
+  tit: Esta existe até hoje
+  sub: em um museu de Banff, no Canadá
+- t: selo
+  de: 7
+  em: 7:nenhum
+  txt: NENHUM PONTO
+  cor: verde
+  y: 560
+- t: selo
+  de: 8
+  em: 8:verdade
+  txt: É REAL
+  cor: verde
+  y: 560
+- t: fonte
+  de: 9
+  tit: Mamífero que bota ovo
+  sub: fotografado na toca
+- t: numero
+  de: 10
+  v: 85
+  em: 10:85
+  dura: 0.6
+  cor: azul
+  rot:
+  - de dúvida, até 1884
+  fonte: Universidade de Cambridge
+  fmt: '{} anos'
+  y: 560
+  fs: 170
+- t: fonte
+  de: 11
+  tit: O esporão do macho
+  sub: gravura da mesma época
+  fonte: Australian Museum
+- t: selo
+  de: 12
+  em: 12:meses
+  txt: MESES DE DOR
+  cor: vermelho
+  y: 560
+- t: fonte
+  de: 13
+  tit: Olhos e ouvidos fechados
+  sub: ele caça sem ver
+  fonte: Australian Museum
+- t: fonte
+  de: 14
+  tit: O bico sente eletricidade
+  fonte: Australian Museum
+- t: numero
+  de: 15
+  v: 40000
+  em: '15:40'
+  dura: 0.6
+  cor: laranja
+  rot:
+  - sensores no bico
+  y: 560
+  fs: 170
+- t: fonte
+  de: 16
+  tit: Brilha em verde e azul
+  sub: só sob luz ultravioleta; a foto é na luz comum
+- t: fonte
+  de: 17
+  tit: Duvidar e conferir
+- t: gancho
+  de: 18
+  l:
+  - VOCÊ
+  - ACREDITARIA?
+dizer:
+  Shaw: Xó

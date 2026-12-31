@@ -1,7 +1,7 @@
 # Fila de curiosidades: a mesma para TikTok e YouTube
 
 Refeita em 31/12/2026 com o `CURIOSIDADES.md`. **Ordem do Matheus no mesmo dia: "Por se tratar de duas plataformas diferentes, pode ser a mesma fila de conteudo".**
-**Situação de todos: proposta. Nenhum vídeo, voz ou imagem foi feito, e nada sai daqui sem a ordem dele.** O número é a ordem, não o dia; não há agendamento.
+**Situação: do 1 ao 3, prontos em 31/12/2026 e pendentes de postagem ("Faça os 3 primeiros e deixe pronto para postar"). Do 4 em diante, proposta: nada foi feito, e nada sai daqui sem a ordem dele.** O número é a ordem, não o dia; não há agendamento.
 
 - **Do 1 ao 18:** a fila do YouTube (`fila_shorts.yaml`, versão 58cdd13), na mesma ordem. Os três temas do radar do Muse aparecem nos nºs 1, 2 e 4.
 - **Do 19 ao 30:** temas que só estavam na fila do TikTok.

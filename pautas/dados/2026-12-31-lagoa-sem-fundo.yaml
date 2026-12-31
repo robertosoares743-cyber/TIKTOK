@@ -1,0 +1,342 @@
+id: 2026-12-31-lagoa-sem-fundo
+conta: '@cortesecreto.br'
+forma: cheia
+cor: azul
+monetizacao: recompensas
+formato_casa: o lugar que ninguém explica
+motivo: mistério
+virada: 1:220
+entrada_mestre: FILA_CURIOSIDADE.md, nºs 1 a 3 (31/12/2026)
+titulo: Ninguém achou o fundo desta lagoa no Brasil
+descricao: 'Ninguém achou o fundo desta lagoa no Brasil
+
+
+  A Lagoa Misteriosa fica em Jardim, em Mato Grosso do Sul. Um mergulhador desceu 220 metros nela e não chegou ao fundo.
+
+
+  Fontes: Olhar Digital, 27/05/2026, sobre a Lagoa Misteriosa; Correio do Estado, 2015; Mala de Aventuras, 08/03/2026 (limite do mergulho turístico); Divers Alert Network, Breathing Gases.
+
+
+  Fotos (com corte nosso): Axel Pettersson (CC BY 4.0); DiverDave (talk) (CC BY 3.0); Johan Neven from Borgloon-Gotem, Belgium (CC BY 2.0); LEONARDO DASILVA (CC BY 3.0); Maximovich Nikolay (CC BY 3.0);
+  Neil Armstrong (domínio público); Otávio Nogueira (CC BY 4.0); Pedrohiroshi (CC BY 3.0); Rob Robbins (domínio público); Ryland.cairns (CC0); Totty Miyakojima (CC BY 4.0); kikofjl (CC BY 3.0).
+
+  Ilustração 3D: nossa.
+
+
+  #lagoamisteriosa #bonitoms #curiosidades #misterio'
+fontes:
+- Olhar Digital, 27/05/2026, sobre a Lagoa Misteriosa
+- Correio do Estado, 2015
+- Mala de Aventuras, 08/03/2026 (limite do mergulho turístico)
+- Divers Alert Network, Breathing Gases
+fotos:
+  lago:topo:
+    tresd: lago
+    plano: topo
+  lago:desce:
+    tresd: lago
+    plano: desce
+  l_cristo:
+    arq: fontes/fotos/curiosidade/l_cristo.jpg
+    autor: Pedrohiroshi
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Cristo_redentor_rio.JPG
+  l_rio1:
+    arq: fontes/fotos/curiosidade/l_rio1.jpg
+    autor: Otávio Nogueira
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Serra_da_Bodoquena_-_2026_13.jpg
+  l_rio2:
+    arq: fontes/fotos/curiosidade/l_rio2.jpg
+    autor: Otávio Nogueira
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Serra_da_Bodoquena_-_2026_1.jpg
+  l_rio3:
+    arq: fontes/fotos/curiosidade/l_rio3.jpg
+    autor: Otávio Nogueira
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Serra_da_Bodoquena_-_2026_16.jpg
+  l_escada:
+    arq: fontes/fotos/curiosidade/l_escada.jpg
+    autor: Johan Neven from Borgloon-Gotem, Belgium
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Stairway_(27313205192).jpg
+  l_orda:
+    arq: fontes/fotos/curiosidade/l_orda.jpg
+    autor: Maximovich Nikolay
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:In_Ordinskaya_cave.jpg
+  l_fenda:
+    arq: fontes/fotos/curiosidade/l_fenda.jpg
+    autor: kikofjl
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Cueva_-_panoramio_-_kikofjl.jpg
+  l_tec:
+    arq: fontes/fotos/curiosidade/l_tec.jpg
+    autor: Ryland.cairns
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Technical_Diver.jpg
+  l_mina:
+    arq: fontes/fotos/curiosidade/l_mina.jpg
+    autor: Axel Pettersson
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:%C3%84ventyrsgruvan_Tuna-H%C3%A4stberg,_2022-07-16,_04.jpg
+  l_prep:
+    arq: fontes/fotos/curiosidade/l_prep.jpg
+    autor: DiverDave (talk)
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Decompression_Dive-Preparation.JPG
+  l_gelo:
+    arq: fontes/fotos/curiosidade/l_gelo.jpg
+    autor: Rob Robbins
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:2017Nov22-Kirsten-Carlson-diver-artist-ice-caves-HR.jpg
+  lago:escuro:
+    tresd: lago
+    plano: escuro
+  l_azul:
+    arq: fontes/fotos/curiosidade/l_azul.jpg
+    autor: Totty Miyakojima
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Toriike_pond_underwater_Shimoji_Island_Miyakojima.jpg
+  l_peixe:
+    arq: fontes/fotos/curiosidade/l_peixe.jpg
+    autor: LEONARDO DASILVA
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Bonito_MS_-_panoramio.jpg
+  lago:boia:
+    tresd: lago
+    plano: boia
+  l_lua:
+    arq: fontes/fotos/curiosidade/l_lua.jpg
+    autor: Neil Armstrong
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_original.jpg
+falas:
+- pt: Ninguém achou o fundo deste lago do Brasil.
+  en: Nobody has found the bottom of this lake in Brazil.
+  fotos:
+  - f: lago:topo
+- pt: E um mergulhador já desceu 220 metros nele.
+  en: And a diver has already gone down 220 meters in it.
+  fotos:
+  - f: lago:desce
+- pt: É como empilhar quase seis Cristos Redentores, debaixo d'água.
+  en: That is like stacking almost six Christ the Redeemer statues, underwater.
+  fotos:
+  - f: l_cristo
+    cx: 0.5
+    cy: 0.45
+    s: 1.1
+- pt: O nome dele é Lagoa Misteriosa. Fica em Jardim, vizinha de Bonito, em Mato Grosso do Sul.
+  en: It is called Lagoa Misteriosa, the Mysterious Lagoon. It is in Jardim, near Bonito, in Mato Grosso do Sul.
+  fotos:
+  - f: l_rio1
+  - f: l_rio2
+    cx: 0.6
+- pt: Para chegar até ela, são 185 degraus, descendo pela mata.
+  en: To reach it, you go down 185 steps through the forest.
+  fotos:
+  - f: l_rio3
+    cx: 0.3
+    cy: 0.5
+  - f: l_escada
+    cx: 0.4
+    cy: 0.6
+- pt: De cima, ela engana. São só 60 metros de comprimento.
+  en: From above, it is misleading. It is only 60 meters long.
+  fotos:
+  - f: lago:topo
+  explica: true
+- pt: Só que embaixo dela tem uma caverna inundada. A mais funda do país.
+  en: But below it there is a flooded cave. The deepest in the country.
+  fotos:
+  - f: l_orda
+    cx: 0.45
+  - f: l_fenda
+    cx: 0.5
+    cy: 0.45
+- pt: Em junho de 1998, Gilberto Menezes entrou para procurar o fundo.
+  en: In June 1998, Gilberto Menezes went in to look for the bottom.
+  fotos:
+  - f: l_tec
+    cx: 0.5
+    cy: 0.45
+- pt: Foram 8 horas de mergulho, com 8 misturas de gás para respirar.
+  en: It was an 8-hour dive, with 8 gas mixes to breathe.
+  fotos:
+  - f: l_mina
+    cx: 0.55
+  - f: l_prep
+    cx: 0.3
+    cy: 0.4
+- pt: Por que tanto gás? Lá no fundo, o ar comum deixa a pessoa embriagada.
+  en: Why so much gas? Down there, ordinary air makes you feel drunk.
+  fotos:
+  - f: l_gelo
+    cx: 0.55
+    cy: 0.5
+  - f: l_gelo
+    cx: 0.5
+    cy: 0.5
+    s: 1.4
+- pt: Ele chegou a 220 metros. E embaixo dele, só tinha mais escuro.
+  en: He reached 220 meters. And below him, there was only more dark.
+  fotos:
+  - f: lago:escuro
+  explica: true
+- pt: Até hoje, a medida do fundo ninguém sabe.
+  en: To this day, nobody knows how deep it really is.
+  fotos:
+  - f: l_azul
+    cx: 0.5
+    cy: 0.5
+- pt: E a água é tão limpa que dá para ver a 40 metros.
+  en: And the water is so clear you can see 40 meters away.
+  fotos:
+  - f: l_peixe
+    cx: 0.5
+    cy: 0.45
+- pt: O turista que mergulha lá desce, no máximo, 25 metros.
+  en: Tourists who dive there go down 25 meters at most.
+  fotos:
+  - f: l_azul
+    cx: 0.55
+    cy: 0.3
+    s: 1.6
+- pt: Mas basta boiar para ter um abismo embaixo da barriga.
+  en: But just floating there puts an abyss under your belly.
+  fotos:
+  - f: lago:boia
+  explica: true
+- pt: 'Para mim, o que assusta é isto: a gente já pisou na Lua.'
+  en: 'To me, the scary part is this: we have already walked on the Moon.'
+  fotos:
+  - f: l_lua
+    cx: 0.5
+    cy: 0.45
+- pt: E não chegou ao fundo de uma lagoa brasileira.
+  en: And we have not reached the bottom of a Brazilian lagoon.
+  fotos:
+  - f: l_rio1
+    cx: 0.7
+    cy: 0.6
+    s: 1.2
+- pt: Você entraria nessa água?
+  en: Would you get in that water?
+  fotos:
+  - f: lago:topo
+  explica: true
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - NINGUÉM ACHOU
+  - O FUNDO
+  y:
+  - 380
+  - 545
+- t: numero
+  de: 1
+  v: 220
+  em: 1:220
+  dura: 0.6
+  cor: vermelho
+  rot:
+  - de descida, sem ver o fundo
+  fmt: '{} metros'
+  y: 330
+  fs: 150
+- t: fonte
+  de: 2
+  tit: Quase 6 Cristos
+  sub: um tem 38 metros, com o pedestal
+- t: fonte
+  de: 3
+  tit: Lagoa Misteriosa
+  sub: a foto é da região, em Bonito
+- t: selo
+  de: 4
+  em: 4:185
+  txt: 185 DEGRAUS
+  cor: verde
+  y: 560
+- t: fonte
+  de: 5
+  tit: 60 metros de comprimento
+  sub: reconstrução em 3D, fora de escala
+  fonte: Olhar Digital
+- t: fonte
+  de: 6
+  tit: Uma caverna inundada
+  sub: as fotos são de outras cavernas
+  fonte: Sociedade Brasileira de Espeleologia, no Olhar Digital
+- t: fonte
+  de: 7
+  tit: Junho de 1998
+  sub: equipamento parecido, em outro mergulho
+  fonte: Olhar Digital
+- t: lista
+  de: 8
+  tit: O mergulho em números
+  itens:
+  - n: 8 horas dentro da água
+    em: 8:horas
+    cor: azul
+    cheia: true
+  - n: 8 misturas de gás
+    em: 8:misturas
+    cor: roxo
+    cheia: true
+  fonte: Olhar Digital
+- t: fonte
+  de: 9
+  tit: O ar comum embriaga
+  sub: mergulho sob o gelo da Antártida
+  fonte: Divers Alert Network
+- t: fonte
+  de: 10
+  tit: 220 metros e nada
+  sub: reconstrução em 3D, fora de escala
+- t: selo
+  de: 11
+  em: 11:ninguém
+  txt: NINGUÉM SABE
+  cor: roxo
+  y: 900
+- t: fonte
+  de: 12
+  tit: 40 metros de visão
+  sub: rio da mesma região, em Bonito
+  fonte: Olhar Digital
+- t: numero
+  de: 13
+  v: 25
+  em: '13:25'
+  dura: 0.6
+  cor: azul
+  rot:
+  - é o limite do turista
+  fonte: Mala de Aventuras
+  fmt: '{} metros'
+  y: 560
+  fs: 150
+- t: fonte
+  de: 14
+  tit: Um abismo embaixo
+  sub: reconstrução em 3D, fora de escala
+- t: selo
+  de: 15
+  em: 15:Lua
+  txt: JÁ PISAMOS NA LUA
+  cor: azul
+  y: 1130
+- t: fonte
+  de: 16
+  tit: E o fundo da lagoa, não
+  sub: a foto é de um rio da região
+- t: gancho
+  de: 17
+  l:
+  - VOCÊ
+  - ENTRARIA?

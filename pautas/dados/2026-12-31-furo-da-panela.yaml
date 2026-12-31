@@ -1,0 +1,334 @@
+id: 2026-12-31-furo-da-panela
+conta: '@cortesecreto.br'
+forma: cheia
+cor: ouro
+monetizacao: recompensas
+formato_casa: o segredo do objeto comum
+motivo: segredo
+virada: 1:segunda
+entrada_mestre: FILA_CURIOSIDADE.md, nºs 1 a 3 (31/12/2026)
+titulo: Pra que serve o furo no cabo da panela?
+descricao: 'Pra que serve o furo no cabo da panela?
+
+
+  Pendurar é a função principal. Mas a colher também cabe ali, e a sujeira cai de volta na panela.
+
+
+  Fontes: Hunker, 24/08/2025, sobre o furo no cabo; The Daily Meal, 25/10/2023 (a colher e a publicação de 2018); Correio Braziliense, 22/11/2026 (cuidados); Patente US 269.054, de 12/12/1882; Museu Nacional
+  de Szczecin, panela romana de Sierosław.
+
+
+  Fotos (com corte nosso): Andrew Roberts (CC BY 3.0); Clemens Vasters from Viersen, Germany (CC BY 2.0); Didriks from Cambridge, MA, USA (CC BY 2.0); Douglas Paul Perkins (CC BY 3.0); J. A. Hemsteger,
+  patente US 269.054, 1882 (domínio público); Jebulon (domínio público); MdeVicente (CC0); MoonSoleil (CC BY 2.0); Museu Nacional de Szczecin (CC0); Seattle Municipal Archives (CC BY 2.0); Shixart1985 (CC
+  BY 2.0); Vanischenu (CC0).
+
+  Ilustração 3D: nossa.
+
+
+  #cozinha #curiosidades #vocesabia #dicadecozinha'
+fontes:
+- Hunker, 24/08/2025, sobre o furo no cabo
+- The Daily Meal, 25/10/2023 (a colher e a publicação de 2018)
+- Correio Braziliense, 22/11/2026 (cuidados)
+- Patente US 269.054, de 12/12/1882
+- Museu Nacional de Szczecin, panela romana de Sierosław
+fotos:
+  panela:furo:
+    tresd: panela
+    plano: furo
+  panela:inteira:
+    tresd: panela
+    plano: inteira
+  p_roma:
+    arq: fontes/fotos/curiosidade/p_roma.jpg
+    autor: Museu Nacional de Szczecin
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Roman_bronze_saucepan_found_in_Sieros%C5%82aw.jpg
+  p_cobre:
+    arq: fontes/fotos/curiosidade/p_cobre.jpg
+    autor: Jebulon
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Casseroles_cuivre_Vaux.jpg
+  panela:colher:
+    tresd: panela
+    plano: colher
+  panela:pinga:
+    tresd: panela
+    plano: pinga
+  p_molho:
+    arq: fontes/fotos/curiosidade/p_molho.jpg
+    autor: Shixart1985
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Large_pot_of_simmering_tomato_sauce_with_wooden_spoon.jpg
+  p_coz:
+    arq: fontes/fotos/curiosidade/p_coz.jpg
+    autor: MoonSoleil
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Lamen_chef_by_MoonSoleil_in_Paris_1.jpg
+  p_1954:
+    arq: fontes/fotos/curiosidade/p_1954.jpg
+    autor: Seattle Municipal Archives
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Restaurant_cook,_Seattle,_1954.jpg
+  p_molho2:
+    arq: fontes/fotos/curiosidade/p_molho2.jpg
+    autor: Shixart1985
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Cooking_a_vibrant_tomato_sauce_in_a_large_pot.jpg
+  p_1882:
+    arq: fontes/fotos/curiosidade/p_1882.jpg
+    autor: J. A. Hemsteger, patente US 269.054, 1882
+    licenca: domínio público
+    url: https://patents.google.com/patent/US269054A/en
+  p_frig:
+    arq: fontes/fotos/curiosidade/p_frig.jpg
+    autor: MdeVicente
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Sarten_teflon.JPG
+  p_nylon:
+    arq: fontes/fotos/curiosidade/p_nylon.jpg
+    autor: Vanischenu
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Nylon_spatula_resin_ID.jpg
+  p_pau:
+    arq: fontes/fotos/curiosidade/p_pau.jpg
+    autor: Clemens Vasters from Viersen, Germany
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Wooden_spoons.jpg
+  p_leite:
+    arq: fontes/fotos/curiosidade/p_leite.jpg
+    autor: Andrew Roberts
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Oubli_Milk_(133808189).jpeg
+  p_frig2:
+    arq: fontes/fotos/curiosidade/p_frig2.jpg
+    autor: Douglas Paul Perkins
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Pans.jpg
+  p_inox:
+    arq: fontes/fotos/curiosidade/p_inox.jpg
+    autor: Didriks from Cambridge, MA, USA
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:All-Clad_Copper_Core_pots.jpeg
+falas:
+- pt: Esse furo existe há quase 2 mil anos.
+  en: This hole has been around for almost 2 thousand years.
+  fotos:
+  - f: panela:furo
+- pt: E quase ninguém usa a segunda função dele.
+  en: And almost nobody uses its second function.
+  fotos:
+  - f: panela:inteira
+- pt: Olha esta panela romana, de bronze. O furo já estava no cabo.
+  en: Look at this Roman pan, made of bronze. The hole was already in the handle.
+  fotos:
+  - f: p_roma
+    cx: 0.1
+    cy: 0.62
+    s: 1.6
+  - f: p_roma
+    cx: 0.62
+    cy: 0.5
+- pt: Ela foi achada em um túmulo do século 1, na Polônia.
+  en: It was found in a 1st-century grave, in Poland.
+  fotos:
+  - f: p_roma
+    cx: 0.75
+    cy: 0.5
+    s: 1.2
+- pt: 'A primeira função você já conhece: pendurar. Ainda é a principal.'
+  en: 'You already know the first function: hanging it. It is still the main one.'
+  fotos:
+  - f: p_cobre
+    cx: 0.5
+    cy: 0.5
+- pt: Agora, a segunda. O cabo da colher entra no furo.
+  en: Now, the second one. The spoon's handle goes into the hole.
+  fotos:
+  - f: panela:colher
+  explica: true
+- pt: A ponta suja fica em cima da panela, e o molho pinga lá dentro.
+  en: The dirty end stays over the pan, and the sauce drips back in.
+  fotos:
+  - f: panela:pinga
+  explica: true
+- pt: Sem pires, sem guardanapo e sem fogão melado.
+  en: No saucer, no napkin and no sticky stove.
+  fotos:
+  - f: p_molho
+    cx: 0.55
+    cy: 0.5
+- pt: Em 2018, um cozinheiro publicou isso e disse que levou 4 anos para descobrir.
+  en: In 2018, a cook posted this and said it took him 4 years to find out.
+  fotos:
+  - f: p_coz
+    cx: 0.45
+    cy: 0.5
+  - f: p_1954
+    cx: 0.28
+    cy: 0.5
+- pt: Só que essa briga com a colher suja é bem mais velha.
+  en: But this fight against the dirty spoon is much older.
+  fotos:
+  - f: p_molho2
+    cx: 0.5
+    cy: 0.5
+- pt: Em 1882, um inventor patenteou uma panela com encaixe para a colher.
+  en: In 1882, an inventor patented a pan with a slot for the spoon.
+  fotos:
+  - f: p_1882
+    cx: 0.54
+    cy: 0.39
+    s: 1.35
+- pt: 'O motivo está escrito lá: não sujar o chão, o fogão e a mesa.'
+  en: 'The reason is written there: not soiling the floor, the stove and the table.'
+  fotos:
+  - f: p_1882
+    cx: 0.5
+    cy: 0.4
+    s: 1.0
+- pt: Mas o furo não foi feito para isso. Colher pesada pode escorregar.
+  en: But the hole was not made for that. A heavy spoon can slip.
+  fotos:
+  - f: p_frig
+    cx: 0.88
+    cy: 0.8
+    s: 1.3
+- pt: E a de plástico pode derreter.
+  en: And a plastic one can melt.
+  fotos:
+  - f: p_nylon
+    cx: 0.5
+    cy: 0.5
+- pt: A melhor é a de madeira, com o cabo fino. Teste antes, com a panela fria.
+  en: The best one is wooden, with a thin handle. Test it first, with the pan cold.
+  fotos:
+  - f: p_pau
+    cx: 0.5
+    cy: 0.5
+- pt: 'E um cuidado: tem criança em casa? Cabo virado para trás, na boca de trás.'
+  en: 'And one warning: kids at home? Handle turned back, on the back burner.'
+  fotos:
+  - f: p_leite
+    cx: 0.62
+    cy: 0.6
+  - f: p_frig2
+    cx: 0.35
+    cy: 0.45
+- pt: Para mim, o melhor segredo é o que já está na sua cozinha.
+  en: To me, the best secret is the one already in your kitchen.
+  fotos:
+  - f: p_inox
+    cx: 0.5
+    cy: 0.5
+- pt: Você já usou o furo desse jeito?
+  en: Have you ever used the hole this way?
+  fotos:
+  - f: p_roma
+    cx: 0.1
+    cy: 0.62
+    s: 1.6
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - PRA QUE SERVE
+  - ESSE FURO?
+  y:
+  - 380
+  - 545
+- t: gancho
+  de: 1
+  l:
+  - NÃO É SÓ
+  - PENDURAR
+  y:
+  - 380
+  - 545
+- t: fonte
+  de: 2
+  tit: Panela romana
+  sub: o mesmo furo, na ponta do cabo
+- t: selo
+  de: 3
+  em: 3:século
+  txt: SÉCULO 1
+  cor: laranja
+  y: 560
+  fonte: Museu Nacional de Szczecin
+- t: fonte
+  de: 4
+  tit: 'Função 1: pendurar'
+  fonte: Hunker
+- t: rotulo
+  de: 5
+  em: 5:entra
+  txt: A COLHER ENTRA AQUI
+  y: 520
+  alvo:
+  - 840
+  - 960
+  cor: laranja
+- t: fonte
+  de: 6
+  tit: O molho pinga de volta
+- t: fonte
+  de: 7
+  tit: Nada de fogão melado
+- t: numero
+  de: 8
+  v: 4
+  em: '8:4'
+  dura: 0.6
+  cor: laranja
+  rot:
+  - de cozinha até descobrir
+  fonte: The Daily Meal
+  fmt: '{} anos'
+  y: 560
+  fs: 170
+- t: fonte
+  de: 9
+  tit: A briga é antiga
+- t: selo
+  de: 10
+  em: 10:1882
+  txt: '1882'
+  cor: laranja
+  y: 520
+  rot:
+  - a patente original
+- t: fonte
+  de: 11
+  tit: O desenho da patente
+  fonte: Patente US 269.054
+- t: fonte
+  de: 12
+  tit: Colher pesada escorrega
+  fonte: Correio Braziliense
+- t: selo
+  de: 13
+  em: 13:derreter
+  txt: DERRETE
+  cor: vermelho
+  y: 560
+- t: fonte
+  de: 14
+  tit: Madeira e cabo fino
+  fonte: Hunker
+- t: fonte
+  de: 15
+  tit: Cabo virado para trás
+  sub: na boca de trás do fogão
+  fonte: Correio Braziliense
+- t: fonte
+  de: 16
+  tit: Já está na sua cozinha
+- t: gancho
+  de: 17
+  l:
+  - VOCÊ JÁ
+  - USOU ASSIM?
+  y:
+  - 380
+  - 545
