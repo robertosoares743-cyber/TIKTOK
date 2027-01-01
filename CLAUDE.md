@@ -350,6 +350,10 @@ no curto, promessa até 15s no longo; peça que falha no checklist não publica.
 Números da conta, trava e motor 3D próprio (`src/tresd3d.py`): `AUDITORIA_INTRO.md`. Vale para pauta com data a partir de 31/12/2026. Fila de temas em
 vigor: `FILA_CURIOSIDADE.md`. Ler a retenção aos 3 s no TikTok Studio e anotar em `registro/retencao_3s.csv` junto com as métricas.
 
+## Auditoria do zero a 100 (01/01/2027)
+
+Leia a `AUDITORIA_ZERO_A_CEM.md` antes de montar ou publicar vídeo de curiosidade: erros no ar, motivo de os três rascunhos estarem parados e ordem de conserto.
+
 ## Nicho de curiosidades (obrigatório)
 
 Leia e siga o `CURIOSIDADES.md`: curiosidade é o formato/filtro principal;

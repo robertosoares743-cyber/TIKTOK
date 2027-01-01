@@ -238,3 +238,9 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 01/01/2027 | "Pode fazer": baleia, usina na montanha e ilha sem metal prontos, pendentes de postagem. O número da baleia foi conferido na ficha original e mudou de 35 para 41 anos. |
 | 01/01/2027 | Erro meu: baixei três fotos ao mesmo tempo do Wikimedia, e o limite deles é dois. O servidor recusou. Regra: uma por vez, 20 s entre elas, obedecer à espera pedida e parar na terceira recusa. |
 | 01/01/2027 | Erro meu: uma foto baixada era PNG com nome de JPG e derrubou a montagem da usina. Regra: depois de baixar, abrir cada foto com `ff.sondar` antes de montar. |
+| 01/01/2027 | "Audite completamente procurando falhas... quero uma auditoria do zero a 100": feita em `AUDITORIA_ZERO_A_CEM.md`, com a lista em `registro/auditoria_2027-01-01.csv`. Nada foi publicado nem refeito. |
+| 01/01/2027 | Erro meu, no ar: a ilha proibida diz que o veneno da cobra "ficou mais forte", e a fonte citada desmente. Regra: reler a fonte com a frase pronta ao lado, antes de gravar; gancho e virada pedem duas fontes. |
+| 01/01/2027 | Erro meu: a voz disse "dois mil cobras" e "quarenta e um vezes", e a conferência não viu porque usa a mesma conta da fala. Regra: ouvir todo trecho com número antes de entregar, até a correção no código. |
+| 01/01/2027 | Erro meu: dei três rascunhos como prontos com foto de outro lugar ou de outro animal e 3D diferente do real. Regra: conferir cada quadro contra a frase; foto que não é do assunto leva aviso na tela. |
+| 01/01/2027 | Erro meu: afirmei "as duas falharam" e "ninguém provou" com uma fonte só. Regra: para "só", "nunca", "ninguém" e causa, procurar quem diga o contrário. |
+| 01/01/2027 | Erro meu: publiquei lagoa, bicho e panela antes de ler a retenção do lote anterior. Regra: sem a leitura gravada em `registro/retencao_3s.csv`, não publicar lote novo. |

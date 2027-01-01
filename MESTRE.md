@@ -1978,6 +1978,8 @@ número sem documento nem segredo; pergunta boba pela porta do desejo.
   (as fontes dizem 2012 e março de 2013).
 - **Imagem:** três cenas 3D novas (cauda, montanha em corte, ilha) e 58 imagens livres baixadas sozinho (54 MB), em `registro/fotos_2027-01-01.csv`. Não há foto livre desta baleia
   nem da caverna: a tela avisa quando a foto é de outra jubarte ou de outra usina. As fotos da casa da ilha são do artigo de 2017, com licença CC BY.
+- **Correção em 01/01/2027, depois da auditoria:** os três **não saem como estão**. Há fotos da própria baleia marcadas como domínio público no Happywhale, a confirmar uma a uma.
+  Na usina, uma bomba atingiu a sala de controle (São Paulo Antiga) e a EMAE explica a caverna pela encosta difícil (Diário do Litoral). Motivos em `AUDITORIA_ZERO_A_CEM.md`.
 
 ---
 
@@ -2132,6 +2134,9 @@ novidade.
       tema existente e sem produzir nem postar sem ordem do Matheus.
 - [ ] Ao concluir ou travar cada tema, marcar aqui com data e commit,
       sem apagar esta entrada.
+
+**Retorno do Claude Code (01/01/2027):** lidos, nenhum em produção. A auditoria do mesmo dia (`AUDITORIA_ZERO_A_CEM.md`, parte 6) sugere pão enterrado e 37 anos preso no meio da
+fila, o segundo só depois da trava de monetização, e teiú e pérola na reserva. A ordem da fila espera o Matheus.
 
 ---
 
