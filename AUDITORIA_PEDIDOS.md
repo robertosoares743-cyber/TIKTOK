@@ -244,3 +244,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 01/01/2027 | Erro meu: dei três rascunhos como prontos com foto de outro lugar ou de outro animal e 3D diferente do real. Regra: conferir cada quadro contra a frase; foto que não é do assunto leva aviso na tela. |
 | 01/01/2027 | Erro meu: afirmei "as duas falharam" e "ninguém provou" com uma fonte só. Regra: para "só", "nunca", "ninguém" e causa, procurar quem diga o contrário. |
 | 01/01/2027 | Erro meu: publiquei lagoa, bicho e panela antes de ler a retenção do lote anterior. Regra: sem a leitura gravada em `registro/retencao_3s.csv`, não publicar lote novo. |
+| 01/01/2027 | "Pode corrigir": código, som, 3D e os três rascunhos, sem publicar. Feito até aqui: `main.py conferir`, `produzir` e `aprovar` voltaram a funcionar. Falta o resto da parte 5 da `AUDITORIA_ZERO_A_CEM.md`; parou no limite de uso. |

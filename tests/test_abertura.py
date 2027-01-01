@@ -74,3 +74,12 @@ def test_comeco_parado_e_comeco_em_movimento(tmp_path):
 def test_corte_com_comeco_parado_reprova(proj):
     p = {"molde_novo": True, "id": "2026-12-31-x"}
     assert tem(gates.movimento(proj.cfg, p, [], .1), "quase não se mexe") and gates.movimento(proj.cfg, p, [], 2) == [] and gates.movimento(proj.cfg, {**p, "id": "2026-12-30-x"}, [], .1) == []
+
+
+def test_ficha_de_dados_nao_derruba_o_conferir(tmp_path):
+    """A ficha de src/dados.py não tem aprovado_em: em 01/01/2027 isso quebrou conferir, produzir e aprovar."""
+    import json
+    from src.pipeline import _aprovados
+    d = tmp_path / "saida" / "aprovados"; d.mkdir(parents=True)
+    for f in ({"id": "2026-12-31-x"}, {"id": "2026-12-28-y", "aprovado_em": "2026-12-28"}): (d / f"{f['id']}.json").write_text(json.dumps(f), encoding="utf-8")
+    assert [f["id"] for f in _aprovados(SimpleNamespace(raiz=tmp_path), "z")] == ["2026-12-31-x", "2026-12-28-y"]

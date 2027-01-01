@@ -147,7 +147,7 @@ def _reprovar(motivos):
 
 def _aprovados(proj, menos):
     fichas = [json.loads(a.read_text(encoding="utf-8")) for a in (proj.raiz / "saida" / "aprovados").glob("*.json")]
-    return sorted((f for f in fichas if f["id"] != menos), key=lambda f: f["aprovado_em"], reverse=True)
+    return sorted((f for f in fichas if f["id"] != menos), key=lambda f: f.get("aprovado_em") or f["id"][:10], reverse=True)
 
 
 def _outras(proj, p):
