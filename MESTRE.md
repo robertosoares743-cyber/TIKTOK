@@ -1981,6 +1981,160 @@ número sem documento nem segredo; pergunta boba pela porta do desejo.
 
 ---
 
+### 2027-01-01 — Radar TikTok: pão enterrado de 800 anos, 37 anos preso pelo erro, cauda que volta diferente e pérola de 300 anos de mistério
+
+- **Origem:** radar recorrente do Mestre (autorizado pelo Matheus em
+  26/12/2026), sob o nicho de curiosidades do `CURIOSIDADES.md`
+  (31/12/2026), o `PAUTA_DESEJO.md` e a lei do `MONETIZACAO.md`. Busca
+  social no Instagram, posts em português de 28/12/2026 a 01/01/2027
+  ordenados por engajamento, mais conferência web das fontes. Comparado
+  com este `MESTRE.md` e com a fila única do `FILA_CURIOSIDADE.md`
+  (R1–R4 + nºs 1–30 + reservas): os quatro temas abaixo não estão nela.
+  Isto é registro de pauta, não ordem de produzir ou postar: produção e
+  postagem seguem a ordem do Matheus, a cadência e o teto do dia.
+- **Prioridade:** alta para o tema 1 (maior engajamento da amostra,
+  brasileiro e com artigo na *Science*), média-alta para os temas 2 e 3,
+  média para o tema 4.
+- **Status:** pendente
+
+**Padrões observados (exemplos):**
+
+1. **O pão enterrado que a ciência chamou de fungo por décadas** —
+   @thainaiansen, 31/12/2026, ~71,3 mil curtidas/~311 comentários:
+   https://www.instagram.com/reel/DhntRB4qZuN/
+   O fato com documento: os "pães-de-índio" da Amazônia, massas escuras
+   enterradas no solo, foram descritos nos anos 1970 como micélio de
+   fungo; moradores já diziam que era comida. Estudo publicado na
+   *Science* em 10/12/2026, com primeiras autoras Laura Furquim e Kelly
+   Brandão (MAE-USP), analisou 44 exemplares (13 de escavações, 31
+   achados por moradores), achou grãos de amido de batata-mairá,
+   mandioca, milho, palmeira e pimenta, e datou seis por carbono-14: o
+   mais antigo foi feito entre 1215 e 1435, antes da chegada dos
+   europeus. Enterrar era a tecnologia de conservação. Conferência:
+   https://consecti.org.br/estudo-revela-tecnologia-indigena-de-ate-800-anos-de-conservacao-de-paes-sob-o-solo-amazonico/
+   e https://www.smithsonianmag.com/smart-news/archaeologists-kept-finding-mysterious-doughy-blobs-in-the-amazon-what-they-thought-was-fungus-turned-out-to-be-centuries-old-loaves-of-bread-180990042/
+   Cuidado: "800 anos" é o teto do intervalo de datação, não idade
+   cravada — dizer "feito entre 1215 e 1435". Só seis dos 44 foram
+   datados. "Pão-de-índio" é o nome que as populações locais usam;
+   explicar o nome, sem usar como piada. Nada de incentivar comer
+   achado enterrado: há ingrediente que exige preparo para não fazer
+   mal. Imagem do reel é de terceiros: evidência creditada no máximo;
+   a explicação é nossa, em 3D (solo em corte, pão enterrado, amido no
+   microscópio).
+2. **Preso por 37 anos por uma marca de mordida** —
+   @fatosdesconhecidos, 31/12/2026, ~44,8 mil curtidas/~568
+   comentários: https://www.instagram.com/p/DhoXdauqF4-/
+   O fato com documento: Robert DuBoise foi preso aos 18 anos, em 1983,
+   em Tampa (Flórida), condenado em 1985 com base em análise de marca
+   de mordida (hoje desacreditada como ciência forense) e depoimento de
+   informante de cadeia que depois se retratou; passou quase 37 anos
+   preso, parte no corredor da morte. A prova biológica era dada como
+   destruída desde 1990, mas lâminas guardadas no instituto médico-legal
+   foram achadas em 2020: o DNA o excluiu e ele saiu em agosto de 2020,
+   aos 55 anos. Em fevereiro de 2024, Tampa aprovou acordo de US$ 14
+   milhões. Conferência:
+   https://www.floridainnocence.org/stories-of-freedom-robert-duboise/
+   e https://www.forensicmag.com/568262-Robert-DuBoise-Officially-Exonerated-from-Murder-Charge-After-Nearly-37-Years/
+   Cuidado de monetização e de respeito: o crime original envolveu
+   violência sexual e morte de uma jovem de 19 anos — a peça é sobre o
+   erro forense, sem detalhe do crime, sem foto da vítima, sem encenação
+   e sem nomear como culpados os homens que o DNA apontou (foram
+   acusados; não é nossa sentença). Passar na trava de monetização
+   antes do roteiro; se o risco de limitação for alto, o tema espera.
+   Foto do post é de terceiros: evidência creditada no máximo; linha do
+   tempo 1983 → 2020 e a gaveta da prova em 3D nosso.
+3. **A cauda do teiú volta — mas volta outra** — @biologohenrique,
+   31/12/2026, ~14,2 mil curtidas/~569 comentários (comentário muito
+   acima da média da amostra: sinal de desejo):
+   https://www.instagram.com/reel/Dhc6lH8PU8A/
+   O fato com documento: o teiú solta a cauda num plano de fratura da
+   vértebra para escapar (autotomia) e a cauda destacada continua se
+   mexendo; a que regenera não tem as vértebras segmentadas da
+   original — cresce sobre um tubo de cartilagem, com escamas e cor
+   diferentes, e pode bifurcar se a quebra for parcial (há caso
+   científico de seis pontas em *Salvator merianae*). Conferência:
+   https://www.scielo.org.ar/pdf/cherp/v30n1/v30n1a03.pdf
+   e https://pubmed.ncbi.nlm.nih.gov/25596336/
+   Cuidado: a espécie do animal do vídeo não está confirmada — não
+   afirmar que é *Salvator merianae*. Nada de incentivar puxar cauda de
+   animal: perder a cauda custa locomoção, defesa e reprodução, e
+   dizer isso é a virada. O vídeo é reação a material de terceiro:
+   nunca usar a imagem como base; teiú e cauda em 3D nosso, corte da
+   vértebra acendendo o plano de fratura.
+4. **1,7 miligrama de pó resolveu um mistério de 300 anos** —
+   @biobiochile, 30/12/2026, ~7,7 mil curtidas/~47 comentários (post em
+   espanhol; o estudo é o fato):
+   https://www.instagram.com/p/Dhldd1SjUyN/
+   O fato com documento: uma pérola natural de 18,83 quilates (3,77 g,
+   cerca de 16 mm) foi furada num ponto irregular e 1,7 mg do pó
+   entregou DNA de *Nautilus pompilius*, o molusco parente do polvo —
+   primeira prova conclusiva de que um cefalópode vivo faz pérola
+   natural livre, especulação aberta desde o século XVII. Estudo na
+   *Current Biology*, 21/12/2026 (Universidade de Zurique e Instituto
+   Gemológico Suíço). Conferência:
+   https://www.earth.com/animals/scientists-used-dna-to-prove-a-nautilus-made-a-pearl-a-first-for-any-living-octopus-relative/
+   Cuidado: os 300 anos são do mistério, não da pérola — a datação
+   situa a formação dela na segunda metade do século XX. Dizer isso na
+   peça é o que separa curiosidade de boato. Não prometer valor nem
+   preço de pérola. Imagem do post é de terceiros: pérola e nautilo em
+   3D nosso, camadas concêntricas abrindo até o DNA.
+
+**Temas candidatos, já no formato monetizável (condução e comentário
+nossos, 61-120s, trecho de terceiro só como evidência creditada, fonte
+na tela, intro pelo `INTRO_3D.md`):**
+
+1. "A ciência chamou de fungo. Era pão de 800 anos" (mistério
+   documentado + história real absurda; frame 1: solo da Amazônia em
+   corte 3D abrindo e mostrando o pão enterrado, anos 1215–1435 na
+   tela).
+2. "Ele ficou 37 anos preso. A prova estava numa gaveta" (história real
+   absurda com documento; frame 1: gaveta em 3D abrindo com as lâminas,
+   contador 1983 → 2020 correndo).
+3. "O teiú perde a cauda e ganha outra — mas não é a mesma" (corpo com
+   segredo; frame 1: cauda em 3D soltando no plano de fratura e a nova
+   crescendo torta ao lado da original).
+4. "Furaram a pérola e acharam o DNA do dono" (objeto com segredo +
+   mistério de 300 anos; frame 1: pérola em 3D sendo furada, o pó
+   virando a concha espiral do nautilo).
+
+**Fora, e por quê:** desaparecimentos e crimes recentes em andamento
+que dominaram a amostra (caso Thays e semelhantes, com dezenas de
+milhares de curtidas) — acusação sem documento fechado, dor de família
+viva e risco direto de monetização; fora pela trava, mesmo com desejo
+alto. Jovem da chaminé (@jumcassini, 29/12, ~23 mil curtidas) confirma
+o desejo, mas já é o nº 4 da fila. Ilha da Queimada Grande repetiu em
+vários posts e já está no ar. Máscaras de Chumbo repetiu e já é reserva
+da fila. Lista genérica de "fatos do corpo" (@ga.meireles, 28/12,
+~16,6 mil curtidas) é padrão de formato, não pauta: sem fato único
+verificável, não entra. Curiosidades do Grêmio (@gremio, 30/12, ~11 mil
+curtidas) valem pelo padrão — converter número absurdo em comparação
+visual (voltas na Terra, filmes) —, não como pauta de clube, por
+direitos e nicho fechado. Furo da janela do avião e furo da tampa
+repetiram em vários posts: já feitos, é a família confirmando, não
+novidade.
+
+**Critérios de aceite:**
+
+- [ ] Temas 1, 3 e 4 conferidos nas fontes citadas antes do roteiro,
+      com a fonte prevista para aparecer na tela; divergências anotadas
+      acima respeitadas no texto (1215–1435 sem cravar 800; espécie do
+      teiú do vídeo não afirmada; 300 anos é do mistério, não da
+      pérola).
+- [ ] Tema 2 só entra em produção depois de passar na trava de
+      monetização registrada aqui, sem detalhe do crime, sem foto da
+      vítima e sem nomear culpados pelo DNA; se travar, marcar
+      `bloqueado` dizendo o risco, sem apagar o tema.
+- [ ] Nenhuma peça usa foto, vídeo ou animação dos posts citados como
+      base; terceiro só como evidência curta e creditada, explicação
+      em 3D nosso, capa com o assunto real.
+- [ ] Entrada na fila única segue a regra do `FILA_CURIOSIDADE.md`
+      (radar novo entra na frente se passar no filtro), sem apagar
+      tema existente e sem produzir nem postar sem ordem do Matheus.
+- [ ] Ao concluir ou travar cada tema, marcar aqui com data e commit,
+      sem apagar esta entrada.
+
+---
+
 ## Modelo de nova entrada (para o Mestre)
 
 **Retorno do Claude Code (2026-12-26, branch `feat/pipeline-cortes`):**
