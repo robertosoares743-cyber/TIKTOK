@@ -1,0 +1,375 @@
+id: 2027-01-01-usina-na-montanha
+conta: '@cortesecreto.br'
+forma: cheia
+cor: verde
+monetizacao: recompensas
+formato_casa: o lugar que ninguém vê
+motivo: segredo
+virada: 1:usina
+entrada_mestre: FILA_CURIOSIDADE.md, na frente R1 a R3 (radar de 31/12/2026)
+titulo: O que existe dentro desta montanha em Cubatão?
+descricao: 'O que existe dentro desta montanha em Cubatão?
+
+
+  A Usina Henry Borden tem seis geradores dentro da rocha da Serra do Mar. Em 1932, ela foi bombardeada, e as duas bombas falharam.
+
+
+  Fontes: EMAE, páginas da Usina Henry Borden e do centenário; Diário do Grande ABC, 20/08/2017 (a visita, a lenda e as bombas); Cenário Energia, 09/10/2026 (os 100 anos).
+
+
+  Fotos (com corte nosso): Albert Percy Godber (domínio público); Arquivo Central de Moscou (CC BY 4.0); Correio da Manhã, Arquivo Nacional (domínio público); Dennis Fidalgo (CC BY 2.0); Everythere (domínio
+  público); Hamilton B Furtado (CC BY 3.0); Hamilton Breternitz Furtado (CC BY 3.0); Rafael Vianna Croffi (CC BY 2.0); Themium (CC0); autor desconhecido (domínio público).
+
+  Ilustração 3D: nossa.
+
+
+  #cubatao #serradomar #curiosidades #historiadobrasil'
+fontes:
+- EMAE, páginas da Usina Henry Borden e do centenário
+- Diário do Grande ABC, 20/08/2017 (a visita, a lenda e as bombas)
+- Cenário Energia, 09/10/2026 (os 100 anos)
+fotos:
+  usina:fora:
+    tresd: usina
+    plano: fora
+  usina:corte:
+    tresd: usina
+    plano: corte
+  usina:salao:
+    tresd: usina
+    plano: salao
+  u_mata:
+    arq: fontes/fotos/curiosidade/u_mata.jpg
+    autor: Rafael Vianna Croffi
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Floresta_(22846423618).jpg
+  u_neb:
+    arq: fontes/fotos/curiosidade/u_neb.jpg
+    autor: Rafael Vianna Croffi
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Estrada_velha_de_Santos_(31038871845).jpg
+  u_usina:
+    arq: fontes/fotos/curiosidade/u_usina.jpg
+    autor: Correio da Manhã, Arquivo Nacional
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Correio_da_Manh%C3%A3_AN_309.jpg
+  u_pao:
+    arq: fontes/fotos/curiosidade/u_pao.jpg
+    autor: Everythere
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:2560x1920_pao_de_acucar_rio_de_janeiro_brasil.jpg
+  u_pelt:
+    arq: fontes/fotos/curiosidade/u_pelt.jpg
+    autor: Albert Percy Godber
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:A_Pelton_water_wheel_shown_in_an_interior_view_of_the_Mangahao_hydroelectric_power_station_ATLIB_305710.png
+  u_32:
+    arq: fontes/fotos/curiosidade/u_32.jpg
+    autor: autor desconhecido
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Aspecto_do_avan%C3%A7o_da_infantaria_paulista_no_setor_sul_na_Revolu%C3%A7%C3%A3o_de_1932.jpg
+  u_32b:
+    arq: fontes/fotos/curiosidade/u_32b.jpg
+    autor: autor desconhecido
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Airplane_shot_down_by_S%C3%A3o_Paulo_troops_September_1932.jpg
+  usina:avioes:
+    tresd: usina
+    plano: avioes
+  u_curva:
+    arq: fontes/fotos/curiosidade/u_curva.jpg
+    autor: Dennis Fidalgo
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:EstradaCaminhoDoMar.jpg
+  u_sala:
+    arq: fontes/fotos/curiosidade/u_sala.jpg
+    autor: autor desconhecido
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Albulawerk-_Maschinensaal_in_Sils.jpg
+  u_ger:
+    arq: fontes/fotos/curiosidade/u_ger.jpg
+    autor: Arquivo Central de Moscou
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:1_EIRyabchikovnastroitelstveCimlyanskoiGES1953g.jpg
+  u_noite:
+    arq: fontes/fotos/curiosidade/u_noite.jpg
+    autor: Themium
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Noite_em_Taubat%C3%A9_1.jpg
+  u_bill:
+    arq: fontes/fotos/curiosidade/u_bill.jpg
+    autor: Hamilton Breternitz Furtado
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Billings_2008051703.jpg
+  u_bill2:
+    arq: fontes/fotos/curiosidade/u_bill2.jpg
+    autor: Hamilton B Furtado
+    licenca: CC BY 3.0
+    url: https://commons.wikimedia.org/wiki/File:Billings_2008051704.jpg
+falas:
+- pt: Quase ninguém sabe o que existe dentro desta montanha.
+  en: Almost nobody knows what is inside this mountain.
+  fotos:
+  - f: usina:fora
+- pt: É uma usina inteira, cavada na rocha.
+  en: It is an entire power plant, carved into the rock.
+  fotos:
+  - f: usina:corte
+- pt: O salão tem 120 metros. É mais comprido que um campo de futebol.
+  en: The hall is 120 meters long. That is longer than a soccer field.
+  fotos:
+  - f: usina:salao
+  explica: true
+- pt: Fica em Cubatão, na Serra do Mar, em São Paulo.
+  en: It is in Cubatão, in the Serra do Mar mountains, in São Paulo.
+  fotos:
+  - f: u_mata
+    cx: 0.5
+    cy: 0.5
+  - f: u_neb
+    cx: 0.84
+    cy: 0.5
+- pt: Por fora, o que aparece são os tubos descendo a serra.
+  en: From outside, what you see are the pipes coming down the mountain.
+  fotos:
+  - f: u_usina
+    cx: 0.6
+    cy: 0.5
+- pt: Muita gente acha que ali passa petróleo. Mas é água.
+  en: Many people think oil runs through them. But it is water.
+  fotos:
+  - f: u_usina
+    cx: 0.66
+    cy: 0.42
+    s: 1.7
+  - f: u_usina
+    cx: 0.58
+    cy: 0.75
+    s: 1.5
+- pt: Ela cai de uns 720 metros. São quase dois Pães de Açúcar.
+  en: It drops about 720 meters. That is almost two Sugarloaf Mountains.
+  fotos:
+  - f: u_pao
+    cx: 0.5
+    cy: 0.5
+- pt: Lá embaixo, o jato acerta uma roda como esta e gira o gerador.
+  en: Down there, the jet hits a wheel like this one and spins the generator.
+  fotos:
+  - f: u_pelt
+    cx: 0.5
+    cy: 0.5
+- pt: Em 1932, São Paulo entrou em guerra contra o governo federal.
+  en: In 1932, São Paulo went to war against the federal government.
+  fotos:
+  - f: u_32
+    cx: 0.56
+    cy: 0.5
+- pt: E a usina virou alvo. Jogaram duas bombas de avião, e as duas falharam.
+  en: And the plant became a target. Two bombs were dropped from planes, and both failed.
+  fotos:
+  - f: u_32b
+    cx: 0.5
+    cy: 0.5
+  - f: usina:avioes
+  explica: true
+- pt: Conta a lenda que a caverna nasceu do medo de outra bomba.
+  en: Legend has it that the cavern came from the fear of another bomb.
+  fotos:
+  - f: u_curva
+    cx: 0.9
+    cy: 0.5
+- pt: Mas ela só abriu em 1956, 24 anos depois.
+  en: But it only opened in 1956, 24 years later.
+  fotos:
+  - f: u_sala
+    cx: 0.5
+    cy: 0.5
+- pt: Hoje são 14 geradores. E 6 deles ficam escondidos na rocha.
+  en: Today there are 14 generators. And 6 of them are hidden in the rock.
+  fotos:
+  - f: usina:salao
+  explica: true
+- pt: Em até 15 minutos, ela chega à força máxima.
+  en: In up to 15 minutes, it reaches full power.
+  fotos:
+  - f: u_ger
+    cx: 0.43
+    cy: 0.5
+- pt: E depois de um apagão, ela consegue religar sozinha.
+  en: And after a blackout, it can restart on its own.
+  fotos:
+  - f: u_noite
+    cx: 0.5
+    cy: 0.5
+- pt: A água vem da represa Billings, no alto da serra.
+  en: The water comes from the Billings reservoir, at the top of the mountains.
+  fotos:
+  - f: u_bill
+    cx: 0.5
+    cy: 0.5
+  - f: u_bill2
+    cx: 0.5
+    cy: 0.5
+- pt: E em outubro de 2026, essa usina completou 100 anos.
+  en: And in October 2026, this plant turned 100 years old.
+  fotos:
+  - f: u_usina
+    cx: 0.6
+    cy: 0.45
+    s: 1.15
+- pt: Para mim, o mais estranho é passar do lado e não desconfiar de nada.
+  en: To me, the strangest part is driving past it and not suspecting a thing.
+  fotos:
+  - f: u_neb
+    quadro: 1
+    cx: 0.5
+    cy: 0.5
+    s: 1.0
+- pt: Você entraria nessa montanha?
+  en: Would you go inside this mountain?
+  fotos:
+  - f: usina:fora
+  explica: true
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - O QUE TEM
+  - AÍ DENTRO?
+  y:
+  - 380
+  - 545
+- t: gancho
+  de: 1
+  l:
+  - UMA USINA
+  - INTEIRA
+  y:
+  - 380
+  - 545
+- t: numero
+  de: 2
+  v: 120
+  em: 2:120
+  dura: 0.6
+  cor: verde
+  rot:
+  - de comprimento, dentro da rocha
+  fonte: EMAE
+  fmt: '{} metros'
+  y: 330
+  fs: 150
+- t: fonte
+  de: 3
+  tit: Usina Henry Borden
+  sub: Cubatão, São Paulo
+- t: fonte
+  de: 4
+  tit: A usina de verdade
+  sub: foto do Correio da Manhã, no Arquivo Nacional
+- t: selo
+  de: 5
+  em: 5:água
+  txt: É ÁGUA
+  cor: azul
+  y: 560
+- t: fonte
+  de: 6
+  tit: 720 metros de queda
+  sub: o Pão de Açúcar tem 396
+  fonte: EMAE
+- t: fonte
+  de: 7
+  tit: A roda que recebe o jato
+  sub: esta é de uma usina da Nova Zelândia
+- t: selo
+  de: 8
+  em: 8:1932
+  txt: '1932'
+  cor: laranja
+  y: 560
+  rot:
+  - infantaria paulista, naquele ano
+- t: fonte
+  de: 9
+  tit: A guerra de 1932
+  sub: avião derrubado naquele ano, e reconstrução em 3D
+- t: selo
+  de: 9
+  em: 9:falharam
+  txt: AS DUAS FALHARAM
+  cor: verde
+  y: 560
+  fonte: Diário do Grande ABC
+- t: fonte
+  de: 10
+  tit: É lenda
+  sub: ninguém provou
+  fonte: Diário do Grande ABC
+- t: selo
+  de: 11
+  em: 11:1956
+  txt: SÓ EM 1956
+  cor: laranja
+  y: 560
+  rot:
+  - o salão da foto é de outra usina
+- t: numero
+  de: 12
+  v: 6
+  em: '12:6'
+  dura: 0.6
+  cor: verde
+  rot:
+  - dentro da montanha
+  fonte: EMAE
+  fmt: '{} geradores'
+  y: 330
+  fs: 150
+- t: numero
+  de: 13
+  v: 15
+  em: '13:15'
+  dura: 0.6
+  cor: azul
+  rot:
+  - até a força máxima
+  - a foto é de outra usina, de 1953
+  fonte: EMAE
+  fmt: '{} minutos'
+  y: 560
+  fs: 150
+- t: fonte
+  de: 14
+  tit: Religa sozinha
+  sub: depois de um apagão geral
+  fonte: EMAE
+- t: fonte
+  de: 15
+  tit: Represa Billings
+  sub: de onde vem a água
+- t: numero
+  de: 16
+  v: 100
+  em: 16:100
+  dura: 0.6
+  cor: laranja
+  rot:
+  - de funcionamento, em 10/10/2026
+  fonte: EMAE
+  fmt: '{} anos'
+  y: 560
+  fs: 170
+- t: fonte
+  de: 17
+  tit: Tem gente que passa e nem vê
+- t: gancho
+  de: 18
+  l:
+  - VOCÊ
+  - ENTRARIA?
+  y:
+  - 380
+  - 545
+dizer:
+  Billings: Bílings

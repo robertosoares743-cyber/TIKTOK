@@ -1838,7 +1838,7 @@ Os três publicados de manhã tinham 32, 16 e 32 visualizações às 9h45: cedo 
   e o teto do dia.
 - **Prioridade:** alta para o tema 1 (maior engajamento da amostra e
   número absurdo com documento), média para os temas 2 a 5.
-- **Status:** pendente; em 01/01/2027 os temas 1 a 4 entraram na frente do `FILA_CURIOSIDADE.md` e o 5 espera fonte técnica. Produzir depende da ordem do Matheus.
+- **Status:** em andamento; temas 1, 2 e 3 **prontos em 01/01/2027**, pendentes de postagem. O 4 é o próximo da fila e o 5 espera fonte técnica. Publicar depende da ordem do Matheus.
 
 **Padrões observados (exemplos):**
 
@@ -1961,6 +1961,23 @@ número sem documento nem segredo; pergunta boba pela porta do desejo.
       tema existente e sem produzir nem postar sem ordem do Matheus.
 - [ ] Ao concluir ou travar cada tema, marcar aqui com data e commit,
       sem apagar esta entrada.
+
+**Retorno do Claude Code (01/01/2027), temas 1 a 3**, por ordem do Matheus ("Pode fazer", para baleia, usina e ilha):
+
+| Vídeo | Duração | Pauta |
+|---|---|---|
+| baleia-41-anos | 61,3 s | `pautas/dados/2027-01-01-baleia-41-anos.yaml` |
+| usina-na-montanha | 63,4 s | `pautas/dados/2027-01-01-usina-na-montanha.yaml` |
+| ilha-sem-metal | 61,4 s | `pautas/dados/2027-01-01-ilha-sem-metal.yaml` |
+
+- **Em rascunho na `@cortesecreto.br`**, com rótulo de IA e as duas verificações sem problema. Refazer as duas ao publicar.
+- **Baleia: são 41 anos, não 35.** A ficha da CRC-10724 no Happywhale vai de 1985 (Nayarit) a 25/05/2026 (Califórnia), com 41 registros. Os 35 anos eram o par 1985 e 2020.
+- **Usina:** as duas bombas de 1932 falharam (Diário do Grande ABC, 20/08/2017). A caverna ter nascido do medo de bomba é dita como lenda: ela só abriu em 1956. A altura do
+  salão diverge entre as páginas da EMAE e ficou fora; o vídeo usa só os 120 m de comprimento.
+- **Ilha:** a proibição de metal vale para o observatório, não para a ilha toda; o vídeo diz "uma casa onde metal é proibido". O equador magnético passou "por volta de 2012"
+  (as fontes dizem 2012 e março de 2013).
+- **Imagem:** três cenas 3D novas (cauda, montanha em corte, ilha) e 58 imagens livres baixadas sozinho (54 MB), em `registro/fotos_2027-01-01.csv`. Não há foto livre desta baleia
+  nem da caverna: a tela avisa quando a foto é de outra jubarte ou de outra usina. As fotos da casa da ilha são do artigo de 2017, com licença CC BY.
 
 ---
 

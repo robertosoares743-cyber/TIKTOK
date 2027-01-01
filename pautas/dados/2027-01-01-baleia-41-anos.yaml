@@ -1,0 +1,371 @@
+id: 2027-01-01-baleia-41-anos
+conta: '@cortesecreto.br'
+forma: cheia
+cor: azul
+monetizacao: recompensas
+formato_casa: o caso que parece mentira
+motivo: história
+virada: 1:cauda
+entrada_mestre: FILA_CURIOSIDADE.md, na frente R1 a R3 (radar de 31/12/2026)
+titulo: Reconheceram a mesma baleia 41 anos depois
+descricao: 'Reconheceram a mesma baleia 41 anos depois
+
+
+  A primeira foto é de 1985, no México. A mais recente, de maio de 2026, na Califórnia. O que entregou a baleia foi o desenho da cauda.
+
+
+  Fontes: Happywhale, ficha da baleia CRC-10724 (1985 a 2026); NOAA Fisheries, Humpback Whale; Cheeseman e outros, Scientific Reports, 2023 (Pacífico Norte); TheTravel, 14/05/2025, sobre o reencontro.
+
+
+  Fotos (com corte nosso): Bill Levine (CC BY 4.0); Christine Zenino (CC BY 2.0); Forest Service Alaska, USDA (domínio público); Hugh Chan (CC BY 4.0); Juan Cruzado Cortés (CC BY 4.0); Julia Henning (CC
+  BY 4.0); Ken-ichi Ueda (CC BY 4.0); Liam Steele (CC BY 4.0); Tony Hisgett (CC BY 2.0); William Stephens (CC BY 4.0); domínio livre no iNaturalist (CC0); kuhnmi (CC BY 2.0); natomik (CC BY 4.0); terri_bateman
+  (CC0).
+
+  Ilustração 3D: nossa.
+
+
+  #baleia #jubarte #animais #curiosidades'
+fontes:
+- Happywhale, ficha da baleia CRC-10724 (1985 a 2026)
+- NOAA Fisheries, Humpback Whale
+- Cheeseman e outros, Scientific Reports, 2023 (Pacífico Norte)
+- TheTravel, 14/05/2025, sobre o reencontro
+fotos:
+  baleia:cauda:
+    tresd: baleia
+    plano: cauda
+  baleia:desenho:
+    tresd: baleia
+    plano: desenho
+  b_barco:
+    arq: fontes/fotos/curiosidade/b_barco.jpg
+    autor: terri_bateman
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_Jan_2017_(31931948974).jpg
+  b_cal:
+    arq: fontes/fotos/curiosidade/b_cal.jpg
+    autor: Ken-ichi Ueda
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/2306249
+  b_i42:
+    arq: fontes/fotos/curiosidade/b_i42.jpg
+    autor: Liam Steele
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/405384729
+  baleia:varias:
+    tresd: baleia
+    plano: varias
+  b_pb:
+    arq: fontes/fotos/curiosidade/b_pb.jpg
+    autor: Christine Zenino
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Humpback_Whale!_(8120670585).jpg
+  b_preta:
+    arq: fontes/fotos/curiosidade/b_preta.jpg
+    autor: Tony Hisgett
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Humpback_Whale_Tail_Flukes_4_(221991231).jpg
+  b_isl:
+    arq: fontes/fotos/curiosidade/b_isl.jpg
+    autor: Julia Henning
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/302227130
+  b_i46:
+    arq: fontes/fotos/curiosidade/b_i46.jpg
+    autor: Liam Steele
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/405384729
+  baleia:falta:
+    tresd: baleia
+    plano: falta
+  b_or1:
+    arq: fontes/fotos/curiosidade/b_or1.jpg
+    autor: William Stephens
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/39751274
+  b_dor:
+    arq: fontes/fotos/curiosidade/b_dor.jpg
+    autor: domínio livre no iNaturalist
+    licenca: CC0
+    url: https://www.inaturalist.org/observations/147025431
+  b_cabo:
+    arq: fontes/fotos/curiosidade/b_cabo.jpg
+    autor: Juan Cruzado Cortés
+    licenca: CC BY 4.0
+    url: https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg
+  b_i60:
+    arq: fontes/fotos/curiosidade/b_i60.jpg
+    autor: domínio livre no iNaturalist
+    licenca: CC0
+    url: https://www.inaturalist.org/observations/371485389
+  b_cima:
+    arq: fontes/fotos/curiosidade/b_cima.jpg
+    autor: kuhnmi
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Tail_of_a_Humpback_Whale.jpg
+  b_mord:
+    arq: fontes/fotos/curiosidade/b_mord.jpg
+    autor: Forest Service Alaska, USDA
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:20230820-FS-DM-FS-Humpback-0010_(53329827638).jpg
+  b_s1:
+    arq: fontes/fotos/curiosidade/b_s1.jpg
+    autor: natomik
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/78891843
+  b_lc:
+    arq: fontes/fotos/curiosidade/b_lc.jpg
+    autor: Bill Levine
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/145753338
+  b_s3:
+    arq: fontes/fotos/curiosidade/b_s3.jpg
+    autor: Hugh Chan
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/399730661
+  b_br:
+    arq: fontes/fotos/curiosidade/b_br.jpg
+    autor: domínio livre no iNaturalist
+    licenca: CC0
+    url: https://www.inaturalist.org/observations/223530190
+falas:
+- pt: Reconheceram a mesma baleia 41 anos depois.
+  en: They recognized the same whale 41 years later.
+  fotos:
+  - f: baleia:cauda
+- pt: E quem entregou foi a cauda dela.
+  en: And what gave it away was its tail.
+  fotos:
+  - f: baleia:desenho
+- pt: A primeira foto é de 1985, no litoral do México.
+  en: The first photo is from 1985, on the coast of Mexico.
+  fotos:
+  - f: b_barco
+    cx: 0.34
+    cy: 0.5
+- pt: A mais recente é de maio de 2026, na Califórnia.
+  en: The latest one is from May 2026, in California.
+  fotos:
+  - f: b_cal
+    cx: 0.5
+    cy: 0.5
+- pt: Mas como saber que é a mesma, no meio do oceano?
+  en: But how do you know it is the same one, in the middle of the ocean?
+  fotos:
+  - f: b_i42
+    cx: 0.61
+    cy: 0.5
+- pt: Embaixo da cauda, cada jubarte tem um desenho só dela.
+  en: Under the tail, each humpback has a pattern all its own.
+  fotos:
+  - f: baleia:varias
+  explica: true
+- pt: Umas são quase brancas. Outras, quase pretas.
+  en: Some are almost white. Others, almost black.
+  fotos:
+  - f: b_pb
+    cx: 0.5
+    cy: 0.5
+  - f: b_preta
+    quadro: 1
+    cx: 0.5
+    cy: 0.5
+    s: 1.0
+- pt: Tem mancha, risco e cicatriz. É como uma impressão digital.
+  en: There are spots, lines and scars. It is like a fingerprint.
+  fotos:
+  - f: b_isl
+    cx: 0.43
+    cy: 0.5
+  - f: b_i46
+    quadro: 1
+    cx: 0.46
+    cy: 0.74
+    s: 1.5
+- pt: 'E a dela tem mais uma marca: falta quase todo o lado esquerdo.'
+  en: 'And this one has one more mark: most of the left side is missing.'
+  fotos:
+  - f: baleia:falta
+  explica: true
+- pt: Foi uma orca que arrancou, em um ataque.
+  en: It was an orca that tore it off, in an attack.
+  fotos:
+  - f: b_or1
+    quadro: 1
+    cx: 0.5
+    cy: 0.5
+    s: 1.0
+- pt: Ela sobreviveu. E já foi registrada 41 vezes.
+  en: It survived. And it has been recorded 41 times.
+  fotos:
+  - f: b_dor
+    cx: 0.5
+    cy: 0.5
+- pt: Ela aparece umas vezes no México, e outras na Califórnia.
+  en: It shows up sometimes in Mexico, and other times in California.
+  fotos:
+  - f: b_cabo
+    quadro: 1
+    cx: 0.5
+    cy: 0.5
+    s: 1.0
+  - f: b_i60
+    quadro: 1
+    cx: 0.5
+    cy: 0.55
+    s: 1.0
+- pt: Hoje, um programa compara cada cauda. Em foto boa, ele acerta até 99%.
+  en: Today, a program compares every tail. With a good photo, it is right up to 99% of the time.
+  fotos:
+  - f: b_cima
+    cx: 0.5
+    cy: 0.5
+  - f: b_mord
+    quadro: 1
+    cx: 0.515
+    cy: 0.62
+    s: 1.5
+- pt: Ele já separou quase 28 mil jubartes, só no Pacífico Norte.
+  en: It has already told apart almost 28 thousand humpbacks, in the North Pacific alone.
+  fotos:
+  - f: b_s1
+    cx: 0.5
+    cy: 0.5
+- pt: E um terço dos registros veio de voluntários, com a câmera na mão.
+  en: And a third of the records came from volunteers, camera in hand.
+  fotos:
+  - f: b_lc
+    cx: 0.5
+    cy: 0.5
+- pt: Uma jubarte pode viver 80 anos ou mais. Então, esta ainda pode aparecer de novo.
+  en: A humpback can live 80 years or more. So this one may still show up again.
+  fotos:
+  - f: b_s3
+    cx: 0.5
+    cy: 0.5
+- pt: Para mim, o mais bonito é que ela nem sabe que tem tanta gente torcendo.
+  en: To me, the best part is that it does not even know so many people are rooting for it.
+  fotos:
+  - f: b_br
+    cx: 0.5
+    cy: 0.5
+- pt: Você reconheceria alguém depois de 41 anos?
+  en: Would you recognize someone after 41 years?
+  fotos:
+  - f: baleia:cauda
+  explica: true
+cenas:
+- t: gancho
+  de: 0
+  l:
+  - 41 ANOS
+  - DEPOIS
+  y:
+  - 330
+  - 488
+- t: gancho
+  de: 1
+  l:
+  - OLHA
+  - A CAUDA
+  y:
+  - 380
+  - 545
+- t: selo
+  de: 2
+  em: 2:1985
+  txt: '1985'
+  cor: laranja
+  y: 560
+  rot:
+  - a foto é de outra jubarte, no México
+- t: selo
+  de: 3
+  em: 3:2026
+  txt: '2026'
+  cor: verde
+  y: 560
+  rot:
+  - outra jubarte, na Califórnia
+- t: fonte
+  de: 4
+  tit: Como saber?
+- t: fonte
+  de: 5
+  tit: Um desenho para cada uma
+  sub: reconstrução em 3D
+  fonte: NOAA
+- t: fonte
+  de: 6
+  tit: Branca ou preta
+  sub: a parte de baixo da cauda
+- t: fonte
+  de: 7
+  tit: Como uma impressão digital
+  fonte: NOAA
+- t: fonte
+  de: 8
+  tit: Falta um pedaço
+  sub: reconstrução em 3D, fora de escala
+  fonte: Happywhale
+- t: selo
+  de: 9
+  em: 9:orca
+  txt: FOI UMA ORCA
+  cor: vermelho
+  y: 560
+- t: numero
+  de: 10
+  v: 41
+  em: '10:41'
+  dura: 0.6
+  cor: verde
+  rot:
+  - registros desta baleia
+  fonte: Happywhale
+  fmt: '{} vezes'
+  y: 560
+  fs: 170
+- t: fonte
+  de: 11
+  tit: México e Califórnia
+  sub: as fotos são de outras jubartes
+- t: fonte
+  de: 12
+  tit: O programa compara
+  sub: caudas de outras jubartes
+  fonte: Scientific Reports, 2023
+- t: numero
+  de: 13
+  v: 28000
+  em: '13:28'
+  dura: 0.6
+  cor: azul
+  rot:
+  - jubartes identificadas
+  fonte: Scientific Reports, 2023
+  fmt: quase {}
+  y: 560
+  fs: 150
+- t: fonte
+  de: 14
+  tit: 1 em cada 3 registros
+  sub: veio de voluntários
+  fonte: Scientific Reports, 2023
+- t: selo
+  de: 15
+  em: 15:80
+  txt: 80 ANOS OU MAIS
+  cor: verde
+  y: 560
+- t: fonte
+  de: 16
+  tit: Uma torcida que ela não conhece
+- t: gancho
+  de: 17
+  l:
+  - VOCÊ
+  - RECONHECERIA?
+  y:
+  - 330
+  - 488

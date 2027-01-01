@@ -235,3 +235,6 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 31/12/2026 | Recado do Muse trazido pelo Matheus: cada radar escreve só no seu repositório. ~~Regra: tema do radar do YouTube não abre a fila do TikTok; fica por último e em peça própria.~~ Revogada no mesmo dia pela linha abaixo. |
 | 31/12/2026 | "Por se tratar de duas plataformas diferentes, pode ser a mesma fila de conteudo, corrija": fila única para TikTok e YouTube, na mesma ordem. O vídeo continua próprio de cada canal. Erro meu: tratei a explicação do Muse como ordem e pus os temas em comum por último. |
 | 01/01/2027 | "Pode publicar": lagoa, ornitorrinco e furo da panela publicados, com as duas verificações refeitas. |
+| 01/01/2027 | "Pode fazer": baleia, usina na montanha e ilha sem metal prontos, pendentes de postagem. O número da baleia foi conferido na ficha original e mudou de 35 para 41 anos. |
+| 01/01/2027 | Erro meu: baixei três fotos ao mesmo tempo do Wikimedia, e o limite deles é dois. O servidor recusou. Regra: uma por vez, 20 s entre elas, obedecer à espera pedida e parar na terceira recusa. |
+| 01/01/2027 | Erro meu: uma foto baixada era PNG com nome de JPG e derrubou a montagem da usina. Regra: depois de baixar, abrir cada foto com `ff.sondar` antes de montar. |

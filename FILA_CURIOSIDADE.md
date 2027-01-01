@@ -14,6 +14,8 @@ Refeita em 31/12/2026 com o `CURIOSIDADES.md`. **Ordem do Matheus no mesmo dia: 
 
 Os quatro passaram no filtro e entram antes do nº 4. Fontes no `MESTRE.md`, a abrir antes do roteiro. "O concreto não seca: ele bebe a água" espera fonte técnica.
 
+**Situação em 01/01/2027:** R1, R2 e R3 prontos, pendentes de postagem (ordem do Matheus: "Pode fazer"). O R1 saiu com 41 anos, e não 35: a ficha da baleia no Happywhale tem registro de maio de 2026. O R4 é o próximo.
+
 | Nº | Título de trabalho | Primeira frase | Virada | Motivo | Cuidado |
 |---|---|---|---|---|---|
 | R1 | Reconheceram a mesma baleia 35 anos depois | Reconheceram a mesma baleia 35 anos depois. | E foi pela cauda, que é como uma impressão digital. | número | 1985 a 2020, com registros no meio; fotos da cauda são de terceiros |

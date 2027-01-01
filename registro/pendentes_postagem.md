@@ -4,6 +4,9 @@ Vídeos prontos, em rascunho no TikTok Studio, que só saem por ordem do Matheus
 
 | Vídeo | Rascunho desde | Verificações | Aprovação |
 |---|---|---|---|
+| baleia-41-anos | 01/01/2027 | música e conteúdo sem problema | no padrão base; esperando a ordem dele |
+| usina-na-montanha | 01/01/2027 | música e conteúdo sem problema | no padrão base; esperando a ordem dele |
+| ilha-sem-metal | 01/01/2027 | música e conteúdo sem problema | no padrão base; esperando a ordem dele |
 | 23-milhoes-ao-vivo | 30/12/2026 | música e conteúdo sem problema | fora do padrão base novo |
 | recorde-e-queda | 30/12/2026 | música e conteúdo sem problema | fora do padrão base novo |
 | primeiro-mes-de-2-graus | 30/12/2026 | música e conteúdo sem problema | fora do padrão base novo |
