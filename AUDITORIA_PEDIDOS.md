@@ -234,3 +234,4 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 31/12/2026 | "Pode entrar": o jovem achado na chaminé entrou na fila (terceiro bloco). Ainda sem produzir. Tema com morte: documento, versões na tela, sem corpo, teoria nossa ou acusação. |
 | 31/12/2026 | Recado do Muse trazido pelo Matheus: cada radar escreve só no seu repositório. ~~Regra: tema do radar do YouTube não abre a fila do TikTok; fica por último e em peça própria.~~ Revogada no mesmo dia pela linha abaixo. |
 | 31/12/2026 | "Por se tratar de duas plataformas diferentes, pode ser a mesma fila de conteudo, corrija": fila única para TikTok e YouTube, na mesma ordem. O vídeo continua próprio de cada canal. Erro meu: tratei a explicação do Muse como ordem e pus os temas em comum por último. |
+| 01/01/2027 | "Pode publicar": lagoa, ornitorrinco e furo da panela publicados, com as duas verificações refeitas. |

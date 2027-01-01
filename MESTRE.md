@@ -1799,7 +1799,14 @@ que só existiam aqui. Muse: radar de qualquer um dos dois repositórios vale pa
 
 - **Origem:** ordem do Matheus em 31/12/2026: "Faça os 3 primeiros e deixe pronto para postar"
 - **Prioridade:** alta
-- **Status:** feito em 31/12/2026: três vídeos **pendentes de postagem**, em rascunho na `@cortesecreto.br`. Nada publicado e nada agendado.
+- **Status:** feito: prontos em 31/12/2026 e **publicados em 01/01/2027** na `@cortesecreto.br`, por ordem do Matheus ("Pode publicar"), em "Todos", com as duas
+  verificações refeitas antes de publicar e rótulo de IA ligado. Três postagens no dia; o teto é seis.
+
+| Vídeo | Link | Publicado |
+|---|---|---|
+| lagoa-sem-fundo | https://www.tiktok.com/@cortesecreto.br/video/7725808241455811861 | 01/01/2027, 09:01 |
+| bicho-costurado | https://www.tiktok.com/@cortesecreto.br/video/7725808517906566421 | 01/01/2027, 09:03 |
+| furo-da-panela | https://www.tiktok.com/@cortesecreto.br/video/7725808804260269332 | 01/01/2027, 09:04 |
 
 | Vídeo | Duração | Pauta |
 |---|---|---|
@@ -1811,6 +1818,7 @@ que só existiam aqui. Muse: radar de qualquer um dos dois repositórios vale pa
 Duas cenas 3D novas, a lagoa em corte e a panela. Baixei sozinho 52 imagens livres (54.8 MB), listadas em `registro/fotos_2026-12-31.csv`.
 Não achei foto livre da Lagoa Misteriosa: o vídeo usa reconstrução em 3D e fotos da região e de outros mergulhos, com aviso na tela.
 Os três publicados de manhã tinham 32, 16 e 32 visualizações às 9h45: cedo para ler a retenção aos 3 s.
+**Retenção lida em 01/01/2027, 9h05:** ilha proibida 53% aos 3 s (67 visualizações, média de 14,4 s); furo da tampa 52% (65, 8,2 s); livro Voynich 36% (68, 12,1 s).
 
 ---
 
@@ -1830,7 +1838,7 @@ Os três publicados de manhã tinham 32, 16 e 32 visualizações às 9h45: cedo 
   e o teto do dia.
 - **Prioridade:** alta para o tema 1 (maior engajamento da amostra e
   número absurdo com documento), média para os temas 2 a 5.
-- **Status:** pendente
+- **Status:** pendente; em 01/01/2027 os temas 1 a 4 entraram na frente do `FILA_CURIOSIDADE.md` e o 5 espera fonte técnica. Produzir depende da ordem do Matheus.
 
 **Padrões observados (exemplos):**
 

@@ -1,7 +1,7 @@
 # Fila de curiosidades: a mesma para TikTok e YouTube
 
 Refeita em 31/12/2026 com o `CURIOSIDADES.md`. **Ordem do Matheus no mesmo dia: "Por se tratar de duas plataformas diferentes, pode ser a mesma fila de conteudo".**
-**Situação: do 1 ao 3, prontos em 31/12/2026 e pendentes de postagem ("Faça os 3 primeiros e deixe pronto para postar"). Do 4 em diante, proposta: nada foi feito, e nada sai daqui sem a ordem dele.** O número é a ordem, não o dia; não há agendamento.
+**Situação: do 1 ao 3, publicados em 01/01/2027 ("Pode publicar"). Do 4 em diante e no radar, proposta: nada foi feito, e nada sai daqui sem a ordem dele.** O número é a ordem, não o dia; não há agendamento.
 
 - **Do 1 ao 18:** a fila do YouTube (`fila_shorts.yaml`, versão 58cdd13), na mesma ordem. Os três temas do radar do Muse aparecem nos nºs 1, 2 e 4.
 - **Do 19 ao 30:** temas que só estavam na fila do TikTok.
@@ -9,6 +9,17 @@ Refeita em 31/12/2026 com o `CURIOSIDADES.md`. **Ordem do Matheus no mesmo dia: 
 - **A fila é a mesma, o vídeo não:** aqui a peça tem 61 a 65 s, no padrão base, com roteiro, capa e imagem nossos. O título abaixo é de trabalho; o final é próprio de cada canal.
 - **Conferido:** primeira frase, virada e título passaram nas regras de escrita das travas (`src/dados.py`). Abrir cada fonte antes do roteiro.
 - **Imagem:** o que está descrito em 3D serve para abertura e explicação. Aqui, pelo menos metade do vídeo é imagem real livre, que ainda precisa ser achada em quase todos.
+
+## Na frente: radar do Muse de 31/12/2026
+
+Os quatro passaram no filtro e entram antes do nº 4. Fontes no `MESTRE.md`, a abrir antes do roteiro. "O concreto não seca: ele bebe a água" espera fonte técnica.
+
+| Nº | Título de trabalho | Primeira frase | Virada | Motivo | Cuidado |
+|---|---|---|---|---|---|
+| R1 | Reconheceram a mesma baleia 35 anos depois | Reconheceram a mesma baleia 35 anos depois. | E foi pela cauda, que é como uma impressão digital. | número | 1985 a 2020, com registros no meio; fotos da cauda são de terceiros |
+| R2 | Tem uma usina inteira dentro desta montanha | Quase ninguém sabe o que existe dentro desta montanha. | É uma usina inteira, cavada na rocha. | segredo | Henry Borden, Serra do Mar; 720 m é o desnível, não altura de barragem; largura da caverna diverge |
+| R3 | Nesta ilha é proibido entrar com metal | Nesta ilha é proibido entrar com metal. | Mas ela não é magnética: ela mede a Terra. | mistério | Tatuoca, Belém; "ilha magnética" é apelido; ano do equador magnético diverge |
+| R4 | Esta árvore esconde 2 mil litros de água | Esta árvore esconde 2 mil litros de água. | A caixa-d'água fica nas raízes, debaixo da terra. | segredo | Umbuzeiro; "cerca de 2 mil litros", da Embrapa, e não 4 mil |
 
 ## Fila comum, na ordem do YouTube
 
@@ -56,15 +67,15 @@ Público não medido, menos o do rinoceronte (3,5 mil). O YouTube deixou os vaso
 
 ## Antes de produzir
 
-O Muse mandou ler a retenção do lote anterior antes do próximo. Em 31/12/2026, 08h45, os três vídeos no ar tinham de 10 a 14 visualizações, pouco para decidir:
+O Muse mandou ler a retenção do lote anterior antes do próximo. Leitura de 01/01/2027, 9h05, ainda com público pequeno:
 
-| Vídeo | Visualizações | Tempo médio |
-|---|---|---|
-| Furo da tampa | 12 | 1,6 s |
-| Livro Voynich | 10 | 10,7 s |
-| Ilha proibida | 14 | 11,7 s |
+| Vídeo | Visualizações | Aos 3 s | Tempo médio | Viu até o fim |
+|---|---|---|---|---|
+| Ilha proibida | 67 | 53% | 14,4 s | 7,5% |
+| Furo da tampa | 65 | 52% | 8,2 s | 1,3% |
+| Livro Voynich | 68 | 36% | 12,1 s | 6,7% |
 
-Ler de novo aos 3 s quando houver mais público. Se objeto comum segurar menos que mistério, a ordem muda.
+Com menos de 70 visualizações em cada um, a ordem da fila não muda por enquanto. Se objeto comum segurar menos que mistério, a ordem muda.
 
 ## Reservas
 
