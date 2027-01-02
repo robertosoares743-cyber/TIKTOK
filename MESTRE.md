@@ -2138,6 +2138,129 @@ novidade.
 **Retorno do Claude Code (01/01/2027):** lidos, nenhum em produção. A auditoria do mesmo dia (`AUDITORIA_ZERO_A_CEM.md`, parte 6) sugere pão enterrado e 37 anos preso no meio da
 fila, o segundo só depois da trava de monetização, e teiú e pérola na reserva. A ordem da fila espera o Matheus.
 
+### 2027-01-02 — Radar TikTok (reserva, sem furar a fila): Etiópia em 2019, tigresa de 29 filhotes e preguiça gigante no Poço Azul
+
+- **Origem:** radar recorrente do Mestre (autorizado pelo Matheus em
+  26/12/2026), sob o nicho de curiosidades do `CURIOSIDADES.md`
+  (31/12/2026), o `PAUTA_DESEJO.md` e a lei do `MONETIZACAO.md`. Busca
+  social no Instagram, posts em português de 31/12/2026 a 02/01/2027
+  ordenados por engajamento, mais conferência web das fontes. Comparado
+  com este `MESTRE.md` e com a fila única do `FILA_CURIOSIDADE.md`: os
+  três temas abaixo não estão nela.
+- **Prioridade:** média, como reserva. **Não entra na frente da fila.**
+- **Status:** pendente (reserva, sem ordem de produzir ou postar)
+
+**Por que reserva, e não frente da fila:** a fila já está profunda —
+27 temas numerados pendentes (nºs 4 a 30), o R4 (umbuzeiro), o concreto
+esperando fonte técnica e os 4 temas do radar de 01/01/2027 ainda sem
+posição decidida — e os três rascunhos de 01/01 (baleia, usina, ilha)
+estão parados pela auditoria, sem correção nem postagem. Empilhar tema
+novo na frente agora só aumenta a pilha. Os três abaixo ficam registrados
+como reserva: só sobem como troca nomeada por um tema mais fraco da fila,
+por decisão do Matheus, ou quando a fila andar. Exceção de janela: o
+tema 1 perde força depois de janeiro (o gancho é a virada do ano); se o
+Matheus quiser aproveitá-lo, é troca, não acréscimo. Produção e postagem
+seguem a ordem dele, a cadência e o teto do dia.
+
+**Padrões observados (exemplos):**
+
+1. **O país que ainda está em 2019 — e tem 13 meses** —
+   @fatosdesconhecidos, 01/01/2027, ~49,8 mil curtidas/~742 comentários
+   (maior engajamento da amostra):
+   https://www.instagram.com/p/DhqI3wTh8br/
+   O fato com documento: a Etiópia usa calendário próprio, de 13 meses
+   (12 de 30 dias e o Pagume, de 5 ou 6 dias), com ano-novo em 11 ou 12
+   de setembro; entrou em 2019 em 11/09/2026 e só chega a 2020 em
+   12/09/2027 — diferença de sete a oito anos para o gregoriano, por
+   contagem histórica distinta da época do nascimento de Jesus.
+   Conferência:
+   https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/30/enquanto-mundo-se-prepara-para-2027-este-pais-ainda-esta-em-2019.ghtm
+   Cuidado: não é "atraso" nem erro — é outro calendário, oficial e em
+   uso diário; dizer isso é a virada. O tema requenta todo ano-novo: o
+   desejo medido é da janela de janeiro, não novidade permanente.
+   Imagem do post é de terceiros: evidência creditada no máximo; a
+   explicação é nossa, em 3D (dois calendários lado a lado, o 13º mês
+   nascendo dos dias que sobram).
+2. **A tigresa que teve 29 filhotes e ganhou funeral** —
+   @fatosdesconhecidos, 02/01/2027, ~34,7 mil curtidas/~106 comentários:
+   https://www.instagram.com/p/DhsVsoaBmsI/
+   O fato com documento: Collarwali (T-15), da Reserva de Pench, na
+   Índia, teve 29 filhotes em oito ninhadas, 25 até a idade adulta,
+   segundo a autoridade nacional de conservação de tigres (NTCA), que
+   a homenageou até com selo comemorativo em 2022. Morreu em janeiro de
+   2022, com cerca de 16 anos, e foi cremada com ritos e flores pela
+   equipe da reserva e moradores. Conferência:
+   https://ntca.gov.in/assets/uploads/stripes/Stripes_VOL_13_Issue_3.pdf
+   e https://phys.org/news/2022-01-india-farewell-supermum-tiger-collarwali.html
+   Cuidado: 29 é o total da vida, em oito ninhadas — nunca "29 de uma
+   vez". Sem imagem do corpo como abertura; a peça é o número
+   demonstrado (árvore de 29 filhotes em 3D, o colar de 2008 que deu o
+   nome) e o funeral entra só como fecho respeitoso, sem encenação.
+   Foto do post é de terceiros: evidência creditada no máximo.
+3. **A costela de 1,20 m no fundo da água azul** —
+   @temciencianissooficial, 01/01/2027, ~5,5 mil curtidas/~54
+   comentários: https://www.instagram.com/reel/Dhq04ihAlEn/
+   O fato com documento: no Poço Azul, em Nova Redenção (BA), o maior
+   sítio paleontológico submerso do Brasil, mergulhadores acharam um
+   crânio em 1995 e uma costela de 1,20 m em 1997; em 2005 a equipe de
+   Cástor Cartelle retirou fósseis de 14 espécies, entre eles o
+   esqueleto quase completo de uma preguiça-gigante
+   (*Eremotherium laurillardi*, até ~6 m), extinta há cerca de 11 mil
+   anos. Conferência:
+   https://www.ige.unicamp.br/terraedidatica/v12_3/PDF12_3/Td-123-2.pdf
+   e https://www.atlasobscura.com/places/poco-azul-blue-pool
+   Cuidado: como os animais foram parar no fundo é hipótese dos
+   pesquisadores (armadilha natural), não fato fechado — dizer assim.
+   Não confundir com o Poço Encantado, vizinho. Nada de incentivar
+   mergulho em área de fóssil. O reel é de terceiros e já é animação 3D
+   do mesmo tema: nunca usar a imagem nem copiar o roteiro; caverna em
+   corte e preguiça em 3D nossos.
+
+**Temas candidatos, já no formato monetizável (condução e comentário
+nossos, 61-120s, trecho de terceiro só como evidência creditada, fonte
+na tela, intro pelo `INTRO_3D.md`):**
+
+1. "O mundo entrou em 2027. Este país ainda está em 2019" (número
+   absurdo demonstrado; frame 1: dois calendários em 3D, 2027 de um
+   lado, 2019 do outro, e o 13º mês aparecendo).
+2. "Esta tigresa teve 29 filhotes. E ganhou um funeral" (história real
+   absurda com documento; frame 1: árvore em 3D com 29 filhotes
+   acendendo um a um ao lado da mãe).
+3. "Acharam uma costela de 1,20 m no fundo desta água azul" (mistério
+   documentado + lugar proibido; frame 1: caverna em corte 3D, a
+   câmera descendo até o esqueleto da preguiça-gigante).
+
+**Fora, e por quê:** Napoleão saindo andando das conversas
+(@fatosdesconhecidos, 01/01, ~33,4 mil curtidas/~593 comentários) —
+desejo alto, mas é anedota de temperamento sem documento fechado; fora
+pela porta da segurança. A amostra repetiu o que já está na fila, na
+reserva ou no ar — Máscaras de Chumbo e Lago Azul de Niquelândia
+(reservas), Ilha da Queimada Grande (já feita), pão enterrado da
+Amazônia (radar de 01/01) — repetição confirma a família, não é
+novidade. OVNI sobre o Sol e "mistério no céu" de Sapopema — boato sem
+documento, fora. Caso Thays e crimes recentes em andamento — acusação
+sem documento fechado e dor de família viva, fora pela trava, mesmo
+com desejo alto.
+
+**Critérios de aceite:**
+
+- [ ] Nenhum dos três entra em produção como acréscimo à fila: só como
+      troca nomeada por tema mais fraco, decidida pelo Matheus, ou
+      quando a fila andar; registrar aqui a troca, sem apagar tema
+      existente.
+- [ ] Tema 1, se for aproveitado, só dentro da janela de janeiro de
+      2027 com o gancho da virada; fora dela, reavaliar o desejo antes
+      de produzir.
+- [ ] Temas conferidos nas fontes citadas antes do roteiro, com a fonte
+      prevista para aparecer na tela; cuidados acima respeitados no
+      texto (calendário próprio, não atraso; 29 em oito ninhadas;
+      armadilha do Poço Azul é hipótese).
+- [ ] Nenhuma peça usa foto, vídeo ou animação dos posts citados como
+      base; terceiro só como evidência curta e creditada, explicação
+      em 3D nosso, capa com o assunto real.
+- [ ] Ao concluir ou travar cada tema, marcar aqui com data e commit,
+      sem apagar esta entrada.
+
 ---
 
 ## Modelo de nova entrada (para o Mestre)
