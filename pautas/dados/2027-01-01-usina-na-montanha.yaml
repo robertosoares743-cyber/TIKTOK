@@ -5,371 +5,505 @@ cor: verde
 monetizacao: recompensas
 formato_casa: o lugar que ninguém vê
 motivo: segredo
-virada: 1:usina
-entrada_mestre: FILA_CURIOSIDADE.md, na frente R1 a R3 (radar de 31/12/2026)
-titulo: O que existe dentro desta montanha em Cubatão?
-descricao: 'O que existe dentro desta montanha em Cubatão?
+virada: '1:bomba'
+entrada_mestre: FILA_CURIOSIDADE.md, na frente R1 a R3 (radar de 31/12/2026); reescrita em 02/01/2027 pela AUDITORIA_ZERO_A_CEM.md
+titulo: O que está escondido dentro desta montanha?
+descricao: |-
+  Não é igreja e não é petróleo. E a história da bomba não é bem como contam.
 
+  Se você fosse o guia de lá, contaria a lenda ou a verdade?
 
-  A Usina Henry Borden tem seis geradores dentro da rocha da Serra do Mar. Em 1932, ela foi bombardeada, e as duas bombas falharam.
+  Fontes: EMAE, páginas da Usina Henry Borden e do centenário (lidas em 2027); Edson Fernando Escames, dissertação na UFABC (2011), com o engenheiro Barros Barreto; Carlos Daróz, revista Navigator, da Marinha (2018); CNN Brasil (2026); Diário do Litoral (2017); Diário do Grande ABC (2017).
 
-
-  Fontes: EMAE, páginas da Usina Henry Borden e do centenário; Diário do Grande ABC, 20/08/2017 (a visita, a lenda e as bombas); Cenário Energia, 09/10/2026 (os 100 anos).
-
-
-  Fotos (com corte nosso): Albert Percy Godber (domínio público); Arquivo Central de Moscou (CC BY 4.0); Correio da Manhã, Arquivo Nacional (domínio público); Dennis Fidalgo (CC BY 2.0); Everythere (domínio
-  público); Hamilton B Furtado (CC BY 3.0); Hamilton Breternitz Furtado (CC BY 3.0); Rafael Vianna Croffi (CC BY 2.0); Themium (CC0); autor desconhecido (domínio público).
+  Fotos, com corte nosso: Rafael Vianna Croffi (CC BY 2.0, creativecommons.org/licenses/by/2.0). Domínio público: Correio da Manhã, Acervo Arquivo Nacional; Pacific and Atlantic, Biblioteca Nacional da França; autores desconhecidos (os hidroaviões, o combate e o avião derrubado de 1932).
 
   Ilustração 3D: nossa.
 
-
-  #cubatao #serradomar #curiosidades #historiadobrasil'
+  #cubatao #serradomar #historiadobrasil #curiosidades
 fontes:
-- EMAE, páginas da Usina Henry Borden e do centenário
-- Diário do Grande ABC, 20/08/2017 (a visita, a lenda e as bombas)
-- Cenário Energia, 09/10/2026 (os 100 anos)
+- EMAE, Usina Henry Borden, e página do centenário com a linha do tempo (1932, 1952 e 1956), lidas em 02/01/2027
+- Edson Fernando Escames, dissertação Usina Parque, UFABC, 2011, com os textos do engenheiro Benjamin Franklin Barros Barreto, de 1953 e 1956 (a lenda desmentida, o desabamento de 1946, o aço e o custo)
+- Carlos Roberto Carvalho Daróz, A Aviação Naval na Revolução de 1932, revista Navigator, da Marinha, n. 28, 2018 (os hidroaviões e a bomba que não atingiu o alvo)
+- CNN Brasil, outubro de 2026, sobre os 100 anos da usina (a bomba e o boato da caverna)
+- São Paulo Antiga e Brasil em Folhas (a versão da bomba na sala de controle)
+- Diário do Litoral, 17/07/2017, sobre os tubos da serra (o petróleo e a lenda)
+- Diário do Grande ABC, 20/08/2017, sobre os tubos e a caverna
 fotos:
   usina:fora:
     tresd: usina
     plano: fora
+    mostra: desenho nosso, fora de escala, a montanha vista de fora
   usina:corte:
     tresd: usina
     plano: corte
+    mostra: desenho nosso, fora de escala, a montanha cortada com a usina dentro da rocha
   usina:salao:
     tresd: usina
     plano: salao
-  u_mata:
-    arq: fontes/fotos/curiosidade/u_mata.jpg
+    mostra: desenho nosso, fora de escala, o salão dos geradores dentro da caverna
+  usina:avioes:
+    tresd: usina
+    plano: avioes
+    mostra: desenho nosso, dois hidroaviões S.55 sobre a serra, e a bomba caindo na mata, longe da usina
+  u_s55:
+    arq: fontes/fotos/curiosidade/u_s55.jpg
+    autor: autor desconhecido
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:SM_S.55_in_volo.jpg
+    mostra: dois hidroaviões Savoia-Marchetti S.55 em voo, em 1929; não são os do ataque
+    aviso: outros aviões Savoia-Marchetti, 1929
+  u_casa:
+    arq: fontes/fotos/curiosidade/u_casa.jpg
     autor: Rafael Vianna Croffi
     licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:Floresta_(22846423618).jpg
-  u_neb:
-    arq: fontes/fotos/curiosidade/u_neb.jpg
+    url: https://commons.wikimedia.org/wiki/File:Casa_das_M%C3%A1quinas_(30761647712).jpg
+    mostra: a torre do alto da serra, ao lado do começo dos tubos da Usina Henry Borden, em 02/07/2016 (o autor deu à foto o nome de Casa das Máquinas; é a mesma torre que aparece no topo da foto de 1966)
+  u_tubo:
+    arq: fontes/fotos/curiosidade/u_tubo.jpg
     autor: Rafael Vianna Croffi
     licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:Estrada_velha_de_Santos_(31038871845).jpg
-  u_usina:
-    arq: fontes/fotos/curiosidade/u_usina.jpg
-    autor: Correio da Manhã, Arquivo Nacional
+    url: https://commons.wikimedia.org/wiki/File:Oleodutos_(22755287848).jpg
+    mostra: os tubos da Usina Henry Borden descendo a serra, no Caminho do Mar, em 02/07/2016 (o autor deu à foto o nome de Oleodutos)
+  u_tubo2:
+    arq: fontes/fotos/curiosidade/u_tubo2.jpg
+    autor: Rafael Vianna Croffi
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Oleodutos_(30862587922).jpg
+    mostra: os mesmos tubos da Usina Henry Borden, de perto, em 02/07/2016 (o autor deu à foto o nome de Oleodutos)
+  u_usina2:
+    arq: fontes/fotos/curiosidade/u_usina2.jpg
+    autor: Correio da Manhã, Acervo Arquivo Nacional
     licenca: domínio público
     url: https://commons.wikimedia.org/wiki/File:Correio_da_Manh%C3%A3_AN_309.jpg
-  u_pao:
-    arq: fontes/fotos/curiosidade/u_pao.jpg
-    autor: Everythere
-    licenca: domínio público
-    url: https://commons.wikimedia.org/wiki/File:2560x1920_pao_de_acucar_rio_de_janeiro_brasil.jpg
-  u_pelt:
-    arq: fontes/fotos/curiosidade/u_pelt.jpg
-    autor: Albert Percy Godber
-    licenca: domínio público
-    url: https://commons.wikimedia.org/wiki/File:A_Pelton_water_wheel_shown_in_an_interior_view_of_the_Mangahao_hydroelectric_power_station_ATLIB_305710.png
+    mostra: a Usina Henry Borden vista de fora, em Cubatão, em 12/10/1966, com o prédio embaixo e os tubos na serra
+  u_serra:
+    arq: fontes/fotos/curiosidade/u_serra.jpg
+    autor: Rafael Vianna Croffi
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Serra_de_Cubat%C3%A3o_(30151297474).jpg
+    mostra: a serra de Cubatão com neblina, em 02/07/2016
+  u_serra2:
+    arq: fontes/fotos/curiosidade/u_serra2.jpg
+    autor: Rafael Vianna Croffi
+    licenca: CC BY 2.0
+    url: https://commons.wikimedia.org/wiki/File:Serra_do_mar_(30894841295).jpg
+    mostra: uma encosta da Serra do Mar coberta de mata
   u_32:
     arq: fontes/fotos/curiosidade/u_32.jpg
     autor: autor desconhecido
     licenca: domínio público
     url: https://commons.wikimedia.org/wiki/File:Aspecto_do_avan%C3%A7o_da_infantaria_paulista_no_setor_sul_na_Revolu%C3%A7%C3%A3o_de_1932.jpg
+    mostra: infantaria paulista avançando no setor sul, em 1932, com um avião no céu
+    aviso: infantaria paulista, em 1932
+  u_desliza:
+    arq: fontes/fotos/curiosidade/u_desliza.jpg
+    autor: Pacific and Atlantic, BnF
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:Apr%C3%A8s_l%27%C3%A9boulement_de_Santos_(Pacific)_-_btv1b53197850s.jpg
+    mostra: pessoas cavando depois do deslizamento de 1928, em Santos; não é o de 1946
+    aviso: outro deslizamento, Santos, 1928
   u_32b:
     arq: fontes/fotos/curiosidade/u_32b.jpg
     autor: autor desconhecido
     licenca: domínio público
     url: https://commons.wikimedia.org/wiki/File:Airplane_shot_down_by_S%C3%A3o_Paulo_troops_September_1932.jpg
-  usina:avioes:
-    tresd: usina
-    plano: avioes
-  u_curva:
-    arq: fontes/fotos/curiosidade/u_curva.jpg
-    autor: Dennis Fidalgo
-    licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:EstradaCaminhoDoMar.jpg
-  u_sala:
-    arq: fontes/fotos/curiosidade/u_sala.jpg
-    autor: autor desconhecido
-    licenca: domínio público
-    url: https://commons.wikimedia.org/wiki/File:Albulawerk-_Maschinensaal_in_Sils.jpg
-  u_ger:
-    arq: fontes/fotos/curiosidade/u_ger.jpg
-    autor: Arquivo Central de Moscou
-    licenca: CC BY 4.0
-    url: https://commons.wikimedia.org/wiki/File:1_EIRyabchikovnastroitelstveCimlyanskoiGES1953g.jpg
-  u_noite:
-    arq: fontes/fotos/curiosidade/u_noite.jpg
-    autor: Themium
-    licenca: CC0
-    url: https://commons.wikimedia.org/wiki/File:Noite_em_Taubat%C3%A9_1.jpg
-  u_bill:
-    arq: fontes/fotos/curiosidade/u_bill.jpg
-    autor: Hamilton Breternitz Furtado
-    licenca: CC BY 3.0
-    url: https://commons.wikimedia.org/wiki/File:Billings_2008051703.jpg
-  u_bill2:
-    arq: fontes/fotos/curiosidade/u_bill2.jpg
-    autor: Hamilton B Furtado
-    licenca: CC BY 3.0
-    url: https://commons.wikimedia.org/wiki/File:Billings_2008051704.jpg
+    mostra: avião derrubado por tropas paulistas, em setembro de 1932; não é o do ataque
+    aviso: outro avião, derrubado em 1932
 falas:
-- pt: Quase ninguém sabe o que existe dentro desta montanha.
-  en: Almost nobody knows what is inside this mountain.
+- pt: Tem uma coisa gigante escondida dentro desta montanha.
+  en: Something huge is hidden inside this mountain.
+  forte: true
   fotos:
   - f: usina:fora
-- pt: É uma usina inteira, cavada na rocha.
-  en: It is an entire power plant, carved into the rock.
+  fato:
+  - url: https://emae.com.br/usina-henry-borden/
+    trecho: instalados no interior do maciço rochoso da Serra do Mar, em uma caverna de 120 m de comprimento, 21 m de largura e 39 m de altura
+  - url: https://www.dgabc.com.br/Noticia/2765774/caverna-feita-pelo-homem-na-serra-abriga-a-segunda-usina-do-complexo
+    trecho: dentro de uma enorme caverna escavada nas espessas rochas da Serra do Mar
+- pt: E já teve avião jogando bomba aqui.
+  en: And a plane once bombed this place.
   fotos:
-  - f: usina:corte
-- pt: O salão tem 120 metros. É mais comprido que um campo de futebol.
-  en: The hall is 120 meters long. That is longer than a soccer field.
+  - f: u_s55
+    quadro: 1
+    s: 1.08
+    mov: desliza
+  fato:
+  - url: https://portaldeperiodicos.marinha.mil.br/index.php/navigator/article/download/674/669
+    trecho: A usina foi finalmente atacada por um S.55 no dia 28, perto do meio-dia, que despejou sobre ela uma bomba de 68 kg.
+  - url: https://centenariohenryborden.emae.com.br/
+    trecho: Bombardeio da sala de controle da usina pelo Governo Getúlio Vargas.
+- pt: Esta torre, lá no alto, parece uma igreja. Não é.
+  en: This tower, way up there, looks like a church. It isn't.
   fotos:
-  - f: usina:salao
-  explica: true
-- pt: Fica em Cubatão, na Serra do Mar, em São Paulo.
-  en: It is in Cubatão, in the Serra do Mar mountains, in São Paulo.
-  fotos:
-  - f: u_mata
+  - f: u_casa
     cx: 0.5
     cy: 0.5
-  - f: u_neb
-    cx: 0.84
-    cy: 0.5
-- pt: Por fora, o que aparece são os tubos descendo a serra.
-  en: From outside, what you see are the pipes coming down the mountain.
+    fx: 0.5
+    fy: 0.2
+  fato:
+  - url: https://www.dgabc.com.br/Noticia/2765771/nada-de-petroleo-pelos-dutos-desce-agua-que-gera-energia
+    trecho: uma construção que parece uma catedral branca, que pode ser vista no alto da serra
+  - url: https://www.diariodolitoral.com.br/brasil/a-historia-dos-tubos-gigantes-fincados-na-serra-do-mar/
+    trecho: parece ter início em uma espécie de ‘catedral’ no alto da montanha
+- pt: Muita gente jura que nestes tubos passa petróleo. Também não.
+  en: Many people swear oil runs through these pipes. Wrong again.
   fotos:
-  - f: u_usina
-    cx: 0.6
-    cy: 0.5
-- pt: Muita gente acha que ali passa petróleo. Mas é água.
-  en: Many people think oil runs through them. But it is water.
-  fotos:
-  - f: u_usina
-    cx: 0.66
-    cy: 0.42
-    s: 1.7
-  - f: u_usina
-    cx: 0.58
-    cy: 0.75
-    s: 1.5
-- pt: Ela cai de uns 720 metros. São quase dois Pães de Açúcar.
-  en: It drops about 720 meters. That is almost two Sugarloaf Mountains.
-  fotos:
-  - f: u_pao
-    cx: 0.5
-    cy: 0.5
-- pt: Lá embaixo, o jato acerta uma roda como esta e gira o gerador.
-  en: Down there, the jet hits a wheel like this one and spins the generator.
-  fotos:
-  - f: u_pelt
-    cx: 0.5
-    cy: 0.5
-- pt: Em 1932, São Paulo entrou em guerra contra o governo federal.
-  en: In 1932, São Paulo went to war against the federal government.
-  fotos:
-  - f: u_32
+  - f: u_tubo
     cx: 0.56
     cy: 0.5
-- pt: E a usina virou alvo. Jogaram duas bombas de avião, e as duas falharam.
-  en: And the plant became a target. Two bombs were dropped from planes, and both failed.
+    mov: entra
+  fato:
+  - url: https://www.diariodolitoral.com.br/brasil/a-historia-dos-tubos-gigantes-fincados-na-serra-do-mar/
+    trecho: Há quem acredite que por eles desce petróleo
+  - url: https://www.dgabc.com.br/Noticia/2765771/nada-de-petroleo-pelos-dutos-desce-agua-que-gera-energia
+    trecho: Mas não, não mesmo! Aqueles dutos enormes
+- pt: É água, descendo para uma usina em Cubatão.
+  en: It is water, running down to a power plant in Cubatão.
   fotos:
-  - f: u_32b
-    cx: 0.5
+  - f: u_tubo2
+    cx: 0.36
     cy: 0.5
-  - f: usina:avioes
+    mov: desliza
+  fato:
+  - url: https://www.dgabc.com.br/Noticia/2765771/nada-de-petroleo-pelos-dutos-desce-agua-que-gera-energia
+    trecho: Nada de petróleo. Pelos dutos desce água que gera energia
+  - url: https://emae.com.br/usina-henry-borden/
+    trecho: A mais antiga das usinas possui oito condutos forçados externos
+- pt: Só que essa é a usina de fora.
+  en: But that is only the outside plant.
+  pausa: 0.5
+  fotos:
+  - f: u_usina2
+    quadro: 1
+    s: 1.2
+    cx: 0.45
+    cy: 0.6
+    fx: 0.3
+    fy: 0.8
+    perto: usina
+  fato:
+  - url: https://emae.com.br/usina-henry-borden/
+    trecho: é composto por duas usinas de alta queda (720 m), denominadas de Externa e Subterrânea
+- pt: Tem outra, cavada dentro da rocha.
+  en: There is another, carved into the rock.
+  forte: true
   explica: true
-- pt: Conta a lenda que a caverna nasceu do medo de outra bomba.
-  en: Legend has it that the cavern came from the fear of another bomb.
   fotos:
-  - f: u_curva
-    cx: 0.9
-    cy: 0.5
-- pt: Mas ela só abriu em 1956, 24 anos depois.
-  en: But it only opened in 1956, 24 years later.
-  fotos:
-  - f: u_sala
-    cx: 0.5
-    cy: 0.5
-- pt: Hoje são 14 geradores. E 6 deles ficam escondidos na rocha.
-  en: Today there are 14 generators. And 6 of them are hidden in the rock.
+  - f: usina:corte
+  fato:
+  - url: https://emae.com.br/usina-henry-borden-completa-100-anos-como-estrutura-essencial-para-setor-eletrico/
+    trecho: A seção subterrânea, escavada em rocha no interior da Serra do Mar, começou a operar em 1956.
+  - url: https://www.dgabc.com.br/Noticia/2765774/caverna-feita-pelo-homem-na-serra-abriga-a-segunda-usina-do-complexo
+    trecho: dentro de uma enorme caverna escavada nas espessas rochas da Serra do Mar
+- pt: 'São 6 geradores, em uma caverna da altura de um prédio: 39 metros.'
+  en: 'It has 6 generators, in a cavern as tall as a building: 39 meters.'
+  explica: true
   fotos:
   - f: usina:salao
-  explica: true
-- pt: Em até 15 minutos, ela chega à força máxima.
-  en: In up to 15 minutes, it reaches full power.
+    marcas: [geradores, altura]
+  fato:
+  - url: https://emae.com.br/usina-henry-borden/
+    trecho: A usina é composta de seis grupos geradores, instalados no interior do maciço rochoso da Serra do Mar, em uma caverna de 120 m de comprimento, 21 m de largura e 39 m de altura
+- pt: Mas por que esconder uma usina na pedra?
+  en: But why hide a power plant in the rock?
+  ligacao: true
   fotos:
-  - f: u_ger
-    cx: 0.43
+  - f: u_serra
+    cx: 0.78
     cy: 0.5
-- pt: E depois de um apagão, ela consegue religar sozinha.
-  en: And after a blackout, it can restart on its own.
+    mov: entra
+- pt: Em 1932, São Paulo estava em guerra contra o governo federal.
+  en: In 1932, São Paulo was at war with the federal government.
   fotos:
-  - f: u_noite
-    cx: 0.5
-    cy: 0.5
-- pt: A água vem da represa Billings, no alto da serra.
-  en: The water comes from the Billings reservoir, at the top of the mountains.
-  fotos:
-  - f: u_bill
-    cx: 0.5
-    cy: 0.5
-  - f: u_bill2
-    cx: 0.5
-    cy: 0.5
-- pt: E em outubro de 2026, essa usina completou 100 anos.
-  en: And in October 2026, this plant turned 100 years old.
-  fotos:
-  - f: u_usina
-    cx: 0.6
-    cy: 0.45
-    s: 1.15
-- pt: Para mim, o mais estranho é passar do lado e não desconfiar de nada.
-  en: To me, the strangest part is driving past it and not suspecting a thing.
-  fotos:
-  - f: u_neb
+  - f: u_32
     quadro: 1
     cx: 0.5
+    cy: 0.44
+    fx: 0.39
+    fy: 0.1
+    mov: entra
+  - f: u_32
+    em: guerra
+    quadro: 1
+    s: 1.4
+    cx: 0.5
+    cy: 0.3
+    fx: 0.39
+    fy: 0.1
+    mov: sai
+  fato:
+  - url: https://portaldeperiodicos.marinha.mil.br/index.php/navigator/article/download/674/669
+    trecho: os paulistas terminaram sozinhos, lutando contra as tropas federais legalistas em um sangrento conflito que durou 85 dias
+  - url: https://www.cnnbrasil.com.br/nacional/sudeste/sp/usina-de-sp-bombardeada-nos-anos-30-completa-100-anos-e-segue-operando/
+    trecho: Revolução Constitucionalista de 1932, quando São Paulo entrou em guerra
+- pt: Hidroaviões como estes foram bombardear a usina. Uma revista da Marinha diz que a bomba errou. A dona da usina diz que acertou.
+  en: Seaplanes like these went to bomb the plant. A Navy journal says the bomb missed. The plant's owner says it hit.
+  explica: true
+  fotos:
+  - f: u_s55
+    quadro: 1
+    s: 1.35
+    cx: 0.55
+    cy: 0.52
+  - f: usina:avioes
+    em: Uma
+    marcas: [bomba]
+  - f: u_usina2
+    em: dona
+    quadro: 1
+    s: 2.0
+    cx: 0.3
+    cy: 0.79
+    fx: 0.3
+    fy: 0.8
+    perto: acertou
+  fato:
+  - url: https://portaldeperiodicos.marinha.mil.br/index.php/navigator/article/download/674/669
+    trecho: dois Savoia-Marchetti S.55A e um Martin PM decolaram da base com o objetivo de atacar as instalações da usina elétrica da Companhia Light de Cubatão
+  - url: https://portaldeperiodicos.marinha.mil.br/index.php/navigator/article/download/674/669
+    trecho: A bomba não atingiu o alvo graças a um providencial mau tempo
+  - url: https://centenariohenryborden.emae.com.br/
+    trecho: Bombardeio da sala de controle da usina pelo Governo Getúlio Vargas.
+- pt: Diz a lenda que a caverna nasceu do medo de outra bomba.
+  en: Legend says the cavern came from fear of another bomb.
+  explica: true
+  fotos:
+  - f: usina:salao
+  fato:
+  - url: https://www.dgabc.com.br/Noticia/2765774/caverna-feita-pelo-homem-na-serra-abriga-a-segunda-usina-do-complexo
+    trecho: Reza a lenda que a opção por instalar a usina em uma caverna teria como objetivo proteger a unidade de futuros ataques por bomba.
+  - url: https://www.cnnbrasil.com.br/nacional/sudeste/sp/usina-de-sp-bombardeada-nos-anos-30-completa-100-anos-e-segue-operando/
+    trecho: Até hoje há boatos de que a parte subterrânea inaugurada só nos anos 50 foi construída dentro da montanha para evitar futuros bombardeios.
+- pt: Faz sentido. Mas não foi isso.
+  en: It makes sense. But that wasn't it.
+  fotos:
+  - f: u_32b
+    quadro: 1
+    mov: sai
+  fato:
+  - url: https://eletromemoria.fflch.usp.br/sites/eletromemoria.fflch.usp.br/files/1._usina_parque.pdf
+    trecho: a opção por uma usina subterrânea foi por motivação econômica e não para suportar a eventualidade de ataques aéreos
+  - url: https://www.diariodolitoral.com.br/brasil/a-historia-dos-tubos-gigantes-fincados-na-serra-do-mar/
+    trecho: Há o mito de que o equipamento subterrâneo foi construído para proteger a usina
+- pt: Quem desmentiu foi um engenheiro do projeto.
+  en: One of the project's engineers denied it.
+  pausa: 0.5
+  fotos:
+  - f: u_casa
+    quadro: 1
+    s: 1.15
+    cx: 0.52
+    cy: 0.42
+    mov: entra
+  fato:
+  - url: https://eletromemoria.fflch.usp.br/sites/eletromemoria.fflch.usp.br/files/1._usina_parque.pdf
+    trecho: chefe da Divisão de Estudos e Projetos da Light, responsável pelo projeto de expansão da Usina de Cubatão
+  - url: https://eletromemoria.fflch.usp.br/sites/eletromemoria.fflch.usp.br/files/1._usina_parque.pdf
+    trecho: não foram esses os motivos para a decisão da empresa em realizar a ampliação da usina, mais tarde na década de 1950, por meio da opção subterrânea (BARRETO, 1953, p. 5)
+- pt: O perigo não vinha do céu. Vinha da própria serra.
+  en: The danger was not in the sky. It was the mountain itself.
+  forte: true
+  fotos:
+  - f: u_serra
+    quadro: 1
+    s: 1.5
+    cx: 0.4
+    cy: 0.33
+  - f: u_serra2
+    em: Vinha#2
+    cx: 0.62
     cy: 0.5
-    s: 1.0
-- pt: Você entraria nessa montanha?
-  en: Would you go inside this mountain?
+    mov: entra
+  fato:
+  - url: https://eletromemoria.fflch.usp.br/sites/eletromemoria.fflch.usp.br/files/1._usina_parque.pdf
+    trecho: o desmoronamento do tálus no sopé da Serra do Mar, em 1946, ameaçando a segurança do próprio edifício da usina
+  - url: https://eletromemoria.fflch.usp.br/sites/eletromemoria.fflch.usp.br/files/1._usina_parque.pdf
+    trecho: eram frequentes os deslizamentos de terra, junto aos oito dutos já instalados
+- pt: Em 1946, a terra cedeu no pé da serra e ameaçou a usina.
+  en: In 1946, a landslide at the foot of the mountain put the plant at risk.
+  fotos:
+  - f: u_desliza
+    quadro: 1
+    s: 1.25
+    cx: 0.53
+    cy: 0.52
+  - f: u_desliza
+    em: ameaçou
+    s: 1.2
+    cx: 0.5
+    cy: 0.515
+    mov: entra
+  fato:
+  - url: https://eletromemoria.fflch.usp.br/sites/eletromemoria.fflch.usp.br/files/1._usina_parque.pdf
+    trecho: o desmoronamento do tálus no sopé da Serra do Mar, em 1946, ameaçando a segurança do próprio edifício da usina
+- pt: Não dava para pôr mais tubos ali.
+  en: There was no way to add more pipes there.
+  fotos:
+  - f: u_tubo
+    quadro: 1
+    s: 1.3
+    cx: 0.6
+    cy: 0.55
+    perto: tubos
+  fato:
+  - url: https://eletromemoria.fflch.usp.br/sites/eletromemoria.fflch.usp.br/files/1._usina_parque.pdf
+    trecho: impossibilidade de sobrecarregar, com novos aquedutos, o espigão
+  - url: https://www.diariodolitoral.com.br/brasil/a-historia-dos-tubos-gigantes-fincados-na-serra-do-mar/
+    trecho: A opção pela construção no modo subterrâneo foi para evitar a colocação de mais tubos ao longo da encosta
+- pt: E o que decidiu foi o preço. Furar a rocha saía mais barato.
+  en: And the price settled it. Drilling into the rock was cheaper.
+  explica: true
+  fotos:
+  - f: usina:corte
+    marcas: [rocha]
+  fato:
+  - url: https://eletromemoria.fflch.usp.br/sites/eletromemoria.fflch.usp.br/files/1._usina_parque.pdf
+    trecho: O que determinou a opção pela usina subterrânea [...] foi o menor custo
+  - url: https://www.diariodolitoral.com.br/brasil/a-historia-dos-tubos-gigantes-fincados-na-serra-do-mar/
+    trecho: Nos anos 50, já havia uma tecnologia que tornava mais barata a construção
+- pt: Confesso que eu torci pela lenda. Bomba rende mais história do que orçamento.
+  en: I admit I was rooting for the legend. Bombs make a better story than budgets.
+  opiniao: true
+  fotos:
+  - f: u_32b
+    quadro: 1
+    s: 1.4
+    cx: 0.4
+    cy: 0.5
+    mov: entra
+  - f: u_tubo2
+    em: história
+    quadro: 1
+    s: 1.1
+    cx: 0.5
+    cy: 0.5
+    mov: desliza
+- pt: Se você fosse o guia de lá, contaria a lenda ou a verdade?
+  en: If you were the guide there, would you tell the legend or the truth?
+  explica: true
   fotos:
   - f: usina:fora
-  explica: true
 cenas:
 - t: gancho
   de: 0
   l:
   - O QUE TEM
+  - '*ESCONDIDO*'
   - AÍ DENTRO?
-  y:
-  - 380
-  - 545
-- t: gancho
-  de: 1
-  l:
-  - UMA USINA
-  - INTEIRA
-  y:
-  - 380
-  - 545
-- t: numero
-  de: 2
-  v: 120
-  em: 2:120
-  dura: 0.6
-  cor: verde
-  rot:
-  - de comprimento, dentro da rocha
-  fonte: EMAE
-  fmt: '{} metros'
-  y: 330
-  fs: 150
-- t: fonte
-  de: 3
-  tit: Usina Henry Borden
-  sub: Cubatão, São Paulo
-- t: fonte
-  de: 4
-  tit: A usina de verdade
-  sub: foto do Correio da Manhã, no Arquivo Nacional
 - t: selo
-  de: 5
-  em: 5:água
+  de: 1
+  em: 1:bomba
+  txt: BOMBA AQUI
+  cor: vermelho
+  y: 370
+- t: selo
+  de: 2
+  em: 2:Não
+  txt: NÃO É IGREJA
+  cor: laranja
+  y: 900
+  rot:
+  - os tubos começam ali do lado
+- t: selo
+  de: 3
+  em: 3:Também
+  txt: TAMBÉM NÃO
+  cor: laranja
+  y: 370
+- t: selo
+  de: 4
+  em: 4:água
   txt: É ÁGUA
   cor: azul
   y: 560
 - t: fonte
-  de: 6
-  tit: 720 metros de queda
-  sub: o Pão de Açúcar tem 396
+  de: 4
+  tit: Usina Henry Borden
+  sub: Cubatão, São Paulo
+- t: fonte
+  de: 5
+  tit: A usina de fora
+  sub: aberta em 1926, nesta foto de 1966
   fonte: EMAE
-- t: fonte
-  de: 7
-  tit: A roda que recebe o jato
-  sub: esta é de uma usina da Nova Zelândia
 - t: selo
-  de: 8
-  em: 8:1932
-  txt: '1932'
-  cor: laranja
-  y: 560
-  rot:
-  - infantaria paulista, naquele ano
-- t: fonte
-  de: 9
-  tit: A guerra de 1932
-  sub: avião derrubado naquele ano, e reconstrução em 3D
-- t: selo
-  de: 9
-  em: 9:falharam
-  txt: AS DUAS FALHARAM
+  de: 6
+  em: 6:outra
+  txt: E A DE DENTRO
   cor: verde
-  y: 560
-  fonte: Diário do Grande ABC
-- t: fonte
-  de: 10
-  tit: É lenda
-  sub: ninguém provou
-  fonte: Diário do Grande ABC
-- t: selo
-  de: 11
-  em: 11:1956
-  txt: SÓ EM 1956
-  cor: laranja
-  y: 560
-  rot:
-  - o salão da foto é de outra usina
+  y: 370
 - t: numero
-  de: 12
+  de: 7
   v: 6
-  em: '12:6'
+  em: '7:6'
   dura: 0.6
   cor: verde
-  rot:
-  - dentro da montanha
-  fonte: EMAE
   fmt: '{} geradores'
   y: 330
   fs: 150
-- t: numero
-  de: 13
-  v: 15
-  em: '13:15'
-  dura: 0.6
-  cor: azul
   rot:
-  - até a força máxima
-  - a foto é de outra usina, de 1953
-  fonte: EMAE
-  fmt: '{} minutos'
-  y: 560
-  fs: 150
-- t: fonte
-  de: 14
-  tit: Religa sozinha
-  sub: depois de um apagão geral
+  - em uma caverna de 39 metros de altura
   fonte: EMAE
 - t: fonte
-  de: 15
-  tit: Represa Billings
-  sub: de onde vem a água
-- t: numero
-  de: 16
-  v: 100
-  em: 16:100
-  dura: 0.6
+  de: 8
+  tit: Por que lá dentro?
+- t: selo
+  de: 9
+  em: 9:1932
+  txt: '1932'
   cor: laranja
-  rot:
-  - de funcionamento, em 10/10/2026
+  y: 340
+- t: alvo
+  de: 9
+  em: 9:guerra
+  alvo_foto: [0.39, 0.08]
+  r: 130
+- t: fonte
+  de: 10
+  tit: Acertou ou errou?
+  sub: as fontes não combinam
+  fonte: revista Navigator, 2018, e EMAE
+- t: fonte
+  de: 11
+  tit: É lenda
+  sub: o que muita gente conta por lá
+  fonte: Diário do Grande ABC, 2017
+- t: fonte
+  de: 12
+  tit: A caverna só abriu em 1956
+  sub: 24 anos depois do ataque
   fonte: EMAE
-  fmt: '{} anos'
-  y: 560
-  fs: 170
+- t: fonte
+  de: 13
+  tit: Engenheiro Barros Barreto
+  sub: ex-chefe de projetos da Light
+  fonte: UFABC, 2011
+- t: selo
+  de: 14
+  em: 14:Vinha#2
+  txt: A PRÓPRIA SERRA
+  cor: vermelho
+  y: 370
+- t: selo
+  de: 15
+  em: 15:1946
+  txt: '1946'
+  cor: laranja
+  y: 340
+  fonte: UFABC, 2011
+- t: fonte
+  de: 16
+  tit: Sem lugar para mais tubos
+  fonte: UFABC, 2011
 - t: fonte
   de: 17
-  tit: Tem gente que passa e nem vê
-- t: gancho
+  tit: Menos de um quarto do aço
+  sub: 2.300 toneladas, em vez de 10.200
+  fonte: UFABC, 2011
+- t: fonte
   de: 18
+  tit: A lenda ou o orçamento?
+- t: gancho
+  de: 19
   l:
-  - VOCÊ
-  - ENTRARIA?
-  y:
-  - 380
-  - 545
-dizer:
-  Billings: Bílings
+  - LENDA
+  - OU *VERDADE*?

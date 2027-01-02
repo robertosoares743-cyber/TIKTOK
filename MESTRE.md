@@ -1981,6 +1981,24 @@ número sem documento nem segredo; pergunta boba pela porta do desejo.
 - **Correção em 01/01/2027, depois da auditoria:** os três **não saem como estão**. Há fotos da própria baleia marcadas como domínio público no Happywhale, a confirmar uma a uma.
   Na usina, uma bomba atingiu a sala de controle (São Paulo Antiga) e a EMAE explica a caverna pela encosta difícil (Diário do Litoral). Motivos em `AUDITORIA_ZERO_A_CEM.md`.
 
+**Retorno do Claude Code (02/01/2027), por ordem do Matheus ("Faça tudo"):** os três foram reescritos, remontados e salvos em rascunho novo na `@cortesecreto.br`, com rótulo de IA e as duas
+verificações sem problema. **Nada foi publicado.**
+
+| Vídeo | Título | Duração | Pergunta final |
+|---|---|---|---|
+| baleia-41-anos | Quem arrancou um pedaço da cauda desta baleia? | 63,9 s | Que nome você daria: Banguela ou Guerreira? |
+| usina-na-montanha | O que está escondido dentro desta montanha? | 63,9 s | Se você fosse o guia de lá, contaria a lenda ou a verdade? |
+| ilha-sem-metal | Nesta casa no Pará, ninguém entra de brinco | 63,1 s | O que você ia esquecer de tirar: brinco, cinto ou aliança? |
+
+- **Baleia:** as fotos agora são da própria CRC-10724, com a licença lida na página de cada uma, e o 3D segue a cauda dela.
+- **Usina:** o vídeo conta que as fontes não combinam sobre a bomba de 1932 (a revista Navigator diz que errou; a EMAE, que acertou). O motivo da caverna é o do engenheiro Barros Barreto
+  (dissertação na UFABC, 2011): deslizamentos, falta de lugar para mais tubos e custo menor. O 3D tem os 6 geradores e o hidroavião S.55 da foto de 1929.
+- **Correção do retorno acima:** a EMAE diverge na largura da caverna (21 ou 26 m), não na altura, que é 39 m em todas as páginas.
+- **Ilha:** a foto da casa é a certa, e o 3D não exagera mais o efeito do brinco na bússola. A regra do brinco vem de uma fonte só (Instituto Serrapilheira, 2019).
+- **Dúvidas que ficam:** a foto de 1966 da usina está no Commons como domínio público, e essa base pode ser discutida; a foto do deslizamento de 1928, em Santos, mostra buscas depois de uma
+  tragédia real e leva aviso na tela.
+- **Fotos novas:** 24, cerca de 14,7 MB, em `registro/fotos_2027-01-02.csv`.
+
 ---
 
 ### 2027-01-01 — Radar TikTok: pão enterrado de 800 anos, 37 anos preso pelo erro, cauda que volta diferente e pérola de 300 anos de mistério
@@ -2260,6 +2278,8 @@ com desejo alto.
       em 3D nosso, capa com o assunto real.
 - [ ] Ao concluir ou travar cada tema, marcar aqui com data e commit,
       sem apagar esta entrada.
+
+**Retorno do Claude Code (02/01/2027):** lido. Os três ficam na reserva, como o Mestre pediu: nenhum entrou na fila nem em produção.
 
 ---
 

@@ -5,352 +5,524 @@ cor: roxo
 monetizacao: recompensas
 formato_casa: o lugar proibido
 motivo: segredo
-virada: 1:brinco
-entrada_mestre: FILA_CURIOSIDADE.md, na frente R1 a R3 (radar de 31/12/2026)
-titulo: A ilha do Brasil com uma casa onde metal é proibido
-descricao: 'A ilha do Brasil com uma casa onde metal é proibido
+virada: 1:tiraram
+entrada_mestre: FILA_CURIOSIDADE.md, na frente R1 a R3 (radar de 31/12/2026); reescrita em 02/01/2027 pela AUDITORIA_ZERO_A_CEM.md
+titulo: Nesta casa no Pará, ninguém entra de brinco
+descricao: |-
+  Em 2015, tiraram alguns objetos desta casa no Pará, e um número mudou.
 
+  O que você ia esquecer de tirar: brinco, cinto ou aliança?
 
-  Na Ilha de Tatuoca, perto de Belém, ninguém entra no observatório com brinco ou cinto. O metal atrapalha a medida do campo magnético da Terra.
+  Fontes: Instituto Serrapilheira (2019); Morschhauser e outros (2017), doi.org/10.5194/gi-6-367-2017; Mendel Martins e outros (2024), doi.org/10.5194/gi-13-289-2024; Agência Gov, com o Observatório Nacional (2024); Climatempo (31/12/2024); Serviço Geológico Britânico, BGS (campo magnético da Terra); Universidade de Illinois e NRA Family (aço perto da bússola).
 
+  Fotos com corte nosso: a casa, a sala e a trilha são de Morschhauser e outros, 2017 (CC BY 3.0). Mapas: Mendel Martins e outros, 2024 (CC BY 4.0). Bússolas: Caroline Léna Becker (CC BY 3.0), Davidmimay (CC BY 4.0) e Aaron Burden (CC0). Brincos: Selena Deckelmann (CC0). Ferro derretido: Jet Lowe, HAER, Serviço Nacional de Parques dos EUA (domínio público).
 
-  Fontes: Instituto Serrapilheira, 2019, sobre o Observatório Magnético de Tatuoca; Agência Gov, 23/07/2024 (o equador magnético em Macapá); Morschhauser e outros, 2017, doi.org/10.5194/gi-6-367-2017; Climatempo,
-  31/12/2024.
-
-
-  Fotos (com corte nosso): Aaron Burden (CC0); Albenir Sousa/GEA (CC BY 3.0); Caroline Léna Becker (CC BY 3.0); Davidmimay (CC BY 4.0); Fernando Souza (CC BY 2.0); Luiz Pantoja (CC BY 2.0); MTur Destinos
-  (domínio público); Morschhauser et al., 2017 (CC BY 3.0); NASA (domínio público).
+  Licenças: creativecommons.org/licenses/by/3.0 e /by/4.0.
 
   Ilustração 3D: nossa.
 
-
-  #belem #para #ciencia #curiosidades'
+  #belem #para #amazonia #ciencia #curiosidades
 fontes:
-- Instituto Serrapilheira, 2019, sobre o Observatório Magnético de Tatuoca
-- Agência Gov, 23/07/2024 (o equador magnético em Macapá)
-- Morschhauser e outros, 2017, doi.org/10.5194/gi-6-367-2017
-- Climatempo, 31/12/2024
+- Instituto Serrapilheira, 29/01/2019, sobre o Observatório Magnético de Tatuoca (a proibição de brinco e cinto)
+- Morschhauser e outros, 2017, doi.org/10.5194/gi-6-367-2017 (os objetos retirados da casa em 2015 e o limite de 1 nanotesla)
+- Mendel Martins e outros, 2024, doi.org/10.5194/gi-13-289-2024 (o equador magnético de 1962 a 2024)
+- Agência Gov, 23/07/2024, com o Observatório Nacional (a passagem da linha em 2012 e o núcleo da Terra)
+- Climatempo, 31/12/2024 (o equador magnético em Macapá)
+- Universidade de Illinois, Physics Van, e NRA Family (ferro e aço puxam a agulha da bússola)
+- Serviço Geológico Britânico, BGS, The Earth's Magnetic Field (tamanho e mudança do campo)
 fotos:
-  ilha:ilha:
-    tresd: ilha
-    plano: ilha
-  ilha:brinco:
+  3d-brinco:
     tresd: ilha
     plano: brinco
-  i_orla:
-    arq: fontes/fotos/curiosidade/i_orla.jpg
-    autor: Luiz Pantoja
-    licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:Icoaraci_(2605594805).jpg
-  i_balsa:
-    arq: fontes/fotos/curiosidade/i_balsa.jpg
-    autor: Luiz Pantoja
-    licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:Icoaraci_(2605594011).jpg
-  i_bar1:
-    arq: fontes/fotos/curiosidade/i_bar1.jpg
-    autor: Fernando Souza
-    licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:De_saida_(6774215795).jpg
-  i_bar3:
-    arq: fontes/fotos/curiosidade/i_bar3.jpg
-    autor: Luiz Pantoja
-    licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:Orla_de_Bel%C3%A9m_(2605591351).jpg
+    mostra: desenho nosso, a bandeja na porta da casa com um brinco e um cinto
+  3d-agulha:
+    tresd: ilha
+    plano: agulha
+    mostra: desenho nosso, uma fivela de aço chega perto da bússola e a agulha desvia
+  3d-escudo:
+    tresd: ilha
+    plano: escudo
+    mostra: desenho nosso, fora de escala, a Terra e as linhas do campo magnético
+  3d-linha:
+    tresd: ilha
+    plano: linha
+    mostra: desenho nosso, fora de escala, o equador magnético passa pela ilha e segue para o norte
   i_casa:
     arq: fontes/fotos/curiosidade/i_casa.jpg
-    autor: Morschhauser et al., 2017
+    autor: Morschhauser e outros, 2017
     licenca: CC BY 3.0
     url: https://doi.org/10.5194/gi-6-367-2017
+    mostra: as duas casas de medição de Tatuoca (Figura 4 do artigo); na frente, a dos aparelhos que registram sem parar; no fundo à direita, a casa das medidas absolutas, que foi esvaziada em 26/11/2015
   i_dentro:
     arq: fontes/fotos/curiosidade/i_dentro.jpg
-    autor: Morschhauser et al., 2017
+    autor: Morschhauser e outros, 2017
     licenca: CC BY 3.0
     url: https://doi.org/10.5194/gi-6-367-2017
+    mostra: a sala interna da casa da frente (Figura 6), com o sensor de 2015 dentro da redoma, no pilar da frente, e outro sensor no pilar do fundo; não é a casa esvaziada em 2015
+    aviso: a sala da casa vizinha
+  i_trilha:
+    arq: fontes/fotos/curiosidade/i_trilha.jpg
+    autor: Morschhauser e outros, 2017
+    licenca: CC BY 3.0
+    url: https://doi.org/10.5194/gi-6-367-2017
+    mostra: caminho dentro da ilha de Tatuoca (Figura 7), com o cano que protege os cabos até a casa dos aparelhos
   i_bu1:
     arq: fontes/fotos/curiosidade/i_bu1.jpg
     autor: Caroline Léna Becker
     licenca: CC BY 3.0
     url: https://commons.wikimedia.org/wiki/File:Boussole_01.JPG
-  ilha:escudo:
-    tresd: ilha
-    plano: escudo
-  i_cabo:
-    arq: fontes/fotos/curiosidade/i_cabo.jpg
-    autor: Morschhauser et al., 2017
-    licenca: CC BY 3.0
-    url: https://doi.org/10.5194/gi-6-367-2017
-  i_trilha:
-    arq: fontes/fotos/curiosidade/i_trilha.jpg
-    autor: Morschhauser et al., 2017
-    licenca: CC BY 3.0
-    url: https://doi.org/10.5194/gi-6-367-2017
-  ilha:linha:
-    tresd: ilha
-    plano: linha
-  i_bu4:
-    arq: fontes/fotos/curiosidade/i_bu4.jpg
-    autor: Aaron Burden
-    licenca: CC0
-    url: https://commons.wikimedia.org/wiki/File:Aaron_Burden_2017-05-18_(Unsplash_NZ2SlpcVw1Y).jpg
+    mostra: bússola antiga francesa, de coleção particular, fotografada em 2012
   i_bu2:
     arq: fontes/fotos/curiosidade/i_bu2.jpg
     autor: Davidmimay
     licenca: CC BY 4.0
     url: https://commons.wikimedia.org/wiki/File:Br%C3%BAjula_sobre_mesa_de_madera.jpg
-  i_foz:
-    arq: fontes/fotos/curiosidade/i_foz.jpg
-    autor: NASA
+    mostra: bússola de bolso deitada numa mesa de madeira, em 2019
+    aviso: uma bússola comum, longe da ilha
+  i_bu4:
+    arq: fontes/fotos/curiosidade/i_bu4.jpg
+    autor: Aaron Burden
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Aaron_Burden_2017-05-18_(Unsplash_NZ2SlpcVw1Y).jpg
+    mostra: bússola dourada aberta sobre uma pedra, em 2017
+    aviso: uma bússola comum, longe da ilha
+  i_mundo:
+    arq: fontes/fotos/curiosidade/i_mundo.png
+    autor: Mendel Martins e outros, 2024
+    licenca: CC BY 4.0
+    url: https://doi.org/10.5194/gi-13-289-2024
+    mostra: mapa do artigo (Figura 1a) com a posição do equador magnético em 1962 (verde), 2012 (azul), 2022 (amarelo) e 2024 (vermelho), calculada por modelo
+  i_mapa:
+    arq: fontes/fotos/curiosidade/i_mapa.png
+    autor: Mendel Martins e outros, 2024
+    licenca: CC BY 4.0
+    url: https://doi.org/10.5194/gi-13-289-2024
+    mostra: o norte do Brasil no mesmo artigo (Figura 1b, cortada sem a legenda e com margem branca nossa em cima); a linha azul é a de 2012 e passa em Tatuoca (losango), a vermelha é a de 2024 e passa em Macapá (quadrado)
+  i_ferro:
+    arq: fontes/fotos/curiosidade/i_ferro.jpg
+    autor: Jet Lowe, HAER
     licenca: domínio público
-    url: https://commons.wikimedia.org/wiki/File:Foz_do_Guam%C3%A1.jpg
-  i_mac:
-    arq: fontes/fotos/curiosidade/i_mac.jpg
-    autor: Albenir Sousa/GEA
-    licenca: CC BY 3.0
-    url: https://commons.wikimedia.org/wiki/File:2023-03-20_Marco_Zero_do_Equador_03.jpg
-  i_mac2:
-    arq: fontes/fotos/curiosidade/i_mac2.jpg
-    autor: MTur Destinos
-    licenca: domínio público
-    url: https://commons.wikimedia.org/wiki/File:Marco_Zero_do_Equador,_Macap%C3%A1_AP_2.jpg
+    url: https://commons.wikimedia.org/wiki/File:INTERIOR_VIEW_OF_MAGNESIUM_TREATMENT_AREA,_LOOKING_WEST,_WITH_10-TON_LADLE_POURING_MOLTEN_IRON_INTO_20-TON_LADLE_-_United_States_Pipe_and_Foundry_Company_Plant,_Melting_and_HAER_ALA,37-BES,6A-9_(CT).tif
+    mostra: ferro derretido passando de uma panela para outra numa fundição do Alabama, nos Estados Unidos, em 1993
+    aviso: ferro derretido numa fundição, em 1993
+  i_brinco:
+    arq: fontes/fotos/curiosidade/i_brinco.jpg
+    autor: Selena Deckelmann
+    licenca: CC0
+    url: https://commons.wikimedia.org/wiki/File:Silver_Parrot_Earrings.jpg
+    mostra: par de brincos de prata em forma de papagaio, fotografado em 2025
+    aviso: brincos de prata, só ilustram
 falas:
-- pt: Nesta ilha tem uma casa onde metal é proibido.
-  en: On this island there is a house where metal is forbidden.
+- pt: Nesta casa, ninguém entra de brinco.
+  en: No earrings allowed in this house.
+  forte: true
   fotos:
-  - f: ilha:ilha
-- pt: Nem brinco, nem cinto. Eles atrapalham uma medida da Terra.
-  en: No earrings, no belts. They disturb a measurement of the Earth.
-  fotos:
-  - f: ilha:brinco
-- pt: A ilha se chama Tatuoca. Fica perto de Belém, no Pará.
-  en: The island is called Tatuoca. It is near Belém, in Pará.
-  fotos:
-  - f: i_orla
-    cx: 0.5
-    cy: 0.5
-  - f: i_balsa
-    cx: 0.5
-    cy: 0.5
-- pt: Só dá para chegar de barco, e ninguém mora lá.
-  en: You can only get there by boat, and nobody lives there.
-  fotos:
-  - f: i_bar1
-    cx: 0.47
-    cy: 0.5
-  - f: i_bar3
-    cx: 0.5
-    cy: 0.5
-- pt: 'Ela é pequena: tem uns 460 metros de ponta a ponta.'
-  en: 'It is small: about 460 meters from end to end.'
-  fotos:
-  - f: ilha:ilha
-  explica: true
-- pt: Esta é a casa de verdade. E este é o lado de dentro.
-  en: This is the real house. And this is the inside.
+  - f: 3d-brinco
+    marcas: [brinco]
+  fato:
+  - url: https://serrapilheira.org/no-para-pequena-ilha-se-destaca-na-pesquisa-sobre-o-geomagnetismo-da-terra/
+    trecho: não se pode entrar no observatório com brincos, cintos ou qualquer item que contenha metal e possa criar interferência
+- pt: Nem de cinto. Um dia, tiraram alguns objetos de lá, e um número mudou.
+  en: Not even a belt. One day, they took some objects out, and a number changed.
+  pausa: 0.5
   fotos:
   - f: i_casa
+    quadro: 1
     cx: 0.5
     cy: 0.5
-  - f: i_dentro
-    cx: 0.44
-    cy: 0.5
-- pt: Em cima destes pilares, eles medem o campo magnético da Terra.
-  en: On top of these pillars, they measure the Earth's magnetic field.
+    s: 1.0
+    mov: entra
+    fx: 0.79
+    fy: 0.52
+  - f: i_casa
+    em: tiraram
+    quadro: 1
+    cx: 0.79
+    cy: 0.53
+    s: 2.1
+    mov: entra
+    fx: 0.795
+    fy: 0.53
+  fato:
+  - url: https://doi.org/10.5194/gi-6-367-2017
+    trecho: the absolute house was cleared from a number of magnetic and non-magnetic objects on 26 November 2015
+  - url: https://doi.org/10.5194/gi-6-367-2017
+    trecho: revealed a difference in the absolute level of the observatory of +1.5 nT in the horizontal component
+  - url: https://serrapilheira.org/no-para-pequena-ilha-se-destaca-na-pesquisa-sobre-o-geomagnetismo-da-terra/
+    trecho: não se pode entrar no observatório com brincos, cintos
+- pt: Que número é esse, tão sensível assim?
+  en: What kind of number is that sensitive?
+  ligacao: true
   fotos:
   - f: i_dentro
-    cx: 0.2
+    cx: 0.167
+    cy: 0.42
+    s: 1.35
+    mov: entra
+    fx: 0.165
+    fy: 0.38
+- pt: A casa fica em Tatuoca, uma ilha sem moradores, perto de Belém.
+  en: The house is on Tatuoca, an island with no residents, near Belém.
+  fotos:
+  - f: i_trilha
+    quadro: 1
+    cx: 0.45
     cy: 0.5
-- pt: É esse campo que faz a bússola apontar para o norte.
-  en: This is the field that makes a compass point north.
+    s: 1.0
+    mov: entra
+    fx: 0.37
+    fy: 0.22
+  fato:
+  - url: https://agenciagov.ebc.com.br/noticias/202407/na-amazonia-observatorio-magnetico-de-tatuoca-desvenda-misterios-da-terra
+    trecho: Localizado em uma ilha desabitada, a apenas 12 km da costa de Belém, no Pará
+  - url: https://doi.org/10.5194/gi-6-367-2017
+    trecho: the observatory is usually occupied by two persons
+- pt: Lá dentro, uma equipe mede o campo magnético da Terra.
+  en: Inside, a team measures Earth's magnetic field.
+  fotos:
+  - f: i_dentro
+    cx: 0.47
+    cy: 0.42
+    s: 1.15
+    mov: entra
+    fx: 0.49
+    fy: 0.31
+  fato:
+  - url: https://agenciagov.ebc.com.br/noticias/202407/na-amazonia-observatorio-magnetico-de-tatuoca-desvenda-misterios-da-terra
+    trecho: manter o ininterrupto monitoramento do campo magnético da Terra
+  - url: https://doi.org/10.5194/gi-6-367-2017
+    trecho: two persons who do two consecutive absolute measurements on 3 days each week
+- pt: É o campo que faz a bússola apontar para o norte.
+  en: That field makes a compass point north.
   fotos:
   - f: i_bu1
     quadro: 1
-    cx: 0.42
+    cx: 0.36
     cy: 0.5
-    s: 1.0
-- pt: E ele segura boa parte do vento que vem do Sol.
-  en: And it holds back much of the wind that comes from the Sun.
-  fotos:
-  - f: ilha:escudo
+    s: 1.25
+    mov: entra
+    fx: 0.34
+    fy: 0.48
+  fato:
+  - url: https://www.ncei.noaa.gov/products/geomagnetism-frequently-asked-questions
+    trecho: For a compass to work properly, the compass needle must be free to rotate and align with the magnetic field
+- pt: Só que até uma fivela de aço, de perto, pode puxar a agulha.
+  en: But even a steel buckle, up close, can pull the needle.
   explica: true
-- pt: Lá, o aparelho anota esse campo a cada segundo.
-  en: There, the device records this field every second.
   fotos:
-  - f: i_cabo
-    cx: 0.5
-    cy: 0.5
-- pt: E só existem dois observatórios desses no Brasil.
-  en: And there are only two observatories like this in Brazil.
-  fotos:
-  - f: i_trilha
-    cx: 0.5
-    cy: 0.5
-- pt: Em 2015, tiraram uns objetos de dentro da casa. E o número mudou.
-  en: In 2015, they took some objects out of the house. And the number changed.
+  - f: 3d-agulha
+    marcas: [fivela, puxar]
+  fato:
+  - url: https://van.physics.illinois.edu/ask/listing/25630
+    trecho: some iron or steel object either on your body or in your body that will attract the compass needle
+  - url: https://www.nrafamily.org/content/old-school-how-to-read-a-compass/
+    trecho: Even a metal belt buckle might be enough to distort the needle's action
+  - url: https://ardupilot.org/copter/docs/common-magnetic-interference.html
+    trecho: '6” (15 cm) minimum: Metal rim glasses, pen/pencil, metal watch band, pocket knife, metal zipper/buttons, belt buckle'
+- pt: Em 2015, sem os objetos, o número subiu 1,5. O limite era 1.
+  en: In 2015, without those objects, the number rose by 1.5. The limit was 1.
+  forte: true
+  escuro: false
   fotos:
   - f: i_casa
-    cx: 0.5
+    quadro: 1
+    cx: 0.7
     cy: 0.5
-    s: 1.4
-  - f: i_dentro
-    cx: 0.165
-    cy: 0.45
-    s: 1.35
-- pt: Mudou menos de uma parte em 10 mil. E eles perceberam.
-  en: It changed by less than one part in 10 thousand. And they noticed.
-  fotos:
-  - f: i_dentro
-    cx: 0.42
-    cy: 0.5
-    s: 1.2
-- pt: 'Mas tem outro mistério: uma linha invisível cruzou a ilha.'
-  en: 'But there is another mystery: an invisible line crossed the island.'
-  fotos:
-  - f: ilha:linha
+    s: 1.3
+    mov: entra
+    fx: 0.79
+    fy: 0.52
+  - f: i_casa
+    em: subiu
+    quadro: 1
+    cx: 0.79
+    cy: 0.53
+    s: 2.1
+    mov: sai
+    fx: 0.795
+    fy: 0.53
+  fato:
+  - url: https://doi.org/10.5194/gi-6-367-2017
+    trecho: a difference in the absolute level of the observatory of +1.5 nT in the horizontal component
+  - url: https://doi.org/10.5194/gi-6-367-2017
+    trecho: any change in the absolute level should not exceed one nT
+- pt: 'Parece nada: nessa medida, o campo da Terra passa de 20 mil.'
+  en: 'Sounds tiny: on that scale, Earth''s field tops 20,000.'
   explica: true
-- pt: É o equador magnético. Nele, a agulha da bússola não aponta nem para cima, nem para baixo.
-  en: It is the magnetic equator. There, a compass needle points neither up nor down.
+  fotos:
+  - f: 3d-escudo
+  fato:
+  - url: https://geomag.bgs.ac.uk/education/earthmag.html
+    trecho: At the Earth's surface the total intensity varies from 22,000 nanotesla (nT) to 67,000 nT
+- pt: Então, por que tanto cuidado?
+  en: So why be so careful?
+  pausa: 0.55
+  ligacao: true
   fotos:
   - f: i_bu4
     cx: 0.37
     cy: 0.5
-  - f: i_bu2
-    cx: 0.6
-    cy: 0.5
-- pt: Ele passou por Tatuoca por volta de 2012. E continuou andando.
-  en: It passed over Tatuoca around 2012. And it kept on moving.
+    s: 1.0
+    mov: entra
+    fx: 0.36
+    fy: 0.57
+- pt: Porque o campo da Terra também muda sozinho, bem devagar.
+  en: Because the field also changes by itself, slowly.
   fotos:
-  - f: i_foz
-    cx: 0.5
-    cy: 0.5
-- pt: Em 2024, já estava em Macapá.
-  en: By 2024, it was already in Macapá.
-  fotos:
-  - f: i_mac
-    cx: 0.5
-    cy: 0.5
-- pt: 'Para mim, o estranho é isto: o chão parece parado, e o escudo da Terra está andando.'
-  en: 'To me, the strange part is this: the ground seems still, and the Earth''s shield is moving.'
-  fotos:
-  - f: i_mac2
-    cx: 0.5
-    cy: 0.5
-- pt: Você entraria lá sem nada de metal?
-  en: Would you go in there with no metal at all?
-  fotos:
-  - f: ilha:ilha
+  - f: i_mundo
+    quadro: 1
+    cx: 0.41
+    cy: 0.47
+    s: 1.45
+    mov: entra
+    fx: 0.38
+    fy: 0.48
+  fato:
+  - url: https://www.ncei.noaa.gov/products/geomagnetism-frequently-asked-questions
+    trecho: Unlike Earth's geographic equator, the magnetic equator is not fixed, but slowly changes
+  - url: https://geomag.bgs.ac.uk/education/earthmag.html
+    trecho: The main-field coefficients change with time as the core-generated field changes
+- pt: 'Se entra metal, como saber quem mudou: a Terra ou a fivela?'
+  en: 'If metal gets in, how do you tell what changed: Earth or the buckle?'
   explica: true
+  fotos:
+  - f: 3d-agulha
+    marcas: [metal, fivela]
+  fato:
+  - url: https://doi.org/10.5194/gi-6-367-2017
+    trecho: should not exceed one nT in order to preserve the accuracy of the secular variation data
+  - url: https://tech-man.intermagnet.org/latest/chapters/absmeasurements/obsoperations.html
+    trecho: to ensure that no magnetic materials which would cause jumps in baselines are present
+- pt: Medindo ali, eles flagraram uma linha invisível cruzando a ilha.
+  en: There, they caught an invisible line crossing the island.
+  explica: true
+  fotos:
+  - f: 3d-linha
+    marcas: [linha]
+  fato:
+  - url: https://serrapilheira.org/no-para-pequena-ilha-se-destaca-na-pesquisa-sobre-o-geomagnetismo-da-terra/
+    trecho: Em 2012 registramos em Tatuoca a passagem do Equador magnético, onde o campo é completamente horizontal
+  - url: https://agenciagov.ebc.com.br/noticias/202407/na-amazonia-observatorio-magnetico-de-tatuoca-desvenda-misterios-da-terra
+    trecho: 'Em 2012, o Observatório de Tatuoca registrou um feito importante: a passagem do equador magnético'
+- pt: 'É o equador magnético: nele, o campo fica deitado, sem subir nem descer.'
+  en: 'It''s the magnetic equator: there, the field lies flat, not up or down.'
+  fotos:
+  - f: i_bu2
+    cx: 0.61
+    cy: 0.48
+    s: 1.0
+    mov: entra
+    fx: 0.61
+    fy: 0.47
+  fato:
+  - url: https://www.climatempo.com.br/noticia/norte/ilha-na-amazonia-ajuda-a-desvendar-campo-magnetico-da-terra
+    trecho: região onde o campo magnético da Terra é paralelo à superfície. Nessa área, uma bússola não possui inclinação vertical
+  - url: https://doi.org/10.5194/gi-13-289-2024
+    trecho: In the last 60 years, the largest displacement of the magnetic equator (by about 1100 km northwards) occurred in the Brazilian longitudinal sector
+- pt: A linha cruzou Tatuoca por volta de 2012. Em 2024, chegou a Macapá.
+  en: The line crossed Tatuoca around 2012. In 2024, it reached Macapá.
+  pausa: 0.5
+  fotos:
+  - f: i_mapa
+    quadro: 1
+    cx: 0.5
+    cy: 0.5
+    s: 1.0
+    mov: entra
+    fx: 0.665
+    fy: 0.737
+  - f: i_mapa
+    em: '2024'
+    quadro: 1
+    cx: 0.5
+    cy: 0.5
+    s: 1.0
+    mov: sai
+    fx: 0.576
+    fy: 0.673
+  fato:
+  - url: https://doi.org/10.5194/gi-13-289-2024
+    trecho: The magnetic equator passed by Tatuoca magnetic observatory (TTB) in northern Brazil in 2012 and continues to move northward
+  - url: https://doi.org/10.5194/gi-6-367-2017
+    trecho: the northward-moving equator passed the observatory in March 2013
+  - url: https://www.climatempo.com.br/noticia/norte/ilha-na-amazonia-ajuda-a-desvendar-campo-magnetico-da-terra
+    trecho: Em 2012, cruzou Tatuoca. Já em abril deste ano, atravessou Macapá (AP)
+- pt: 'E quem empurra essa linha é metal: ferro derretido, no fundo da Terra.'
+  en: 'And what pushes that line is metal: molten iron, deep inside the Earth.'
+  forte: true
+  fotos:
+  - f: i_ferro
+    cx: 0.47
+    cy: 0.5
+    s: 1.65
+    mov: entra
+    fx: 0.48
+    fy: 0.5
+    perto: ferro
+  fato:
+  - url: https://agenciagov.ebc.com.br/noticias/202407/na-amazonia-observatorio-magnetico-de-tatuoca-desvenda-misterios-da-terra
+    trecho: A evolução do equador magnético é consequência da atividade no núcleo da Terra
+  - url: https://agenciagov.ebc.com.br/noticias/202407/na-amazonia-observatorio-magnetico-de-tatuoca-desvenda-misterios-da-terra
+    trecho: um líquido rico em ferro e níquel em constante movimento e altas temperaturas gera o campo magnético do planeta
+  - url: https://geomag.bgs.ac.uk/education/earthmag.html
+    trecho: currents flowing in the slowly moving molten iron generate the magnetic field
+- pt: Parece exagero proibir brinco. Depois desse 1,5, eu proibia também.
+  en: Banning earrings sounds silly. After that 1.5, I'd ban them too.
+  opiniao: true
+  fotos:
+  - f: i_brinco
+    cx: 0.36
+    cy: 0.5
+    s: 1.1
+    mov: entra
+    fx: 0.37
+    fy: 0.5
+  - f: i_brinco
+    em: Depois
+    cx: 0.655
+    cy: 0.5
+    s: 1.1
+    mov: sai
+    fx: 0.66
+    fy: 0.35
+- pt: 'E você, o que ia esquecer de tirar: brinco, cinto ou aliança?'
+  en: 'What would you forget to take off: earring, belt or wedding ring?'
+  explica: true
+  fotos:
+  - f: 3d-brinco
+    marcas: [brinco, cinto]
 cenas:
 - t: gancho
   de: 0
   l:
-  - METAL AQUI
-  - É PROIBIDO
-  y:
-  - 380
-  - 545
-- t: gancho
+  - NEM BRINCO
+  - ENTRA AQUI
+- t: fonte
   de: 1
-  l:
-  - NEM UM
-  - BRINCO
-  y:
-  - 380
-  - 545
+  ate_em: 1:número
+  tit: A casa real é a do fundo
+- t: alvo
+  de: 1
+  em: 1:tiraram
+  alvo_foto: [0.795, 0.53]
+  r: 215
+- t: selo
+  de: 1
+  em: 1:número
+  txt: O NÚMERO MUDOU
+  cor: roxo
+  y: 360
 - t: fonte
   de: 2
-  tit: Ilha de Tatuoca
-  sub: as fotos são de Icoaraci, na mesma baía
+  tit: Que medida é essa?
 - t: fonte
   de: 3
-  tit: Só de barco
-  sub: barcos de Belém
-- t: numero
-  de: 4
-  v: 460
-  em: 4:460
-  dura: 0.6
-  cor: roxo
-  rot:
-  - de ponta a ponta
+  tit: Ilha de Tatuoca, no Pará
+  sub: só a equipe fica lá, em turnos
   fonte: Morschhauser e outros, 2017
-  fmt: '{} metros'
-  y: 560
-  fs: 150
+- t: fonte
+  de: 4
+  tit: O campo magnético da Terra
+  fonte: Agência Gov e Observatório Nacional, 2024
 - t: fonte
   de: 5
-  tit: A casa onde metal não entra
-  sub: fotos do artigo científico de 2017
-- t: fonte
-  de: 6
-  tit: O campo magnético da Terra
-  fonte: Instituto Serrapilheira
-- t: fonte
-  de: 7
   tit: A bússola obedece a ele
 - t: fonte
+  de: 6
+  tit: Aço puxa a agulha
+  sub: desenho nosso, com exagero
+- t: fonte
+  de: 7
+  ate_em: 7:limite
+  tit: '2015: sem os objetos'
+- t: alvo
+  de: 7
+  em: 7:subiu
+  alvo_foto: [0.795, 0.53]
+  r: 190
+- t: numero
+  de: 7
+  v: 1.5
+  casas: 1
+  em: 7:1,5
+  dura: 0.4
+  cor: laranja
+  fmt: '+{}'
+  y: 570
+  fs: 180
+  fonte: Morschhauser e outros, 2017
+- t: fonte
+  de: 7
+  em: 7:limite
+  tit: O limite era 1
+  sub: na medida usada lá, o nanotesla
+- t: numero
   de: 8
-  tit: O escudo da Terra
-  sub: ilustração, fora de escala
-- t: selo
+  v: 20000
+  em: '8:20'
+  dura: 0.6
+  cor: azul
+  fmt: 'mais de {}'
+  y: 400
+  fs: 150
+  rot:
+  - o campo da Terra, em nanotesla
+  fonte: Serviço Geológico Britânico
+- t: gancho
   de: 9
-  em: 9:segundo
-  txt: A CADA SEGUNDO
-  cor: verde
-  y: 560
+  l:
+  - POR QUE TANTO
+  - CUIDADO?
 - t: fonte
   de: 10
-  tit: Só dois no Brasil
-  sub: o outro fica em Vassouras, no Rio
-  fonte: Instituto Serrapilheira
+  tit: O campo também anda
+  sub: a mesma linha, de 1962 a 2024
+  fonte: Mendel Martins e outros, 2024
 - t: selo
   de: 11
-  em: 11:2015
-  txt: '2015'
+  em: 11:mudou
+  txt: QUEM MEXEU?
   cor: laranja
-  y: 560
-  rot:
-  - o teste que mudou o número
+  y: 380
 - t: fonte
   de: 12
-  tit: 1 parte em 10 mil
-  sub: e deu para perceber
-  fonte: Morschhauser e outros, 2017
+  tit: Uma linha invisível
+  sub: ilustração, fora de escala
+  fonte: Instituto Serrapilheira, 2019
 - t: fonte
   de: 13
   tit: O equador magnético
-  sub: ilustração, fora de escala
-- t: fonte
+  sub: andou 1.100 km em 60 anos, no Brasil
+  fonte: Mendel Martins e outros, 2024
+- t: rotulo
   de: 14
-  tit: A agulha fica deitada
-- t: selo
-  de: 15
-  em: 15:2012
-  txt: POR VOLTA DE 2012
-  cor: roxo
-  y: 560
-  rot:
-  - a foz do rio Guamá, vista do espaço
-- t: selo
-  de: 16
-  em: 16:Macapá
-  txt: JÁ EM MACAPÁ
-  cor: verde
-  y: 560
-  rot:
-  - o monumento é do outro equador, o geográfico
-  fonte: Agência Gov, 23/07/2024
+  ate_em: 14:2024
+  txt: 'TATUOCA, 2012'
+  y: 620
+  alvo_foto: [0.665, 0.737]
+  cor: azul
+  fonte: Mendel Martins e outros, 2024
+- t: rotulo
+  de: 14
+  em: 14:2024
+  txt: 'MACAPÁ, 2024'
+  y: 620
+  alvo_foto: [0.576, 0.673]
+  cor: vermelho
+  fonte: Climatempo, 31/12/2024
 - t: fonte
-  de: 17
-  tit: O escudo está andando
-  sub: o monumento marca o outro equador, o geográfico
+  de: 15
+  tit: Quem empurra é metal
+  fonte: Agência Gov e Observatório Nacional, 2024
+- t: fonte
+  de: 16
+  tit: Nem papagaio passa
+  sub: a regra barra qualquer metal
+  fonte: Instituto Serrapilheira, 2019
 - t: gancho
-  de: 18
+  de: 17
   l:
-  - VOCÊ
-  - ENTRARIA LÁ?
-  y:
-  - 380
-  - 545
+  - BRINCO, CINTO
+  - OU ALIANÇA?
 dizer:
   Tatuoca: Tatuóca

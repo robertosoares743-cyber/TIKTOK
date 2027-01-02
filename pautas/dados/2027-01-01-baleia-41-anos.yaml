@@ -4,368 +4,472 @@ forma: cheia
 cor: azul
 monetizacao: recompensas
 formato_casa: o caso que parece mentira
-motivo: história
-virada: 1:cauda
-entrada_mestre: FILA_CURIOSIDADE.md, na frente R1 a R3 (radar de 31/12/2026)
-titulo: Reconheceram a mesma baleia 41 anos depois
-descricao: 'Reconheceram a mesma baleia 41 anos depois
+motivo: mistério
+virada: '1:41'
+entrada_mestre: FILA_CURIOSIDADE.md, na frente R1 a R3 (radar de 31/12/2026); reescrita em 02/01/2027 pela AUDITORIA_ZERO_A_CEM.md
+titulo: Quem arrancou um pedaço da cauda desta baleia?
+descricao: |-
+  Esta baleia foi registrada 41 vezes em 41 anos, e na ficha ela ainda não tem nome.
 
+  Que nome você daria: Banguela ou Guerreira?
 
-  A primeira foto é de 1985, no México. A mais recente, de maio de 2026, na Califórnia. O que entregou a baleia foi o desenho da cauda.
+  Fontes: Happywhale, ficha da baleia CRC-10724 (1985 a 2026); NOAA Fisheries, Humpback Whale (página lida em 2027); Cheeseman e outros, Scientific Reports (2023); Steiger e outros, Endangered Species Research (2008); TheTravel, Same Whale Photographed 35 Years Apart (2025).
 
+  Fotos da própria baleia, no Happywhale, com corte, margem e ajuste de luz nossos: Mark Girardeau (CC BY 4.0). Doadas em CC0: Dane McDermott, Jeff Belfiore, Kate Spencer, Kátia Silva, Kevin Schwappach, Matthew West, Nina Moysi, Proyecto Pupila, Vanuza Borges e Whale Watch Cabo.
 
-  Fontes: Happywhale, ficha da baleia CRC-10724 (1985 a 2026); NOAA Fisheries, Humpback Whale; Cheeseman e outros, Scientific Reports, 2023 (Pacífico Norte); TheTravel, 14/05/2025, sobre o reencontro.
-
-
-  Fotos (com corte nosso): Bill Levine (CC BY 4.0); Christine Zenino (CC BY 2.0); Forest Service Alaska, USDA (domínio público); Hugh Chan (CC BY 4.0); Juan Cruzado Cortés (CC BY 4.0); Julia Henning (CC
-  BY 4.0); Ken-ichi Ueda (CC BY 4.0); Liam Steele (CC BY 4.0); Tony Hisgett (CC BY 2.0); William Stephens (CC BY 4.0); domínio livre no iNaturalist (CC0); kuhnmi (CC BY 2.0); natomik (CC BY 4.0); terri_bateman
-  (CC0).
+  Outros animais, com corte nosso: Bill Levine, Charlotte Kirchner, Julia Henning, Liam Steele e natomik (CC BY 4.0); Forest Service Alaska, USDA (domínio público).
 
   Ilustração 3D: nossa.
 
-
-  #baleia #jubarte #animais #curiosidades'
+  #baleia #jubarte #oceano #animais #curiosidades
 fontes:
 - Happywhale, ficha da baleia CRC-10724 (1985 a 2026)
-- NOAA Fisheries, Humpback Whale
+- NOAA Fisheries, Humpback Whale (página lida em 02/01/2027)
 - Cheeseman e outros, Scientific Reports, 2023 (Pacífico Norte)
-- TheTravel, 14/05/2025, sobre o reencontro
+- Steiger e outros, Endangered Species Research, 2008 (orcas e jubartes no Pacífico Norte)
+- TheTravel, 2025, sobre a dúvida na internet em 2020
+dizer:
+  41 vezes: quarenta e uma vezes
 fotos:
+  # a própria baleia da história, a CRC-10724
+  ela18:
+    arq: fontes/fotos/curiosidade/b724_2018.jpg
+    autor: Kátia Silva
+    licenca: CC0
+    url: https://happywhale.com/encounter/31638
+    mostra: a cauda da CRC-10724 em Cabo San Lucas, México, em 26/02/2018 (foto inteira, com a beirada do céu esticada para cima)
+  ela24_antiga:
+    arq: fontes/fotos/curiosidade/b724_2024.jpg
+    autor: Matthew West
+    licenca: CC0
+    url: https://happywhale.com/encounter/503596
+    mostra: a cauda da CRC-10724 na ilha de Santa Catalina, Califórnia, em 21/10/2024 (beirada da água esticada para cima); a de 1985 é CC BY-NC-SA e não pode entrar
+    aviso: a mesma baleia, em 2024
+  ela26_longe:
+    arq: fontes/fotos/curiosidade/b724_2026_longe.jpg
+    autor: Jeff Belfiore
+    licenca: CC0
+    url: https://happywhale.com/encounter/667762
+    mostra: a CRC-10724 na baía de Monterey, Califórnia, em 25/05/2026, vista do passeio da Discovery Whale Watch
+  ela26:
+    arq: fontes/fotos/curiosidade/b724_2026.jpg
+    autor: Jeff Belfiore
+    licenca: CC0
+    url: https://happywhale.com/encounter/667762
+    mostra: a cauda da CRC-10724 na baía de Monterey, em 25/05/2026 (clareada, com a beirada da água esticada para cima)
+  ela20:
+    arq: fontes/fotos/curiosidade/b724_2020.jpg
+    autor: Whale Watch Cabo
+    licenca: CC0
+    url: https://happywhale.com/encounter/108386
+    mostra: a CRC-10724 em Cabo San Lucas, México, em 28/02/2020
+    aviso: a mesma baleia, em 2020
+  ela20_longe:
+    arq: fontes/fotos/curiosidade/b724_2020_longe.jpg
+    autor: Proyecto Pupila
+    licenca: CC0
+    url: https://happywhale.com/encounter/108386
+    mostra: a CRC-10724 em Cabo San Lucas, em 28/02/2020, pela equipe que postou a comparação de 1985 com 2020
+  ela23_mergulha:
+    arq: fontes/fotos/curiosidade/b724_2023_mergulha.jpg
+    autor: Vanuza Borges
+    licenca: CC0
+    url: https://happywhale.com/encounter/347599
+    mostra: a CRC-10724 começando o mergulho em Cabo San Lucas, México, em 15/02/2023
+  ela17_mergulha:
+    arq: fontes/fotos/curiosidade/b724_2017_mergulha.jpg
+    autor: Mark Girardeau
+    licenca: CC BY 4.0
+    url: https://happywhale.com/encounter/25951
+    mostra: a CRC-10724 mergulhando em Newport Beach, Califórnia, em 03/12/2017; o lado cortado é o da esquerda
+  ela17_agua:
+    arq: fontes/fotos/curiosidade/b724_2017_agua.jpg
+    autor: Mark Girardeau
+    licenca: CC BY 4.0
+    url: https://happywhale.com/encounter/25951
+    mostra: a cauda da CRC-10724 vista por cima, com o lado curto à esquerda, em Newport Beach, em 03/12/2017
+  ela23:
+    arq: fontes/fotos/curiosidade/b724_2023.jpg
+    autor: Dane McDermott
+    licenca: CC0
+    url: https://happywhale.com/encounter/391794
+    mostra: a CRC-10724 na baía de Monterey, Califórnia, em 23/09/2023
+  ela16:
+    arq: fontes/fotos/curiosidade/b724_2016.jpg
+    autor: Kate Spencer
+    licenca: CC0
+    url: https://happywhale.com/encounter/5150
+    mostra: a cauda da CRC-10724 em Moss Landing, Califórnia, em 06/05/2016 (clareada, com a beirada da água esticada para cima)
+  ela25_cabo:
+    arq: fontes/fotos/curiosidade/b724_2025_cabo.jpg
+    autor: Whale Watch Cabo
+    licenca: CC0
+    url: https://happywhale.com/encounter/614468
+    mostra: duas caudas em Cabo San Lucas, México, em 28/11/2025; a da direita é a da CRC-10724
+  ela24_longe:
+    arq: fontes/fotos/curiosidade/b724_2024_longe.jpg
+    autor: Kevin Schwappach
+    licenca: CC0
+    url: https://happywhale.com/encounter/503596
+    mostra: a CRC-10724 na ilha de Santa Catalina, Califórnia, em 21/10/2024
+  ela25_dorso:
+    arq: fontes/fotos/curiosidade/b724_2025_dorso.jpg
+    autor: Nina Moysi
+    licenca: CC0
+    url: https://happywhale.com/encounter/614468
+    mostra: o dorso de uma jubarte e, à direita, a cauda da CRC-10724, em Cabo San Lucas, em 28/11/2025
+  # 3D nosso
   baleia:cauda:
     tresd: baleia
     plano: cauda
+    mostra: a cauda da CRC-10724 saindo da água, branca com borda preta e sem um pedaço grande do lado esquerdo
   baleia:desenho:
     tresd: baleia
     plano: desenho
-  b_barco:
-    arq: fontes/fotos/curiosidade/b_barco.jpg
-    autor: terri_bateman
-    licenca: CC0
-    url: https://commons.wikimedia.org/wiki/File:Puerto_Vallarta_Jan_2017_(31931948974).jpg
-  b_cal:
-    arq: fontes/fotos/curiosidade/b_cal.jpg
-    autor: Ken-ichi Ueda
-    licenca: CC BY 4.0
-    url: https://www.inaturalist.org/observations/2306249
-  b_i42:
-    arq: fontes/fotos/curiosidade/b_i42.jpg
-    autor: Liam Steele
-    licenca: CC BY 4.0
-    url: https://www.inaturalist.org/observations/405384729
+    mostra: a parte de baixo da cauda da CRC-10724, de perto
   baleia:varias:
     tresd: baleia
     plano: varias
-  b_pb:
-    arq: fontes/fotos/curiosidade/b_pb.jpg
-    autor: Christine Zenino
-    licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:Humpback_Whale!_(8120670585).jpg
-  b_preta:
-    arq: fontes/fotos/curiosidade/b_preta.jpg
-    autor: Tony Hisgett
-    licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:Humpback_Whale_Tail_Flukes_4_(221991231).jpg
-  b_isl:
+    mostra: três outras jubartes, cada uma com um desenho
+  # outros bichos, sempre com aviso
+  outra_isl:
     arq: fontes/fotos/curiosidade/b_isl.jpg
     autor: Julia Henning
     licenca: CC BY 4.0
     url: https://www.inaturalist.org/observations/302227130
-  b_i46:
-    arq: fontes/fotos/curiosidade/b_i46.jpg
-    autor: Liam Steele
+    mostra: a cauda de outra jubarte em Húnaflói, na Islândia, em 29/07/2025
+    aviso: outra jubarte, na Islândia
+  orca:
+    arq: fontes/fotos/curiosidade/b_or3.jpg
+    autor: Charlotte Kirchner
     licenca: CC BY 4.0
-    url: https://www.inaturalist.org/observations/405384729
-  baleia:falta:
-    tresd: baleia
-    plano: falta
-  b_or1:
-    arq: fontes/fotos/curiosidade/b_or1.jpg
-    autor: William Stephens
-    licenca: CC BY 4.0
-    url: https://www.inaturalist.org/observations/39751274
-  b_dor:
-    arq: fontes/fotos/curiosidade/b_dor.jpg
-    autor: domínio livre no iNaturalist
-    licenca: CC0
-    url: https://www.inaturalist.org/observations/147025431
-  b_cabo:
-    arq: fontes/fotos/curiosidade/b_cabo.jpg
-    autor: Juan Cruzado Cortés
-    licenca: CC BY 4.0
-    url: https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg
-  b_i60:
-    arq: fontes/fotos/curiosidade/b_i60.jpg
-    autor: domínio livre no iNaturalist
-    licenca: CC0
-    url: https://www.inaturalist.org/observations/371485389
-  b_cima:
-    arq: fontes/fotos/curiosidade/b_cima.jpg
-    autor: kuhnmi
-    licenca: CC BY 2.0
-    url: https://commons.wikimedia.org/wiki/File:Tail_of_a_Humpback_Whale.jpg
-  b_mord:
-    arq: fontes/fotos/curiosidade/b_mord.jpg
-    autor: Forest Service Alaska, USDA
-    licenca: domínio público
-    url: https://commons.wikimedia.org/wiki/File:20230820-FS-DM-FS-Humpback-0010_(53329827638).jpg
-  b_s1:
+    url: https://www.inaturalist.org/observations/327548734
+    mostra: uma orca de frente na Antártida, em 20/11/2025
+    aviso: outra orca, na Antártida
+  outras_sul:
     arq: fontes/fotos/curiosidade/b_s1.jpg
     autor: natomik
     licenca: CC BY 4.0
     url: https://www.inaturalist.org/observations/78891843
-  b_lc:
+    mostra: duas jubartes nadando juntas nas ilhas Tubuai, na Polinésia Francesa, em 11/10/2005
+    aviso: outras jubartes, na Polinésia
+  outra_bc1:
+    arq: fontes/fotos/curiosidade/b_i42.jpg
+    autor: Liam Steele
+    licenca: CC BY 4.0
+    url: https://www.inaturalist.org/observations/405384729
+    mostra: a cauda de outra jubarte na Colúmbia Britânica, no Canadá, em 27/09/2026
+    aviso: outra jubarte, no Canadá
+  outra_ala:
+    arq: fontes/fotos/curiosidade/b_mord.jpg
+    autor: Forest Service Alaska, USDA
+    licenca: domínio público
+    url: https://commons.wikimedia.org/wiki/File:20230820-FS-DM-FS-Humpback-0010_(53329827638).jpg
+    mostra: a cauda de outra jubarte no Alasca, em 20/08/2023
+    aviso: outra jubarte, no Alasca
+  passeio:
     arq: fontes/fotos/curiosidade/b_lc.jpg
     autor: Bill Levine
     licenca: CC BY 4.0
     url: https://www.inaturalist.org/observations/145753338
-  b_s3:
-    arq: fontes/fotos/curiosidade/b_s3.jpg
-    autor: Hugh Chan
-    licenca: CC BY 4.0
-    url: https://www.inaturalist.org/observations/399730661
-  b_br:
-    arq: fontes/fotos/curiosidade/b_br.jpg
-    autor: domínio livre no iNaturalist
-    licenca: CC0
-    url: https://www.inaturalist.org/observations/223530190
+    mostra: turistas num barco ao lado de outra jubarte em Los Cabos, México, em 02/01/2023
+    aviso: outra jubarte, em Los Cabos
 falas:
-- pt: Reconheceram a mesma baleia 41 anos depois.
-  en: They recognized the same whale 41 years later.
+- pt: Arrancaram um pedaço da cauda desta baleia.
+  en: Part of this whale's tail was torn off.
+  forte: true
   fotos:
-  - f: baleia:cauda
-- pt: E quem entregou foi a cauda dela.
-  en: And what gave it away was its tail.
+  - {f: ela18, quadro: 1, cx: 0.5, cy: 0.5, fx: 0, fy: 0.68, mov: entra, perto: pedaço}
+  fato:
+  - url: https://happywhale.com/individual/193
+    trecho: a whale that survived a killer whale attack that carried away most of his or her left fluke
+  - url: https://www.thetravel.com/same-whale-photographed-35-years-apart-in-north-america/
+    trecho: A humpback whale, with a distinct injury on its tail fluke, was photographed off the coast of Mexico in 1985
+- pt: Isso faz mais de 41 anos, e ela continua por aí.
+  en: That was over 41 years ago, and it's still out there.
   fotos:
-  - f: baleia:desenho
-- pt: A primeira foto é de 1985, no litoral do México.
-  en: The first photo is from 1985, on the coast of Mexico.
+  - {f: 'baleia:cauda'}
+  fato:
+  - url: https://happywhale.com/individual/193
+    trecho: Sightings 41 First 1985-01-01 Nayarit, Mexico Last 2026-05-25 California, United States
+  - url: https://www.thetravel.com/same-whale-photographed-35-years-apart-in-north-america/
+    trecho: photographed off the coast of Mexico in 1985 and then again in 2020
+- pt: Esta foto é de maio de 2026.
+  en: This photo is from May 2026.
   fotos:
-  - f: b_barco
-    cx: 0.34
-    cy: 0.5
-- pt: A mais recente é de maio de 2026, na Califórnia.
-  en: The latest one is from May 2026, in California.
+  - {f: ela26_longe, quadro: 1, cx: 0.53, cy: 0.46, s: 1.3, fx: 0.51, fy: 0.44, mov: entra, perto: '2026'}
+  fato:
+  - url: https://happywhale.com/encounter/667762
+    trecho: 'ID CRC-10724 DATE : 2026-05-25 REGION : California, United States LOCATION : Monterey Bay'
+- pt: Em 1985, no México, a cauda já estava assim.
+  en: In 1985, in Mexico, the tail already looked like this.
   fotos:
-  - f: b_cal
-    cx: 0.5
-    cy: 0.5
-- pt: Mas como saber que é a mesma, no meio do oceano?
-  en: But how do you know it is the same one, in the middle of the ocean?
+  - {f: ela20, quadro: 1, cx: 0.52, cy: 0.58, s: 1.2, fx: 0.32, fy: 0.6, mov: sai}
+  fato:
+  - url: https://happywhale.com/encounter/103234
+    trecho: 'ID CRC-10724 DATE : 1985-01-01 REGION : Nayarit, Mexico LOCATION : Isla Isabel [a foto da página mostra o lado esquerdo já cortado]'
+- pt: Mas baleia mergulha e some. Como ter certeza de que é a mesma?
+  en: But whales dive and vanish. How do we know it's the same?
   fotos:
-  - f: b_i42
-    cx: 0.61
-    cy: 0.5
-- pt: Embaixo da cauda, cada jubarte tem um desenho só dela.
-  en: Under the tail, each humpback has a pattern all its own.
+  - {f: ela23_mergulha, quadro: 1, cx: 0.5, cy: 0.5, fx: 0.4, fy: 0.6, mov: entra}
+  - {f: ela17_mergulha, quadro: 1, cx: 0.48, cy: 0.5, fx: 0.35, fy: 0.35, mov: sai, em: Como}
+  ligacao: true
+- pt: Em 2020, teve gente na internet dizendo que eram duas baleias diferentes.
+  en: In 2020, some people online said they were two different whales.
   fotos:
-  - f: baleia:varias
+  - {f: ela20_longe, quadro: 1, cx: 0.5, cy: 0.62, s: 1.7, fx: 0.5, fy: 0.63, mov: entra}
+  - {f: ela23, quadro: 1, cx: 0.56, cy: 0.52, s: 1.5, fx: 0.45, fy: 0.5, mov: sai}
+  fato:
+  - url: https://www.thetravel.com/same-whale-photographed-35-years-apart-in-north-america/
+    trecho: others suggested it was simply a coincidence involving two different whales
+- pt: A prova está embaixo da cauda.
+  en: The proof is under the tail.
+  pausa: 0.45
   explica: true
-- pt: Umas são quase brancas. Outras, quase pretas.
-  en: Some are almost white. Others, almost black.
   fotos:
-  - f: b_pb
-    cx: 0.5
-    cy: 0.5
-  - f: b_preta
-    quadro: 1
-    cx: 0.5
-    cy: 0.5
-    s: 1.0
-- pt: Tem mancha, risco e cicatriz. É como uma impressão digital.
-  en: There are spots, lines and scars. It is like a fingerprint.
-  fotos:
-  - f: b_isl
-    cx: 0.43
-    cy: 0.5
-  - f: b_i46
-    quadro: 1
-    cx: 0.46
-    cy: 0.74
-    s: 1.5
-- pt: 'E a dela tem mais uma marca: falta quase todo o lado esquerdo.'
-  en: 'And this one has one more mark: most of the left side is missing.'
-  fotos:
-  - f: baleia:falta
+  - {f: 'baleia:desenho'}
+  fato:
+  - url: https://www.nature.com/articles/s41598-023-36928-1
+    trecho: visually matching photographs of the ventral side of each whale's tail (flukes) based on unique white and black pigmentation patterns
+- pt: Cada jubarte tem um desenho só dela, como uma impressão digital.
+  en: Each humpback has its own pattern, like a fingerprint.
   explica: true
-- pt: Foi uma orca que arrancou, em um ataque.
-  en: It was an orca that tore it off, in an attack.
   fotos:
-  - f: b_or1
-    quadro: 1
-    cx: 0.5
-    cy: 0.5
-    s: 1.0
-- pt: Ela sobreviveu. E já foi registrada 41 vezes.
-  en: It survived. And it has been recorded 41 times.
+  - {f: 'baleia:varias', marcas: [jubarte, desenho, dela]}
+  - {f: outra_isl, cx: 0.45, cy: 0.5, fx: 0.47, fy: 0.5, mov: entra, em: como}
+  fato:
+  - url: https://www.fisheries.noaa.gov/species/humpback-whale
+    trecho: are unique to each animal. They are distinctive enough to be used like “fingerprints” to identify individuals
+- pt: Olha esta argolinha. Em 2016, ela está aqui. Em 2026, no mesmo lugar.
+  en: See this tiny ring. In 2016, it's right here. In 2026, same spot.
+  forte: true
   fotos:
-  - f: b_dor
-    cx: 0.5
-    cy: 0.5
-- pt: Ela aparece umas vezes no México, e outras na Califórnia.
-  en: It shows up sometimes in Mexico, and other times in California.
+  - {f: ela16, quadro: 1, cx: 0.48, cy: 0.6, s: 1.35, fx: 0.466, fy: 0.617, mov: entra, perto: argolinha}
+  - {f: ela26, quadro: 1, cx: 0.58, cy: 0.6, s: 1.7, fx: 0.581, fy: 0.611, mov: entra, em: '2026'}
+  fato:
+  - url: https://happywhale.com/encounter/5150
+    trecho: 'ID CRC-10724 DATE : 2016-05-06 LOCATION : Moss Landing, California [a argola se vê na foto da página]'
+  - url: https://happywhale.com/encounter/667762
+    trecho: 'ID CRC-10724 DATE : 2026-05-25 LOCATION : Monterey Bay [a mesma argola, no mesmo ponto, se vê na foto da página]'
+- pt: Na foto de 1985, a argolinha já aparecia.
+  en: In the 1985 photo, the ring was already there.
   fotos:
-  - f: b_cabo
-    quadro: 1
-    cx: 0.5
-    cy: 0.5
-    s: 1.0
-  - f: b_i60
-    quadro: 1
-    cx: 0.5
-    cy: 0.55
-    s: 1.0
-- pt: Hoje, um programa compara cada cauda. Em foto boa, ele acerta até 99%.
-  en: Today, a program compares every tail. With a good photo, it is right up to 99% of the time.
+  - {f: ela24_antiga, quadro: 1, cx: 0.56, cy: 0.62, s: 1.5, fx: 0.576, fy: 0.643, mov: sai}
+  fato:
+  - url: https://happywhale.com/encounter/103234
+    trecho: 'ID CRC-10724 DATE : 1985-01-01 REGION : Nayarit, Mexico [a mesma argola se vê na foto da página]'
+- pt: 'Só falta uma resposta: quem fez isso?'
+  en: 'Just one thing left: who did this?'
+  pausa: 0.5
+  ligacao: true
   fotos:
-  - f: b_cima
-    cx: 0.5
-    cy: 0.5
-  - f: b_mord
-    quadro: 1
-    cx: 0.515
-    cy: 0.62
-    s: 1.5
-- pt: Ele já separou quase 28 mil jubartes, só no Pacífico Norte.
-  en: It has already told apart almost 28 thousand humpbacks, in the North Pacific alone.
+  - {f: ela17_agua, quadro: 1, cx: 0.5, cy: 0.5, fx: 0.2, fy: 0.36, mov: entra, perto: isso}
+- pt: Uma orca. É o que diz a ficha dela.
+  en: An orca. Its file says so.
+  forte: true
   fotos:
-  - f: b_s1
-    cx: 0.5
-    cy: 0.5
-- pt: E um terço dos registros veio de voluntários, com a câmera na mão.
-  en: And a third of the records came from volunteers, camera in hand.
+  - {f: orca, cx: 0.56, cy: 0.5, fx: 0.57, fy: 0.55, mov: entra}
+  fato:
+  - url: https://happywhale.com/individual/193
+    trecho: a whale that survived a killer whale attack that carried away most of his or her left fluke
+  - url: https://happywhale.com/encounter/7000
+    trecho: this whale lost half its tail to them once upon a time
+- pt: Perto do México, as orcas atacam mais os filhotes. Esta pode ter sido mordida ainda pequena.
+  en: Near Mexico, orcas mostly attack calves. This one may have been bitten very young.
   fotos:
-  - f: b_lc
-    cx: 0.5
-    cy: 0.5
-- pt: Uma jubarte pode viver 80 anos ou mais. Então, esta ainda pode aparecer de novo.
-  en: A humpback can live 80 years or more. So this one may still show up again.
+  - {f: outras_sul, quadro: 1, cx: 0.55, cy: 0.38, s: 1.15, fx: 0.55, fy: 0.4, mov: desliza}
+  - {f: ela25_cabo, quadro: 1, cx: 0.78, cy: 0.68, s: 1.65, fx: 0.8, fy: 0.72, mov: entra, em: Esta}
+  fato:
+  - url: https://cascadiaresearch.org/publications/geographic-variation-killer-whale-attacks-humpback-whales-north-pacific-implications/
+    trecho: attacks are made primarily on calves at the wintering grounds
+  - url: https://cascadiaresearch.org/wp-content/uploads/2015/12/Steiger-etal.2008.pdf
+    trecho: most scarring occurs in the first year of life
+- pt: Ela escapou, e já foi registrada 41 vezes.
+  en: It got away, and has been recorded 41 times.
+  escuro: false
   fotos:
-  - f: b_s3
-    cx: 0.5
-    cy: 0.5
-- pt: Para mim, o mais bonito é que ela nem sabe que tem tanta gente torcendo.
-  en: To me, the best part is that it does not even know so many people are rooting for it.
+  - {f: ela24_longe, quadro: 1, cx: 0.5, cy: 0.5, fx: 0.45, fy: 0.5, mov: sai}
+  fato:
+  - url: https://happywhale.com/individual/193
+    trecho: Sightings 41
+- pt: Hoje, um programa aponta a dona da cauda entre mais de 30 mil jubartes.
+  en: Today, a program can match a tail among over 30,000 humpbacks.
+  escuro: false
   fotos:
-  - f: b_br
-    cx: 0.5
-    cy: 0.5
-- pt: Você reconheceria alguém depois de 41 anos?
-  en: Would you recognize someone after 41 years?
+  - {f: outra_bc1, quadro: 1, cx: 0.61, cy: 0.66, s: 1.5, fx: 0.61, fy: 0.68, mov: entra}
+  - {f: outra_ala, quadro: 1, cx: 0.52, cy: 0.62, s: 1.5, fx: 0.52, fy: 0.64, mov: sai}
+  fato:
+  - url: https://www.nature.com/articles/s41598-023-36928-1
+    trecho: this system is capable of rapidly detecting matches between individuals with an estimated 97–99% accuracy
+  - url: https://www.nature.com/articles/s41598-023-36928-1
+    trecho: Every match proposed by the system was manually confirmed by a trained observer
+  - url: https://www.nature.com/articles/s41598-023-36928-1
+    trecho: The complete NPPID collaboration ocean-basin dataset totaled 30,100 individual whales
+- pt: E um terço dos registros foi o público que mandou.
+  en: And a third of the records came from the public.
   fotos:
-  - f: baleia:cauda
-  explica: true
+  - {f: passeio, quadro: 1, cx: 0.5, cy: 0.5, fx: 0.47, fy: 0.45, mov: entra}
+  fato:
+  - url: https://www.nature.com/articles/s41598-023-36928-1
+    trecho: the remaining 34% submitted by community scientists
+  - url: https://www.nature.com/articles/s41598-023-36928-1
+    trecho: Data collection from community scientists was sourced primarily from whale watch companies
+- pt: Essa baleia quase virou comida de orca, e acabou famosa.
+  en: This whale was nearly orca food, and ended up famous.
+  opiniao: true
+  fotos:
+  - {f: ela17_mergulha, quadro: 1, cx: 0.48, cy: 0.5, fx: 0.4, fy: 0.35, mov: desliza}
+- pt: Só que, na ficha, ela ainda está sem nome.
+  en: But in its file, it still has no name.
+  fotos:
+  - {f: ela25_dorso, quadro: 1, cx: 0.72, cy: 0.47, s: 1.6, fx: 0.79, fy: 0.46, mov: entra}
+  fato:
+  - url: https://happywhale.com/individual/193
+    trecho: Individual [Unnamed] ID CRC-10724
+- pt: 'Que nome você daria: Banguela ou Guerreira?'
+  en: 'What would you name it: Toothless or Warrior?'
+  fotos:
+  - {f: ela18, quadro: 1, cx: 0.5, cy: 0.5, fx: 0.3, fy: 0.55, mov: sai}
 cenas:
 - t: gancho
   de: 0
   l:
-  - 41 ANOS
-  - DEPOIS
-  y:
-  - 330
-  - 488
+  - QUEM ARRANCOU
+  - '*ESTE PEDAÇO?*'
+  fs: 190
+- t: alvo
+  de: 0
+  alvo_foto: [0.145, 0.67]
+  r: 100
 - t: gancho
   de: 1
   l:
-  - OLHA
-  - A CAUDA
-  y:
-  - 380
-  - 545
-- t: selo
+  - HÁ MAIS DE
+  - '*41 ANOS*'
+- t: fonte
   de: 2
-  em: 2:1985
-  txt: '1985'
-  cor: laranja
-  y: 560
-  rot:
-  - a foto é de outra jubarte, no México
-- t: selo
+  tit: Maio de 2026
+  sub: baía de Monterey, Califórnia
+  fonte: Happywhale
+- t: fonte
   de: 3
-  em: 3:2026
-  txt: '2026'
-  cor: verde
-  y: 560
-  rot:
-  - outra jubarte, na Califórnia
+  tit: Já era assim em 1985
+  sub: litoral de Nayarit, no México
+  fonte: Happywhale
 - t: fonte
   de: 4
-  tit: Como saber?
+  em: 4:Como
+  tit: Será que é a mesma?
 - t: fonte
   de: 5
-  tit: Um desenho para cada uma
-  sub: reconstrução em 3D
-  fonte: NOAA
+  tit: Duas baleias ou uma só?
+  sub: a dúvida correu a internet em 2020
+  fonte: TheTravel, 2025
 - t: fonte
   de: 6
-  tit: Branca ou preta
-  sub: a parte de baixo da cauda
+  tit: A prova
+  sub: reconstrução em 3D
 - t: fonte
   de: 7
-  tit: Como uma impressão digital
+  tit: Cada cauda, um desenho
+  sub: é assim com toda jubarte
   fonte: NOAA
 - t: fonte
   de: 8
-  tit: Falta um pedaço
-  sub: reconstrução em 3D, fora de escala
+  ate_em: 8:2026
+  tit: '2016'
+  sub: acompanhe a argolinha
   fonte: Happywhale
-- t: selo
+- t: alvo
+  de: 8
+  em: 8:argolinha
+  ate_em: 8:2026
+  alvo_foto: [0.466, 0.617]
+  r: 70
+- t: fonte
+  de: 8
+  em: 8:2026
+  tit: '2026'
+  sub: a mesma argolinha
+  fonte: Happywhale
+- t: alvo
+  de: 8
+  em: 8:2026
+  alvo_foto: [0.581, 0.611]
+  r: 70
+- t: fonte
   de: 9
-  em: 9:orca
+  tit: Já estava lá em 1985
+  sub: a foto antiga está no Happywhale
+- t: alvo
+  de: 9
+  em: 9:argolinha
+  alvo_foto: [0.576, 0.643]
+  r: 70
+- t: gancho
+  de: 10
+  l:
+  - QUEM FEZ
+  - '*ISSO?*'
+  fs: 175
+- t: selo
+  de: 11
+  em: 11:orca
   txt: FOI UMA ORCA
   cor: vermelho
-  y: 560
+  y: 420
+  fonte: Happywhale
+- t: fonte
+  de: 12
+  ate_em: 12:Esta
+  tit: O alvo mais comum? O filhote
+  fonte: Endangered Species Research, 2008
+- t: fonte
+  de: 12
+  em: 12:Esta
+  tit: Mordida ainda pequena?
+  sub: é uma possibilidade, não um registro
 - t: numero
-  de: 10
+  de: 13
   v: 41
-  em: '10:41'
-  dura: 0.6
+  inicio: 41
+  em: '13:41'
+  dura: 0.5
   cor: verde
+  fmt: '{} vezes'
+  y: 380
+  fs: 170
   rot:
   - registros desta baleia
   fonte: Happywhale
-  fmt: '{} vezes'
-  y: 560
-  fs: 170
-- t: fonte
-  de: 11
-  tit: México e Califórnia
-  sub: as fotos são de outras jubartes
-- t: fonte
-  de: 12
-  tit: O programa compara
-  sub: caudas de outras jubartes
-  fonte: Scientific Reports, 2023
 - t: numero
-  de: 13
-  v: 28000
-  em: '13:28'
-  dura: 0.6
-  cor: azul
-  rot:
-  - jubartes identificadas
-  fonte: Scientific Reports, 2023
-  fmt: quase {}
-  y: 560
-  fs: 150
-- t: fonte
   de: 14
-  tit: 1 em cada 3 registros
-  sub: veio de voluntários
+  v: 30
+  inicio: 30
+  em: '14:30'
+  dura: 0.5
+  cor: azul
+  fmt: '+ de {} mil'
+  y: 380
+  fs: 150
+  rot:
+  - jubartes do Pacífico Norte
   fonte: Scientific Reports, 2023
-- t: selo
+- t: fonte
   de: 15
-  em: 15:80
-  txt: 80 ANOS OU MAIS
-  cor: verde
-  y: 560
+  tit: 1 em cada 3 registros
+  sub: a maioria desses, de passeio de barco
+  fonte: Scientific Reports, 2023
 - t: fonte
   de: 16
-  tit: Uma torcida que ela não conhece
-- t: gancho
+  tit: De presa a famosa
+- t: fonte
   de: 17
+  tit: 'Na ficha: sem nome'
+  fonte: Happywhale
+- t: gancho
+  de: 18
   l:
-  - VOCÊ
-  - RECONHECERIA?
-  y:
-  - 330
-  - 488
+  - BANGUELA
+  - '*OU GUERREIRA?*'
+  fs: 190

@@ -245,3 +245,7 @@ Nunca faço, nem com ordem: digitar senha, resolver verificação de robô, usar
 | 01/01/2027 | Erro meu: afirmei "as duas falharam" e "ninguém provou" com uma fonte só. Regra: para "só", "nunca", "ninguém" e causa, procurar quem diga o contrário. |
 | 01/01/2027 | Erro meu: publiquei lagoa, bicho e panela antes de ler a retenção do lote anterior. Regra: sem a leitura gravada em `registro/retencao_3s.csv`, não publicar lote novo. |
 | 01/01/2027 | "Pode corrigir": código, som, 3D e os três rascunhos, sem publicar. Feito até aqui: `main.py conferir`, `produzir` e `aprovar` voltaram a funcionar. Falta o resto da parte 5 da `AUDITORIA_ZERO_A_CEM.md`; parou no limite de uso. |
+| 02/01/2027 | "Faça tudo": os cinco passos do conserto, feitos. Voz com número no feminino, pausas, efeitos de som, conferências que reprovam, títulos e zoom, luz e cenas 3D refeitas; baleia, usina e ilha reescritas, remontadas e em rascunho novo, **sem publicar**. |
+| 02/01/2027 | Erro meu: escrevi no `MESTRE.md` que as páginas da EMAE divergiam na altura do salão da usina. Divergem na largura (21 ou 26 m); a altura é 39 m em todas. Regra: ao anotar divergência, copiar o trecho das duas fontes. |
+| 02/01/2027 | Erro meu: a tela dizia "120 metros" enquanto a voz dizia "39 metros". Regra: número na tela é o mesmo que a voz diz naquela hora. |
+| 02/01/2027 | Erro meu: gerei dois arquivos de envio ao mesmo tempo, e um atrapalhou o outro. Corrigido no código: cada envio tem o seu arquivo temporário. |

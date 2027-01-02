@@ -11,6 +11,8 @@ from .core.erros import ErroModulo
 from .core.fala import por_extenso
 
 RAIZ = Path(__file__).resolve().parents[1]
+TETO = 32000  # pico mais alto de qualquer frase: folga para os 16 bits nunca estourarem
+PIPER_DB = 6.5  # o Piper sem ajuste fala baixo; este ganho, igual em toda frase, devolve a distância para a fala do criador e para os efeitos
 FORA_DA_CHAVE = ("pausa_s", "pausas_s", "idiomas", "conferir", "entendido_min", "licenca")  # mudar isto não muda o som da frase
 
 
@@ -23,6 +25,17 @@ def _gravar(arq, som, taxa):
     with wave.open(str(arq), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(taxa)
         w.writeframes(som.tobytes())
+
+
+def _limitar(som, taxa):
+    """Só o pico que passa do teto baixa, com a descida e a volta em 3 ms: sem corte seco nem chiado."""
+    som = np.asarray(som, dtype=np.float64)
+    g = np.minimum(1, TETO / np.maximum(np.abs(som), 1))
+    if g.min(initial=1) < 1:
+        j = max(taxa // 300, 1)
+        menor = np.lib.stride_tricks.sliding_window_view(np.pad(g, 2 * j, mode="edge"), 2 * j + 1).min(1)
+        som = som * np.convolve(menor, np.ones(2 * j + 1) / (2 * j + 1), "valid")
+    return np.clip(np.round(som), -TETO, TETO).astype(np.int16)
 
 
 def _ler(arq):
@@ -65,8 +78,10 @@ def _falar_piper(cfg, itens):
     voz = _piper(cfg["piper_modelo"])
     base, r = float(cfg.get("piper_velocidade") or 1), cfg.get("ritmo")
     for arq, texto in itens:
-        jeito = SynthesisConfig(length_scale=1 / (base * (r["curta" if len(texto.split()) <= r["palavras"] else "longa"] if r else 1)))
-        _gravar(arq, np.concatenate([c.audio_int16_array for c in voz.synthesize(dizer(cfg, texto), jeito)]), voz.config.sample_rate)
+        # sem normalize_audio o Piper não estica cada frase até o pico: um estalo de consoante decidia o volume da frase inteira
+        jeito = SynthesisConfig(normalize_audio=False, length_scale=1 / (base * (r["curta" if len(texto.split()) <= r["palavras"] else "longa"] if r else 1)))
+        taxa, som = voz.config.sample_rate, np.concatenate([c.audio_float_array for c in voz.synthesize(dizer(cfg, texto), jeito)])
+        _gravar(arq, _limitar(som * 32767 * 10 ** (PIPER_DB / 20), taxa), taxa)
 
 
 def _falar(cfg, itens):
@@ -88,25 +103,40 @@ def _falar(cfg, itens):
         _gravar(arq, (np.clip(som, -1, 1) * 32000).astype(np.int16), tts.sample_rate)
 
 
-def narrar(cfg, texto, pasta, nome_arq="narracao.wav", falar=None):
-    """Grava pasta/nome_arq e devolve o tempo de cada frase."""
+def _por_frase(nome, valores, quantas):
+    """{índice da frase: valor}. Índice que não existe é erro de quem pediu, e calado viraria pausa no lugar errado."""
+    d = {int(k): float(v) for k, v in (valores or {}).items()}
+    if fora := [k for k in d if not 0 <= k < quantas]:
+        raise ErroModulo(f"{nome}: a fala tem {quantas} frases e não existe a de índice {fora[0]}")
+    return d
+
+
+def narrar(cfg, texto, pasta, nome_arq="narracao.wav", falar=None, pausas=None, ganhos=None):
+    """Grava pasta/nome_arq e devolve o tempo de cada frase.
+
+    pausas: {índice da frase: segundos de silêncio depois dela}, no lugar da pausa do sinal. ganhos: {índice: dB a mais ou a menos}."""
     fs, guarda = frases(texto), pasta / "voz"
     guarda.mkdir(exist_ok=True)
     # cada frase fica guardada pelo que ela diz: mudar uma linha só regrava essa linha
-    chave = "|".join(f"{k}={cfg[k]}" for k in sorted(cfg) if k not in FORA_DA_CHAVE)
+    chave = "|".join(f"{k}={cfg[k]}" for k in sorted(cfg) if k not in FORA_DA_CHAVE) + (f"|normalize_audio=False|{PIPER_DB} dB" if cfg.get("motor") == "piper" else "")
+    pausas, ganhos = _por_frase("pausas", pausas, len(fs)), _por_frase("ganhos", ganhos, len(fs))
+    if any(x < 0 for x in pausas.values()):
+        raise ErroModulo("pausas: o silêncio não pode ser negativo")
     nome = lambda t: guarda / (hashlib.sha1(f"{chave}|{dizer(cfg, t)}".encode()).hexdigest()[:20] + ".wav")
     novas = [(nome(t), t) for t in dict.fromkeys(fs) if not nome(t).exists()]
     if novas:
         (falar or _falar)(cfg, novas)
     partes, linhas, t = [], [], 0.0
-    for f in fs:
+    for n, f in enumerate(fs):
         taxa, som = _ler(nome(f))
         ativos = np.flatnonzero(np.abs(som) > 200)
         if not len(ativos):
             raise ErroModulo(f"voz: frase sem som ({f[:40]})")
         som = som[max(ativos[0] - taxa // 50, 0):ativos[-1] + taxa // 20]
-        pausa, dur = np.zeros(int((cfg.get("pausas_s") or {}).get(f.strip()[-1], cfg["pausa_s"]) * taxa), np.int16), len(som) / taxa
+        pausa, dur = np.zeros(int(pausas.get(n, (cfg.get("pausas_s") or {}).get(f.strip()[-1], cfg["pausa_s"])) * taxa), np.int16), len(som) / taxa
         linhas.append({"texto": f, "ini": round(t, 3), "fim": round(t + dur, 3)})
+        if n in ganhos:
+            som = _limitar(som * 10 ** (ganhos[n] / 20), taxa)
         partes += [som, pausa]
         t += dur + len(pausa) / taxa
     _gravar(pasta / nome_arq, np.concatenate(partes), taxa)

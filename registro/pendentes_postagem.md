@@ -4,9 +4,9 @@ Vídeos prontos, em rascunho no TikTok Studio, que só saem por ordem do Matheus
 
 | Vídeo | Rascunho desde | Verificações | Aprovação |
 |---|---|---|---|
-| baleia-41-anos | 01/01/2027 | música e conteúdo sem problema | **não publicar**: cauda do 3D errada, outra baleia com o nome dela, "quarenta e um vezes" |
-| usina-na-montanha | 01/01/2027 | música e conteúdo sem problema | **não publicar**: "as duas falharam" e "ninguém provou" não se sustentam; 3D com 4 geradores, não 6 |
-| ilha-sem-metal | 01/01/2027 | música e conteúdo sem problema | **não publicar**: foto errada em duas falas, brinco exagerado no 3D, falta crédito de foto |
+| baleia-41-anos | 02/01/2027 | música e conteúdo sem problema | versão corrigida, 63,9 s; espera a ordem do Matheus |
+| usina-na-montanha | 02/01/2027 | música e conteúdo sem problema | versão corrigida, 63,9 s; espera a ordem do Matheus |
+| ilha-sem-metal | 02/01/2027 | música e conteúdo sem problema | versão corrigida, 63,1 s; espera a ordem do Matheus |
 | 23-milhoes-ao-vivo | 30/12/2026 | música e conteúdo sem problema | fora do padrão base novo |
 | recorde-e-queda | 30/12/2026 | música e conteúdo sem problema | fora do padrão base novo |
 | primeiro-mes-de-2-graus | 30/12/2026 | música e conteúdo sem problema | fora do padrão base novo |
@@ -14,7 +14,8 @@ Vídeos prontos, em rascunho no TikTok Studio, que só saem por ordem do Matheus
 | podcast-mais-ouvido | 30/12/2026 | música e conteúdo sem problema | fora do padrão base novo |
 | chorou-sem-entender (versão antiga) | 29/12/2026 | ver `BANCO_30_DIAS.md` | fora do padrão base novo |
 
-Os três primeiros passaram nas verificações do TikTok, mas a `AUDITORIA_ZERO_A_CEM.md` achou erro em cada um. Depois do conserto, o rascunho é trocado e verificado de novo.
+Os três primeiros são as versões corrigidas pela `AUDITORIA_ZERO_A_CEM.md`, salvas em 02/01/2027. **Os rascunhos antigos deles, de 01/01/2027, ainda estão no TikTok Studio e não podem ser
+publicados:** "O que existe dentro desta montanha em Cubatão?", "A ilha do Brasil com uma casa onde metal é proibido" e "Reconheceram a mesma baleia 41 anos depois". Apagar depende do Matheus.
 
 ## Já publicados
 

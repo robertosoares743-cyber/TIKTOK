@@ -406,11 +406,13 @@ def sequencia(p):
 def leitura(raiz, conta):
     """MELHORIA_SISTEMA.md, 1: sem ler as métricas do que já saiu na conta, vídeo novo não é aprovado."""
     import csv
+    import time
+    velho = lambda r: not r["video"].isdigit() or time.time() - (int(r["video"]) >> 32) > 48 * 3600  # o número do vídeo guarda a hora em que ele saiu; antes de dois dias a retenção ainda não diz nada
     arq = raiz / "registro" / "videos.csv"
     if not arq.exists():
         return []
     with open(arq, encoding="utf-8", newline="") as f:
-        faltam = [r["id"] or r["video"] for r in csv.DictReader(f, delimiter=";") if r["conta"] == conta and not r.get("medido_em")]
+        faltam = [r["id"] or r["video"] for r in csv.DictReader(f, delimiter=";") if r["conta"] == conta and not r.get("medido_em") and not str(r.get("verificacao", "")).startswith("apagado") and velho(r)]
     return [f"{len(faltam)} vídeo(s) da {conta} sem leitura de métricas ({', '.join(faltam[:3])}): leia no TikTok Studio e rode registro antes de aprovar outro"] if faltam else []
 
 

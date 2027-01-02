@@ -155,7 +155,7 @@ def _outras(proj, p):
     vistas = {}
     for f in _aprovados(proj, p["id"]):
         vistas[f["id"]] = {"id": f["id"], "conta": f.get("conta") or proj.cfg["canal"]["conta"], "gancho": f.get("gancho"), "capa": "", "roteiro": f.get("roteiro")}
-    for arq in (proj.raiz / "pautas").glob("*.yaml"):
+    for arq in [*(proj.raiz / "pautas").glob("*.yaml"), *(proj.raiz / "pautas/dados").glob("*.yaml")]:
         try:
             o = yaml.safe_load(arq.read_text(encoding="utf-8")) or {}
         except yaml.YAMLError:
@@ -163,7 +163,7 @@ def _outras(proj, p):
         if not isinstance(o, dict) or not o.get("id"):
             continue
         vistas[o["id"]] = {"id": str(o["id"]), "conta": str(o.get("conta") or proj.cfg["canal"]["conta"]), "gancho": str(o.get("gancho") or "").replace("*", ""), "capa": str((o.get("capa") or {}).get("texto") or ""),
-                           "roteiro": [str(t.get("narracao") or t.get("comentario") or "") for t in o.get("trechos") or [] if isinstance(t, dict)]}
+                           "roteiro": [str(t.get("narracao") or t.get("comentario") or "") for t in o.get("trechos") or [] if isinstance(t, dict)] or [str(f.get("pt") or "") for f in o.get("falas") or [] if isinstance(f, dict)]}
     return list(vistas.values())
 
 

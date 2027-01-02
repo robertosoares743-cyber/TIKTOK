@@ -252,7 +252,7 @@ IA mais estourados, cada uma com a correção, provadas item a item.
 ## Molde novo (a partir de 30/12/2026)
 
 Reúne `VISUAL.md`, `MILHOES.md`, `ESTUDO_MELHORIAS.md`, `NUNCA_ESTATICO.md` e `FALTAS_E_CORRECOES.md` no pipeline: bloco
-`molde_novo` do `config.yaml`, modelo em `templates/pauta.yaml` e animações em `BIBLIOTECA_VISUAL.md`. Vale para pauta com data a
+`molde_novo` do `config.yaml`, modelo em `templates/pauta.yaml` (vídeo de dado ou documento: `templates/pauta_dados.md`) e animações em `BIBLIOTECA_VISUAL.md`. Vale para pauta com data a
 partir de 30/12/2026 ou com `molde_novo: true`. O que entrou e o que falta está em `AUDITORIA_ESPECTADOR.md`, partes 5 a 7.
 
 ## Cena por frase (obrigatório)

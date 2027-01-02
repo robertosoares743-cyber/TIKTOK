@@ -40,6 +40,8 @@ Amostra pequena: serve de direção, não de prova. A maior perda é nos 3 prime
 
 ## 3. Os três rascunhos não saem como estão
 
+> Corrigidos e remontados em 02/01/2027. O texto abaixo é das versões de 01/01/2027.
+
 **Baleia**
 - A abertura mostra a cauda inteira; aos 25 s o vídeo diz que falta quase um lado. Conferido nos quadros.
 - O desenho 3D não é o da baleia real, num vídeo cuja tese é que cada cauda é única. A real é quase toda branca, com borda preta.
@@ -107,6 +109,15 @@ Amostra pequena: serve de direção, não de prova. A maior perda é nos 3 prime
 1. Contar o teto de seis em 24 horas corridas. Com até 9 nesse prazo, 17 de 21 vídeos passaram de 50 visualizações; com 10 ou mais, 12 de 74.
 2. Alternar o pedido final: os 95 vídeos registrados pediram comentário e nenhum pediu para seguir.
 3. O arquivo enviado tem 1,1 Mb/s, contra 5,7 do original, por causa do limite de 10 MB do envio pelo navegador. Procurar um envio sem essa perda.
+
+### Situação em 02/01/2027
+
+- **A, B, C, D e E: feitos** no código e nas pautas da baleia, da usina e da ilha, com testes em `tests/test_abertura.py`, `test_fala_som.py` e `test_tresd.py`. Os campos novos
+  da pauta estão em `templates/pauta_dados.md`.
+- **Conferido por máquina, não por ouvido:** a voz foi ouvida de volta pelo transcritor e os efeitos foram medidos. Falta alguém escutar os três num celular.
+- **F1 e F3: não feitos.** O teto em 24 horas corridas ainda é contado à mão, e o envio pelo navegador continua limitado a 10 MB. **F2** espera o Matheus.
+- **Ainda visível no 3D:** parede do túnel lisa demais na usina e árvores com recorte duro na borda do corte da montanha.
+- As notas da parte 1 são do dia 01/01 e não foram refeitas.
 
 ## 6. Temas
 
